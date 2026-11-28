@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "6:02 PM ET",
+ "updated": "6:17 PM ET",
  "games": 5,
  "pending": [],
  "first_report": "5:40 AM",
@@ -127,6 +127,10 @@
     "CHI": {
      "out": [
       {
+       "player": "Josh Giddey",
+       "min": 32.3
+      },
+      {
        "player": "Norman Powell",
        "min": 30.7
       },
@@ -135,15 +139,10 @@
        "min": 23.0
       }
      ],
-     "q": [
-      {
-       "player": "Josh Giddey",
-       "min": 30.0
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Tre Jones and Matas Buzelis should play more than usual."
+   "key": "Josh Giddey and Norman Powell are out, so Buddy Hield and Tre Jones and Matas Buzelis should play more than usual."
   },
   {
    "away": "OKC",
@@ -257,6 +256,38 @@
  ],
  "changed": [
   {
+   "player": "Dailyn Swain",
+   "team": "CHI",
+   "status": "Available",
+   "was": "",
+   "why": "-",
+   "time": "6:18 PM"
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "status": "Available",
+   "was": "Probable",
+   "why": "-",
+   "time": "6:18 PM"
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Ankle Soreness",
+   "time": "6:18 PM"
+  },
+  {
+   "player": "Noa Essengue",
+   "team": "CHI",
+   "status": "Available",
+   "was": "Probable",
+   "why": "-",
+   "time": "6:18 PM"
+  },
+  {
    "player": "Grayson Allen",
    "team": "CHA",
    "status": "Available",
@@ -301,38 +332,6 @@
    "team": "PHI",
    "status": "Out",
    "was": "Available",
-   "why": "",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "team": "PHI",
-   "status": "Questionable",
-   "was": "",
-   "why": "Left Hand Sprain",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "status": "Out",
-   "was": "",
    "why": "",
    "time": "2:54 PM"
   }
@@ -439,6 +438,22 @@
    "size": 34.0
   },
   {
+   "key": "Josh Giddey",
+   "team": "CHI",
+   "head": "Josh Giddey OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Tre Jones",
+     "salary": 5000,
+     "much": "+3.8 DK projected vs. last 3"
+    }
+   ],
+   "time": "6:18 PM",
+   "size": 33.8
+  },
+  {
    "key": "Jaime Jaquez Jr.",
    "team": "MIL",
    "head": "Jaime Jaquez Jr. OUT",
@@ -532,22 +547,6 @@
    ],
    "time": "2:54 PM",
    "size": 20.4
-  },
-  {
-   "key": "Josh Giddey",
-   "team": "CHI",
-   "head": "Josh Giddey QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Tre Jones",
-     "salary": 5000,
-     "much": "about +16.8 DK if he sits (estimate)"
-    }
-   ],
-   "time": "1:54 PM",
-   "size": 16.9
   },
   {
    "key": "Steven Adams",
@@ -723,6 +722,67 @@
    ]
   },
   {
+   "team": "CHI",
+   "outs": [
+    {
+     "player": "Josh Giddey",
+     "min": 32.3,
+     "note": "Josh Giddey was moved from questionable to out for tonight (right ankle soreness) on the NBA's 06:15 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Norman Powell",
+     "min": 30.7,
+     "note": "The show said Norman Powell will still be out for Chicago on Saturday. He has not played since November 20.",
+     "new": false
+    },
+    {
+     "player": "Caleb Wilson",
+     "min": 23.0,
+     "note": "Ruled out tonight.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 86.0,
+   "benefits": [
+    {
+     "player": "Buddy Hield",
+     "salary": 5200,
+     "why": "started 3 of 3",
+     "much": "+20.2 DK without them (3 games)",
+     "score": 20.2,
+     "min": 32.2,
+     "dk": 32.0,
+     "avg": 19.1
+    },
+    {
+     "player": "Tre Jones",
+     "salary": 5000,
+     "why": "same minutes, more production",
+     "much": "+6.6 DK without them (3 games)",
+     "score": 6.6,
+     "min": 28.0,
+     "dk": 31.6,
+     "avg": 22.3
+    },
+    {
+     "player": "Matas Buzelis",
+     "salary": 6300,
+     "why": "33 minutes, up from 27",
+     "much": "+5.3 DK without them (3 games)",
+     "score": 5.3,
+     "min": 33.0,
+     "dk": 31.6,
+     "avg": 26.8
+    }
+   ],
+   "split_of": [
+    "Norman Powell",
+    "Caleb Wilson"
+   ]
+  },
+  {
    "team": "ORL",
    "outs": [
     {
@@ -865,82 +925,6 @@
     "Anthony Davis",
     "Justin Champagnie"
    ]
-  },
-  {
-   "team": "OKC",
-   "outs": [
-    {
-     "player": "Jalen Williams",
-     "min": 31.7,
-     "note": "Ruled out tonight (left ankle surgery).",
-     "new": false
-    },
-    {
-     "player": "Chet Holmgren",
-     "min": 30.0,
-     "note": "Holmgren remained out Wednesday against Atlanta. Isaiah Hartenstein grabbed 17 rebounds in his place.",
-     "new": false
-    },
-    {
-     "player": "Aday Mara",
-     "min": 27.3,
-     "note": "The show said Aday Mara has missed Oklahoma City's last three games with a shin problem and hoped he would be available Saturday. Jaylin Williams has also missed recent games.",
-     "new": false
-    },
-    {
-     "player": "Cason Wallace",
-     "min": 16.3,
-     "note": "The show said Wallace is presumably out for the season. He has not played since Oct. 25.",
-     "new": false
-    },
-    {
-     "player": "Jaylin Williams",
-     "min": 15.0,
-     "note": "Jaylin Williams missed his third straight game on Wednesday with low back spasms.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 120.3,
-   "benefits": [
-    {
-     "player": "Kenrich Williams",
-     "salary": 5000,
-     "why": "26 minutes, up from 21",
-     "much": "+13.3 DK without them (3 games)",
-     "score": 13.3,
-     "min": 25.2,
-     "dk": 23.1,
-     "avg": 18.6
-    },
-    {
-     "player": "Bennett Stirtz",
-     "salary": 4200,
-     "why": "25 minutes, up from 18",
-     "much": "+11.3 DK without them (3 games)",
-     "score": 11.3,
-     "min": 24.6,
-     "dk": 20.9,
-     "avg": 15.2
-    },
-    {
-     "player": "Alex Caruso",
-     "salary": 4700,
-     "why": "26 minutes, up from 19",
-     "much": "+10.2 DK without them (1 game)",
-     "score": 10.2,
-     "min": 22.2,
-     "dk": 23.9,
-     "avg": 20.6
-    }
-   ],
-   "split_of": [
-    "Jalen Williams",
-    "Chet Holmgren",
-    "Aday Mara",
-    "Jaylin Williams",
-    "Cason Wallace"
-   ]
   }
  ],
  "hot": [
@@ -963,15 +947,6 @@
    "why": "His last 3 games came with Alperen Sengun and Steven Adams out."
   },
   {
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "kind": "hot",
-   "last": 46.6,
-   "before": 31.3,
-   "n": 15,
-   "why": "Caleb Wilson and Norman Powell are both out, and Giddey played 34 minutes on 11/25."
-  },
-  {
    "player": "Jalen Slawson",
    "team": "IND",
    "kind": "hot",
@@ -988,6 +963,15 @@
    "before": 16.5,
    "n": 16,
    "why": "Kenrich Williams has been playing about 25 minutes a night and piling up steals while Aday Mara has been out."
+  },
+  {
+   "player": "Christian Anderson",
+   "team": "CHA",
+   "kind": "hot",
+   "last": 24.0,
+   "before": 11.1,
+   "n": 13,
+   "why": "Christian Anderson has played big minutes in recent games with Grayson Allen and Dennis Schroder out, including 28 minutes on Wednesday."
   }
  ],
  "minutes": [
@@ -1047,37 +1031,37 @@
   {
    "player": "Anfernee Simons",
    "team": "PHI",
-   "own": 31.6,
+   "own": 32.0,
    "dk": 33.2,
    "salary": 4000
   },
   {
    "player": "Kel'El Ware",
    "team": "MIL",
-   "own": 29.1,
+   "own": 30.1,
    "dk": 28.0,
    "salary": 5000
   },
   {
-   "player": "Alex Sarr",
+   "player": "AJ Dybantsa",
    "team": "WAS",
-   "own": 28.8,
-   "dk": 25.5,
-   "salary": 5200
+   "own": 29.5,
+   "dk": 31.6,
+   "salary": 6800
   }
  ],
  "leverage": [
   {
    "player": "Kentavious Caldwell-Pope",
    "team": "PHI",
-   "own": 3.1,
+   "own": 5.1,
    "dk": 24.0,
    "salary": 3900
   },
   {
    "player": "Adem Bona",
    "team": "PHI",
-   "own": 9.7,
+   "own": 8.2,
    "dk": 21.4,
    "salary": 3500
   },
@@ -1177,8 +1161,8 @@
   ]
  },
  "injuries": {
-  "report": "06:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_00PM.pdf",
+  "report": "06:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1381,6 +1365,42 @@
    },
    {
     "last": {
+     "date": "2026-11-25",
+     "dk": 37.2,
+     "min": 34,
+     "opp": "CHA",
+     "ha": "@",
+     "res": "W",
+     "score": "107-105"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "CHI",
+    "player": "Josh Giddey",
+    "status": "Out",
+    "reason": "Right Ankle Soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:18 PM",
+    "salary": 7900,
+    "min": 32.3,
+    "benefits": [
+     {
+      "player": "Tre Jones",
+      "salary": 5000,
+      "why": "subs in for him 35 of 76 times",
+      "much": "+3.8 DK projected vs. last 3",
+      "score": 3.7666666666666693,
+      "min": 28.0,
+      "dk": 31.6,
+      "avg": 22.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-27",
      "dk": 39.2,
      "min": 35,
@@ -1529,42 +1549,6 @@
    },
    {
     "last": {
-     "date": "2026-11-25",
-     "dk": 37.2,
-     "min": 34,
-     "opp": "CHA",
-     "ha": "@",
-     "res": "W",
-     "score": "107-105"
-    },
-    "game": "IND at CHI",
-    "time": "2026-11-29T01:00Z",
-    "team": "CHI",
-    "player": "Josh Giddey",
-    "status": "Questionable",
-    "reason": "Right Ankle Soreness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "1:54 PM",
-    "salary": 7900,
-    "min": 32.3,
-    "benefits": [
-     {
-      "player": "Tre Jones",
-      "salary": 5000,
-      "why": "subs in for him 35 of 76 times",
-      "much": "about +16.8 DK",
-      "score": 16.781189083820664,
-      "min": 18.9,
-      "dk": 21.3,
-      "avg": 22.3
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
      "date": "2026-11-20",
      "dk": 6.2,
      "min": 11,
@@ -1633,12 +1617,12 @@
     "time": "2026-11-29T01:00Z",
     "team": "CHI",
     "player": "Jalen Smith",
-    "status": "Probable",
-    "reason": "Gastrointestinal Illness",
+    "status": "Available",
+    "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Probable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:18 PM",
     "salary": 6200,
     "min": 26.7,
     "benefits": [],
@@ -2255,8 +2239,8 @@
       "why": "started 3 of 3",
       "much": "+20.2 DK without him (3 games)",
       "score": 20.2,
-      "min": 28.6,
-      "dk": 28.4,
+      "min": 32.2,
+      "dk": 32.0,
       "avg": 19.1
      },
      {
@@ -2265,8 +2249,8 @@
       "why": "same minutes, more production",
       "much": "+6.0 DK without him (5 games)",
       "score": 6.0,
-      "min": 8.7,
-      "dk": 7.8,
+      "min": 13.6,
+      "dk": 12.3,
       "avg": 11.0
      },
      {
@@ -2275,8 +2259,8 @@
       "why": "30 minutes, up from 24",
       "much": "+5.8 DK without him (4 games)",
       "score": 5.8,
-      "min": 26.8,
-      "dk": 33.1,
+      "min": 30.6,
+      "dk": 37.8,
       "avg": 31.2
      }
     ],
@@ -2423,8 +2407,8 @@
       "why": "25 minutes, up from 13",
       "much": "+15.2 DK without him (8 games)",
       "score": 15.2,
-      "min": 28.6,
-      "dk": 28.4,
+      "min": 32.2,
+      "dk": 32.0,
       "avg": 19.1
      },
      {
@@ -2433,8 +2417,8 @@
       "why": "started 8 of 8",
       "much": "+13.4 DK without him (8 games)",
       "score": 13.4,
-      "min": 31.3,
-      "dk": 20.4,
+      "min": 32.8,
+      "dk": 21.4,
       "avg": 16.2
      },
      {
@@ -2443,8 +2427,8 @@
       "why": "18 minutes, up from 8",
       "much": "+8.5 DK without him (5 games)",
       "score": 8.5,
-      "min": 15.6,
-      "dk": 12.7,
+      "min": 14.5,
+      "dk": 11.8,
       "avg": 9.5
      }
     ],
@@ -2735,7 +2719,12 @@
    {
     "player": "Noa Essengue",
     "team": "CHI",
-    "status": "Probable"
+    "status": "Available"
+   },
+   {
+    "player": "Dailyn Swain",
+    "team": "CHI",
+    "status": "Available"
    },
    {
     "player": "Jonathan Isaac",
