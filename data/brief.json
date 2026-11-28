@@ -1,9 +1,8 @@
 {
  "date": "2026-11-28",
- "updated": "12:53 PM ET",
+ "updated": "1:53 PM ET",
  "games": 5,
  "pending": [
-  "BKN",
   "IND",
   "MIL",
   "PHI"
@@ -15,11 +14,11 @@
    "home": "WAS",
    "time": "2026-11-28T22:00Z",
    "slate": "main",
-   "ou": 219.5,
+   "ou": 218.5,
    "fav": "ORL",
    "line": 3.5,
-   "away_pts": 111.5,
-   "home_pts": 108.0,
+   "away_pts": 111.0,
+   "home_pts": 107.5,
    "tags": [],
    "teams": {
     "ORL": {
@@ -55,26 +54,26 @@
    "slate": "main",
    "ou": 212.5,
    "fav": "CHA",
-   "line": 6.5,
-   "away_pts": 103.0,
-   "home_pts": 109.5,
+   "line": 7.5,
+   "away_pts": 102.5,
+   "home_pts": 110.0,
    "tags": [
     "Lowest total",
     "BKN on a back-to-back"
    ],
    "teams": {
     "BKN": {
-     "out": [],
-     "q": [
-      {
-       "player": "Moritz Wagner",
-       "min": 11.8
-      },
+     "out": [
       {
        "player": "Nolan Traore",
-       "min": 1.4
+       "min": 23.7
+      },
+      {
+       "player": "Moritz Wagner",
+       "min": 13.3
       }
-     ]
+     ],
+     "q": []
     },
     "CHA": {
      "out": [
@@ -83,12 +82,7 @@
        "min": 26.0
       }
      ],
-     "q": [
-      {
-       "player": "Grayson Allen",
-       "min": 26.7
-      }
-     ]
+     "q": []
     }
    },
    "key": "Dennis Schroder is out, so Coby White and Christian Anderson and Moussa Diabate should play more than usual."
@@ -98,11 +92,11 @@
    "home": "CHI",
    "time": "2026-11-29T01:00Z",
    "slate": "main",
-   "ou": 233.5,
+   "ou": 231.5,
    "fav": "CHI",
-   "line": 2.5,
-   "away_pts": 115.5,
-   "home_pts": 118.0,
+   "line": 1.5,
+   "away_pts": 115.0,
+   "home_pts": 116.5,
    "tags": [
     "Highest total",
     "Close game",
@@ -124,21 +118,26 @@
        "min": 23.0
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Josh Giddey",
+       "min": 30.0
+      }
+     ]
     }
    },
-   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Josh Giddey and Tre Jones should play more than usual."
+   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Tre Jones and Matas Buzelis should play more than usual."
   },
   {
    "away": "OKC",
    "home": "MIL",
    "time": "2026-11-29T01:00Z",
    "slate": "main",
-   "ou": 228.5,
+   "ou": 229.5,
    "fav": "OKC",
-   "line": 10.5,
-   "away_pts": 119.5,
-   "home_pts": 109.0,
+   "line": 12.5,
+   "away_pts": 121.0,
+   "home_pts": 108.5,
    "tags": [
     "Blowout risk",
     "MIL on a back-to-back"
@@ -215,6 +214,30 @@
  ],
  "changed": [
   {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Questionable",
+   "was": "",
+   "why": "Right Ankle Soreness",
+   "time": "1:54 PM"
+  },
+  {
+   "player": "Ryan Kalkbrenner",
+   "team": "CHA",
+   "status": "Available",
+   "was": "Probable",
+   "why": "",
+   "time": "1:54 PM"
+  },
+  {
+   "player": "Grayson Allen",
+   "team": "CHA",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "Concussion Protocol",
+   "time": "1:54 PM"
+  },
+  {
    "player": "Steven Adams",
    "team": "HOU",
    "status": "Out",
@@ -224,6 +247,43 @@
   }
  ],
  "chg": [
+  {
+   "key": "CHA",
+   "team": "CHA",
+   "head": "Allen CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Coby White",
+     "salary": 6200,
+     "much": "+13.7 DK without Allen"
+    },
+    {
+     "player": "Christian Anderson",
+     "salary": 4100,
+     "much": "+10.8 DK without Allen"
+    }
+   ],
+   "time": "1:54 PM",
+   "size": 26.4
+  },
+  {
+   "key": "Josh Giddey",
+   "team": "CHI",
+   "head": "Josh Giddey QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Tre Jones",
+     "salary": 5000,
+     "much": "about +16.9 DK if he sits (estimate)"
+    }
+   ],
+   "time": "1:54 PM",
+   "size": 16.9
+  },
   {
    "key": "Steven Adams",
    "team": "HOU",
@@ -348,16 +408,6 @@
      "avg": 19.1
     },
     {
-     "player": "Josh Giddey",
-     "salary": 7900,
-     "why": "32 minutes, up from 28",
-     "much": "+15.3 DK without them (3 games)",
-     "score": 15.3,
-     "min": 30.0,
-     "dk": 36.5,
-     "avg": 33.8
-    },
-    {
      "player": "Tre Jones",
      "salary": 5000,
      "why": "same minutes, more production",
@@ -366,6 +416,16 @@
      "min": 18.9,
      "dk": 21.4,
      "avg": 22.3
+    },
+    {
+     "player": "Matas Buzelis",
+     "salary": 6300,
+     "why": "33 minutes, up from 27",
+     "much": "+5.3 DK without them (3 games)",
+     "score": 5.3,
+     "min": 30.6,
+     "dk": 29.3,
+     "avg": 26.8
     }
    ],
    "split_of": [
@@ -467,6 +527,54 @@
    ],
    "split_of": [
     "Dennis Schroder"
+   ]
+  },
+  {
+   "team": "BKN",
+   "outs": [
+    {
+     "player": "Nolan Traore",
+     "min": 23.7,
+     "note": "Traore has not played since 11/20 because of a right hamstring strain. The show said it is unclear whether he returns for 11/28.",
+     "new": false
+    }
+   ],
+   "new": false,
+   "lost": 23.7,
+   "benefits": [
+    {
+     "player": "Noah Clowney",
+     "salary": 3700,
+     "why": "same minutes, more production",
+     "much": "+8.2 DK without him (4 games)",
+     "score": 8.2,
+     "min": 22.7,
+     "dk": 17.5,
+     "avg": 16.5
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "salary": 5900,
+     "why": "same minutes, more production",
+     "much": "+5.8 DK without him (4 games)",
+     "score": 5.8,
+     "min": 30.5,
+     "dk": 35.4,
+     "avg": 28.4
+    },
+    {
+     "player": "Mikel Brown Jr.",
+     "salary": 5400,
+     "why": "started 3 of 3",
+     "much": "+5.2 DK without him (3 games)",
+     "score": 5.2,
+     "min": 25.1,
+     "dk": 23.2,
+     "avg": 21.9
+    }
+   ],
+   "split_of": [
+    "Nolan Traore"
    ]
   },
   {
@@ -592,13 +700,12 @@
    "n": 15
   },
   {
-   "player": "Christian Anderson",
-   "team": "CHA",
-   "kind": "up",
-   "last": 24.7,
-   "before": 13.4,
-   "n": 13,
-   "why": "Christian Anderson has played big minutes in recent games with Grayson Allen and Dennis Schroder out, including 28 minutes on Wednesday."
+   "player": "Chaney Johnson",
+   "team": "BKN",
+   "kind": "down",
+   "last": 6.3,
+   "before": 18.2,
+   "n": 12
   }
  ],
  "chalk": [
@@ -612,44 +719,44 @@
   {
    "player": "Joel Embiid",
    "team": "PHI",
-   "own": 33.3,
+   "own": 33.0,
    "dk": 52.0,
    "salary": 8800
   },
   {
    "player": "Isaiah Hartenstein",
    "team": "OKC",
-   "own": 32.2,
+   "own": 31.3,
    "dk": 33.8,
    "salary": 6700
   },
   {
    "player": "Matas Buzelis",
    "team": "CHI",
-   "own": 29.9,
+   "own": 28.9,
    "dk": 29.3,
    "salary": 6300
   }
  ],
  "leverage": [
   {
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "own": 1.2,
+   "dk": 35.4,
+   "salary": 5900
+  },
+  {
    "player": "VJ Edgecombe",
    "team": "PHI",
-   "own": 6.9,
+   "own": 6.4,
    "dk": 34.5,
    "salary": 6500
   },
   {
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "own": 1.1,
-   "dk": 30.4,
-   "salary": 5900
-  },
-  {
    "player": "Jaime Jaquez Jr",
    "team": "MIL",
-   "own": 4.5,
+   "own": 5.7,
    "dk": 28.9,
    "salary": 5700
   }
@@ -742,10 +849,9 @@
   ]
  },
  "injuries": {
-  "report": "12:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_45PM.pdf",
+  "report": "01:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_45PM.pdf",
   "pending": [
-   "BKN",
    "IND",
    "MIL",
    "PHI"
@@ -821,46 +927,15 @@
     "time": "2026-11-28T23:00Z",
     "team": "CHA",
     "player": "Grayson Allen",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Concussion Protocol",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "1:54 PM",
     "salary": 6400,
     "min": 31.0,
-    "benefits": [
-     {
-      "player": "Coby White",
-      "salary": 6200,
-      "why": "26 minutes, up from 18",
-      "much": "+13.7 DK without him (4 games)",
-      "score": 13.7,
-      "min": 22.4,
-      "dk": 24.7,
-      "avg": 23.6
-     },
-     {
-      "player": "Christian Anderson",
-      "salary": 4100,
-      "why": "22 minutes, up from 13",
-      "much": "+10.8 DK without him (4 games)",
-      "score": 10.8,
-      "min": 18.9,
-      "dk": 17.1,
-      "avg": 13.5
-     },
-     {
-      "player": "Moussa Diabate",
-      "salary": 6300,
-      "why": "35 minutes, up from 29",
-      "much": "+8.3 DK without him (4 games)",
-      "score": 8.3,
-      "min": 30.3,
-      "dk": 30.3,
-      "avg": 30.5
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -877,16 +952,52 @@
     "time": "2026-11-28T23:00Z",
     "team": "CHA",
     "player": "Ryan Kalkbrenner",
-    "status": "Probable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Probable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "1:54 PM",
     "salary": 3700,
     "min": 13.3,
     "benefits": [],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 37.2,
+     "min": 34,
+     "opp": "CHA",
+     "ha": "@",
+     "res": "W",
+     "score": "107-105"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "CHI",
+    "player": "Josh Giddey",
+    "status": "Questionable",
+    "reason": "Right Ankle Soreness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "1:54 PM",
+    "salary": 7900,
+    "min": 32.3,
+    "benefits": [
+     {
+      "player": "Tre Jones",
+      "salary": 5000,
+      "why": "subs in for him 35 of 76 times",
+      "much": "about +16.9 DK",
+      "score": 16.859974009096817,
+      "min": 18.9,
+      "dk": 21.4,
+      "avg": 22.3
+     }
+    ],
+    "estimate": true
    },
    {
     "last": {
@@ -1109,6 +1220,98 @@
    },
    {
     "last": {
+     "date": "2026-11-20",
+     "dk": 7.0,
+     "min": 18,
+     "opp": "ORL",
+     "ha": "vs",
+     "res": "L",
+     "score": "113-111"
+    },
+    "game": "BKN at CHA",
+    "time": "2026-11-28T23:00Z",
+    "team": "BKN",
+    "player": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 4700,
+    "min": 23.7,
+    "benefits": [
+     {
+      "player": "Noah Clowney",
+      "salary": 3700,
+      "why": "same minutes, more production",
+      "much": "+8.2 DK without him (4 games)",
+      "score": 8.2,
+      "min": 22.7,
+      "dk": 17.5,
+      "avg": 16.5
+     },
+     {
+      "player": "Day'Ron Sharpe",
+      "salary": 5900,
+      "why": "same minutes, more production",
+      "much": "+5.8 DK without him (4 games)",
+      "score": 5.8,
+      "min": 30.5,
+      "dk": 35.4,
+      "avg": 28.4
+     },
+     {
+      "player": "Mikel Brown Jr.",
+      "salary": 5400,
+      "why": "started 3 of 3",
+      "much": "+5.2 DK without him (3 games)",
+      "score": 5.2,
+      "min": 25.1,
+      "dk": 23.2,
+      "avg": 21.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 2.0,
+     "min": 4,
+     "opp": "MIL",
+     "ha": "@",
+     "res": "W",
+     "score": "104-97"
+    },
+    "game": "BKN at CHA",
+    "time": "2026-11-28T23:00Z",
+    "team": "BKN",
+    "player": "Moritz Wagner",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3800,
+    "min": 13.3,
+    "benefits": [
+     {
+      "player": "Mikel Brown Jr.",
+      "salary": 5400,
+      "why": "started that game",
+      "much": "+9.3 DK without him (1 game)",
+      "score": 9.3,
+      "min": 25.1,
+      "dk": 23.2,
+      "avg": 21.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-10-25",
      "dk": 22.5,
      "min": 32,
@@ -1197,16 +1400,6 @@
       "avg": 19.1
      },
      {
-      "player": "Josh Giddey",
-      "salary": 7900,
-      "why": "31 minutes, up from 28",
-      "much": "+11.5 DK without him (5 games)",
-      "score": 11.5,
-      "min": 30.0,
-      "dk": 36.5,
-      "avg": 33.8
-     },
-     {
       "player": "Noa Essengue",
       "salary": 3500,
       "why": "same minutes, more production",
@@ -1215,6 +1408,16 @@
       "min": 8.7,
       "dk": 7.9,
       "avg": 11.0
+     },
+     {
+      "player": "Jalen Smith",
+      "salary": 6200,
+      "why": "30 minutes, up from 24",
+      "much": "+5.8 DK without him (4 games)",
+      "score": 5.8,
+      "min": 26.8,
+      "dk": 33.1,
+      "avg": 31.2
      }
     ],
     "estimate": false
@@ -1375,14 +1578,14 @@
       "avg": 16.2
      },
      {
-      "player": "Josh Giddey",
-      "salary": 7900,
-      "why": "same minutes, more production",
-      "much": "+10.1 DK without him (8 games)",
-      "score": 10.1,
-      "min": 30.0,
-      "dk": 36.5,
-      "avg": 33.8
+      "player": "Zach Collins",
+      "salary": 4100,
+      "why": "18 minutes, up from 8",
+      "much": "+8.5 DK without him (5 games)",
+      "score": 8.5,
+      "min": 15.6,
+      "dk": 12.7,
+      "avg": 9.5
      }
     ],
     "estimate": false
