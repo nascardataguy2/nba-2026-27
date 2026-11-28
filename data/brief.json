@@ -1,12 +1,8 @@
 {
  "date": "2026-11-28",
- "updated": "1:53 PM ET",
+ "updated": "2:53 PM ET",
  "games": 5,
- "pending": [
-  "IND",
-  "MIL",
-  "PHI"
- ],
+ "pending": [],
  "first_report": "5:40 AM",
  "cards": [
   {
@@ -104,8 +100,26 @@
    ],
    "teams": {
     "IND": {
-     "out": [],
-     "q": []
+     "out": [
+      {
+       "player": "Tyrese Haliburton",
+       "min": 32.7
+      },
+      {
+       "player": "Quenton Jackson",
+       "min": 20.0
+      },
+      {
+       "player": "Ben Sheppard",
+       "min": 12.0
+      }
+     ],
+     "q": [
+      {
+       "player": "T.J. McConnell",
+       "min": 13.8
+      }
+     ]
     },
     "CHI": {
      "out": [
@@ -165,7 +179,20 @@
      "q": []
     },
     "MIL": {
-     "out": [],
+     "out": [
+      {
+       "player": "Tyler Herro",
+       "min": 36.3
+      },
+      {
+       "player": "Jaime Jaquez Jr",
+       "min": 31.7
+      },
+      {
+       "player": "Kyle Kuzma",
+       "min": 31.0
+      }
+     ],
      "q": []
     }
    },
@@ -187,15 +214,28 @@
    ],
    "teams": {
     "PHI": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Joel Embiid",
        "min": 32.7
       },
       {
        "player": "LeBron James",
-       "min": 19.1
+       "min": 30.7
+      },
+      {
+       "player": "Dean Wade",
+       "min": 28.7
+      },
+      {
+       "player": "Jaylen Brown",
+       "min": 26.3
+      }
+     ],
+     "q": [
+      {
+       "player": "Kentavious Caldwell-Pope",
+       "min": 32.7
       }
      ]
     },
@@ -209,10 +249,82 @@
      "q": []
     }
    },
-   "key": "Joel Embiid has the top projection in this game at 52.0 DK points."
+   "key": "Joel Embiid and LeBron James are out, so Anfernee Simons and Tyrese Maxey and Adem Bona should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "LeBron James",
+   "team": "PHI",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "status": "Out",
+   "was": "Available",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "status": "Questionable",
+   "was": "",
+   "why": "Left Hand Sprain",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "status": "Questionable",
+   "was": "Out",
+   "why": "",
+   "time": "2:54 PM"
+  },
+  {
+   "player": "Quenton Jackson",
+   "team": "IND",
+   "status": "Out",
+   "was": "",
+   "why": "Personal Reasons",
+   "time": "2:54 PM"
+  },
   {
    "player": "Josh Giddey",
    "team": "CHI",
@@ -220,33 +332,83 @@
    "was": "",
    "why": "Right Ankle Soreness",
    "time": "1:54 PM"
-  },
-  {
-   "player": "Ryan Kalkbrenner",
-   "team": "CHA",
-   "status": "Available",
-   "was": "Probable",
-   "why": "",
-   "time": "1:54 PM"
-  },
-  {
-   "player": "Grayson Allen",
-   "team": "CHA",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Concussion Protocol",
-   "time": "1:54 PM"
-  },
-  {
-   "player": "Steven Adams",
-   "team": "HOU",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "",
-   "time": "12:41 PM"
   }
  ],
  "chg": [
+  {
+   "key": "Joel Embiid",
+   "team": "PHI",
+   "head": "Joel Embiid OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Adem Bona",
+     "salary": 3500,
+     "much": "+10.5 DK without him (4 games)"
+    },
+    {
+     "player": "VJ Edgecombe",
+     "salary": 6500,
+     "much": "+9.2 DK projected vs. last 3"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 40.9
+  },
+  {
+   "key": "LeBron James",
+   "team": "PHI",
+   "head": "LeBron James OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "VJ Edgecombe",
+     "salary": 6500,
+     "much": "+8.2 DK without him (4 games)"
+    },
+    {
+     "player": "Jabari Walker",
+     "salary": 4500,
+     "much": "+5.7 DK without him (4 games)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 39.7
+  },
+  {
+   "key": "Tyler Herro",
+   "team": "MIL",
+   "head": "Tyler Herro OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Nate Ament",
+     "salary": 4000,
+     "much": "+6.1 DK without him (1 game)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 37.2
+  },
+  {
+   "key": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "head": "Jaime Jaquez Jr. OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Nate Ament",
+     "salary": 4000,
+     "much": "+6.8 DK projected vs. last 3"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 26.9
+  },
   {
    "key": "CHA",
    "team": "CHA",
@@ -267,6 +429,64 @@
    ],
    "time": "1:54 PM",
    "size": 26.4
+  },
+  {
+   "key": "Kyle Kuzma",
+   "team": "MIL",
+   "head": "Kyle Kuzma OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Nate Ament",
+     "salary": 4000,
+     "much": "+18.1 DK without him (1 game)"
+    },
+    {
+     "player": "Pete Nance",
+     "salary": 3000,
+     "much": "+15.1 DK without him (1 game)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 25.0
+  },
+  {
+   "key": "Dominick Barlow",
+   "team": "PHI",
+   "head": "Dominick Barlow OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Tyrese Maxey",
+     "salary": 8900,
+     "much": "+11.2 DK without him (15 games)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 21.4
+  },
+  {
+   "key": "Quenton Jackson",
+   "team": "IND",
+   "head": "Quenton Jackson OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Andrew Nembhard",
+     "salary": 6800,
+     "much": "+4.5 DK projected vs. last 3"
+    },
+    {
+     "player": "Kelly Oubre",
+     "salary": 5000,
+     "much": "more minutes"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 20.4
   },
   {
    "key": "Josh Giddey",
@@ -299,9 +519,218 @@
    ],
    "time": "12:41 PM",
    "size": 13.1
+  },
+  {
+   "key": "T.J. McConnell",
+   "team": "IND",
+   "head": "T.J. McConnell QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Jarace Walker",
+     "salary": 3800,
+     "much": "+6.7 DK without him (12 games)"
+    },
+    {
+     "player": "Obi Toppin",
+     "salary": 4600,
+     "much": "+6.6 DK without him (9 games)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 8.9
+  },
+  {
+   "key": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "head": "Kentavious Caldwell-Pope QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Tyrese Maxey",
+     "salary": 8900,
+     "much": "about +8.2 DK if he sits (estimate)"
+    },
+    {
+     "player": "VJ Edgecombe",
+     "salary": 6500,
+     "much": "about +7.7 DK if he sits (estimate)"
+    }
+   ],
+   "time": "2:54 PM",
+   "size": 7.2
   }
  ],
  "sits": [
+  {
+   "team": "PHI",
+   "outs": [
+    {
+     "player": "Joel Embiid",
+     "min": 32.7,
+     "note": "Joel Embiid played 28 minutes on Friday, and the show still listed him as questionable for Saturday on Philadelphia's back-to-back. The show called Philadelphia the chaos team of the night.",
+     "new": true
+    },
+    {
+     "player": "LeBron James",
+     "min": 30.7,
+     "note": "LeBron James played Friday, and the show said he is certainly out on Saturday on the second night of Philadelphia's back-to-back.",
+     "new": true
+    },
+    {
+     "player": "Dean Wade",
+     "min": 28.7,
+     "note": "Ruled out tonight.",
+     "new": false
+    },
+    {
+     "player": "Jaylen Brown",
+     "min": 26.3,
+     "note": "The show said Brown will be out for Philadelphia on 11/28, after he also missed the 11/27 game. With Philadelphia on a back-to-back, the show expected LeBron James and Joel Embiid might rest as well.",
+     "new": false
+    },
+    {
+     "player": "Dominick Barlow",
+     "min": 16.7,
+     "note": "Dominick Barlow and Adem Bona are both listed as available for Saturday. The show still has doubts about them on the back-to-back because both are coming off back injuries, and Dean Wade is questionable.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 135.1,
+   "benefits": [
+    {
+     "player": "Anfernee Simons",
+     "salary": 4000,
+     "why": "same minutes, more production",
+     "much": "+14.2 DK without them (1 game)",
+     "score": 14.2,
+     "min": 33.2,
+     "dk": 27.8,
+     "avg": 17.0
+    },
+    {
+     "player": "Tyrese Maxey",
+     "salary": 8900,
+     "why": "same minutes, more production",
+     "much": "+13.7 DK without them (1 game)",
+     "score": 13.7,
+     "min": 37.0,
+     "dk": 45.6,
+     "avg": 41.0
+    },
+    {
+     "player": "Adem Bona",
+     "salary": 3500,
+     "why": "started that game",
+     "much": "+7.1 DK without them (1 game)",
+     "score": 7.1,
+     "min": 24.6,
+     "dk": 20.1,
+     "avg": 10.2
+    }
+   ],
+   "split_of": [
+    "Joel Embiid",
+    "LeBron James"
+   ]
+  },
+  {
+   "team": "MIL",
+   "outs": [
+    {
+     "player": "Tyler Herro",
+     "min": 36.3,
+     "note": "Ruled out tonight.",
+     "new": true
+    },
+    {
+     "player": "Jaime Jaquez Jr",
+     "min": 31.7,
+     "note": "Ruled out tonight.",
+     "new": true
+    },
+    {
+     "player": "Kyle Kuzma",
+     "min": 31.0,
+     "note": "Ruled out tonight.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 99.0,
+   "benefits": [
+    {
+     "player": "Nate Ament",
+     "salary": 4000,
+     "why": "22 minutes, up from 18",
+     "much": "+6.1 DK without them (1 game)",
+     "score": 6.1,
+     "min": 25.6,
+     "dk": 17.9,
+     "avg": 13.2
+    },
+    {
+     "player": "Pete Nance",
+     "salary": 3000,
+     "why": "started, 28 minutes (11/19)",
+     "much": "+4.9 DK projected vs. last 3",
+     "score": 4.933333333333333,
+     "min": 22.4,
+     "dk": 12.6,
+     "avg": 7.7
+    }
+   ],
+   "split_of": [
+    "Tyler Herro"
+   ]
+  },
+  {
+   "team": "IND",
+   "outs": [
+    {
+     "player": "Tyrese Haliburton",
+     "min": 32.7,
+     "note": "The show expects Tyrese Haliburton to return from his left hamstring strain soon, probably at the start of next week.",
+     "new": false
+    },
+    {
+     "player": "Quenton Jackson",
+     "min": 20.0,
+     "note": "Ruled out tonight (personal reasons).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 52.7,
+   "benefits": [
+    {
+     "player": "Jalen Slawson",
+     "salary": 4000,
+     "why": "16 minutes, up from 9",
+     "much": "+7.3 DK without them (14 games)",
+     "score": 7.3,
+     "min": 16.1,
+     "dk": 16.4,
+     "avg": 15.0
+    },
+    {
+     "player": "Kelly Oubre",
+     "salary": 5000,
+     "why": "same minutes, more production",
+     "much": "+7.1 DK without them (13 games)",
+     "score": 7.1,
+     "min": 27.4,
+     "dk": 24.3,
+     "avg": 21.2
+    }
+   ],
+   "split_of": [
+    "Tyrese Haliburton"
+   ]
+  },
   {
    "team": "OKC",
    "outs": [
@@ -480,140 +909,6 @@
    "split_of": [
     "Paolo Banchero"
    ]
-  },
-  {
-   "team": "CHA",
-   "outs": [
-    {
-     "player": "Dennis Schroder",
-     "min": 26.0,
-     "note": "The show said Dennis Schroder is getting close to a return. He has not played since November 4, and the show wants to see how his return changes Christian Anderson's minutes.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 26.0,
-   "benefits": [
-    {
-     "player": "Coby White",
-     "salary": 6200,
-     "why": "23 minutes, up from 17",
-     "much": "+14.0 DK without him (8 games)",
-     "score": 14.0,
-     "min": 22.4,
-     "dk": 24.7,
-     "avg": 23.6
-    },
-    {
-     "player": "Christian Anderson",
-     "salary": 4100,
-     "why": "21 minutes, up from 10",
-     "much": "+12.2 DK without him (8 games)",
-     "score": 12.2,
-     "min": 18.9,
-     "dk": 17.1,
-     "avg": 13.5
-    },
-    {
-     "player": "Moussa Diabate",
-     "salary": 6300,
-     "why": "33 minutes, up from 29",
-     "much": "+7.2 DK without him (6 games)",
-     "score": 7.2,
-     "min": 30.3,
-     "dk": 30.3,
-     "avg": 30.5
-    }
-   ],
-   "split_of": [
-    "Dennis Schroder"
-   ]
-  },
-  {
-   "team": "BKN",
-   "outs": [
-    {
-     "player": "Nolan Traore",
-     "min": 23.7,
-     "note": "Traore has not played since 11/20 because of a right hamstring strain. The show said it is unclear whether he returns for 11/28.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 23.7,
-   "benefits": [
-    {
-     "player": "Noah Clowney",
-     "salary": 3700,
-     "why": "same minutes, more production",
-     "much": "+8.2 DK without him (4 games)",
-     "score": 8.2,
-     "min": 22.7,
-     "dk": 17.5,
-     "avg": 16.5
-    },
-    {
-     "player": "Day'Ron Sharpe",
-     "salary": 5900,
-     "why": "same minutes, more production",
-     "much": "+5.8 DK without him (4 games)",
-     "score": 5.8,
-     "min": 30.5,
-     "dk": 35.4,
-     "avg": 28.4
-    },
-    {
-     "player": "Mikel Brown Jr.",
-     "salary": 5400,
-     "why": "started 3 of 3",
-     "much": "+5.2 DK without him (3 games)",
-     "score": 5.2,
-     "min": 25.1,
-     "dk": 23.2,
-     "avg": 21.9
-    }
-   ],
-   "split_of": [
-    "Nolan Traore"
-   ]
-  },
-  {
-   "team": "WAS",
-   "outs": [
-    {
-     "player": "Justin Champagnie",
-     "min": 17.7,
-     "note": "The show said Justin Champagnie has a broken foot and should return around the All-Star break, and he has not played since Oct. 26.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 17.7,
-   "benefits": [
-    {
-     "player": "Anthony Davis",
-     "salary": 9100,
-     "why": "same minutes, more production",
-     "much": "+5.9 DK without him (13 games)",
-     "score": 5.9,
-     "min": 30.9,
-     "dk": 41.3,
-     "avg": 46.2
-    },
-    {
-     "player": "Khris Middleton",
-     "salary": 3200,
-     "why": "18 minutes, up from 14",
-     "much": "+5.1 DK without him (8 games)",
-     "score": 5.1,
-     "min": 17.1,
-     "dk": 10.5,
-     "avg": 9.3
-    }
-   ],
-   "split_of": [
-    "Justin Champagnie"
-   ]
   }
  ],
  "hot": [
@@ -654,13 +949,13 @@
    "why": "Jalen Slawson played 14 minutes and had three blocks after Rick Carlisle removed Jay Huff and Jarace Walker from the rotation, as both played only one minute."
   },
   {
-   "player": "Joel Embiid",
-   "team": "PHI",
+   "player": "Kenrich Williams",
+   "team": "OKC",
    "kind": "hot",
-   "last": 52.0,
-   "before": 38.1,
-   "n": 12,
-   "why": "Joel Embiid has scored 50 or more DraftKings points in three straight games while taking 10 or more free throws in each one, including 26 points, 17 rebounds and nine assists in 34 minutes on November 21."
+   "last": 29.8,
+   "before": 16.5,
+   "n": 16,
+   "why": "Kenrich Williams has been playing about 25 minutes a night and piling up steals while Aday Mara has been out."
   }
  ],
  "minutes": [
@@ -713,52 +1008,52 @@
    "player": "Dom Barlow",
    "team": "PHI",
    "own": 38.0,
-   "dk": 18.5,
+   "dk": 21.3,
    "salary": 3700
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "own": 33.0,
-   "dk": 52.0,
-   "salary": 8800
   },
   {
    "player": "Isaiah Hartenstein",
    "team": "OKC",
-   "own": 31.3,
+   "own": 33.6,
    "dk": 33.8,
    "salary": 6700
   },
   {
    "player": "Matas Buzelis",
    "team": "CHI",
-   "own": 28.9,
+   "own": 30.0,
    "dk": 29.3,
    "salary": 6300
+  },
+  {
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "own": 29.2,
+   "dk": 33.1,
+   "salary": 6200
   }
  ],
  "leverage": [
   {
    "player": "Day'Ron Sharpe",
    "team": "BKN",
-   "own": 1.2,
+   "own": 2.1,
    "dk": 35.4,
    "salary": 5900
   },
   {
-   "player": "VJ Edgecombe",
-   "team": "PHI",
-   "own": 6.4,
-   "dk": 34.5,
-   "salary": 6500
+   "player": "Kel'El Ware",
+   "team": "MIL",
+   "own": 9.0,
+   "dk": 29.9,
+   "salary": 5000
   },
   {
-   "player": "Jaime Jaquez Jr",
-   "team": "MIL",
-   "own": 5.7,
-   "dk": 28.9,
-   "salary": 5700
+   "player": "Adem Bona",
+   "team": "PHI",
+   "own": 1.0,
+   "dk": 20.1,
+   "salary": 3500
   }
  ],
  "last": {
@@ -849,13 +1144,9 @@
   ]
  },
  "injuries": {
-  "report": "01:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_45PM.pdf",
-  "pending": [
-   "IND",
-   "MIL",
-   "PHI"
-  ],
+  "report": "02:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_45PM.pdf",
+  "pending": [],
   "rows": [
    {
     "last": {
@@ -965,6 +1256,190 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 29.2,
+     "min": 35,
+     "opp": "DET",
+     "ha": "@",
+     "res": "L",
+     "score": "113-98"
+    },
+    "game": "OKC at MIL",
+    "time": "2026-11-29T01:00Z",
+    "team": "MIL",
+    "player": "Tyler Herro",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 8000,
+    "min": 36.3,
+    "benefits": [
+     {
+      "player": "Nate Ament",
+      "salary": 4000,
+      "why": "22 minutes, up from 18",
+      "much": "+6.1 DK without him (1 game)",
+      "score": 6.1,
+      "min": 25.6,
+      "dk": 17.9,
+      "avg": 13.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 39.2,
+     "min": 35,
+     "opp": "DET",
+     "ha": "@",
+     "res": "L",
+     "score": "113-98"
+    },
+    "game": "OKC at MIL",
+    "time": "2026-11-29T01:00Z",
+    "team": "MIL",
+    "player": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 5700,
+    "min": 31.7,
+    "benefits": [
+     {
+      "player": "Nate Ament",
+      "salary": 4000,
+      "why": "subs in for him 16 of 65 times",
+      "much": "+6.8 DK projected vs. last 3",
+      "score": 6.816666666666665,
+      "min": 25.6,
+      "dk": 17.9,
+      "avg": 13.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 22.8,
+     "min": 30,
+     "opp": "DET",
+     "ha": "@",
+     "res": "L",
+     "score": "113-98"
+    },
+    "game": "OKC at MIL",
+    "time": "2026-11-29T01:00Z",
+    "team": "MIL",
+    "player": "Kyle Kuzma",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 5300,
+    "min": 31.0,
+    "benefits": [
+     {
+      "player": "Nate Ament",
+      "salary": 4000,
+      "why": "started that game",
+      "much": "+18.1 DK without him (1 game)",
+      "score": 18.1,
+      "min": 25.6,
+      "dk": 17.9,
+      "avg": 13.2
+     },
+     {
+      "player": "Pete Nance",
+      "salary": 3000,
+      "why": "started that game",
+      "much": "+15.1 DK without him (1 game)",
+      "score": 15.1,
+      "min": 22.4,
+      "dk": 12.6,
+      "avg": 7.7
+     },
+     {
+      "player": "Ryan Rollins",
+      "salary": 5100,
+      "why": "Show: about 31 projected minutes (11/19)",
+      "much": "+11.2 DK without him (1 game)",
+      "score": 11.2,
+      "min": 30.0,
+      "dk": 30.6,
+      "avg": 24.1
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 21.0,
+     "min": 23,
+     "opp": "PHI",
+     "ha": "vs",
+     "res": "L",
+     "score": "111-87"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "IND",
+    "player": "Quenton Jackson",
+    "status": "Out",
+    "reason": "Personal Reasons",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 4400,
+    "min": 20.0,
+    "benefits": [
+     {
+      "player": "Andrew Nembhard",
+      "salary": 6800,
+      "why": "projected 33 minutes tonight, up from 31",
+      "much": "+4.5 DK projected vs. last 3",
+      "score": 4.466666666666665,
+      "min": 33.3,
+      "dk": 32.8,
+      "avg": 31.5
+     },
+     {
+      "player": "Kelly Oubre",
+      "salary": 5000,
+      "why": "projected 27 minutes tonight, up from 24",
+      "much": "more minutes",
+      "score": 0.3000000000000007,
+      "min": 27.4,
+      "dk": 24.3,
+      "avg": 21.2
+     },
+     {
+      "player": "Pascal Siakam",
+      "salary": 8100,
+      "why": "projected 32 minutes tonight",
+      "much": "+6.4 DK projected vs. last 3",
+      "score": 6.399999999999999,
+      "min": 32.1,
+      "dk": 37.9,
+      "avg": 37.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-25",
      "dk": 37.2,
      "min": 34,
@@ -1001,6 +1476,62 @@
    },
    {
     "last": {
+     "date": "2026-11-20",
+     "dk": 6.2,
+     "min": 11,
+     "opp": "CLE",
+     "ha": "@",
+     "res": "L",
+     "score": "130-119"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "IND",
+    "player": "T.J. McConnell",
+    "status": "Questionable",
+    "reason": "",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 4300,
+    "min": 16.0,
+    "benefits": [
+     {
+      "player": "Jarace Walker",
+      "salary": 3800,
+      "why": "20 minutes, up from 13",
+      "much": "+6.7 DK without him (12 games)",
+      "score": 6.7,
+      "min": 16.3,
+      "dk": 14.7,
+      "avg": 15.9
+     },
+     {
+      "player": "Obi Toppin",
+      "salary": 4600,
+      "why": "22 minutes, up from 19",
+      "much": "+6.6 DK without him (9 games)",
+      "score": 6.6,
+      "min": 19.7,
+      "dk": 19.2,
+      "avg": 19.5
+     },
+     {
+      "player": "Jay Huff",
+      "salary": 3000,
+      "why": "started 5 of 10",
+      "much": "+5.6 DK without him (10 games)",
+      "score": 5.6,
+      "min": 13.4,
+      "dk": 12.2,
+      "avg": 13.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-23",
      "dk": 25.0,
      "min": 25,
@@ -1022,6 +1553,154 @@
     "salary": 6200,
     "min": 26.7,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 39.8,
+     "min": 28,
+     "opp": "IND",
+     "ha": "@",
+     "res": "W",
+     "score": "111-87"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "Joel Embiid",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Available",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 8800,
+    "min": 32.7,
+    "benefits": [
+     {
+      "player": "Adem Bona",
+      "salary": 3500,
+      "why": "16 minutes, up from 12",
+      "much": "+10.5 DK without him (4 games)",
+      "score": 10.5,
+      "min": 24.6,
+      "dk": 20.1,
+      "avg": 10.2
+     },
+     {
+      "player": "VJ Edgecombe",
+      "salary": 6500,
+      "why": "36 minutes (11/25)",
+      "much": "+9.2 DK projected vs. last 3",
+      "score": 9.233333333333334,
+      "min": 43.0,
+      "dk": 42.9,
+      "avg": 32.4
+     },
+     {
+      "player": "Jabari Walker",
+      "salary": 4500,
+      "why": "started 3 of 4",
+      "much": "+6.4 DK without him (4 games)",
+      "score": 6.4,
+      "min": 25.0,
+      "dk": 25.1,
+      "avg": 14.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 41.2,
+     "min": 27,
+     "opp": "IND",
+     "ha": "@",
+     "res": "W",
+     "score": "111-87"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "LeBron James",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 8400,
+    "min": 30.7,
+    "benefits": [
+     {
+      "player": "VJ Edgecombe",
+      "salary": 6500,
+      "why": "same minutes, more production",
+      "much": "+8.2 DK without him (4 games)",
+      "score": 8.2,
+      "min": 43.0,
+      "dk": 42.9,
+      "avg": 32.4
+     },
+     {
+      "player": "Jabari Walker",
+      "salary": 4500,
+      "why": "same minutes, more production",
+      "much": "+5.7 DK without him (4 games)",
+      "score": 5.7,
+      "min": 25.0,
+      "dk": 25.1,
+      "avg": 14.9
+     },
+     {
+      "player": "Tyrese Maxey",
+      "salary": 8900,
+      "why": "same minutes, more production",
+      "much": "+5.0 DK without him (4 games)",
+      "score": 5.0,
+      "min": 37.0,
+      "dk": 45.6,
+      "avg": 41.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 31.5,
+     "min": 18,
+     "opp": "IND",
+     "ha": "@",
+     "res": "W",
+     "score": "111-87"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "Dominick Barlow",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 3700,
+    "min": 16.7,
+    "benefits": [
+     {
+      "player": "Tyrese Maxey",
+      "salary": 8900,
+      "why": "same minutes, more production",
+      "much": "+11.2 DK without him (15 games)",
+      "score": 11.2,
+      "min": 37.0,
+      "dk": 45.6,
+      "avg": 41.0
+     }
+    ],
     "estimate": false
    },
    {
@@ -1059,6 +1738,62 @@
      }
     ],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 10.0,
+     "min": 21,
+     "opp": "IND",
+     "ha": "@",
+     "res": "W",
+     "score": "111-87"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "Kentavious Caldwell-Pope",
+    "status": "Questionable",
+    "reason": "Left Hand Sprain",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "2:54 PM",
+    "salary": 3900,
+    "min": 22.0,
+    "benefits": [
+     {
+      "player": "Tyrese Maxey",
+      "salary": 8900,
+      "why": "plays his position (G), 37 minutes tonight",
+      "much": "about +8.2 DK",
+      "score": 8.209492635024551,
+      "min": 37.0,
+      "dk": 45.6,
+      "avg": 41.0
+     },
+     {
+      "player": "VJ Edgecombe",
+      "salary": 6500,
+      "why": "plays his position (G), 43 minutes tonight",
+      "much": "about +7.7 DK",
+      "score": 7.723404255319148,
+      "min": 43.0,
+      "dk": 42.9,
+      "avg": 32.4
+     },
+     {
+      "player": "Anfernee Simons",
+      "salary": 4000,
+      "why": "plays his position (G), 33 minutes tonight",
+      "much": "about +5.0 DK",
+      "score": 5.004909983633388,
+      "min": 33.2,
+      "dk": 27.8,
+      "avg": 17.0
+     }
+    ],
+    "estimate": true
    },
    {
     "last": {
@@ -1306,6 +2041,52 @@
       "min": 25.1,
       "dk": 23.2,
       "avg": 21.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-10-26",
+     "dk": 48.5,
+     "min": 35,
+     "opp": "MIL",
+     "ha": "@",
+     "res": "L",
+     "score": "110-102"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "IND",
+    "player": "Tyrese Haliburton",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 8300,
+    "min": 32.7,
+    "benefits": [
+     {
+      "player": "Jalen Slawson",
+      "salary": 4000,
+      "why": "16 minutes, up from 9",
+      "much": "+7.3 DK without him (14 games)",
+      "score": 7.3,
+      "min": 16.1,
+      "dk": 16.4,
+      "avg": 15.0
+     },
+     {
+      "player": "Kelly Oubre",
+      "salary": 5000,
+      "why": "same minutes, more production",
+      "much": "+7.1 DK without him (13 games)",
+      "score": 7.1,
+      "min": 27.4,
+      "dk": 24.3,
+      "avg": 21.2
      }
     ],
     "estimate": false
@@ -1704,6 +2485,62 @@
    },
    {
     "last": {
+     "date": "2026-10-21",
+     "dk": 4.8,
+     "min": 12,
+     "opp": "NOP",
+     "ha": "@",
+     "res": "W",
+     "score": "123-120"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "IND",
+    "player": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Surgery",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3000,
+    "min": 12.0,
+    "benefits": [
+     {
+      "player": "Andrew Nembhard",
+      "salary": 6800,
+      "why": "projected 33 minutes tonight, up from 31",
+      "much": "+4.5 DK projected vs. last 3",
+      "score": 4.466666666666665,
+      "min": 33.3,
+      "dk": 32.8,
+      "avg": 31.5
+     },
+     {
+      "player": "Kelly Oubre",
+      "salary": 5000,
+      "why": "projected 27 minutes tonight, up from 24",
+      "much": "more minutes",
+      "score": 0.3000000000000007,
+      "min": 27.4,
+      "dk": 24.3,
+      "avg": 21.2
+     },
+     {
+      "player": "Pascal Siakam",
+      "salary": 8100,
+      "why": "projected 32 minutes tonight",
+      "much": "+6.4 DK projected vs. last 3",
+      "score": 6.399999999999999,
+      "min": 32.1,
+      "dk": 37.9,
+      "avg": 37.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-18",
      "dk": 1.0,
      "min": 5,
@@ -1725,6 +2562,88 @@
     "salary": 3000,
     "min": 11.3,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 14.5,
+     "min": 26,
+     "opp": "MIA",
+     "ha": "vs",
+     "res": "W",
+     "score": "111-104"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "Dean Wade",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 4100,
+    "min": 28.7,
+    "benefits": [
+     {
+      "player": "Dom Barlow",
+      "salary": 3700,
+      "why": "started 1 of 2",
+      "much": "+7.2 DK without him (2 games)",
+      "score": 7.2,
+      "min": 20.7,
+      "dk": 21.3,
+      "avg": null
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 8.8,
+     "min": 17,
+     "opp": "MIA",
+     "ha": "vs",
+     "res": "W",
+     "score": "111-104"
+    },
+    "game": "PHI at HOU",
+    "time": "2026-11-29T01:30Z",
+    "team": "PHI",
+    "player": "Jaylen Brown",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 7700,
+    "min": 26.3,
+    "benefits": [
+     {
+      "player": "Anfernee Simons",
+      "salary": 4000,
+      "why": "30 minutes, up from 20",
+      "much": "+11.0 DK without him (4 games)",
+      "score": 11.0,
+      "min": 33.2,
+      "dk": 27.8,
+      "avg": 17.0
+     },
+     {
+      "player": "Dom Barlow",
+      "salary": 3700,
+      "why": "started 1 of 2",
+      "much": "+7.2 DK without him (2 games)",
+      "score": 7.2,
+      "min": 20.7,
+      "dk": 21.3,
+      "avg": null
+     }
+    ],
     "estimate": false
    }
   ],
@@ -1770,8 +2689,23 @@
     "status": "Out"
    },
    {
+    "player": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "Out"
+   },
+   {
+    "player": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out"
+   },
+   {
     "player": "Thomas Sorber",
     "team": "OKC",
+    "status": "Out"
+   },
+   {
+    "player": "Ariel Hukporti",
+    "team": "PHI",
     "status": "Out"
    }
   ]
