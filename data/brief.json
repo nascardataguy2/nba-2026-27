@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "11:54 AM ET",
+ "updated": "12:40 PM ET",
  "games": 5,
  "pending": [
   "BKN",
@@ -201,20 +201,46 @@
      ]
     },
     "HOU": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Steven Adams",
-       "min": 12.8
+       "min": 14.7
       }
-     ]
+     ],
+     "q": []
     }
    },
    "key": "Joel Embiid has the top projection in this game at 52.0 DK points."
   }
  ],
- "changed": [],
- "chg": [],
+ "changed": [
+  {
+   "player": "Steven Adams",
+   "team": "HOU",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "12:41 PM"
+  }
+ ],
+ "chg": [
+  {
+   "key": "Steven Adams",
+   "team": "HOU",
+   "head": "Steven Adams OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jabari Smith",
+     "salary": 6400,
+     "much": "+5.9 DK without him (13 games)"
+    }
+   ],
+   "time": "12:41 PM",
+   "size": 13.1
+  }
+ ],
  "sits": [
   {
    "team": "OKC",
@@ -586,21 +612,21 @@
   {
    "player": "Joel Embiid",
    "team": "PHI",
-   "own": 34.4,
+   "own": 33.2,
    "dk": 52.0,
    "salary": 8800
   },
   {
    "player": "Isaiah Hartenstein",
    "team": "OKC",
-   "own": 32.0,
+   "own": 32.1,
    "dk": 33.8,
    "salary": 6700
   },
   {
    "player": "Matas Buzelis",
    "team": "CHI",
-   "own": 30.2,
+   "own": 29.7,
    "dk": 29.3,
    "salary": 6300
   }
@@ -609,21 +635,21 @@
   {
    "player": "VJ Edgecombe",
    "team": "PHI",
-   "own": 6.2,
+   "own": 7.1,
    "dk": 34.5,
    "salary": 6500
   },
   {
    "player": "Day'Ron Sharpe",
    "team": "BKN",
-   "own": 1.4,
+   "own": 1.1,
    "dk": 30.3,
    "salary": 5900
   },
   {
    "player": "Jaime Jaquez Jr",
    "team": "MIL",
-   "own": 4.6,
+   "own": 5.9,
    "dk": 28.8,
    "salary": 5700
   }
@@ -691,7 +717,7 @@
     "team": "MEM",
     "min": 12.0,
     "proj": 25.0,
-    "why": "Zach Edey fouled out in just 12 minutes after playing only nine minutes in his previous game, when he hurt his ankle."
+    "why": "Zach Edey has still started, but his minutes fell to 9 on 11/25 and 12 on 11/27 after he played 23 minutes in each of his two games before that."
    },
    {
     "player": "Brandon Williams",
@@ -716,8 +742,8 @@
   ]
  },
  "injuries": {
-  "report": "11:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_11_45AM.pdf",
+  "report": "12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_30PM.pdf",
   "pending": [
    "BKN",
    "IND",
@@ -901,12 +927,12 @@
     "time": "2026-11-29T01:30Z",
     "team": "HOU",
     "player": "Steven Adams",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "12:41 PM",
     "salary": 3600,
     "min": 14.7,
     "benefits": [
@@ -916,8 +942,8 @@
       "why": "34 minutes, up from 30",
       "much": "+5.9 DK without him (13 games)",
       "score": 5.9,
-      "min": 29.4,
-      "dk": 26.7,
+      "min": 33.2,
+      "dk": 30.2,
       "avg": 30.2
      }
     ],
