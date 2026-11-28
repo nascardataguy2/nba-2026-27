@@ -19,7 +19,7 @@ import re
 import sys
 import unicodedata
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
@@ -187,6 +187,21 @@ def dk_salaries(day):
             for k, v in late.items():
                 out.setdefault(k, v + ("late",))
             break
+    return out
+
+
+def back_to_backs(day, teams):
+    """{team: 2} for teams that also played yesterday (second night of a back-to-back),
+    {team: 1} for teams that also play tomorrow (first night). Second night wins."""
+    d0 = date.fromisoformat(day)
+    yday = set(espn_games((d0 - timedelta(days=1)).isoformat()))
+    tmrw = set(espn_games((d0 + timedelta(days=1)).isoformat()))
+    out = {}
+    for t in sorted(teams):
+        if t in yday:
+            out[t] = 2
+        elif t in tmrw:
+            out[t] = 1
     return out
 
 
@@ -942,6 +957,7 @@ def main():
            "players": pub, "out": sorted(outs_pub, key=lambda o: (o["team"], o["player"])),
            # Every DraftKings salary tonight, including players ruled out (the injury page shows them).
            "salaries": {"%s|%s" % (n, t): v[0] for (n, t), v in dks.items()}}
+    doc["b2b"] = back_to_backs(day, {t for g in doc["games"] for t in (g["home"], g["away"])})
     auto_storylines(day, doc)
     acc = load_json(os.path.join(HIST, "accuracy.json"), None)
     if acc:

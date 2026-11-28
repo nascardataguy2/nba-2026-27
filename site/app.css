@@ -570,3 +570,7 @@ footer .wrap{padding-top:14px;padding-bottom:24px}
 .gm-pick:hover{border-color:#b9c2cf}
 .gm-pick.on{border-color:var(--navy);box-shadow:0 0 0 2px var(--navy)}
 #r4p-ogames .games{margin-bottom:4px}
+/* Back-to-back icons (purple 1 = first night, navy 2 = second night) */
+img.b2b{height:22px;width:auto;vertical-align:middle;margin:0 4px 0 6px;display:inline-block}
+.gm-t img.b2b{height:18px;margin:0 2px}
+.op-row img.b2b, .ssc img.b2b{height:20px}

@@ -515,6 +515,13 @@
     var m = t('main'), o = t('late');
     return m && o && o < m ? 'Early' : 'Late';
   }
+  // Back-to-back icon: purple 1 = first night (plays again tomorrow), navy 2 = second night (played yesterday).
+  function b2bTag(team){
+    var n = PJ && isCur(PJ.date) && PJ.b2b ? PJ.b2b[team] : 0;
+    if (!n) return '';
+    var t = n === 2 ? 'Back-to-back, second night: played yesterday' : 'Back-to-back, first night: plays again tomorrow';
+    return '<img class="b2b" src="https://nascardataguy2.github.io/nba-2026-27/site/b2b' + n + '.png" alt="B2B ' + n + '" title="' + t + '" width="16" height="22">';
+  }
   function slateTag(p){ return p.slate === 'late' ? '<span class="role ' + otherSlate().toLowerCase() + '">' + otherSlate() + '</span>' : (p.slate === 'off' ? '<span class="role late">No DK slate</span>' : ''); }
   function projGames(){
     var d = PJ;
@@ -522,7 +529,7 @@
       var fav = g.fav ? esc(g.fav) + ' \u2212' + n1(g.line) : 'Even';
       var os = otherSlate(), key = g.away + '|' + g.home;
       var lbl = pSplit() && g.slate !== 'main' ? '<span class="gm-sl ' + (g.slate === 'late' ? os.toLowerCase() : '') + '">' + (g.slate === 'late' ? os + ' slate' : 'No DK slate') + '</span>' : '';
-      return '<div class="gm gm-pick' + (lbl ? ' gm-late' : '') + (PGSEL[key] ? ' on' : '') + '" data-pg="' + key + '" role="button" tabindex="0" title="Show only this game (click more to add games)"><div class="gm-t">' + tm(g.away, true) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + '<span class="gm-time">' + esc(gameTime(g.time)) + '</span></div>' + lbl +
+      return '<div class="gm gm-pick' + (lbl ? ' gm-late' : '') + (PGSEL[key] ? ' on' : '') + '" data-pg="' + key + '" role="button" tabindex="0" title="Show only this game (click more to add games)"><div class="gm-t">' + tm(g.away, true) + b2bTag(g.away) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + b2bTag(g.home) + '<span class="gm-time">' + esc(gameTime(g.time)) + '</span></div>' + lbl +
         '<div class="gm-l">Total ' + n1(g.ou) + ' \u00b7 ' + fav + '</div>' +
         '<div class="gm-l">' + esc(g.away) + ' ' + n1(g.away_pts) + ' \u00b7 ' + esc(g.home) + ' ' + n1(g.home_pts) + '</div></div>';
     }).join('');
@@ -792,7 +799,7 @@
     }).join('');
     var rows = list.map(function(p){
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Q</span>' : '') + slateTag(p) + nbtn(p.player, has);
+      var tags = b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Q</span>' : '') + slateTag(p) + nbtn(p.player, has);
       var tds = PCOLS.map(function(c){
         var key = c[0];
         if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
@@ -806,7 +813,7 @@
     }).join('') || '<tr><td colspan="' + PCOLS.length + '">No players match.</td></tr>';
     var cards = list.map(function(p){
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + slateTag(p) + nbtn(p.player, has);
+      var tags = b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + slateTag(p) + nbtn(p.player, has);
       var box = function(key, lbl){ var st = heatCss(key, p[key]); return '<div class="pjc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + fmt(p, key) + '</div>'; };
       return '<div class="pjc"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div>' +
         '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
@@ -1074,7 +1081,7 @@
     }).join('');
     var rows = list.map(function(p){
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Q</span>' : '') + nbtn(p.player, has);
+      var tags = (p.opp ? b2bTag(p.team) : '') + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Q</span>' : '') + nbtn(p.player, has);
       var tds = RCOLS.map(function(c){
         var key = c[0];
         if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
@@ -1088,7 +1095,7 @@
     }).join('') || '<tr><td colspan="' + RCOLS.length + '">No players match.</td></tr>';
     var cards = list.map(function(p){
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + nbtn(p.player, has);
+      var tags = (p.opp ? b2bTag(p.team) : '') + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + nbtn(p.player, has);
       var box = function(key, lbl){ var st = rHeat(key, p[key]); return '<div class="pjc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + rFmt(p, key) + '</div>'; };
       var game = p.opp ? tm(p.team, true) + ' vs ' + tm(p.opp, true) + ' \u00b7 ' + money(p.salary) + ' \u00b7 O/U ' + rFmt(p, 'ou') + ' \u00b7 Spread ' + rFmt(p, 'spread') : tm(p.team, true) + ' \u00b7 No game tonight';
       return '<div class="pjc"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div>' +
@@ -1262,7 +1269,7 @@
     if (ogEl){
       var nog = Object.keys(OGSEL).length;
       ogEl.innerHTML = '<div class="games">' + og.map(function(g){ var key = g.away + '|' + g.home;
-        return '<div class="gm gm-pick' + (OGSEL[key] ? ' on' : '') + '" data-og="' + key + '" role="button" tabindex="0"><div class="gm-t">' + tm(g.away, true) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + '<span class="gm-time">' + esc(gameTime(g.time)) + '</span></div><div class="gm-l">Total ' + n1(g.ou) + '</div></div>'; }).join('') + '</div>' +
+        return '<div class="gm gm-pick' + (OGSEL[key] ? ' on' : '') + '" data-og="' + key + '" role="button" tabindex="0"><div class="gm-t">' + tm(g.away, true) + b2bTag(g.away) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + b2bTag(g.home) + '<span class="gm-time">' + esc(gameTime(g.time)) + '</span></div><div class="gm-l">Total ' + n1(g.ou) + '</div></div>'; }).join('') + '</div>' +
         '<p class="count">' + (nog ? 'Building from ' + nog + (nog === 1 ? ' game' : ' games') + ' \u00b7 <a href="#" data-ogclr="1">Use all games</a>' : 'Click games to build from only those games.') + '</p>';
     }
     var hasLate = PJ.players.some(function(p){ return p.slate === 'late' && p.dkid; });
@@ -1290,7 +1297,7 @@
     '<div class="op-head"><span>Player</span><span class="op-x">Min</span><span class="op-x">O/U</span><span>Sal</span><span>DK</span><span class="op-xp">Val</span><span>Own%</span><span></span></div>' + list.map(function(p){
       var k = nkey(p.player), lk = !!OLOCK[k], ex = !!OEXCL[k];
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[k];
-      var tags = (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
+      var tags = b2bTag(p.team) + (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
       return '<div class="op-row' + (lk ? ' lk' : '') + (ex ? ' ex' : '') + '"><div class="op-who"><div class="op-id"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags +
         '<div class="op-sub"><span class="pk-pos">' + esc(p.pos) + '</span> ' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + '</div></div>' + oCtx(p) + '</div>' +
         '<span class="op-m op-x"' + heat('min', p.min) + '>' + n1(p.min) + '</span><span class="op-m op-x"' + heat('ou', p.ou) + '>' + (p.ou ? n1(p.ou) : '\u2013') + '</span>' +
@@ -1548,7 +1555,7 @@
     if (!isCur(SS.date)){ $('r4p-ssub').textContent = 'Tonight\u2019s stars and scrubs are not posted yet. Please check back soon.'; $('r4p-starsbox').innerHTML = ''; return; }
     $('r4p-ssub').textContent = 'We watch ball. We know ball. Updated ' + (SS.updated || '') + '. ' + (SS.guide || '');
     function card(p){
-      var tags = (p['new'] ? '<span class="tn">New today</span>' : '') + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '');
+      var tags = (p['new'] ? '<span class="tn">New today</span>' : '') + b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '');
       var box = function(key, lbl){ var st = PJ ? heatCss(key, p[key]) : ''; return '<div class="ssc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + fmt(p, key) + '</div>'; };
       return '<div class="ssc"><div class="ssc-top"><div class="ssc-who"><span class="ssc-name">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div><div class="ssc-sal">' + money(p.salary) + '</div></div>' +
         '<div class="ssc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
