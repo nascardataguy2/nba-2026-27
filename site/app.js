@@ -520,7 +520,7 @@
     var n = PJ && isCur(PJ.date) && PJ.b2b ? PJ.b2b[team] : 0;
     if (!n) return '';
     var t = n === 2 ? 'Back-to-back, second night: played yesterday' : 'Back-to-back, first night: plays again tomorrow';
-    return '<img class="b2b" src="https://nascardataguy2.github.io/nba-2026-27/site/b2b' + n + '.png" alt="B2B ' + n + '" title="' + t + '" width="11" height="15">';
+    return '<img class="b2b" src="https://nascardataguy2.github.io/nba-2026-27/site/b2b' + n + '.png" alt="B2B ' + n + '" title="' + t + '" width="45" height="16">';
   }
   // B2B icon by player name (looks up tonight's team when the row has none).
   var B2BT = null;
