@@ -112,7 +112,7 @@
         var chItem = function(i){
           var c = /Out/.test(i.st) ? 'out' : /Doubtful/.test(i.st) ? 'dbt' : /Questionable/.test(i.st) ? 'q' : 'ok';
           var line = i.names.length ? '<b>' + esc(i.act) + ':</b> ' + i.names.map(function(n){ return esc(n.player) + b2bN(n.player, n.team) + (n.salary ? ' ' + money(n.salary) : '') + ' <span class="bs-n">' + esc(n.much) + '</span>'; }).join(' \u00b7 ') : '';
-          return '<div class="chx"><div class="chx-h">' + tm(i.team) + ' <span class="bc-st ' + c + '">' + esc(i.head) + '</span> <span class="bs-n">' + esc(i.time) + '</span></div>' + (line ? '<div class="chx-l">' + line + '</div>' : '') + '</div>';
+          return '<div class="chx"><div class="chx-h">' + tm(i.team) + b2bTag(i.team) + ' <span class="bc-st ' + c + '">' + esc(i.head) + '</span> <span class="bs-n">' + esc(i.time) + '</span></div>' + (line ? '<div class="chx-l">' + line + '</div>' : '') + '</div>';
         };
         var CX = B.chg || [], TOPN = 4;
         html += sec('brief-ch', 'What Changed Today', 'Biggest changes since the first report' + (B.first_report ? ' at ' + esc(B.first_report) : '') + '. Check here right before lock.',
@@ -132,7 +132,7 @@
       var sitsH = sec('sits', 'If He Sits, Who Benefits', 'Tonight\u2019s games only. Biggest impact first, and new news is flagged.', (B.sits || []).map(function(s){
         var outs = s.outs.map(function(o){ return '<span class="who">' + esc(o.player) + b2bN(o.player, o.team) + '</span>' + (o.new ? ' <span class="bc-new">New</span>' : ''); }).join(', ');
         var ben = s.benefits.map(function(b){ return '<span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span>' + ' <span class="bs-n">' + (b.why ? benTxt(b) + '</span>' : (b.gdk != null ? benTxt(b, (s.split_of || []).length > 1) + ' \u00b7 tonight ' : b.subs != null || b.note ? benTxt(b) + ', ' + d1(b.dk) + ' DK, ' : d1(b.min) + ' min (up from ' + d1(b.recent) + '), ' + d1(b.dk) + ' DK, ') + money(b.salary) + '</span>'); }).join('<br>');
-        return '<div class="hit">' + tm(s.team) + ' ' + outs + ' <span class="arrow">\u2192</span><p>' + ben + '</p></div>';
+        return '<div class="hit">' + tm(s.team) + b2bTag(s.team) + ' ' + outs + ' <span class="arrow">\u2192</span><p>' + ben + '</p></div>';
       }).join(''));
       // A storyline is written from the morning shows. When a player it names has changed status on
       // today's official report since then, say so under it, so it never reads stale.
@@ -352,7 +352,7 @@
       var fav = c.fav ? c.fav + ' \u2212' + c.line : 'Pick\u2019em', h = heat(c.ou || 0), key = c.away + '@' + c.home;
       var blow = (c.line || 0) >= 9 ? '<span class="bg-blow">Blowout risk</span>' : '';
       var tag = extra ? 'button type="button" data-game="' + esc(key) + '"' : 'div';
-      return '<' + tag + ' class="bg-card' + (extra ? ' bg-pick' : '') + (pick === key ? ' on' : '') + '" style="border-left:6px solid ' + h.edge + ';background:' + h.bg + '"><div class="bg-head"><span class="bg-match">' + esc(c.away) + ' at ' + esc(c.home) + '</span><span class="bg-time">' + esc(gameTime(c.time)) + (c.slate === 'late' ? ' \u00b7 late' : '') + '</span></div>' +
+      return '<' + tag + ' class="bg-card' + (extra ? ' bg-pick' : '') + (pick === key ? ' on' : '') + '" style="border-left:6px solid ' + h.edge + ';background:' + h.bg + '"><div class="bg-head"><span class="bg-match">' + esc(c.away) + b2bTag(c.away) + ' at ' + esc(c.home) + b2bTag(c.home) + '</span><span class="bg-time">' + esc(gameTime(c.time)) + (c.slate === 'late' ? ' \u00b7 late' : '') + '</span></div>' +
         '<div class="bg-nums">Total <b>' + n1(c.ou) + '</b> \u00b7 ' + esc(fav) + blow + '</div>' + (extra ? extra(c) : '') + '</' + (extra ? 'button' : 'div') + '>';
     }).join('') + '</div>';
   }
@@ -373,7 +373,7 @@
     var tb = el.parentNode.querySelector('.toolbar'); if (tb) tb.style.display = 'none';
     function cls(st){ return /Out/.test(st) ? 'out' : /Doubtful/.test(st) ? 'dbt' : /Questionable/.test(st) ? 'q' : 'ok'; }
     var head = '<div class="panel inj-head"><h2>Injury Report</h2><p class="hint">Official NBA report' + (IJ.report ? ' from ' + esc(IJ.report.replace(/^0/, '')) + ' ET' : '') + ' for tonight\u2019s games.' + (injSort() === 'team' ? ' Grouped by team.' : injSort() === 'min' ? ' Biggest minutes impact first: players who are out or doubtful, then questionable, each sorted by the minutes a game they play.' : ' Newest changes are listed first.') + ' Click a column name to sort by it.' +
-      ((IJ.pending || []).length ? ' Not filed yet: ' + IJ.pending.map(function(t){ return tm(t); }).join(' ') + '.' : ' Every team on the slate has filed.') +
+      ((IJ.pending || []).length ? ' Not filed yet: ' + IJ.pending.map(function(t){ return tm(t) + b2bTag(t); }).join(' ') + '.' : ' Every team on the slate has filed.') +
       ' <a href="https://official.nba.com/nba-injury-report-2026-27-season/" target="_blank" rel="noopener">Open the NBA\u2019s injury report page</a>.</p></div>';
     var byTeam = injSort() === 'team', byMin = injSort() === 'min', ORD = {out:0, dbt:1, q:2, ok:3}, last = '';
     var all = (IJ.rows || []).slice();
@@ -411,7 +411,7 @@
     var bar = '<div class="inj-sort"><span class="bs-n">Sort:</span> <button type="button" class="btn' + (byTeam || byMin || colOn ? '' : ' solid') + '" data-isort="new">New first</button> <button type="button" class="btn' + (byTeam && !colOn ? ' solid' : '') + '" data-isort="team">By team</button> <button type="button" class="btn' + (byMin && !colOn ? ' solid' : '') + '" data-isort="min">Biggest minutes impact</button></div>';
     var rows = list.map(function(r){
       var grp = '';
-      if (byTeam && r.team !== last){ last = r.team; grp = '<tr class="inj-grp"><td colspan="8">' + tm(r.team, true) + ' ' + esc(NAMES[r.team] || r.team) + '</td></tr>'; }
+      if (byTeam && r.team !== last){ last = r.team; grp = '<tr class="inj-grp"><td colspan="8">' + tm(r.team, true) + ' ' + esc(NAMES[r.team] || r.team) + b2bTag(r.team) + '</td></tr>'; }
       var ben = (r.benefits || []).map(function(b){
         var mm = b.why ? /^(about )?([+-]?[\d.]+ DK)\s*(.*)$/.exec(b.much || '') : null;
         var big = b.why ? (mm ? esc(mm[2]) : esc(b.much)) : (b.gdk != null ? '+' + n1(b.gdk) + ' DK' : n1(b.dk) + ' DK');
@@ -420,7 +420,7 @@
       }).join('');
       if (ben && r.estimate) ben = '<div class="bs-n">If he sits (estimate):</div>' + ben;
       var nw = r.new ? '<span class="nowrap"><span class="bc-new">New</span>' + (r.changed_at ? ' <span class="bs-n">' + esc(r.changed_at) + '</span>' : '') + '</span>' + (r.was ? '<div class="ben-sub">was ' + esc(r.was.toLowerCase()) + '</div>' : '') : (r.known ? '<span class="bs-n">Same as last report</span>' : '<span class="bs-n">\u2013</span>');
-      var gm = (r.game || '').split(' at '), opp = gm.length === 2 ? (gm[1] === r.team ? 'vs ' + tm(gm[0]) : '@ ' + tm(gm[1])) : '';
+      var gm = (r.game || '').split(' at '), opp = gm.length === 2 ? (gm[1] === r.team ? 'vs ' + tm(gm[0]) + b2bTag(gm[0]) : '@ ' + tm(gm[1]) + b2bTag(gm[1])) : '';
       var L = r.last, lg = L ? '<div class="nowrap">' + esc(L.date.slice(5).replace('-', '/').replace(/^0/, '')) + (L.opp ? ' ' + esc(L.ha) + ' ' + esc(L.opp) + ' (' + esc(L.res) + ' ' + esc(L.score) + ')' : '') + '</div><div class="nowrap"><b>' + n1(L.dk) + ' DK</b> in ' + L.min + ' min</div>' : '<span class="bs-n">\u2013</span>';
       return grp + '<tr' + (r.new ? ' class="is-new"' : '') + '><td class="nowrap"><span class="who">' + esc(r.player) + b2bN(r.player, r.team) + '</span>' + (r.salary ? ' <span class="bs-n">' + money(r.salary) + '</span>' : '') + '</td>' +
         '<td data-l="Team">' + tm(r.team) + '</td><td data-l="Opp" class="nowrap">' + opp + '</td><td data-l="Game time" class="nowrap">' + esc(gameTime(r.time)) + '</td>' +
@@ -516,10 +516,31 @@
     return m && o && o < m ? 'Early' : 'Late';
   }
   // Back-to-back icon: purple 1 = first night (plays again tomorrow), navy 2 = second night (played yesterday).
-  function b2bTag(team){
-    var n = PJ && isCur(PJ.date) && PJ.b2b ? PJ.b2b[team] : 0;
+  // Works for tonight (PJ.b2b) and any past night (from the season game index).
+  var B2BD = null;
+  function dAdd(d, k){ var t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + k); return t.toISOString().slice(0, 10); }
+  function b2bDays(){
+    var n = (GIDX || []).length;
+    if (B2BD && B2BD.n === n && B2BD.pj === (PJ && PJ.date)) return B2BD.m;
+    var m = {};
+    (GIDX || []).forEach(function(x){ var o = {}; x.games.forEach(function(g){ o[g.away] = 1; o[g.home] = 1; }); m[x.date] = o; });
+    if (PJ && PJ.date && PJ.games){ var o = {}; PJ.games.forEach(function(g){ o[g.away] = 1; o[g.home] = 1; }); m[PJ.date] = o; }
+    B2BD = {n: n, pj: PJ && PJ.date, m: m};
+    return m;
+  }
+  function b2bAt(team, date){
+    if (!team) return 0;
+    if (!date || (PJ && date === PJ.date)) return PJ && isCur(PJ.date) && PJ.b2b ? (PJ.b2b[team] || 0) : 0;
+    var m = b2bDays(), y = m[dAdd(date, -1)], t = m[dAdd(date, 1)];
+    if (y && y[team]) return 2;
+    if (t && t[team]) return 1;
+    return 0;
+  }
+  function b2bTag(team, date){
+    var n = b2bAt(team, date);
     if (!n) return '';
-    var t = n === 2 ? 'Back-to-back, second night: played yesterday' : 'Back-to-back, first night: plays again tomorrow';
+    var now = !date || (PJ && date === PJ.date);
+    var t = n === 2 ? (now ? 'Back-to-back, second night: played yesterday' : 'Back-to-back, second night: played the day before') : (now ? 'Back-to-back, first night: plays again tomorrow' : 'Back-to-back, first night: played again the next day');
     return '<img class="b2b" src="https://nascardataguy2.github.io/nba-2026-27/site/b2b' + n + '.png" alt="B2B ' + n + '" title="' + t + '" width="45" height="16">';
   }
   // B2B icon by player name (looks up tonight's team when the row has none).
@@ -814,7 +835,7 @@
         var key = c[0];
         if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
         if (key === 'team') return '<td class="c-team">' + tm(p.team, true) + '</td>';
-        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) : '') + '</td>';
+        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + '</td>';
         if (key === 'pos') return '<td class="c-pos">' + esc(p.pos) + '</td>';
         var st = heatCss(key, p[key]);
         return '<td class="c-' + key + '"' + (st ? ' style="' + st + '"' : '') + '>' + fmt(p, key) + '</td>';
@@ -826,7 +847,7 @@
       var tags = b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + slateTag(p) + nbtn(p.player, has);
       var box = function(key, lbl){ var st = heatCss(key, p[key]); return '<div class="pjc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + fmt(p, key) + '</div>'; };
       return '<div class="pjc"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div>' +
-        '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
+        '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
         '<div class="pjc-nums">' + box('salary', 'Sal') + box('dk', 'DK') + box('value', 'Val') + box('own', 'Own%') + box('min', 'Min') + box('usg', 'Usg') + '</div>' +
         '<div class="pjc-line">' + [['pts','pts'],['reb','reb'],['ast','ast'],['stl','stl'],['blk','blk'],['to','to']].map(function(x){ return '<b>' + n1(p[x[0]]) + '</b> ' + x[1]; }).join(' \u00b7 ') + '</div>' +
         (open ? noteHtml(bits, p.player) : '') + '</div>';
@@ -878,7 +899,7 @@
       var tot = g.as != null && g.hs != null ? g.as + g.hs : null;
       var line = g.ou != null && tot != null ? ' \u00b7 Line ' + n1(g.ou) + ' (' + (tot > g.ou ? 'over' : tot < g.ou ? 'under' : 'push') + ')' : '';
       var aw = g.as > g.hs, hw = g.hs > g.as;
-      var sc = function(t, v, w){ return '<div class="nr-row' + (w ? ' w' : '') + '">' + tm(t, true) + '<b>' + (v == null ? '\u2013' : v) + '</b></div>'; };
+      var sc = function(t, v, w){ return '<div class="nr-row' + (w ? ' w' : '') + '"><span class="nr-t">' + tm(t, true) + b2bTag(t, $('r4p-ndate').value) + '</span><b>' + (v == null ? '\u2013' : v) + '</b></div>'; };
       return '<div class="nr-g">' + sc(g.away, g.as, aw) + sc(g.home, g.hs, hw) + '<div class="nr-tot">Total ' + (tot == null ? '\u2013' : tot) + line + '</div></div>';
     }).join('');
     var sel = $('r4p-ngame'), cur = sel.value;
@@ -897,6 +918,7 @@
   function nights(){
     var n = nNight();
     if (!n) return;
+    var ND = $('r4p-ndate').value;
     var q = $('r4p-nq').value.trim().toLowerCase(), g = $('r4p-ngame').value, pos = $('r4p-npos').value;
     var k = NSORT.key, dir = NSORT.dir, all = n.players || [];
     var list = all.filter(function(p){
@@ -920,13 +942,13 @@
     }).join('');
     var rows = list.map(function(p){
       var has = glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + nbtn(p.player, has, !!p.why);
+      var tags = b2bTag(p.team, ND) + (p.start ? '<span class="role starter">Starter</span>' : '') + nbtn(p.player, has, !!p.why);
       var why = p.why ? '<p class="nt-why"><b>Why:</b> ' + esc(p.why) + '</p>' : '';
       var tds = NCOLS.map(function(c){
         var key = c[0];
         if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
         if (key === 'team') return '<td class="c-team">' + tm(p.team, true) + '</td>';
-        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) : '') + '</td>';
+        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp, ND) : '') + '</td>';
         if (key === 'pos') return '<td class="c-pos">' + esc(p.pos) + '</td>';
         var st = nHeat(all, key, p[key]);
         return '<td class="c-' + key + '"' + (st ? ' style="' + st + '"' : '') + '>' + nFmt(p, key) + '</td>';
@@ -935,11 +957,11 @@
     }).join('') || '<tr><td colspan="' + NCOLS.length + '">No players match.</td></tr>';
     var cards = list.map(function(p){
       var has = glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
-      var tags = (p.start ? '<span class="role starter">Starter</span>' : '') + nbtn(p.player, has, !!p.why);
+      var tags = b2bTag(p.team, ND) + (p.start ? '<span class="role starter">Starter</span>' : '') + nbtn(p.player, has, !!p.why);
       var why = p.why ? '<p class="nt-why"><b>Why:</b> ' + esc(p.why) + '</p>' : '';
       var box = function(key, lbl){ var st = nHeat(all, key, p[key]); return '<div class="pjc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + nFmt(p, key) + '</div>'; };
       return '<div class="pjc"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + (p.tag ? ' ' + nFmt(p, 'tagr') : '') + tags + '</div>' +
-        '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + ' \u00b7 Sal ' + nFmt(p, 'sal') + '</div>' +
+        '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp, ND) : '') + ' \u00b7 Sal ' + nFmt(p, 'sal') + '</div>' +
         '<div class="pjc-nums">' + box('dk', 'DK') + box('proj', 'Proj') + box('diff', '+/\u2212') + '<div class="pjc-n"' + (nHeat(all, 'min', p.min) ? ' style="' + nHeat(all, 'min', p.min) + '"' : '') + '><span>Min</span>' + (p.min == null ? '\u2013' : Math.round(p.min)) + '/' + nFmt(p, 'pmin') + '</div>' + box('val', 'Val') + '</div>' +
         '<div class="pjc-line">' + [['pts','pts'],['reb','reb'],['ast','ast'],['stl','stl'],['blk','blk'],['tpm','3pm'],['to','to']].map(function(x){ return '<b>' + nFmt(p, x[0]) + '</b> ' + x[1]; }).join(' \u00b7 ') + '</div>' +
         (open ? nWhy(p, why) : '') + '</div>';
@@ -1096,7 +1118,7 @@
         var key = c[0];
         if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
         if (key === 'team') return '<td class="c-team">' + tm(p.team, true) + '</td>';
-        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) : '') + '</td>';
+        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + '</td>';
         if (key === 'pos') return '<td class="c-pos">' + esc(p.pos) + '</td>';
         var st = rHeat(key, p[key]);
         return '<td class="c-' + key + '"' + (st ? ' style="' + st + '"' : '') + '>' + rFmt(p, key) + '</td>';
@@ -1107,7 +1129,7 @@
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[nkey(p.player)];
       var tags = (p.opp ? b2bTag(p.team) : '') + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + nbtn(p.player, has);
       var box = function(key, lbl){ var st = rHeat(key, p[key]); return '<div class="pjc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + rFmt(p, key) + '</div>'; };
-      var game = p.opp ? tm(p.team, true) + ' vs ' + tm(p.opp, true) + ' \u00b7 ' + money(p.salary) + ' \u00b7 O/U ' + rFmt(p, 'ou') + ' \u00b7 Spread ' + rFmt(p, 'spread') : tm(p.team, true) + ' \u00b7 No game tonight';
+      var game = p.opp ? tm(p.team, true) + ' vs ' + tm(p.opp, true) + b2bTag(p.opp) + ' \u00b7 ' + money(p.salary) + ' \u00b7 O/U ' + rFmt(p, 'ou') + ' \u00b7 Spread ' + rFmt(p, 'spread') : tm(p.team, true) + ' \u00b7 No game tonight';
       return '<div class="pjc"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div>' +
         '<div class="pjc-game">' + game + '</div>' +
         '<div class="pjc-nums">' + box('gp', 'GP') + box('min', 'Min') + box('dk', 'DK') + box('fppm', 'FP/Min') + box('l3_dk', 'L3 DK') + '</div>' +
@@ -1309,7 +1331,7 @@
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[k];
       var tags = b2bTag(p.team) + (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
       return '<div class="op-row' + (lk ? ' lk' : '') + (ex ? ' ex' : '') + '"><div class="op-who"><div class="op-id"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags +
-        '<div class="op-sub"><span class="pk-pos">' + esc(p.pos) + '</span> ' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + '</div></div>' + oCtx(p) + '</div>' +
+        '<div class="op-sub"><span class="pk-pos">' + esc(p.pos) + '</span> ' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + '</div></div>' + oCtx(p) + '</div>' +
         '<span class="op-m op-x"' + heat('min', p.min) + '>' + n1(p.min) + '</span><span class="op-m op-x"' + heat('ou', p.ou) + '>' + (p.ou ? n1(p.ou) : '\u2013') + '</span>' +
         '<span class="op-s"' + heat('sal', p.salary) + '>' + money(p.salary) + '</span><span class="op-d"' + heat('dk', p.dk) + '>' + n1(p.dk) + '</span>' +
         '<span class="op-v op-xp"' + heat('val', p.salary ? p.dk / p.salary * 1000 : null) + '>' + (p.salary ? (p.dk / p.salary * 1000).toFixed(2) : '\u2013') + '</span>' +
@@ -1382,7 +1404,7 @@
     $('r4p-glist').innerHTML = list.length > 1 ? list.map(function(x){
       var g = x.g;
       return '<button class="gt-chip' + (g.id === GSEL.id ? ' on' : '') + '" type="button" data-gid="' + esc(g.id) + '" data-gd="' + esc(x.date) + '">' +
-        ($('r4p-gdate').value ? '' : '<span class="gt-cd">' + esc(gDate(x.date)) + '</span>') + esc(g.away) + ' ' + g.final[0] + ' at ' + esc(g.home) + ' ' + g.final[1] + '</button>';
+        ($('r4p-gdate').value ? '' : '<span class="gt-cd">' + esc(gDate(x.date)) + '</span>') + esc(g.away) + b2bTag(g.away, x.date) + ' ' + g.final[0] + ' at ' + esc(g.home) + b2bTag(g.home, x.date) + ' ' + g.final[1] + '</button>';
     }).join('') : '';
     gLoad(GSEL.date);
   }
@@ -1429,12 +1451,12 @@
           return '<span' + (gm ? ' class="g"' : '') + '>' + esc(c0 + ' to ' + (same ? c1.split(' ')[1] : c1)) + ' \u00b7 ' + ((s[1] - s[0]) / 60).toFixed(1) + ' min \u00b7 ' + s[2].toFixed(1) + ' DK</span>';
         }).join('') + '</div></div>';
       }).join('');
-      return '<div class="gt"><h3>' + tm(ab, true) + ' ' + esc(NAMES[ab] || ab) + '</h3>' +
+      return '<div class="gt"><h3>' + tm(ab, true) + ' ' + esc(NAMES[ab] || ab) + b2bTag(ab, GSEL.date) + '</h3>' +
         '<div class="gt-row hd"><div>Player</div><div class="r">Min</div><div class="r">DK</div><div class="gt-q">' + labels.join('') + '</div></div>' + rows +
         '<div class="gt-ph">' + ph + '</div></div>';
     }
     $('r4p-gview').innerHTML = '<p class="gt-cap">' + esc(G.caption) + '</p>' +
-      '<div class="gt gt-mwrap"><h3>Score margin \u00b7 ' + esc(gDate(GSEL.date)) + ' \u00b7 ' + tm(G.away, true) + ' ' + G.final[0] + ' at ' + tm(G.home, true) + ' ' + G.final[1] + '</h3><div class="gt-m" id="r4p-gm">' + svg + '<div class="gt-hl" hidden="hidden"></div><div class="gt-tip" hidden="hidden"></div></div>' +
+      '<div class="gt gt-mwrap"><h3>Score margin \u00b7 ' + esc(gDate(GSEL.date)) + ' \u00b7 ' + tm(G.away, true) + b2bTag(G.away, GSEL.date) + ' ' + G.final[0] + ' at ' + tm(G.home, true) + b2bTag(G.home, GSEL.date) + ' ' + G.final[1] + '</h3><div class="gt-m" id="r4p-gm">' + svg + '<div class="gt-hl" hidden="hidden"></div><div class="gt-tip" hidden="hidden"></div></div>' +
       '</div><p class="gt-legend">Above the line: ' + esc(NAMES[G.home] || G.home) + ' ahead. Below the line: ' + esc(NAMES[G.away] || G.away) + ' ahead. The score chart stays at the top while you scroll. Move along it, or tap it, to see the time and score.</p>' +
       teamBox(G.away) + teamBox(G.home);
     gFit();
@@ -1568,7 +1590,7 @@
       var tags = (p['new'] ? '<span class="tn">New today</span>' : '') + b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '');
       var box = function(key, lbl){ var st = PJ ? heatCss(key, p[key]) : ''; return '<div class="ssc-n"' + (st ? ' style="' + st + '"' : '') + '><span>' + lbl + '</span>' + fmt(p, key) + '</div>'; };
       return '<div class="ssc"><div class="ssc-top"><div class="ssc-who"><span class="ssc-name">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div><div class="ssc-sal">' + money(p.salary) + '</div></div>' +
-        '<div class="ssc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
+        '<div class="ssc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
         '<div class="ssc-nums">' + box('min', 'Min') + box('dk', 'DK') + box('value', 'Val') + box('usg', 'Usg') + '</div>' +
         '<div class="ssc-line">' + [['pts','pts'],['reb','reb'],['ast','ast'],['stl','stl'],['blk','blk'],['to','to']].map(function(x){ return '<b>' + n1(p[x[0]]) + '</b> ' + x[1]; }).join(' \u00b7 ') + '</div>' +
         (p.why ? '<p class="ssc-why"><b>Why:</b> ' + esc(p.why) + '</p>' : '') +
@@ -1694,7 +1716,7 @@
       var evs = sb.events || [];
       $('r4p-lvtiles').innerHTML = evs.map(function(e){
         var c = e.competitions[0].competitors, a = c.filter(function(x){ return x.homeAway === 'away'; })[0], h = c.filter(function(x){ return x.homeAway === 'home'; })[0], st = e.status.type.state;
-        return '<div class="lv-tile' + (st === 'in' ? ' on' : '') + '" data-lvg="' + esc(e.id) + '" role="button" tabindex="0">' + tm(lvFix(a.team.abbreviation)) + ' <b>' + (st === 'pre' ? '' : esc(a.score)) + '</b> @ ' + tm(lvFix(h.team.abbreviation)) + ' <b>' + (st === 'pre' ? '' : esc(h.score)) + '</b><div class="lv-st">' + esc(e.status.type.shortDetail) + '</div></div>';
+        return '<div class="lv-tile' + (st === 'in' ? ' on' : '') + '" data-lvg="' + esc(e.id) + '" role="button" tabindex="0">' + tm(lvFix(a.team.abbreviation)) + b2bTag(lvFix(a.team.abbreviation)) + ' <b>' + (st === 'pre' ? '' : esc(a.score)) + '</b> @ ' + tm(lvFix(h.team.abbreviation)) + b2bTag(lvFix(h.team.abbreviation)) + ' <b>' + (st === 'pre' ? '' : esc(h.score)) + '</b><div class="lv-st">' + esc(e.status.type.shortDetail) + '</div></div>';
       }).join('');
       LV_GAMES = evs.map(function(e){ var c = e.competitions[0].competitors; return {id: e.id, label: lvFix(c.filter(function(x){ return x.homeAway === 'away'; })[0].team.abbreviation) + ' @ ' + lvFix(c.filter(function(x){ return x.homeAway === 'home'; })[0].team.abbreviation)}; });
       var go = evs.filter(function(e){ return e.status.type.state !== 'pre'; });
@@ -1769,6 +1791,7 @@
 
   fetchFirst(gUrls('index.json'), false).then(function(d){
     GIDX = d;
+    try { if (NT) nightsPick(); } catch (e) {}
     var teamsSeen = {};
     d.forEach(function(x){
       var o = document.createElement('option'); o.value = x.date; o.textContent = gDate(x.date) + ' (' + x.games.length + ')'; $('r4p-gdate').appendChild(o);
