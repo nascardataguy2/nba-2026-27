@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "3:27 PM ET",
+ "updated": "3:50 PM ET",
  "games": 5,
  "pending": [],
  "first_report": "5:40 AM",
@@ -22,14 +22,13 @@
       {
        "player": "Paolo Banchero",
        "min": 33.5
-      }
-     ],
-     "q": [
+      },
       {
        "player": "Anthony Black",
-       "min": 32.4
+       "min": 33.3
       }
-     ]
+     ],
+     "q": []
     },
     "WAS": {
      "out": [
@@ -46,7 +45,7 @@
      ]
     }
    },
-   "key": "Paolo Banchero is out, so Desmond Bane and Franz Wagner and Nikola Vucevic should play more than usual."
+   "key": "Paolo Banchero and Anthony Black are out, so Nikola Vucevic should play more than usual."
   },
   {
    "away": "BKN",
@@ -259,6 +258,14 @@
  ],
  "changed": [
   {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Back soreness",
+   "time": "3:51 PM"
+  },
+  {
    "player": "Anthony Davis",
    "team": "WAS",
    "status": "Questionable",
@@ -329,14 +336,6 @@
    "was": "Out",
    "why": "",
    "time": "2:54 PM"
-  },
-  {
-   "player": "Quenton Jackson",
-   "team": "IND",
-   "status": "Out",
-   "was": "",
-   "why": "Personal Reasons",
-   "time": "2:54 PM"
   }
  ],
  "chg": [
@@ -397,6 +396,27 @@
    ],
    "time": "2:54 PM",
    "size": 37.2
+  },
+  {
+   "key": "Anthony Black",
+   "team": "ORL",
+   "head": "Anthony Black OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jalen Suggs",
+     "salary": 5700,
+     "much": "+9.4 DK projected vs. last 3"
+    },
+    {
+     "player": "Jevon Carter",
+     "salary": 3800,
+     "much": "+1.8 DK projected vs. last 3"
+    }
+   ],
+   "time": "3:51 PM",
+   "size": 34.0
   },
   {
    "key": "Jaime Jaquez Jr.",
@@ -704,6 +724,41 @@
    ]
   },
   {
+   "team": "ORL",
+   "outs": [
+    {
+     "player": "Paolo Banchero",
+     "min": 33.5,
+     "note": "The show listed Paolo Banchero as still out for Saturday against Washington. Jonathan Isaac is also out for Orlando.",
+     "new": false
+    },
+    {
+     "player": "Anthony Black",
+     "min": 33.3,
+     "note": "Anthony Black was moved from questionable to out for tonight (back soreness) on the NBA's 03:45 PM injury report. He had averaged 34 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 66.8,
+   "benefits": [
+    {
+     "player": "Nikola Vucevic",
+     "salary": 3300,
+     "why": "same minutes, more production",
+     "much": "+8.5 DK without them (1 game)",
+     "score": 8.5,
+     "min": 20.5,
+     "dk": 19.9,
+     "avg": 10.6
+    }
+   ],
+   "split_of": [
+    "Anthony Black",
+    "Paolo Banchero"
+   ]
+  },
+  {
    "team": "IND",
    "outs": [
     {
@@ -877,54 +932,6 @@
     "Norman Powell",
     "Caleb Wilson"
    ]
-  },
-  {
-   "team": "ORL",
-   "outs": [
-    {
-     "player": "Paolo Banchero",
-     "min": 33.5,
-     "note": "The show listed Paolo Banchero as still out for Saturday against Washington. Jonathan Isaac is also out for Orlando.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 33.5,
-   "benefits": [
-    {
-     "player": "Desmond Bane",
-     "salary": 6500,
-     "why": "35 minutes, up from 30",
-     "much": "+13.8 DK without him (14 games)",
-     "score": 13.8,
-     "min": 34.5,
-     "dk": 32.7,
-     "avg": 32.2
-    },
-    {
-     "player": "Franz Wagner",
-     "salary": 9300,
-     "why": "37 minutes, up from 31",
-     "much": "+13.7 DK without him (15 games)",
-     "score": 13.7,
-     "min": 36.4,
-     "dk": 47.3,
-     "avg": 47.6
-    },
-    {
-     "player": "Nikola Vucevic",
-     "salary": 3300,
-     "why": "13 minutes, up from 4",
-     "much": "+9.3 DK without him (12 games)",
-     "score": 9.3,
-     "min": 14.8,
-     "dk": 14.3,
-     "avg": 10.6
-    }
-   ],
-   "split_of": [
-    "Paolo Banchero"
-   ]
   }
  ],
  "hot": [
@@ -1030,30 +1037,30 @@
   {
    "player": "Kel'El Ware",
    "team": "MIL",
-   "own": 31.5,
+   "own": 30.6,
    "dk": 27.8,
    "salary": 5000
   },
   {
    "player": "Anfernee Simons",
    "team": "PHI",
-   "own": 29.2,
+   "own": 29.0,
    "dk": 33.2,
    "salary": 4000
   },
   {
-   "player": "Ivica Zubac",
-   "team": "IND",
-   "own": 28.9,
-   "dk": 29.6,
-   "salary": 6100
+   "player": "Adem Bona",
+   "team": "PHI",
+   "own": 28.5,
+   "dk": 21.5,
+   "salary": 3500
   }
  ],
  "leverage": [
   {
    "player": "Kentavious Caldwell-Pope",
    "team": "PHI",
-   "own": 5.0,
+   "own": 4.2,
    "dk": 23.9,
    "salary": 3900
   },
@@ -1065,11 +1072,11 @@
    "salary": 5900
   },
   {
-   "player": "Alex Caruso",
-   "team": "OKC",
-   "own": 1.1,
-   "dk": 23.7,
-   "salary": 4700
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "own": 4.3,
+   "dk": 26.2,
+   "salary": 4600
   }
  ],
  "last": {
@@ -1160,10 +1167,66 @@
   ]
  },
  "injuries": {
-  "report": "03:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_15PM.pdf",
+  "report": "03:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_45PM.pdf",
   "pending": [],
   "rows": [
+   {
+    "last": {
+     "date": "2026-11-24",
+     "dk": 12.5,
+     "min": 28,
+     "opp": "DET",
+     "ha": "vs",
+     "res": "L",
+     "score": "104-86"
+    },
+    "game": "ORL at WAS",
+    "time": "2026-11-28T22:00Z",
+    "team": "ORL",
+    "player": "Anthony Black",
+    "status": "Out",
+    "reason": "Back soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "3:51 PM",
+    "salary": 6800,
+    "min": 33.3,
+    "benefits": [
+     {
+      "player": "Jalen Suggs",
+      "salary": 5700,
+      "why": "projected 32 minutes tonight, up from 28",
+      "much": "+9.4 DK projected vs. last 3",
+      "score": 9.416666666666668,
+      "min": 32.0,
+      "dk": 27.5,
+      "avg": 23.6
+     },
+     {
+      "player": "Jevon Carter",
+      "salary": 3800,
+      "why": "projected 17 minutes tonight, up from 14",
+      "much": "+1.8 DK projected vs. last 3",
+      "score": 1.833333333333334,
+      "min": 16.6,
+      "dk": 12.0,
+      "avg": 10.5
+     },
+     {
+      "player": "Desmond Bane",
+      "salary": 6500,
+      "why": "projected 38 minutes tonight, up from 35",
+      "much": "+1.6 DK projected vs. last 3",
+      "score": 1.5666666666666629,
+      "min": 37.9,
+      "dk": 35.9,
+      "avg": 32.2
+     }
+    ],
+    "estimate": false
+   },
    {
     "last": {
      "date": "2026-11-24",
@@ -1216,62 +1279,6 @@
       "min": 20.6,
       "dk": 14.2,
       "avg": null
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-24",
-     "dk": 12.5,
-     "min": 28,
-     "opp": "DET",
-     "ha": "vs",
-     "res": "L",
-     "score": "104-86"
-    },
-    "game": "ORL at WAS",
-    "time": "2026-11-28T22:00Z",
-    "team": "ORL",
-    "player": "Anthony Black",
-    "status": "Questionable",
-    "reason": "Back soreness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 6800,
-    "min": 33.3,
-    "benefits": [
-     {
-      "player": "Desmond Bane",
-      "salary": 6500,
-      "why": "plays his position (G), 34 minutes tonight",
-      "much": "about +14.1 DK",
-      "score": 14.119170984455959,
-      "min": 34.5,
-      "dk": 32.7,
-      "avg": 32.2
-     },
-     {
-      "player": "Jalen Suggs",
-      "salary": 5700,
-      "why": "plays his position (G), 28 minutes tonight",
-      "much": "about +10.4 DK",
-      "score": 10.405872193436961,
-      "min": 28.1,
-      "dk": 24.1,
-      "avg": 23.6
-     },
-     {
-      "player": "Jevon Carter",
-      "salary": 3800,
-      "why": "plays his position (G), 15 minutes tonight",
-      "much": "about +4.6 DK",
-      "score": 4.576856649395509,
-      "min": 14.6,
-      "dk": 10.6,
-      "avg": 10.5
      }
     ],
     "estimate": false
@@ -1896,8 +1903,8 @@
       "why": "35 minutes, up from 30",
       "much": "+13.8 DK without him (14 games)",
       "score": 13.8,
-      "min": 34.5,
-      "dk": 32.7,
+      "min": 37.9,
+      "dk": 35.9,
       "avg": 32.2
      },
      {
@@ -1906,8 +1913,8 @@
       "why": "37 minutes, up from 31",
       "much": "+13.7 DK without him (15 games)",
       "score": 13.7,
-      "min": 36.4,
-      "dk": 47.3,
+      "min": 39.5,
+      "dk": 51.2,
       "avg": 47.6
      },
      {
@@ -1916,8 +1923,8 @@
       "why": "13 minutes, up from 4",
       "much": "+9.3 DK without him (12 games)",
       "score": 9.3,
-      "min": 14.8,
-      "dk": 14.3,
+      "min": 20.5,
+      "dk": 19.9,
       "avg": 10.6
      }
     ],
