@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "3:58 PM ET",
+ "updated": "4:15 PM ET",
  "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
@@ -129,7 +129,12 @@
        "min": 14.3
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Zion Williamson",
+       "min": 30.4
+      }
+     ]
     },
     "POR": {
      "out": [
@@ -231,20 +236,15 @@
     "NYK": {
      "out": [
       {
+       "player": "Josh Hart",
+       "min": 35.7
+      },
+      {
        "player": "Andre Drummond",
        "min": 17.0
       }
      ],
-     "q": [
-      {
-       "player": "OG Anunoby",
-       "min": 32.4
-      },
-      {
-       "player": "Josh Hart",
-       "min": 31.3
-      }
-     ]
+     "q": []
     }
    },
    "key": "CJ McCollum and Asa Newell are out, so Dyson Daniels should play more than usual."
@@ -313,13 +313,13 @@
    ],
    "teams": {
     "LAC": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Yanic Konan Niederhauser",
-       "min": 10.5
+       "min": 12.0
       }
-     ]
+     ],
+     "q": []
     },
     "GSW": {
      "out": [
@@ -387,6 +387,54 @@
  ],
  "changed": [
   {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Toe Soreness",
+   "time": "4:17 PM"
+  },
+  {
+   "player": "Zion Williamson",
+   "team": "NOP",
+   "status": "Questionable",
+   "was": "",
+   "why": "",
+   "time": "4:17 PM"
+  },
+  {
+   "player": "Miles McBride",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Left Athletic Pubalgia",
+   "time": "4:17 PM"
+  },
+  {
+   "player": "Josh Hart",
+   "team": "NYK",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Calf Tightness",
+   "time": "4:17 PM"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Right Plantar Fasciitis",
+   "time": "4:17 PM"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Left Calf Strain",
+   "time": "4:17 PM"
+  },
+  {
    "player": "Rudy Gobert",
    "team": "MIN",
    "status": "Questionable",
@@ -417,57 +465,30 @@
    "was": "Questionable",
    "why": "Right Hip Soreness",
    "time": "3:27 PM"
-  },
-  {
-   "player": "Keldon Johnson",
-   "team": "SAS",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "-",
-   "time": "3:27 PM"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "BOS",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Left Quadriceps Strain",
-   "time": "12:55 PM"
-  },
-  {
-   "player": "Anthony Black",
-   "team": "ORL",
-   "status": "Questionable",
-   "was": "Out",
-   "why": "Back soreness",
-   "time": "12:55 PM"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "NOP",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Plantar Fasciitis",
-   "time": "12:42 PM"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Left Athletic Pubalgia",
-   "time": "12:42 PM"
   }
  ],
  "chg": [
+  {
+   "key": "NYK",
+   "team": "NYK",
+   "head": "Anunoby CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Jose Alvarado",
+     "salary": 3900,
+     "much": "+13.9 DK without Anunoby"
+    },
+    {
+     "player": "Landry Shamet",
+     "salary": 5000,
+     "much": "+8.4 DK without Anunoby"
+    }
+   ],
+   "time": "4:17 PM",
+   "size": 29.9
+  },
   {
    "key": "Duncan Robinson",
    "team": "DET",
@@ -488,6 +509,27 @@
    ],
    "time": "12:55 PM",
    "size": 27.3
+  },
+  {
+   "key": "Josh Hart",
+   "team": "NYK",
+   "head": "Josh Hart OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jalen Brunson",
+     "salary": 9000,
+     "much": "+10.1 DK projected vs. last 3"
+    },
+    {
+     "player": "Miles McBride",
+     "salary": 3700,
+     "much": "+8.2 DK projected vs. last 3"
+    }
+   ],
+   "time": "4:17 PM",
+   "size": 26.4
   },
   {
    "key": "Zach Edey",
@@ -519,6 +561,27 @@
    "names": [],
    "time": "3:27 PM",
    "size": 20.2
+  },
+  {
+   "key": "Zion Williamson",
+   "team": "NOP",
+   "head": "Zion Williamson QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Yves Missi",
+     "salary": 5100,
+     "much": "+10.2 DK without him (1 game)"
+    },
+    {
+     "player": "Derik Queen",
+     "salary": 5400,
+     "much": "+5.1 DK without him (2 games)"
+    }
+   ],
+   "time": "4:17 PM",
+   "size": 18.4
   },
   {
    "key": "MEM",
@@ -615,6 +678,27 @@
    "size": 9.9
   },
   {
+   "key": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "head": "Yanic Konan Niederhauser OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Kobe Sanders",
+     "salary": 3100,
+     "much": "+12.0 DK without him (13 games)"
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 4100,
+     "much": "+8.9 DK without him (13 games)"
+    }
+   ],
+   "time": "4:17 PM",
+   "size": 9.2
+  },
+  {
    "key": "Gui Santos",
    "team": "GSW",
    "head": "Gui Santos QUESTIONABLE",
@@ -629,27 +713,6 @@
    ],
    "time": "3:48 PM",
    "size": 8.4
-  },
-  {
-   "key": "Yanic Konan Niederhauser",
-   "team": "LAC",
-   "head": "Yanic Konan Niederhauser QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Kobe Sanders",
-     "salary": 3100,
-     "much": "+12.0 DK without him (13 games)"
-    },
-    {
-     "player": "Keaton Wagler",
-     "salary": 4100,
-     "much": "+8.9 DK without him (13 games)"
-    }
-   ],
-   "time": "3:48 PM",
-   "size": 4.6
   }
  ],
  "sits": [
@@ -705,7 +768,7 @@
      "much": "+7.0 DK without them (3 games)",
      "score": 7.0,
      "min": 27.2,
-     "dk": 27.1,
+     "dk": 27.0,
      "avg": 22.8
     }
    ],
@@ -779,7 +842,7 @@
      "much": "+20.6 DK without them (1 game)",
      "score": 20.6,
      "min": 35.5,
-     "dk": 38.6,
+     "dk": 38.5,
      "avg": 32.9
     },
     {
@@ -796,10 +859,10 @@
      "player": "Jonathan Kuminga",
      "salary": 6300,
      "why": "Show: mid-30s minutes (11/27)",
-     "much": "+6.3 DK projected vs. last 3",
-     "score": 6.300000000000001,
+     "much": "+6.4 DK projected vs. last 3",
+     "score": 6.399999999999999,
      "min": 33.3,
-     "dk": 31.3,
+     "dk": 31.4,
      "avg": 27.3
     }
    ],
@@ -834,7 +897,7 @@
      "much": "+14.2 DK without them (4 games)",
      "score": 14.2,
      "min": 31.3,
-     "dk": 24.9,
+     "dk": 24.8,
      "avg": 14.0
     },
     {
@@ -854,7 +917,7 @@
      "much": "+6.8 DK without them (4 games)",
      "score": 6.8,
      "min": 20.8,
-     "dk": 16.2,
+     "dk": 16.3,
      "avg": 14.3
     }
    ],
@@ -889,7 +952,7 @@
      "much": "+22.9 DK without them (1 game)",
      "score": 22.9,
      "min": 28.9,
-     "dk": 22.8,
+     "dk": 22.9,
      "avg": 17.3
     },
     {
@@ -899,17 +962,17 @@
      "much": "+17.1 DK without them (1 game)",
      "score": 17.1,
      "min": 31.4,
-     "dk": 24.9,
+     "dk": 25.0,
      "avg": 22.8
     },
     {
      "player": "Jrue Holiday",
      "salary": 6400,
      "why": "started, 34 minutes (11/27)",
-     "much": "+3.6 DK projected vs. last 3",
-     "score": 3.5666666666666664,
+     "much": "+3.5 DK projected vs. last 3",
+     "score": 3.466666666666665,
      "min": 32.5,
-     "dk": 34.4,
+     "dk": 34.3,
      "avg": 28.8
     }
    ],
@@ -983,15 +1046,6 @@
    "why": "Jaden McDaniels played 37 minutes and has been one of the best values in fantasy with Anthony Edwards out."
   },
   {
-   "player": "Josh Hart",
-   "team": "NYK",
-   "kind": "hot",
-   "last": 40.1,
-   "before": 23.2,
-   "n": 13,
-   "why": "The show said Hart has been waking up lately with better assist and rebound numbers."
-  },
-  {
    "player": "Allen Graves",
    "team": "TOR",
    "kind": "hot",
@@ -999,6 +1053,15 @@
    "before": 11.2,
    "n": 15,
    "why": "Graves has started Toronto's last three games at 31 to 33 minutes with RJ Barrett out since 11/17."
+  },
+  {
+   "player": "Nikola Vucevic",
+   "team": "ORL",
+   "kind": "hot",
+   "last": 25.3,
+   "before": 8.7,
+   "n": 12,
+   "why": "The show said Vucevic played alongside Wendell Carter Jr. last game and is no longer the main backup center, because Goga Bitadze is still taking the backup five minutes."
   }
  ],
  "minutes": [
@@ -1021,6 +1084,15 @@
    "why": "Graves has started Toronto's last three games at 31 to 33 minutes with RJ Barrett out since 11/17."
   },
   {
+   "player": "Kobe Sanders",
+   "team": "LAC",
+   "kind": "down",
+   "last": 6.7,
+   "before": 21.9,
+   "n": 15,
+   "why": "The show said Kobe Sanders and Gradey Dick fell out of the Clippers rotation on Wednesday."
+  },
+  {
    "player": "Isaiah Joe",
    "team": "DET",
    "kind": "up",
@@ -1037,15 +1109,6 @@
    "before": 10.0,
    "n": 12,
    "why": "The show said Vucevic played alongside Wendell Carter Jr. last game and is no longer the main backup center, because Goga Bitadze is still taking the backup five minutes."
-  },
-  {
-   "player": "Keegan Murray",
-   "team": "SAC",
-   "kind": "up",
-   "last": 40.3,
-   "before": 29.1,
-   "n": 8,
-   "why": "Keegan Murray played 42 minutes with Zach LaVine out."
   }
  ],
  "chalk": [
@@ -1057,48 +1120,48 @@
    "salary": 9100
   },
   {
-   "player": "James Harden",
-   "team": "CLE",
+   "player": "Klay Thompson",
+   "team": "MIA",
    "own": 38.0,
-   "dk": 35.8,
-   "salary": 7500
+   "dk": 23.0,
+   "salary": 5000
   },
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 34.2,
+   "own": 35.3,
    "dk": 30.8,
    "salary": 5600
   },
   {
-   "player": "Nah'Shon Hyland",
-   "team": "MIN",
-   "own": 34.1,
-   "dk": 22.4,
-   "salary": 4800
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "own": 34.5,
+   "dk": 34.3,
+   "salary": 6400
   }
  ],
  "leverage": [
   {
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "own": 9.3,
+   "dk": 36.0,
+   "salary": 6400
+  },
+  {
    "player": "John Collins",
    "team": "DET",
-   "own": 1.2,
-   "dk": 27.1,
+   "own": 1.1,
+   "dk": 27.0,
    "salary": 5100
   },
   {
-   "player": "Ausar Thompson",
-   "team": "DET",
-   "own": 7.4,
-   "dk": 37.7,
-   "salary": 7300
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "own": 2.6,
-   "dk": 51.2,
-   "salary": 10200
+   "player": "Brook Lopez",
+   "team": "LAC",
+   "own": 1.2,
+   "dk": 28.8,
+   "salary": 5500
   }
  ],
  "last": {
@@ -1196,8 +1259,8 @@
   ]
  },
  "injuries": {
-  "report": "03:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf",
+  "report": "04:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1379,6 +1442,62 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 29.2,
+     "min": 32,
+     "opp": "MIA",
+     "ha": "vs",
+     "res": "L",
+     "score": "108-105"
+    },
+    "game": "ATL at NYK",
+    "time": "2026-11-29T23:00Z",
+    "team": "NYK",
+    "player": "Josh Hart",
+    "status": "Out",
+    "reason": "Left Calf Tightness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:17 PM",
+    "salary": 6500,
+    "min": 35.7,
+    "benefits": [
+     {
+      "player": "Jalen Brunson",
+      "salary": 9000,
+      "why": "projected 40 minutes tonight, up from 36",
+      "much": "+10.1 DK projected vs. last 3",
+      "score": 10.116666666666667,
+      "min": 39.9,
+      "dk": 48.2,
+      "avg": 41.7
+     },
+     {
+      "player": "Miles McBride",
+      "salary": 3700,
+      "why": "projected 18 minutes tonight, up from 13",
+      "much": "+8.2 DK projected vs. last 3",
+      "score": 8.166666666666668,
+      "min": 17.9,
+      "dk": 13.0,
+      "avg": 12.4
+     },
+     {
+      "player": "Jordan Clarkson",
+      "salary": 3000,
+      "why": "projected 9 minutes tonight",
+      "much": "+4.8 DK projected vs. last 3",
+      "score": 4.816666666666666,
+      "min": 8.7,
+      "dk": 7.4,
+      "avg": 8.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-14",
      "dk": 13.8,
      "min": 17,
@@ -1463,7 +1582,7 @@
       "much": "+5.7 DK without him (8 games)",
       "score": 5.7,
       "min": 25.0,
-      "dk": 15.8,
+      "dk": 15.9,
       "avg": 15.8
      }
     ],
@@ -1471,112 +1590,46 @@
    },
    {
     "last": {
-     "date": "2026-11-19",
-     "dk": 32.8,
-     "min": 36,
-     "opp": "MIN",
+     "date": "2026-11-27",
+     "dk": 43.8,
+     "min": 31,
+     "opp": "LAC",
      "ha": "@",
      "res": "W",
-     "score": "102-97"
+     "score": "105-104"
     },
-    "game": "ATL at NYK",
+    "game": "NOP at POR",
     "time": "2026-11-29T23:00Z",
-    "team": "NYK",
-    "player": "OG Anunoby",
+    "team": "NOP",
+    "player": "Zion Williamson",
     "status": "Questionable",
-    "reason": "Left Left Calf Strain",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 6400,
-    "min": 38.7,
-    "benefits": [
-     {
-      "player": "Jose Alvarado",
-      "salary": 3900,
-      "why": "18 minutes, up from 9",
-      "much": "+13.9 DK without him (4 games)",
-      "score": 13.9,
-      "min": 14.3,
-      "dk": 13.3,
-      "avg": 11.0
-     },
-     {
-      "player": "Landry Shamet",
-      "salary": 5000,
-      "why": "started 4 of 4",
-      "much": "+8.4 DK without him (4 games)",
-      "score": 8.4,
-      "min": 32.3,
-      "dk": 22.0,
-      "avg": 18.7
-     },
-     {
-      "player": "Mikal Bridges",
-      "salary": 5100,
-      "why": "32 minutes, up from 26",
-      "much": "+5.7 DK without him (4 games)",
-      "score": 5.7,
-      "min": 30.1,
-      "dk": 22.3,
-      "avg": 19.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
-     "dk": 29.2,
-     "min": 32,
-     "opp": "MIA",
-     "ha": "vs",
-     "res": "L",
-     "score": "108-105"
-    },
-    "game": "ATL at NYK",
-    "time": "2026-11-29T23:00Z",
-    "team": "NYK",
-    "player": "Josh Hart",
-    "status": "Questionable",
-    "reason": "Left Calf Tightness",
+    "reason": "",
     "new": true,
     "was": "",
     "known": true,
-    "changed_at": "",
-    "salary": 6500,
-    "min": 35.7,
+    "changed_at": "4:17 PM",
+    "salary": 7500,
+    "min": 36.0,
     "benefits": [
      {
-      "player": "Jalen Brunson",
-      "salary": 9000,
-      "why": "plays his position (G), 35 minutes tonight",
-      "much": "about +11.7 DK",
-      "score": 11.668213457076563,
-      "min": 35.0,
-      "dk": 42.3,
-      "avg": 41.7
-     },
-     {
-      "player": "Mikal Bridges",
+      "player": "Yves Missi",
       "salary": 5100,
-      "why": "plays his position (G), 30 minutes tonight",
-      "much": "about +6.2 DK",
-      "score": 6.151327661768495,
-      "min": 30.1,
-      "dk": 22.3,
-      "avg": 19.6
+      "why": "35 minutes, up from 22",
+      "much": "+10.2 DK without him (1 game)",
+      "score": 10.2,
+      "min": 23.7,
+      "dk": 22.9,
+      "avg": 23.7
      },
      {
-      "player": "Landry Shamet",
-      "salary": 5000,
-      "why": "plays his position (G), 32 minutes tonight",
-      "much": "about +6.1 DK",
-      "score": 6.068574374838875,
-      "min": 32.3,
-      "dk": 22.0,
-      "avg": 18.7
+      "player": "Derik Queen",
+      "salary": 5400,
+      "why": "started 1 of 2",
+      "much": "+5.1 DK without him (2 games)",
+      "score": 5.1,
+      "min": 21.0,
+      "dk": 25.0,
+      "avg": 26.6
      }
     ],
     "estimate": false
@@ -1611,7 +1664,7 @@
       "much": "+25.4 DK without him (2 games)",
       "score": 25.4,
       "min": 21.4,
-      "dk": 19.9,
+      "dk": 20.0,
       "avg": 21.5
      },
      {
@@ -1677,7 +1730,7 @@
       "much": "+5.9 DK without him (3 games)",
       "score": 5.9,
       "min": 16.5,
-      "dk": 12.8,
+      "dk": 12.7,
       "avg": 11.9
      }
     ],
@@ -1759,7 +1812,7 @@
       "much": "+6.8 DK without him (15 games)",
       "score": 6.8,
       "min": 28.9,
-      "dk": 22.8,
+      "dk": 22.9,
       "avg": 17.3
      }
     ],
@@ -1795,7 +1848,7 @@
       "much": "+14.6 DK without him (2 games)",
       "score": 14.6,
       "min": 31.3,
-      "dk": 24.9,
+      "dk": 24.8,
       "avg": 14.0
      },
      {
@@ -1823,6 +1876,31 @@
    },
    {
     "last": {
+     "date": "2026-11-19",
+     "dk": 32.8,
+     "min": 36,
+     "opp": "MIN",
+     "ha": "@",
+     "res": "W",
+     "score": "102-97"
+    },
+    "game": "ATL at NYK",
+    "time": "2026-11-29T23:00Z",
+    "team": "NYK",
+    "player": "OG Anunoby",
+    "status": "Available",
+    "reason": "Left Left Calf Strain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:17 PM",
+    "salary": 6400,
+    "min": 38.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-21",
      "dk": 7.0,
      "min": 14,
@@ -1835,15 +1913,71 @@
     "time": "2026-11-29T23:00Z",
     "team": "NYK",
     "player": "Miles McBride",
-    "status": "Probable",
+    "status": "Available",
     "reason": "Left Athletic Pubalgia",
     "new": true,
-    "was": "Questionable",
+    "was": "Probable",
     "known": true,
-    "changed_at": "12:42 PM",
+    "changed_at": "4:17 PM",
     "salary": 3700,
     "min": 10.3,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 3.5,
+     "min": 10,
+     "opp": "NOP",
+     "ha": "vs",
+     "res": "L",
+     "score": "105-104"
+    },
+    "game": "LAC at GSW",
+    "time": "2026-11-30T01:30Z",
+    "team": "LAC",
+    "player": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "reason": "Right Toe Soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:17 PM",
+    "salary": 3400,
+    "min": 12.0,
+    "benefits": [
+     {
+      "player": "Kobe Sanders",
+      "salary": 3100,
+      "why": "23 minutes, up from 11",
+      "much": "+12.0 DK without him (13 games)",
+      "score": 12.0,
+      "min": 13.8,
+      "dk": 10.2,
+      "avg": 14.6
+     },
+     {
+      "player": "Keaton Wagler",
+      "salary": 4100,
+      "why": "23 minutes, up from 18",
+      "much": "+8.9 DK without him (13 games)",
+      "score": 8.9,
+      "min": 15.9,
+      "dk": 15.1,
+      "avg": 20.6
+     },
+     {
+      "player": "Isaiah Jackson",
+      "salary": 3300,
+      "why": "started 6 of 12",
+      "much": "+7.6 DK without him (12 games)",
+      "score": 7.6,
+      "min": 12.6,
+      "dk": 14.1,
+      "avg": 18.9
+     }
+    ],
     "estimate": false
    },
    {
@@ -1885,62 +2019,6 @@
    {
     "last": {
      "date": "2026-11-27",
-     "dk": 3.5,
-     "min": 10,
-     "opp": "NOP",
-     "ha": "vs",
-     "res": "L",
-     "score": "105-104"
-    },
-    "game": "LAC at GSW",
-    "time": "2026-11-30T01:30Z",
-    "team": "LAC",
-    "player": "Yanic Konan Niederhauser",
-    "status": "Questionable",
-    "reason": "Right Toe Soreness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "3:48 PM",
-    "salary": 3400,
-    "min": 12.0,
-    "benefits": [
-     {
-      "player": "Kobe Sanders",
-      "salary": 3100,
-      "why": "23 minutes, up from 11",
-      "much": "+12.0 DK without him (13 games)",
-      "score": 12.0,
-      "min": 9.2,
-      "dk": 6.6,
-      "avg": 14.6
-     },
-     {
-      "player": "Keaton Wagler",
-      "salary": 4100,
-      "why": "23 minutes, up from 18",
-      "much": "+8.9 DK without him (13 games)",
-      "score": 8.9,
-      "min": 16.5,
-      "dk": 15.6,
-      "avg": 20.6
-     },
-     {
-      "player": "Isaiah Jackson",
-      "salary": 3300,
-      "why": "started 6 of 12",
-      "much": "+7.6 DK without him (12 games)",
-      "score": 7.6,
-      "min": 11.3,
-      "dk": 12.6,
-      "avg": 18.9
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
      "dk": 32.2,
      "min": 35,
      "opp": "MEM",
@@ -1968,7 +2046,7 @@
       "much": "+16.1 DK without him (1 game)",
       "score": 16.1,
       "min": 35.5,
-      "dk": 38.6,
+      "dk": 38.5,
       "avg": 32.9
      },
      {
@@ -1978,7 +2056,7 @@
       "much": "+8.8 DK without him (1 game)",
       "score": 8.8,
       "min": 16.8,
-      "dk": 16.7,
+      "dk": 16.6,
       "avg": 16.1
      },
      {
@@ -1988,7 +2066,7 @@
       "much": "+7.1 DK without him (1 game)",
       "score": 7.1,
       "min": 33.3,
-      "dk": 31.3,
+      "dk": 31.4,
       "avg": 27.3
      }
     ],
@@ -2274,7 +2352,7 @@
       "much": "+14.2 DK without him (4 games)",
       "score": 14.2,
       "min": 31.3,
-      "dk": 24.9,
+      "dk": 24.8,
       "avg": 14.0
      },
      {
@@ -2294,7 +2372,7 @@
       "much": "+6.8 DK without him (4 games)",
       "score": 6.8,
       "min": 20.8,
-      "dk": 16.2,
+      "dk": 16.3,
       "avg": 14.3
      }
     ],
@@ -2350,7 +2428,7 @@
       "much": "+7.0 DK without him (3 games)",
       "score": 7.0,
       "min": 27.2,
-      "dk": 27.1,
+      "dk": 27.0,
       "avg": 22.8
      }
     ],
@@ -2386,7 +2464,7 @@
       "much": "+13.0 DK without him (16 games)",
       "score": 13.0,
       "min": 35.6,
-      "dk": 45.8,
+      "dk": 45.7,
       "avg": 47.0
      },
      {
@@ -2442,7 +2520,7 @@
       "much": "+22.9 DK without him (1 game)",
       "score": 22.9,
       "min": 28.9,
-      "dk": 22.8,
+      "dk": 22.9,
       "avg": 17.3
      },
      {
@@ -2452,17 +2530,17 @@
       "much": "+17.1 DK without him (1 game)",
       "score": 17.1,
       "min": 31.4,
-      "dk": 24.9,
+      "dk": 25.0,
       "avg": 22.8
      },
      {
       "player": "Jrue Holiday",
       "salary": 6400,
       "why": "started, 34 minutes (11/27)",
-      "much": "+3.6 DK projected vs. last 3",
-      "score": 3.5666666666666664,
+      "much": "+3.5 DK projected vs. last 3",
+      "score": 3.466666666666665,
       "min": 32.5,
-      "dk": 34.4,
+      "dk": 34.3,
       "avg": 28.8
      }
     ],
@@ -2534,7 +2612,7 @@
       "much": "+9.3 DK without him (16 games)",
       "score": 9.3,
       "min": 21.4,
-      "dk": 19.9,
+      "dk": 20.0,
       "avg": 21.5
      },
      {
@@ -2610,7 +2688,7 @@
       "much": "+9.5 DK without him (11 games)",
       "score": 9.5,
       "min": 25.0,
-      "dk": 15.8,
+      "dk": 15.9,
       "avg": 15.8
      }
     ],
@@ -2702,7 +2780,7 @@
       "much": "+7.7 DK without him (11 games)",
       "score": 7.7,
       "min": 34.7,
-      "dk": 49.3,
+      "dk": 49.4,
       "avg": 45.3
      },
      {
@@ -2712,7 +2790,7 @@
       "much": "+5.6 DK without him (13 games)",
       "score": 5.6,
       "min": 32.5,
-      "dk": 34.4,
+      "dk": 34.3,
       "avg": 28.8
      }
     ],
@@ -2747,8 +2825,8 @@
       "why": "started that game",
       "much": "+12.2 DK without him (1 game)",
       "score": 12.2,
-      "min": 32.3,
-      "dk": 22.0,
+      "min": 34.8,
+      "dk": 23.7,
       "avg": 18.7
      },
      {
@@ -2757,8 +2835,8 @@
       "why": "34 minutes, up from 27",
       "much": "+7.3 DK without him (1 game)",
       "score": 7.3,
-      "min": 30.1,
-      "dk": 22.3,
+      "min": 34.3,
+      "dk": 25.3,
       "avg": 19.6
      },
      {
@@ -2767,8 +2845,8 @@
       "why": "40 minutes, up from 34",
       "much": "+5.9 DK without him (1 game)",
       "score": 5.9,
-      "min": 35.0,
-      "dk": 42.3,
+      "min": 39.9,
+      "dk": 48.2,
       "avg": 41.7
      }
     ],
@@ -2814,7 +2892,7 @@
       "much": "+6.2 DK without him (6 games)",
       "score": 6.2,
       "min": 16.2,
-      "dk": 16.5,
+      "dk": 16.6,
       "avg": 13.7
      },
      {
@@ -2857,10 +2935,10 @@
       "player": "Jrue Holiday",
       "salary": 6400,
       "why": "projected 32 minutes tonight",
-      "much": "+3.6 DK projected vs. last 3",
-      "score": 3.5666666666666664,
+      "much": "+3.5 DK projected vs. last 3",
+      "score": 3.466666666666665,
       "min": 32.5,
-      "dk": 34.4,
+      "dk": 34.3,
       "avg": 28.8
      },
      {
@@ -2877,10 +2955,10 @@
       "player": "Robert Williams",
       "salary": 4300,
       "why": "projected 18 minutes tonight",
-      "much": "+3.1 DK projected vs. last 3",
-      "score": 3.116666666666667,
+      "much": "+3.0 DK projected vs. last 3",
+      "score": 3.0166666666666693,
       "min": 17.9,
-      "dk": 21.2,
+      "dk": 21.1,
       "avg": 19.0
      }
     ],
@@ -2961,7 +3039,7 @@
       "much": "+7.7 DK without him (9 games)",
       "score": 7.7,
       "min": 20.5,
-      "dk": 25.5,
+      "dk": 25.4,
       "avg": 19.9
      }
     ],
@@ -3007,7 +3085,7 @@
       "much": "+10.2 DK without him (16 games)",
       "score": 10.2,
       "min": 35.5,
-      "dk": 38.6,
+      "dk": 38.5,
       "avg": 32.9
      },
      {
@@ -3060,10 +3138,10 @@
       "player": "Darius Acuff Jr.",
       "salary": 9300,
       "why": "37 minutes, 24 shots (11/25)",
-      "much": "+10.4 DK projected vs. last 3",
-      "score": 10.416666666666664,
+      "much": "+10.3 DK projected vs. last 3",
+      "score": 10.316666666666663,
       "min": 37.5,
-      "dk": 43.5,
+      "dk": 43.4,
       "avg": 41.5
      },
      {
@@ -3073,7 +3151,7 @@
       "much": "+8.0 DK without him (2 games)",
       "score": 8.0,
       "min": 21.5,
-      "dk": 21.3,
+      "dk": 21.4,
       "avg": 15.8
      }
     ],
@@ -3109,7 +3187,7 @@
       "much": "+20.6 DK without him (1 game)",
       "score": 20.6,
       "min": 35.5,
-      "dk": 38.6,
+      "dk": 38.5,
       "avg": 32.9
      },
      {
@@ -3126,10 +3204,10 @@
       "player": "Jonathan Kuminga",
       "salary": 6300,
       "why": "Show: mid-30s minutes (11/27)",
-      "much": "+6.3 DK projected vs. last 3",
-      "score": 6.300000000000001,
+      "much": "+6.4 DK projected vs. last 3",
+      "score": 6.399999999999999,
       "min": 33.3,
-      "dk": 31.3,
+      "dk": 31.4,
       "avg": 27.3
      }
     ],
@@ -3191,7 +3269,7 @@
    {
     "player": "Jordan Clarkson",
     "team": "NYK",
-    "status": "Probable"
+    "status": "Available"
    },
    {
     "player": "Nae'Qwan Tomlin",
