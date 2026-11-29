@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "6:53 PM ET",
+ "updated": "7:02 PM ET",
  "games": 5,
  "pending": [],
  "first_report": "5:40 AM",
@@ -117,12 +117,7 @@
        "min": 12.0
       }
      ],
-     "q": [
-      {
-       "player": "T.J. McConnell",
-       "min": 13.9
-      }
-     ]
+     "q": []
     },
     "CHI": {
      "out": [
@@ -256,6 +251,14 @@
  ],
  "changed": [
   {
+   "player": "T.J. McConnell",
+   "team": "IND",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:03 PM"
+  },
+  {
    "player": "Dailyn Swain",
    "team": "CHI",
    "status": "Available",
@@ -324,14 +327,6 @@
    "team": "PHI",
    "status": "Out",
    "was": "",
-   "why": "",
-   "time": "2:54 PM"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "status": "Out",
-   "was": "Available",
    "why": "",
    "time": "2:54 PM"
   }
@@ -549,6 +544,27 @@
    "size": 20.4
   },
   {
+   "key": "IND",
+   "team": "IND",
+   "head": "McConnell CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Jarace Walker",
+     "salary": 3800,
+     "much": "+6.7 DK without McConnell"
+    },
+    {
+     "player": "Obi Toppin",
+     "salary": 4600,
+     "much": "+6.6 DK without McConnell"
+    }
+   ],
+   "time": "7:03 PM",
+   "size": 17.8
+  },
+  {
    "key": "Steven Adams",
    "team": "HOU",
    "head": "Steven Adams OUT",
@@ -563,27 +579,6 @@
    ],
    "time": "12:41 PM",
    "size": 13.1
-  },
-  {
-   "key": "T.J. McConnell",
-   "team": "IND",
-   "head": "T.J. McConnell QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Jarace Walker",
-     "salary": 3800,
-     "much": "+6.7 DK without him (12 games)"
-    },
-    {
-     "player": "Obi Toppin",
-     "salary": 4600,
-     "much": "+6.6 DK without him (9 games)"
-    }
-   ],
-   "time": "2:54 PM",
-   "size": 8.9
   },
   {
    "key": "Kentavious Caldwell-Pope",
@@ -1031,7 +1026,7 @@
   {
    "player": "Ryan Rollins",
    "team": "MIL",
-   "own": 30.7,
+   "own": 30.6,
    "dk": 28.9,
    "salary": 5100
   },
@@ -1045,7 +1040,7 @@
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 30.1,
+   "own": 30.2,
    "dk": 37.8,
    "salary": 6200
   }
@@ -1054,14 +1049,14 @@
   {
    "player": "Kentavious Caldwell-Pope",
    "team": "PHI",
-   "own": 1.6,
+   "own": 1.4,
    "dk": 24.0,
    "salary": 3900
   },
   {
    "player": "Adem Bona",
    "team": "PHI",
-   "own": 8.0,
+   "own": 8.1,
    "dk": 21.4,
    "salary": 3500
   },
@@ -1161,8 +1156,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1549,62 +1544,6 @@
    },
    {
     "last": {
-     "date": "2026-11-20",
-     "dk": 6.2,
-     "min": 11,
-     "opp": "CLE",
-     "ha": "@",
-     "res": "L",
-     "score": "130-119"
-    },
-    "game": "IND at CHI",
-    "time": "2026-11-29T01:00Z",
-    "team": "IND",
-    "player": "T.J. McConnell",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "2:54 PM",
-    "salary": 4300,
-    "min": 16.0,
-    "benefits": [
-     {
-      "player": "Jarace Walker",
-      "salary": 3800,
-      "why": "20 minutes, up from 13",
-      "much": "+6.7 DK without him (12 games)",
-      "score": 6.7,
-      "min": 17.0,
-      "dk": 15.2,
-      "avg": 15.9
-     },
-     {
-      "player": "Obi Toppin",
-      "salary": 4600,
-      "why": "22 minutes, up from 19",
-      "much": "+6.6 DK without him (9 games)",
-      "score": 6.6,
-      "min": 19.5,
-      "dk": 19.2,
-      "avg": 19.5
-     },
-     {
-      "player": "Jay Huff",
-      "salary": 3000,
-      "why": "started 5 of 10",
-      "much": "+5.6 DK without him (10 games)",
-      "score": 5.6,
-      "min": 13.7,
-      "dk": 12.5,
-      "avg": 13.2
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-23",
      "dk": 25.0,
      "min": 25,
@@ -1625,6 +1564,31 @@
     "changed_at": "6:18 PM",
     "salary": 6200,
     "min": 26.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-20",
+     "dk": 6.2,
+     "min": 11,
+     "opp": "CLE",
+     "ha": "@",
+     "res": "L",
+     "score": "130-119"
+    },
+    "game": "IND at CHI",
+    "time": "2026-11-29T01:00Z",
+    "team": "IND",
+    "player": "T.J. McConnell",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:03 PM",
+    "salary": 4300,
+    "min": 16.0,
     "benefits": [],
     "estimate": false
    },
