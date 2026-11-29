@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "5:10 PM ET",
+ "updated": "5:18 PM ET",
  "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
@@ -146,19 +146,18 @@
        "min": 18.3
       },
       {
+       "player": "Robert Williams",
+       "min": 17.7
+      },
+      {
        "player": "Vit Krejci",
        "min": 12.7
       }
      ],
-     "q": [
-      {
-       "player": "Robert Williams",
-       "min": 17.9
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Zion Williamson and Dejounte Murray are out, so Jeremiah Fears and Jordan Poole and Yves Missi should play more than usual."
+   "key": "Damian Lillard and Chris Youngblood are out, so Scoot Henderson and Toumani Camara and Jrue Holiday should play more than usual."
   },
   {
    "away": "DEN",
@@ -368,6 +367,14 @@
  ],
  "changed": [
   {
+   "player": "Robert Williams III",
+   "team": "POR",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "5:19 PM"
+  },
+  {
    "player": "Zion Williamson",
    "team": "NOP",
    "status": "Out",
@@ -437,14 +444,6 @@
    "status": "Questionable",
    "was": "",
    "why": "",
-   "time": "4:17 PM"
-  },
-  {
-   "player": "Miles McBride",
-   "team": "NYK",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Left Athletic Pubalgia",
    "time": "4:17 PM"
   }
  ],
@@ -623,6 +622,27 @@
    "size": 20.2
   },
   {
+   "key": "Robert Williams III",
+   "team": "POR",
+   "head": "Robert Williams III OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5000,
+     "much": "+10.9 DK without him (3 games)"
+    },
+    {
+     "player": "Yang Hansen",
+     "salary": 3000,
+     "much": "+8.9 DK without him (3 games)"
+    }
+   ],
+   "time": "5:19 PM",
+   "size": 19.0
+  },
+  {
    "key": "MEM",
    "team": "MEM",
    "head": "Stewart CLEARED",
@@ -694,22 +714,6 @@
    ],
    "time": "12:42 PM",
    "size": 9.9
-  },
-  {
-   "key": "Robert Williams III",
-   "team": "POR",
-   "head": "Robert Williams III QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Scoot Henderson",
-     "salary": 5000,
-     "much": "+10.9 DK without him (3 games)"
-    }
-   ],
-   "time": "4:42 PM",
-   "size": 9.5
   },
   {
    "key": "Yanic Konan Niederhauser",
@@ -810,6 +814,66 @@
     "Cade Cunningham",
     "Duncan Robinson",
     "Jalen Duren"
+   ]
+  },
+  {
+   "team": "POR",
+   "outs": [
+    {
+     "player": "Damian Lillard",
+     "min": 32.0,
+     "note": "Lillard is ruled out Sunday against New Orleans with right calf tightness and soreness, his second straight missed game. Micah Nori considers him day-to-day.",
+     "new": false
+    },
+    {
+     "player": "Chris Youngblood",
+     "min": 18.3,
+     "note": "The show thinks Chris Youngblood will be out a while longer. He has a right heel contusion and has not played in Portland's recent games.",
+     "new": false
+    },
+    {
+     "player": "Robert Williams",
+     "min": 17.7,
+     "note": "Robert Williams III was moved from questionable to out for tonight (illness) on the NBA's 05:15 PM injury report. He had averaged 17 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 68.0,
+   "benefits": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5000,
+     "why": "31 minutes, up from 23",
+     "much": "+22.9 DK without them (1 game)",
+     "score": 22.9,
+     "min": 28.1,
+     "dk": 22.2,
+     "avg": 17.3
+    },
+    {
+     "player": "Toumani Camara",
+     "salary": 5600,
+     "why": "same minutes, more production",
+     "much": "+17.1 DK without them (1 game)",
+     "score": 17.1,
+     "min": 34.6,
+     "dk": 27.4,
+     "avg": 22.8
+    },
+    {
+     "player": "Jrue Holiday",
+     "salary": 6400,
+     "why": "started, 34 minutes (11/27)",
+     "much": "+3.9 DK projected vs. last 3",
+     "score": 3.8666666666666707,
+     "min": 32.8,
+     "dk": 34.7,
+     "avg": 28.8
+    }
+   ],
+   "split_of": [
+    "Damian Lillard"
    ]
   },
   {
@@ -993,61 +1057,6 @@
     "Anthony Edwards",
     "LaMelo Ball"
    ]
-  },
-  {
-   "team": "TOR",
-   "outs": [
-    {
-     "player": "RJ Barrett",
-     "min": 37.7,
-     "note": "Ruled out tonight (right hamstring strain).",
-     "new": false
-    },
-    {
-     "player": "Kawhi Leonard",
-     "min": 26.0,
-     "note": "Kawhi Leonard is listed out for Toronto on 11/29. He has played only two games this season, 24 minutes on 10/21 and 28 on 10/23, and has not played since.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 63.7,
-   "benefits": [
-    {
-     "player": "Allen Graves",
-     "salary": 4900,
-     "why": "started 3 of 4",
-     "much": "+14.2 DK without them (4 games)",
-     "score": 14.2,
-     "min": 31.3,
-     "dk": 24.9,
-     "avg": 14.0
-    },
-    {
-     "player": "Jakob Poeltl",
-     "salary": 5600,
-     "why": "31 minutes, up from 23",
-     "much": "+13.2 DK without them (4 games)",
-     "score": 13.2,
-     "min": 30.4,
-     "dk": 30.8,
-     "avg": 24.3
-    },
-    {
-     "player": "Immanuel Quickley",
-     "salary": 7600,
-     "why": "Show: about 1.3 DK points per minute (11/23)",
-     "much": "+8.2 DK without them (4 games)",
-     "score": 8.2,
-     "min": 33.9,
-     "dk": 37.9,
-     "avg": 35.4
-    }
-   ],
-   "split_of": [
-    "RJ Barrett",
-    "Kawhi Leonard"
-   ]
   }
  ],
  "hot": [
@@ -1146,11 +1155,11 @@
  ],
  "chalk": [
   {
-   "player": "Scottie Barnes",
-   "team": "TOR",
+   "player": "Derik Queen",
+   "team": "NOP",
    "own": 38.0,
-   "dk": 49.3,
-   "salary": 9100
+   "dk": 32.5,
+   "salary": 5400
   },
   {
    "player": "Klay Thompson",
@@ -1160,11 +1169,11 @@
    "salary": 5000
   },
   {
-   "player": "Jakob Poeltl",
+   "player": "Scottie Barnes",
    "team": "TOR",
-   "own": 34.7,
-   "dk": 30.8,
-   "salary": 5600
+   "own": 32.8,
+   "dk": 49.3,
+   "salary": 9100
   },
   {
    "player": "Cam Spencer",
@@ -1178,7 +1187,7 @@
   {
    "player": "Jordan Poole",
    "team": "NOP",
-   "own": 5.9,
+   "own": 4.4,
    "dk": 26.0,
    "salary": 4800
   },
@@ -1192,7 +1201,7 @@
   {
    "player": "OG Anunoby",
    "team": "NYK",
-   "own": 5.5,
+   "own": 2.3,
    "dk": 33.9,
    "salary": 6400
   }
@@ -1292,8 +1301,8 @@
   ]
  },
  "injuries": {
-  "report": "05:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_00PM.pdf",
+  "report": "05:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1603,6 +1612,52 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 23.5,
+     "min": 16,
+     "opp": "GSW",
+     "ha": "vs",
+     "res": "W",
+     "score": "116-94"
+    },
+    "game": "NOP at POR",
+    "time": "2026-11-29T23:00Z",
+    "team": "POR",
+    "player": "Robert Williams III",
+    "status": "Out",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "5:19 PM",
+    "salary": 4300,
+    "min": 17.7,
+    "benefits": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5000,
+      "why": "same minutes, more production",
+      "much": "+10.9 DK without him (3 games)",
+      "score": 10.9,
+      "min": 28.1,
+      "dk": 22.2,
+      "avg": 17.3
+     },
+     {
+      "player": "Yang Hansen",
+      "salary": 3000,
+      "why": "14 minutes, up from 6",
+      "much": "+8.9 DK without him (3 games)",
+      "score": 8.9,
+      "min": 12.1,
+      "dk": 6.8,
+      "avg": 7.6
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-13",
      "dk": -0.5,
      "min": 10,
@@ -1643,42 +1698,6 @@
       "min": 26.8,
       "dk": 17.0,
       "avg": 15.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
-     "dk": 23.5,
-     "min": 16,
-     "opp": "GSW",
-     "ha": "vs",
-     "res": "W",
-     "score": "116-94"
-    },
-    "game": "NOP at POR",
-    "time": "2026-11-29T23:00Z",
-    "team": "POR",
-    "player": "Robert Williams III",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "4:42 PM",
-    "salary": 4300,
-    "min": 17.7,
-    "benefits": [
-     {
-      "player": "Scoot Henderson",
-      "salary": 5000,
-      "why": "same minutes, more production",
-      "much": "+10.9 DK without him (3 games)",
-      "score": 10.9,
-      "min": 28.9,
-      "dk": 22.8,
-      "avg": 17.3
      }
     ],
     "estimate": false
@@ -2453,8 +2472,8 @@
       "why": "31 minutes, up from 23",
       "much": "+22.9 DK without him (1 game)",
       "score": 22.9,
-      "min": 28.9,
-      "dk": 22.8,
+      "min": 28.1,
+      "dk": 22.2,
       "avg": 17.3
      },
      {
@@ -2463,18 +2482,18 @@
       "why": "same minutes, more production",
       "much": "+17.1 DK without him (1 game)",
       "score": 17.1,
-      "min": 31.4,
-      "dk": 24.9,
+      "min": 34.6,
+      "dk": 27.4,
       "avg": 22.8
      },
      {
       "player": "Jrue Holiday",
       "salary": 6400,
       "why": "started, 34 minutes (11/27)",
-      "much": "+3.6 DK projected vs. last 3",
-      "score": 3.5666666666666664,
-      "min": 32.5,
-      "dk": 34.4,
+      "much": "+3.9 DK projected vs. last 3",
+      "score": 3.8666666666666707,
+      "min": 32.8,
+      "dk": 34.7,
       "avg": 28.8
      }
     ],
@@ -2713,8 +2732,8 @@
       "why": "same minutes, more production",
       "much": "+7.7 DK without him (11 games)",
       "score": 7.7,
-      "min": 34.7,
-      "dk": 49.3,
+      "min": 36.9,
+      "dk": 52.5,
       "avg": 45.3
      },
      {
@@ -2723,8 +2742,8 @@
       "why": "same minutes, more production",
       "much": "+5.6 DK without him (13 games)",
       "score": 5.6,
-      "min": 32.5,
-      "dk": 34.4,
+      "min": 32.8,
+      "dk": 34.7,
       "avg": 28.8
      }
     ],
@@ -2869,30 +2888,30 @@
       "player": "Ja Morant",
       "salary": 5900,
       "why": "projected 26 minutes tonight",
-      "much": "+5.0 DK projected vs. last 3",
-      "score": 5.016666666666669,
-      "min": 26.2,
-      "dk": 31.1,
+      "much": "+4.7 DK projected vs. last 3",
+      "score": 4.716666666666669,
+      "min": 26.0,
+      "dk": 30.8,
       "avg": 29.2
      },
      {
       "player": "Jrue Holiday",
       "salary": 6400,
-      "why": "projected 32 minutes tonight",
-      "much": "+3.6 DK projected vs. last 3",
-      "score": 3.5666666666666664,
-      "min": 32.5,
-      "dk": 34.4,
+      "why": "projected 33 minutes tonight",
+      "much": "+3.9 DK projected vs. last 3",
+      "score": 3.8666666666666707,
+      "min": 32.8,
+      "dk": 34.7,
       "avg": 28.8
      },
      {
       "player": "Donovan Clingan",
       "salary": 7400,
-      "why": "projected 29 minutes tonight",
-      "much": "+3.2 DK projected vs. last 3",
-      "score": 3.1666666666666643,
-      "min": 29.0,
-      "dk": 38.5,
+      "why": "projected 32 minutes tonight, up from 28",
+      "much": "+7.3 DK projected vs. last 3",
+      "score": 7.266666666666666,
+      "min": 32.0,
+      "dk": 42.6,
       "avg": 34.1
      }
     ],
