@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "updated": "3:25 PM ET",
- "games": 7,
+ "updated": "3:47 PM ET",
+ "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
  "cards": [
@@ -297,9 +297,119 @@
     }
    },
    "key": "Cade Cunningham and Duncan Robinson are out, so Javonte Green and Isaiah Joe and John Collins should play more than usual."
+  },
+  {
+   "away": "LAC",
+   "home": "GSW",
+   "time": "2026-11-30T01:30Z",
+   "slate": "late",
+   "ou": 215.5,
+   "fav": "GSW",
+   "line": 2.5,
+   "away_pts": 106.5,
+   "home_pts": 109.0,
+   "tags": [
+    "Close game"
+   ],
+   "teams": {
+    "LAC": {
+     "out": [],
+     "q": [
+      {
+       "player": "Yanic Konan Niederhauser",
+       "min": 10.5
+      }
+     ]
+    },
+    "GSW": {
+     "out": [
+      {
+       "player": "Stephen Curry",
+       "min": 21.0
+      }
+     ],
+     "q": [
+      {
+       "player": "Gui Santos",
+       "min": 17.6
+      }
+     ]
+    }
+   },
+   "key": "Stephen Curry is out, so De'Anthony Melton and Brandon Williams and Charles Bassey should play more than usual."
+  },
+  {
+   "away": "MIN",
+   "home": "SAC",
+   "time": "2026-11-30T02:00Z",
+   "slate": "late",
+   "ou": 220.5,
+   "fav": "MIN",
+   "line": 8.5,
+   "away_pts": 114.5,
+   "home_pts": 106.0,
+   "tags": [],
+   "teams": {
+    "MIN": {
+     "out": [
+      {
+       "player": "Anthony Edwards",
+       "min": 34.0
+      },
+      {
+       "player": "LaMelo Ball",
+       "min": 30.3
+      },
+      {
+       "player": "Jaylen Clark",
+       "min": 13.7
+      }
+     ],
+     "q": [
+      {
+       "player": "Rudy Gobert",
+       "min": 31.4
+      }
+     ]
+    },
+    "SAC": {
+     "out": [
+      {
+       "player": "Zach LaVine",
+       "min": 33.0
+      }
+     ],
+     "q": []
+    }
+   },
+   "key": "Anthony Edwards and LaMelo Ball are out, so Ayo Dosunmu and Nah'Shon Hyland and Jonathan Kuminga should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "status": "Questionable",
+   "was": "",
+   "why": "",
+   "time": "3:48 PM"
+  },
+  {
+   "player": "Gui Santos",
+   "team": "GSW",
+   "status": "Questionable",
+   "was": "",
+   "why": "Left Knee Soreness",
+   "time": "3:48 PM"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "status": "Questionable",
+   "was": "",
+   "why": "Right Toe Soreness",
+   "time": "3:48 PM"
+  },
   {
    "player": "Isaiah Stewart",
    "team": "MEM",
@@ -355,30 +465,6 @@
    "was": "Questionable",
    "why": "Left Athletic Pubalgia",
    "time": "12:42 PM"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "NYK",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Right Plantar Fasciitis",
-   "time": "12:42 PM"
-  },
-  {
-   "player": "Zach Edey",
-   "team": "MEM",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Left Ankle Soreness",
-   "time": "11:55 AM"
-  },
-  {
-   "player": "Khalifa Diop",
-   "team": "CLE",
-   "status": "Available",
-   "was": "Out",
-   "why": "-",
-   "time": "10:55 AM"
   }
  ],
  "chg": [
@@ -487,6 +573,27 @@
    "size": 15.5
   },
   {
+   "key": "Rudy Gobert",
+   "team": "MIN",
+   "head": "Rudy Gobert QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7400,
+     "much": "+16.1 DK without him (1 game)"
+    },
+    {
+     "player": "Joan Beringer",
+     "salary": 4000,
+     "much": "+8.8 DK without him (1 game)"
+    }
+   ],
+   "time": "3:48 PM",
+   "size": 13.2
+  },
+  {
    "key": "Bennedict Mathurin",
    "team": "NOP",
    "head": "Bennedict Mathurin OUT",
@@ -506,6 +613,43 @@
    ],
    "time": "12:42 PM",
    "size": 9.9
+  },
+  {
+   "key": "Gui Santos",
+   "team": "GSW",
+   "head": "Gui Santos QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Georges Niang",
+     "salary": 3200,
+     "much": "+10.2 DK without him (3 games)"
+    }
+   ],
+   "time": "3:48 PM",
+   "size": 8.4
+  },
+  {
+   "key": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "head": "Yanic Konan Niederhauser QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Kobe Sanders",
+     "salary": 3100,
+     "much": "+12.0 DK without him (13 games)"
+    },
+    {
+     "player": "Keaton Wagler",
+     "salary": 4100,
+     "much": "+8.9 DK without him (13 games)"
+    }
+   ],
+   "time": "3:48 PM",
+   "size": 4.6
   }
  ],
  "sits": [
@@ -607,6 +751,61 @@
    ],
    "split_of": [
     "Mitchell Robinson"
+   ]
+  },
+  {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "The show said Anthony Edwards had knee surgery and is out until sometime in January. He has not played in Minnesota's recent games.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "Ball is out Sunday against Sacramento with the left ankle sprain he suffered Wednesday against Oklahoma City, his second straight missed game.",
+     "new": false
+    }
+   ],
+   "new": false,
+   "lost": 64.3,
+   "benefits": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7400,
+     "why": "37 minutes, up from 32",
+     "much": "+20.6 DK without them (1 game)",
+     "score": 20.6,
+     "min": 35.5,
+     "dk": 38.6,
+     "avg": 32.9
+    },
+    {
+     "player": "Nah'Shon Hyland",
+     "salary": 4800,
+     "why": "28 minutes, up from 14",
+     "much": "+8.5 DK without them (1 game)",
+     "score": 8.5,
+     "min": 15.0,
+     "dk": 22.4,
+     "avg": null
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "salary": 6300,
+     "why": "Show: mid-30s minutes (11/27)",
+     "much": "+6.3 DK projected vs. last 3",
+     "score": 6.300000000000001,
+     "min": 33.3,
+     "dk": 31.3,
+     "avg": 27.3
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball"
    ]
   },
   {
@@ -753,51 +952,6 @@
     "CJ McCollum",
     "Asa Newell"
    ]
-  },
-  {
-   "team": "MEM",
-   "outs": [
-    {
-     "player": "Cameron Boozer",
-     "min": 28.0,
-     "note": "The show said Boozer is out, and he has not played since 11/19. Taylor Hendricks and Kris Murray have absorbed the frontcourt minutes while he is out.",
-     "new": false
-    },
-    {
-     "player": "Jerami Grant",
-     "min": 16.0,
-     "note": "Jerami Grant has a Grade 1 calf strain and is expected to miss at least another week. His last appearance was a five-minute stint on 11/19.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 44.0,
-   "benefits": [
-    {
-     "player": "Taylor Hendricks",
-     "salary": 4200,
-     "why": "Show: 22-23 minutes (11/28)",
-     "much": "+13.2 DK projected vs. last 3",
-     "score": 13.25,
-     "min": 24.5,
-     "dk": 23.5,
-     "avg": 14.9
-    },
-    {
-     "player": "Kris Murray",
-     "salary": 3800,
-     "why": "started 3 of 4",
-     "much": "+12.9 DK without them (4 games)",
-     "score": 12.9,
-     "min": 26.8,
-     "dk": 19.1,
-     "avg": 9.5
-    }
-   ],
-   "split_of": [
-    "Cameron Boozer",
-    "Jerami Grant"
-   ]
   }
  ],
  "hot": [
@@ -820,6 +974,15 @@
    "why": "Wembanyama (low back tightness) and De'Aaron Fox (shin) are both questionable at Portland after sitting Monday, and Dylan Harper is out."
   },
   {
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "kind": "hot",
+   "last": 51.5,
+   "before": 34.3,
+   "n": 17,
+   "why": "Jaden McDaniels played 37 minutes and has been one of the best values in fantasy with Anthony Edwards out."
+  },
+  {
    "player": "Josh Hart",
    "team": "NYK",
    "kind": "hot",
@@ -836,15 +999,6 @@
    "before": 11.2,
    "n": 15,
    "why": "Graves has started Toronto's last three games at 31 to 33 minutes with RJ Barrett out since 11/17."
-  },
-  {
-   "player": "Nikola Vucevic",
-   "team": "ORL",
-   "kind": "hot",
-   "last": 25.3,
-   "before": 8.7,
-   "n": 12,
-   "why": "The show said Vucevic played alongside Wendell Carter Jr. last game and is no longer the main backup center, because Goga Bitadze is still taking the backup five minutes."
   }
  ],
  "minutes": [
@@ -885,13 +1039,13 @@
    "why": "The show said Vucevic played alongside Wendell Carter Jr. last game and is no longer the main backup center, because Goga Bitadze is still taking the backup five minutes."
   },
   {
-   "player": "Jose Alvarado",
-   "team": "NYK",
+   "player": "Keegan Murray",
+   "team": "SAC",
    "kind": "up",
-   "last": 18.7,
-   "before": 9.8,
-   "n": 9,
-   "why": "Alvarado played 19 minutes on 11/25 off the bench, and the show said he was on pace for only about 14 before he played the entire fourth quarter."
+   "last": 40.3,
+   "before": 29.1,
+   "n": 8,
+   "why": "Keegan Murray played 42 minutes with Zach LaVine out."
   }
  ],
  "chalk": [
@@ -917,14 +1071,21 @@
    "salary": 5600
   },
   {
-   "player": "Jrue Holiday",
-   "team": "POR",
-   "own": 33.5,
-   "dk": 34.4,
-   "salary": 6400
+   "player": "Nah'Shon Hyland",
+   "team": "MIN",
+   "own": 34.1,
+   "dk": 22.4,
+   "salary": 4800
   }
  ],
  "leverage": [
+  {
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "own": 9.6,
+   "dk": 28.9,
+   "salary": 3900
+  },
   {
    "player": "John Collins",
    "team": "DET",
@@ -938,13 +1099,6 @@
    "own": 7.4,
    "dk": 37.7,
    "salary": 7300
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "own": 5.3,
-   "dk": 51.2,
-   "salary": 10200
   }
  ],
  "last": {
@@ -1037,8 +1191,8 @@
   ]
  },
  "injuries": {
-  "report": "03:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_15PM.pdf",
+  "report": "03:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_03_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1086,7 +1240,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "2:54 PM",
-    "salary": 3800,
+    "salary": null,
     "min": 16.3,
     "benefits": [
      {
@@ -1132,7 +1286,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "11:55 AM",
-    "salary": 4400,
+    "salary": null,
     "min": 14.7,
     "benefits": [
      {
@@ -1689,6 +1843,154 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 9.5,
+     "min": 8,
+     "opp": "POR",
+     "ha": "@",
+     "res": "L",
+     "score": "116-94"
+    },
+    "game": "LAC at GSW",
+    "time": "2026-11-30T01:30Z",
+    "team": "GSW",
+    "player": "Gui Santos",
+    "status": "Questionable",
+    "reason": "Left Knee Soreness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "3:48 PM",
+    "salary": 4700,
+    "min": 18.3,
+    "benefits": [
+     {
+      "player": "Georges Niang",
+      "salary": 3200,
+      "why": "22 minutes, up from 17",
+      "much": "+10.2 DK without him (3 games)",
+      "score": 10.2,
+      "min": 14.7,
+      "dk": 11.4,
+      "avg": 13.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 3.5,
+     "min": 10,
+     "opp": "NOP",
+     "ha": "vs",
+     "res": "L",
+     "score": "105-104"
+    },
+    "game": "LAC at GSW",
+    "time": "2026-11-30T01:30Z",
+    "team": "LAC",
+    "player": "Yanic Konan Niederhauser",
+    "status": "Questionable",
+    "reason": "Right Toe Soreness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "3:48 PM",
+    "salary": 3400,
+    "min": 12.0,
+    "benefits": [
+     {
+      "player": "Kobe Sanders",
+      "salary": 3100,
+      "why": "23 minutes, up from 11",
+      "much": "+12.0 DK without him (13 games)",
+      "score": 12.0,
+      "min": 9.2,
+      "dk": 6.6,
+      "avg": 14.6
+     },
+     {
+      "player": "Keaton Wagler",
+      "salary": 4100,
+      "why": "23 minutes, up from 18",
+      "much": "+8.9 DK without him (13 games)",
+      "score": 8.9,
+      "min": 16.5,
+      "dk": 15.6,
+      "avg": 20.6
+     },
+     {
+      "player": "Isaiah Jackson",
+      "salary": 3300,
+      "why": "started 6 of 12",
+      "much": "+7.6 DK without him (12 games)",
+      "score": 7.6,
+      "min": 11.3,
+      "dk": 12.6,
+      "avg": 18.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 32.2,
+     "min": 35,
+     "opp": "MEM",
+     "ha": "vs",
+     "res": "L",
+     "score": "114-109"
+    },
+    "game": "MIN at SAC",
+    "time": "2026-11-30T02:00Z",
+    "team": "MIN",
+    "player": "Rudy Gobert",
+    "status": "Questionable",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "3:48 PM",
+    "salary": 6100,
+    "min": 31.3,
+    "benefits": [
+     {
+      "player": "Ayo Dosunmu",
+      "salary": 7400,
+      "why": "38 minutes, up from 32",
+      "much": "+16.1 DK without him (1 game)",
+      "score": 16.1,
+      "min": 35.5,
+      "dk": 38.6,
+      "avg": 32.9
+     },
+     {
+      "player": "Joan Beringer",
+      "salary": 4000,
+      "why": "started that game",
+      "much": "+8.8 DK without him (1 game)",
+      "score": 8.8,
+      "min": 16.8,
+      "dk": 16.7,
+      "avg": 16.1
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "salary": 6300,
+      "why": "40 minutes, up from 31",
+      "much": "+7.1 DK without him (1 game)",
+      "score": 7.1,
+      "min": 33.3,
+      "dk": 31.3,
+      "avg": 27.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-11",
      "dk": 22.8,
      "min": 33,
@@ -1707,7 +2009,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 7300,
+    "salary": null,
     "min": 30.0,
     "benefits": [
      {
@@ -1763,7 +2065,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8500,
+    "salary": null,
     "min": 28.0,
     "benefits": [
      {
@@ -1809,7 +2111,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4000,
+    "salary": null,
     "min": 16.0,
     "benefits": [
      {
@@ -1865,7 +2167,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4800,
+    "salary": null,
     "min": 14.7,
     "benefits": [
      {
@@ -2603,6 +2905,276 @@
     "min": 11.0,
     "benefits": [],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-11",
+     "dk": 3.0,
+     "min": 6,
+     "opp": "HOU",
+     "ha": "@",
+     "res": "L",
+     "score": "115-108"
+    },
+    "game": "LAC at GSW",
+    "time": "2026-11-30T01:30Z",
+    "team": "GSW",
+    "player": "Stephen Curry",
+    "status": "Out",
+    "reason": "Right Oblique Tear",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 8000,
+    "min": 21.0,
+    "benefits": [
+     {
+      "player": "De'Anthony Melton",
+      "salary": 5600,
+      "why": "started 6 of 9",
+      "much": "+9.3 DK without him (9 games)",
+      "score": 9.3,
+      "min": 23.8,
+      "dk": 25.3,
+      "avg": 23.2
+     },
+     {
+      "player": "Brandon Williams",
+      "salary": 4200,
+      "why": "19 minutes, up from 14",
+      "much": "+8.8 DK without him (4 games)",
+      "score": 8.8,
+      "min": 13.7,
+      "dk": 16.0,
+      "avg": 18.4
+     },
+     {
+      "player": "Charles Bassey",
+      "salary": 5100,
+      "why": "started 6 of 9",
+      "much": "+7.7 DK without him (9 games)",
+      "score": 7.7,
+      "min": 20.5,
+      "dk": 25.5,
+      "avg": 19.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-10-26",
+     "dk": 66.5,
+     "min": 41,
+     "opp": "CLE",
+     "ha": "@",
+     "res": "W",
+     "score": "125-124"
+    },
+    "game": "MIN at SAC",
+    "time": "2026-11-30T02:00Z",
+    "team": "MIN",
+    "player": "Anthony Edwards",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 9200,
+    "min": 34.0,
+    "benefits": [
+     {
+      "player": "Nah'Shon Hyland",
+      "salary": 4800,
+      "why": "17 minutes, up from 8",
+      "much": "+13.5 DK without him (16 games)",
+      "score": 13.5,
+      "min": 15.0,
+      "dk": 22.4,
+      "avg": null
+     },
+     {
+      "player": "Ayo Dosunmu",
+      "salary": 7400,
+      "why": "started 16 of 16",
+      "much": "+10.2 DK without him (16 games)",
+      "score": 10.2,
+      "min": 35.5,
+      "dk": 38.6,
+      "avg": 32.9
+     },
+     {
+      "player": "Jaden McDaniels",
+      "salary": 8100,
+      "why": "37 minutes, big role (11/25)",
+      "much": "+7.0 DK without him (16 games)",
+      "score": 7.0,
+      "min": 32.2,
+      "dk": 35.9,
+      "avg": 36.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-23",
+     "dk": 31.0,
+     "min": 30,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "123-107"
+    },
+    "game": "MIN at SAC",
+    "time": "2026-11-30T02:00Z",
+    "team": "SAC",
+    "player": "Zach LaVine",
+    "status": "Out",
+    "reason": "Right Knee Soreness",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6400,
+    "min": 33.0,
+    "benefits": [
+     {
+      "player": "Leaky Black",
+      "salary": 3500,
+      "why": "24 minutes, up from 18",
+      "much": "+10.9 DK without him (2 games)",
+      "score": 10.9,
+      "min": 16.4,
+      "dk": 12.5,
+      "avg": 14.9
+     },
+     {
+      "player": "Darius Acuff Jr.",
+      "salary": 9300,
+      "why": "37 minutes, 24 shots (11/25)",
+      "much": "+10.4 DK projected vs. last 3",
+      "score": 10.416666666666664,
+      "min": 37.5,
+      "dk": 43.5,
+      "avg": 41.5
+     },
+     {
+      "player": "Malik Monk",
+      "salary": 4400,
+      "why": "started 1 of 2",
+      "much": "+8.0 DK without him (2 games)",
+      "score": 8.0,
+      "min": 21.5,
+      "dk": 21.3,
+      "avg": 15.8
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 42.8,
+     "min": 29,
+     "opp": "OKC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-106"
+    },
+    "game": "MIN at SAC",
+    "time": "2026-11-30T02:00Z",
+    "team": "MIN",
+    "player": "LaMelo Ball",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 8300,
+    "min": 30.3,
+    "benefits": [
+     {
+      "player": "Ayo Dosunmu",
+      "salary": 7400,
+      "why": "37 minutes, up from 32",
+      "much": "+20.6 DK without him (1 game)",
+      "score": 20.6,
+      "min": 35.5,
+      "dk": 38.6,
+      "avg": 32.9
+     },
+     {
+      "player": "Nah'Shon Hyland",
+      "salary": 4800,
+      "why": "28 minutes, up from 14",
+      "much": "+8.5 DK without him (1 game)",
+      "score": 8.5,
+      "min": 15.0,
+      "dk": 22.4,
+      "avg": null
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "salary": 6300,
+      "why": "Show: mid-30s minutes (11/27)",
+      "much": "+6.3 DK projected vs. last 3",
+      "score": 6.300000000000001,
+      "min": 33.3,
+      "dk": 31.3,
+      "avg": 27.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-14",
+     "dk": 2.0,
+     "min": 3,
+     "opp": "CHI",
+     "ha": "vs",
+     "res": "L",
+     "score": "117-106"
+    },
+    "game": "MIN at SAC",
+    "time": "2026-11-30T02:00Z",
+    "team": "MIN",
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3000,
+    "min": 13.7,
+    "benefits": [
+     {
+      "player": "Terrence Shannon Jr.",
+      "salary": 5300,
+      "why": "26 minutes, up from 21",
+      "much": "+7.4 DK without him (8 games)",
+      "score": 7.4,
+      "min": 28.5,
+      "dk": 28.7,
+      "avg": 22.5
+     },
+     {
+      "player": "Jaden McDaniels",
+      "salary": 8100,
+      "why": "same minutes, more production",
+      "much": "+6.8 DK without him (8 games)",
+      "score": 6.8,
+      "min": 32.2,
+      "dk": 35.9,
+      "avg": 36.9
+     }
+    ],
+    "estimate": false
    }
   ],
   "minor": [
@@ -2684,6 +3256,46 @@
    {
     "player": "Kevin Porter Jr.",
     "team": "ORL",
+    "status": "Out"
+   },
+   {
+    "player": "Jordan Miller",
+    "team": "LAC",
+    "status": "Out"
+   },
+   {
+    "player": "Bradley Beal",
+    "team": "LAC",
+    "status": "Out"
+   },
+   {
+    "player": "Jimmy Butler III",
+    "team": "GSW",
+    "status": "Out"
+   },
+   {
+    "player": "Moses Moody",
+    "team": "GSW",
+    "status": "Out"
+   },
+   {
+    "player": "Kristaps Porzingis",
+    "team": "GSW",
+    "status": "Out"
+   },
+   {
+    "player": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "Out"
+   },
+   {
+    "player": "Maxime Raynaud",
+    "team": "SAC",
+    "status": "Out"
+   },
+   {
+    "player": "Ben Simmons",
+    "team": "SAC",
     "status": "Out"
    }
   ]
