@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "10:53 AM ET",
+ "updated": "11:54 AM ET",
  "games": 7,
  "pending": [
   "ORL"
@@ -314,6 +314,14 @@
  ],
  "changed": [
   {
+   "player": "Zach Edey",
+   "team": "MEM",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Ankle Soreness",
+   "time": "11:55 AM"
+  },
+  {
    "player": "Khalifa Diop",
    "team": "CLE",
    "status": "Available",
@@ -322,7 +330,29 @@
    "time": "10:55 AM"
   }
  ],
- "chg": [],
+ "chg": [
+  {
+   "key": "Zach Edey",
+   "team": "MEM",
+   "head": "Zach Edey OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Taylor Hendricks",
+     "salary": 4200,
+     "much": "+9.6 DK without him (4 games)"
+    },
+    {
+     "player": "Javon Small",
+     "salary": 4500,
+     "much": "+8.9 DK without him (3 games)"
+    }
+   ],
+   "time": "11:55 AM",
+   "size": 21.0
+  }
+ ],
  "sits": [
   {
    "team": "DET",
@@ -735,39 +765,39 @@
    "salary": 5000
   },
   {
-   "player": "Isaiah Joe",
-   "team": "DET",
-   "own": 36.4,
-   "dk": 27.4,
-   "salary": 5200
-  },
-  {
    "player": "Jrue Holiday",
    "team": "POR",
-   "own": 36.2,
+   "own": 36.4,
    "dk": 34.5,
    "salary": 6400
+  },
+  {
+   "player": "Isaiah Joe",
+   "team": "DET",
+   "own": 36.1,
+   "dk": 27.4,
+   "salary": 5200
   }
  ],
  "leverage": [
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 7.1,
+   "own": 7.2,
    "dk": 30.8,
    "salary": 5600
   },
   {
    "player": "John Collins",
    "team": "DET",
-   "own": 8.3,
+   "own": 2.1,
    "dk": 27.8,
    "salary": 5100
   },
   {
    "player": "Luguentz Dort",
    "team": "ATL",
-   "own": 7.5,
+   "own": 7.6,
    "dk": 20.4,
    "salary": 3800
   }
@@ -862,8 +892,8 @@
   ]
  },
  "injuries": {
-  "report": "10:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45AM.pdf",
+  "report": "11:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_45AM.pdf",
   "pending": [
    "ORL"
   ],
@@ -907,12 +937,12 @@
     "time": "2026-11-29T21:00Z",
     "team": "MEM",
     "player": "Zach Edey",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Ankle Soreness",
     "new": true,
-    "was": "Available",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "",
+    "changed_at": "11:55 AM",
     "salary": 4400,
     "min": 14.7,
     "benefits": [
