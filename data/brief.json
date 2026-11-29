@@ -1,10 +1,8 @@
 {
  "date": "2026-11-29",
- "updated": "12:40 PM ET",
+ "updated": "12:53 PM ET",
  "games": 7,
- "pending": [
-  "ORL"
- ],
+ "pending": [],
  "first_report": "5:25 AM",
  "cards": [
   {
@@ -275,15 +273,16 @@
    ],
    "teams": {
     "ORL": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Paolo Banchero",
-       "min": 30.2
-      },
+       "min": 33.5
+      }
+     ],
+     "q": [
       {
        "player": "Anthony Black",
-       "min": 28.3
+       "min": 32.8
       }
      ]
     },
@@ -309,6 +308,22 @@
   }
  ],
  "changed": [
+  {
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Quadriceps Strain",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "status": "Questionable",
+   "was": "Out",
+   "why": "Back soreness",
+   "time": "12:55 PM"
+  },
   {
    "player": "Bennedict Mathurin",
    "team": "NOP",
@@ -352,6 +367,27 @@
  ],
  "chg": [
   {
+   "key": "Duncan Robinson",
+   "team": "DET",
+   "head": "Duncan Robinson OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Isaiah Joe",
+     "salary": 5200,
+     "much": "+12.6 DK without him (5 games)"
+    },
+    {
+     "player": "Javonte Green",
+     "salary": 4000,
+     "much": "+8.6 DK without him (6 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 27.3
+  },
+  {
    "key": "Zach Edey",
    "team": "MEM",
    "head": "Zach Edey OUT",
@@ -371,6 +407,27 @@
    ],
    "time": "11:55 AM",
    "size": 21.0
+  },
+  {
+   "key": "Anthony Black",
+   "team": "ORL",
+   "head": "Anthony Black QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Jalen Suggs",
+     "salary": 5700,
+     "much": "+8.7 DK without him (3 games)"
+    },
+    {
+     "player": "Jevon Carter",
+     "salary": 3100,
+     "much": "+5.9 DK without him (3 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 17.0
   },
   {
    "key": "Bennedict Mathurin",
@@ -407,7 +464,7 @@
     {
      "player": "Duncan Robinson",
      "min": 30.7,
-     "note": "Robinson is doubtful Sunday against Orlando with the left quadriceps strain he suffered Nov. 14, which would be his seventh straight missed game.",
+     "note": "Duncan Robinson was moved from doubtful to out for tonight (left quadriceps strain) on the NBA's 12:45 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -648,51 +705,51 @@
    ]
   },
   {
-   "team": "CLE",
+   "team": "ORL",
    "outs": [
     {
-     "player": "Evan Mobley",
-     "min": 30.0,
-     "note": "The show said Evan Mobley remains out for Cleveland. He has not appeared in a box score since 11/11.",
+     "player": "Paolo Banchero",
+     "min": 33.5,
+     "note": "Ruled out tonight.",
      "new": false
     }
    ],
    "new": false,
-   "lost": 30.0,
+   "lost": 33.5,
    "benefits": [
     {
-     "player": "James Harden",
-     "salary": 7500,
-     "why": "36 minutes, up from 33",
-     "much": "+9.8 DK without him (6 games)",
-     "score": 9.8,
-     "min": 32.3,
-     "dk": 35.8,
-     "avg": 36.6
+     "player": "Franz Wagner",
+     "salary": 9400,
+     "why": "37 minutes, up from 31",
+     "much": "+13.0 DK without him (16 games)",
+     "score": 13.0,
+     "min": 36.2,
+     "dk": 45.8,
+     "avg": 47.0
     },
     {
-     "player": "Craig Porter Jr.",
-     "salary": 3100,
-     "why": "16 minutes, up from 10",
-     "much": "+8.7 DK without him (4 games)",
-     "score": 8.7,
-     "min": 14.0,
-     "dk": 11.0,
-     "avg": 9.2
+     "player": "Desmond Bane",
+     "salary": 6700,
+     "why": "35 minutes, up from 30",
+     "much": "+12.7 DK without him (15 games)",
+     "score": 12.7,
+     "min": 34.7,
+     "dk": 31.4,
+     "avg": 31.4
     },
     {
-     "player": "Tyrese Proctor",
-     "salary": 4900,
-     "why": "started 4 of 7",
-     "much": "+7.9 DK without him (7 games)",
-     "score": 7.9,
-     "min": 20.1,
-     "dk": 17.9,
-     "avg": 18.0
+     "player": "Nikola Vucevic",
+     "salary": 3200,
+     "why": "14 minutes, up from 4",
+     "much": "+10.8 DK without him (13 games)",
+     "score": 10.8,
+     "min": 16.2,
+     "dk": 16.0,
+     "avg": 12.0
     }
    ],
    "split_of": [
-    "Evan Mobley"
+    "Paolo Banchero"
    ]
   }
  ],
@@ -806,25 +863,25 @@
    "salary": 7500
   },
   {
-   "player": "Sam Merrill",
-   "team": "CLE",
-   "own": 34.8,
-   "dk": 15.6,
-   "salary": 3700
-  },
-  {
    "player": "Jrue Holiday",
    "team": "POR",
-   "own": 34.2,
+   "own": 35.1,
    "dk": 34.5,
    "salary": 6400
+  },
+  {
+   "player": "Jakob Poeltl",
+   "team": "TOR",
+   "own": 35.1,
+   "dk": 30.8,
+   "salary": 5600
   }
  ],
  "leverage": [
   {
    "player": "John Collins",
    "team": "DET",
-   "own": 1.9,
+   "own": 1.2,
    "dk": 27.8,
    "salary": 5100
   },
@@ -838,7 +895,7 @@
   {
    "player": "Onyeka Okongwu",
    "team": "ATL",
-   "own": 8.2,
+   "own": 8.5,
    "dk": 33.0,
    "salary": 6700
   }
@@ -933,11 +990,9 @@
   ]
  },
  "injuries": {
-  "report": "12:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_30PM.pdf",
-  "pending": [
-   "ORL"
-  ],
+  "report": "12:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_45PM.pdf",
+  "pending": [],
   "rows": [
    {
     "last": {
@@ -1140,6 +1195,52 @@
    },
    {
     "last": {
+     "date": "2026-11-14",
+     "dk": 13.8,
+     "min": 17,
+     "opp": "MIA",
+     "ha": "@",
+     "res": "L",
+     "score": "137-117"
+    },
+    "game": "ORL at DET",
+    "time": "2026-11-29T23:00Z",
+    "team": "DET",
+    "player": "Duncan Robinson",
+    "status": "Out",
+    "reason": "Left Quadriceps Strain",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 4600,
+    "min": 30.7,
+    "benefits": [
+     {
+      "player": "Isaiah Joe",
+      "salary": 5200,
+      "why": "23 minutes, up from 14",
+      "much": "+12.6 DK without him (5 games)",
+      "score": 12.6,
+      "min": 26.0,
+      "dk": 27.4,
+      "avg": 20.3
+     },
+     {
+      "player": "Javonte Green",
+      "salary": 4000,
+      "why": "26 minutes, up from 17",
+      "much": "+8.6 DK without him (6 games)",
+      "score": 8.6,
+      "min": 27.1,
+      "dk": 21.9,
+      "avg": 14.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-13",
      "dk": -0.5,
      "min": 10,
@@ -1180,52 +1281,6 @@
       "min": 23.3,
       "dk": 14.6,
       "avg": 15.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-14",
-     "dk": 13.8,
-     "min": 17,
-     "opp": "MIA",
-     "ha": "@",
-     "res": "L",
-     "score": "137-117"
-    },
-    "game": "ORL at DET",
-    "time": "2026-11-29T23:00Z",
-    "team": "DET",
-    "player": "Duncan Robinson",
-    "status": "Doubtful",
-    "reason": "Left Quadriceps Strain",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4600,
-    "min": 30.7,
-    "benefits": [
-     {
-      "player": "Isaiah Joe",
-      "salary": 5200,
-      "why": "23 minutes, up from 14",
-      "much": "+12.6 DK without him (5 games)",
-      "score": 12.6,
-      "min": 26.0,
-      "dk": 27.4,
-      "avg": 20.3
-     },
-     {
-      "player": "Javonte Green",
-      "salary": 4000,
-      "why": "26 minutes, up from 17",
-      "much": "+8.6 DK without him (6 games)",
-      "score": 8.6,
-      "min": 27.1,
-      "dk": 21.9,
-      "avg": 14.9
      }
     ],
     "estimate": false
@@ -1394,6 +1449,52 @@
       "min": 2.3,
       "dk": 0.8,
       "avg": 9.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-24",
+     "dk": 12.5,
+     "min": 28,
+     "opp": "DET",
+     "ha": "vs",
+     "res": "L",
+     "score": "104-86"
+    },
+    "game": "ORL at DET",
+    "time": "2026-11-29T23:00Z",
+    "team": "ORL",
+    "player": "Anthony Black",
+    "status": "Questionable",
+    "reason": "Back soreness",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 6800,
+    "min": 33.3,
+    "benefits": [
+     {
+      "player": "Jalen Suggs",
+      "salary": 5700,
+      "why": "31 minutes, up from 28",
+      "much": "+8.7 DK without him (3 games)",
+      "score": 8.7,
+      "min": 28.4,
+      "dk": 25.1,
+      "avg": 25.3
+     },
+     {
+      "player": "Jevon Carter",
+      "salary": 3100,
+      "why": "19 minutes, up from 14",
+      "much": "+5.9 DK without him (3 games)",
+      "score": 5.9,
+      "min": 16.0,
+      "dk": 11.8,
+      "avg": 11.9
      }
     ],
     "estimate": false
@@ -1919,6 +2020,62 @@
       "min": 28.5,
       "dk": 27.8,
       "avg": 22.8
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-10-23",
+     "dk": 30.0,
+     "min": 26,
+     "opp": "MIN",
+     "ha": "vs",
+     "res": "L",
+     "score": "115-93"
+    },
+    "game": "ORL at DET",
+    "time": "2026-11-29T23:00Z",
+    "team": "ORL",
+    "player": "Paolo Banchero",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 8500,
+    "min": 33.5,
+    "benefits": [
+     {
+      "player": "Franz Wagner",
+      "salary": 9400,
+      "why": "37 minutes, up from 31",
+      "much": "+13.0 DK without him (16 games)",
+      "score": 13.0,
+      "min": 36.2,
+      "dk": 45.8,
+      "avg": 47.0
+     },
+     {
+      "player": "Desmond Bane",
+      "salary": 6700,
+      "why": "35 minutes, up from 30",
+      "much": "+12.7 DK without him (15 games)",
+      "score": 12.7,
+      "min": 34.7,
+      "dk": 31.4,
+      "avg": 31.4
+     },
+     {
+      "player": "Nikola Vucevic",
+      "salary": 3200,
+      "why": "14 minutes, up from 4",
+      "much": "+10.8 DK without him (13 games)",
+      "score": 10.8,
+      "min": 16.2,
+      "dk": 16.0,
+      "avg": 12.0
      }
     ],
     "estimate": false
@@ -2482,6 +2639,26 @@
    {
     "player": "Hansen Yang",
     "team": "POR",
+    "status": "Out"
+   },
+   {
+    "player": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out"
+   },
+   {
+    "player": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "Out"
+   },
+   {
+    "player": "Noah Penda",
+    "team": "ORL",
+    "status": "Out"
+   },
+   {
+    "player": "Kevin Porter Jr.",
+    "team": "ORL",
     "status": "Out"
    }
   ]
