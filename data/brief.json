@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "4:40 PM ET",
+ "updated": "4:53 PM ET",
  "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
@@ -258,12 +258,7 @@
        "min": 33.5
       }
      ],
-     "q": [
-      {
-       "player": "Anthony Black",
-       "min": 32.4
-      }
-     ]
+     "q": []
     },
     "DET": {
      "out": [
@@ -374,6 +369,14 @@
  ],
  "changed": [
   {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Back soreness",
+   "time": "4:54 PM"
+  },
+  {
    "player": "Robert Williams III",
    "team": "POR",
    "status": "Questionable",
@@ -444,14 +447,6 @@
    "was": "Questionable",
    "why": "Left Calf Tightness",
    "time": "4:17 PM"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "team": "NYK",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Right Plantar Fasciitis",
-   "time": "4:17 PM"
   }
  ],
  "chg": [
@@ -475,6 +470,27 @@
    ],
    "time": "4:42 PM",
    "size": 81.4
+  },
+  {
+   "key": "ORL",
+   "team": "ORL",
+   "head": "Black CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Jalen Suggs",
+     "salary": 5700,
+     "much": "+8.7 DK without Black"
+    },
+    {
+     "player": "Jevon Carter",
+     "salary": 3100,
+     "much": "+5.9 DK without Black"
+    }
+   ],
+   "time": "4:54 PM",
+   "size": 34.0
   },
   {
    "key": "NYK",
@@ -616,27 +632,6 @@
    "names": [],
    "time": "3:27 PM",
    "size": 18.2
-  },
-  {
-   "key": "Anthony Black",
-   "team": "ORL",
-   "head": "Anthony Black QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Jalen Suggs",
-     "salary": 5700,
-     "much": "+8.7 DK without him (3 games)"
-    },
-    {
-     "player": "Jevon Carter",
-     "salary": 3100,
-     "much": "+5.9 DK without him (3 games)"
-    }
-   ],
-   "time": "12:55 PM",
-   "size": 17.0
   },
   {
    "key": "Mitchell Robinson",
@@ -1298,8 +1293,8 @@
   ]
  },
  "injuries": {
-  "report": "04:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_30PM.pdf",
+  "report": "04:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_04_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1655,52 +1650,6 @@
    },
    {
     "last": {
-     "date": "2026-11-24",
-     "dk": 12.5,
-     "min": 28,
-     "opp": "DET",
-     "ha": "vs",
-     "res": "L",
-     "score": "104-86"
-    },
-    "game": "ORL at DET",
-    "time": "2026-11-29T23:00Z",
-    "team": "ORL",
-    "player": "Anthony Black",
-    "status": "Questionable",
-    "reason": "Back soreness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "12:55 PM",
-    "salary": 6800,
-    "min": 33.3,
-    "benefits": [
-     {
-      "player": "Jalen Suggs",
-      "salary": 5700,
-      "why": "31 minutes, up from 28",
-      "much": "+8.7 DK without him (3 games)",
-      "score": 8.7,
-      "min": 27.9,
-      "dk": 25.4,
-      "avg": 25.3
-     },
-     {
-      "player": "Jevon Carter",
-      "salary": 3100,
-      "why": "19 minutes, up from 14",
-      "much": "+5.9 DK without him (3 games)",
-      "score": 5.9,
-      "min": 16.5,
-      "dk": 12.7,
-      "avg": 11.9
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-27",
      "dk": 23.5,
      "min": 16,
@@ -1782,6 +1731,31 @@
     "changed_at": "4:42 PM",
     "salary": 7600,
     "min": 34.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-24",
+     "dk": 12.5,
+     "min": 28,
+     "opp": "DET",
+     "ha": "vs",
+     "res": "L",
+     "score": "104-86"
+    },
+    "game": "ORL at DET",
+    "time": "2026-11-29T23:00Z",
+    "team": "ORL",
+    "player": "Anthony Black",
+    "status": "Available",
+    "reason": "Back soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:54 PM",
+    "salary": 6800,
+    "min": 33.3,
     "benefits": [],
     "estimate": false
    },
