@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "updated": "7:18 PM ET",
+ "updated": "7:32 PM ET",
  "games": 5,
  "pending": [],
  "first_report": "5:40 AM",
@@ -229,12 +229,7 @@
        "min": 26.3
       }
      ],
-     "q": [
-      {
-       "player": "Kentavious Caldwell-Pope",
-       "min": 35.0
-      }
-     ]
+     "q": []
     },
     "HOU": {
      "out": [
@@ -250,6 +245,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "team": "PHI",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Hand Sprain",
+   "time": "7:33 PM"
+  },
   {
    "player": "T.J. McConnell",
    "team": "IND",
@@ -321,14 +324,6 @@
    "was": "",
    "why": "Illness",
    "time": "3:27 PM"
-  },
-  {
-   "player": "LeBron James",
-   "team": "PHI",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:54 PM"
   }
  ],
  "chg": [
@@ -565,6 +560,16 @@
    "size": 17.8
   },
   {
+   "key": "PHI",
+   "team": "PHI",
+   "head": "Caldwell-Pope CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "7:33 PM",
+   "size": 14.3
+  },
+  {
    "key": "Steven Adams",
    "team": "HOU",
    "head": "Steven Adams OUT",
@@ -579,27 +584,6 @@
    ],
    "time": "12:41 PM",
    "size": 13.1
-  },
-  {
-   "key": "Kentavious Caldwell-Pope",
-   "team": "PHI",
-   "head": "Kentavious Caldwell-Pope QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Tyrese Maxey",
-     "salary": 8900,
-     "much": "about +8.1 DK if he sits (estimate)"
-    },
-    {
-     "player": "VJ Edgecombe",
-     "salary": 6500,
-     "much": "about +7.6 DK if he sits (estimate)"
-    }
-   ],
-   "time": "2:54 PM",
-   "size": 7.2
   }
  ],
  "sits": [
@@ -1156,8 +1140,8 @@
   ]
  },
  "injuries": {
-  "report": "07:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_15PM.pdf",
+  "report": "07:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1790,47 +1774,16 @@
     "time": "2026-11-29T01:30Z",
     "team": "PHI",
     "player": "Kentavious Caldwell-Pope",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Hand Sprain",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "2:54 PM",
+    "changed_at": "7:33 PM",
     "salary": 3900,
     "min": 22.0,
-    "benefits": [
-     {
-      "player": "Tyrese Maxey",
-      "salary": 8900,
-      "why": "plays his position (G), 37 minutes tonight",
-      "much": "about +8.1 DK",
-      "score": 8.128582494190551,
-      "min": 37.0,
-      "dk": 47.7,
-      "avg": 41.0
-     },
-     {
-      "player": "VJ Edgecombe",
-      "salary": 6500,
-      "why": "plays his position (G), 43 minutes tonight",
-      "much": "about +7.6 DK",
-      "score": 7.6003098373354,
-      "min": 43.0,
-      "dk": 44.6,
-      "avg": 32.4
-     },
-     {
-      "player": "Anfernee Simons",
-      "salary": 4000,
-      "why": "plays his position (G), 38 minutes tonight",
-      "much": "about +5.7 DK",
-      "score": 5.6576297443842,
-      "min": 38.0,
-      "dk": 33.2,
-      "avg": 17.0
-     }
-    ],
-    "estimate": true
+    "benefits": [],
+    "estimate": false
    },
    {
     "last": {
