@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "7:47 PM ET",
+ "updated": "8:02 PM ET",
  "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
@@ -340,12 +340,7 @@
        "min": 13.7
       }
      ],
-     "q": [
-      {
-       "player": "Rudy Gobert",
-       "min": 31.4
-      }
-     ]
+     "q": []
     },
     "SAC": {
      "out": [
@@ -361,6 +356,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "8:04 PM"
+  },
   {
    "player": "Gui Santos",
    "team": "GSW",
@@ -432,14 +435,6 @@
    "was": "Questionable",
    "why": "",
    "time": "4:42 PM"
-  },
-  {
-   "player": "Yanic Konan Niederhauser",
-   "team": "LAC",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Right Toe Soreness",
-   "time": "4:17 PM"
   }
  ],
  "chg": [
@@ -586,6 +581,27 @@
    "size": 26.4
   },
   {
+   "key": "MIN",
+   "team": "MIN",
+   "head": "Gobert CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7400,
+     "much": "+16.1 DK without Gobert"
+    },
+    {
+     "player": "Joan Beringer",
+     "salary": 4000,
+     "much": "+8.8 DK without Gobert"
+    }
+   ],
+   "time": "8:04 PM",
+   "size": 26.3
+  },
+  {
    "key": "Zach Edey",
    "team": "MEM",
    "head": "Zach Edey OUT",
@@ -683,27 +699,6 @@
    ],
    "time": "2:54 PM",
    "size": 15.5
-  },
-  {
-   "key": "Rudy Gobert",
-   "team": "MIN",
-   "head": "Rudy Gobert QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ayo Dosunmu",
-     "salary": 7400,
-     "much": "+16.1 DK without him (1 game)"
-    },
-    {
-     "player": "Joan Beringer",
-     "salary": 4000,
-     "much": "+8.8 DK without him (1 game)"
-    }
-   ],
-   "time": "3:48 PM",
-   "size": 13.2
   },
   {
    "key": "Bennedict Mathurin",
@@ -1196,7 +1191,7 @@
   {
    "player": "Ausar Thompson",
    "team": "DET",
-   "own": 6.4,
+   "own": 6.5,
    "dk": 37.7,
    "salary": 7300
   }
@@ -1296,8 +1291,8 @@
   ]
  },
  "injuries": {
-  "report": "07:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_45PM.pdf",
+  "report": "08:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1967,46 +1962,15 @@
     "time": "2026-11-30T02:00Z",
     "team": "MIN",
     "player": "Rudy Gobert",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "3:48 PM",
+    "changed_at": "8:04 PM",
     "salary": 6100,
     "min": 31.3,
-    "benefits": [
-     {
-      "player": "Ayo Dosunmu",
-      "salary": 7400,
-      "why": "38 minutes, up from 32",
-      "much": "+16.1 DK without him (1 game)",
-      "score": 16.1,
-      "min": 35.5,
-      "dk": 38.5,
-      "avg": 32.9
-     },
-     {
-      "player": "Joan Beringer",
-      "salary": 4000,
-      "why": "started that game",
-      "much": "+8.8 DK without him (1 game)",
-      "score": 8.8,
-      "min": 16.8,
-      "dk": 16.7,
-      "avg": 16.1
-     },
-     {
-      "player": "Jonathan Kuminga",
-      "salary": 6300,
-      "why": "40 minutes, up from 31",
-      "much": "+7.1 DK without him (1 game)",
-      "score": 7.1,
-      "min": 33.3,
-      "dk": 31.4,
-      "avg": 27.3
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
