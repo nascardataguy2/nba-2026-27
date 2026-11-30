@@ -708,7 +708,7 @@ def main():
     for team, tr in by_team.items():
         live = [r for r in tr if r["min"] > 0]
         tot = sum(r["min"] for r in live)
-        if tot < 170 or len(live) < 7:
+        if len(live) < 5:
             continue
         fixed = sum(r["min"] for r in live if r.get("fixed"))
         free = [r for r in live if not r.get("fixed")]
