@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "updated": "6:53 PM ET",
+ "updated": "7:02 PM ET",
  "games": 9,
  "pending": [],
  "first_report": "5:25 AM",
@@ -306,12 +306,7 @@
        "min": 21.0
       }
      ],
-     "q": [
-      {
-       "player": "Gui Santos",
-       "min": 17.6
-      }
-     ]
+     "q": []
     }
    },
    "key": "Stephen Curry is out, so De'Anthony Melton and Brandon Williams and Charles Bassey should play more than usual."
@@ -366,6 +361,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Gui Santos",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Knee Soreness",
+   "time": "7:04 PM"
+  },
   {
    "player": "Robert Williams III",
    "team": "POR",
@@ -436,14 +439,6 @@
    "status": "Out",
    "was": "Questionable",
    "why": "Right Toe Soreness",
-   "time": "4:17 PM"
-  },
-  {
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "status": "Questionable",
-   "was": "",
-   "why": "",
    "time": "4:17 PM"
   }
  ],
@@ -653,6 +648,22 @@
    "size": 18.2
   },
   {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Santos CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Georges Niang",
+     "salary": 3200,
+     "much": "+10.2 DK without Santos"
+    }
+   ],
+   "time": "7:04 PM",
+   "size": 16.7
+  },
+  {
    "key": "Mitchell Robinson",
    "team": "BOS",
    "head": "Mitchell Robinson OUT",
@@ -735,22 +746,6 @@
    ],
    "time": "4:17 PM",
    "size": 9.2
-  },
-  {
-   "key": "Gui Santos",
-   "team": "GSW",
-   "head": "Gui Santos QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Georges Niang",
-     "salary": 3200,
-     "much": "+10.2 DK without him (3 games)"
-    }
-   ],
-   "time": "3:48 PM",
-   "size": 8.4
   }
  ],
  "sits": [
@@ -1301,8 +1296,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1947,26 +1942,15 @@
     "time": "2026-11-30T01:30Z",
     "team": "GSW",
     "player": "Gui Santos",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Knee Soreness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "3:48 PM",
+    "changed_at": "7:04 PM",
     "salary": 4700,
     "min": 18.3,
-    "benefits": [
-     {
-      "player": "Georges Niang",
-      "salary": 3200,
-      "why": "22 minutes, up from 17",
-      "much": "+10.2 DK without him (3 games)",
-      "score": 10.2,
-      "min": 14.7,
-      "dk": 11.3,
-      "avg": 13.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
