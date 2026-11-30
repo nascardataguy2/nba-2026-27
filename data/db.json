@@ -653,13 +653,13 @@
      {
       "player": "Victor Wembanyama",
       "min": 33.7,
-      "note": "Ruled out tonight.",
+      "note": "Victor Wembanyama was ruled out for Monday's game at Milwaukee while the show was live. He had played at least 31 minutes in each of his last five games, so his absence frees up a large share of the Spurs' frontcourt minutes and usage.",
       "new": true
      },
      {
       "player": "Dylan Harper",
       "min": 28.7,
-      "note": "Harper has returned from his hip issue and played 24 minutes on 11/27 and 27 minutes on 11/29. The show expects him to sit Monday on the second night of San Antonio's back-to-back.",
+      "note": "Dylan Harper was also ruled out for Monday's game at Milwaukee. The show said Harper being off the floor matters for Luke Kornet, whose per-minute production rises to about 0.96 DK points with Harper out.",
       "new": true
      }
     ],
@@ -784,7 +784,7 @@
      {
       "player": "Myles Turner",
       "min": 23.3,
-      "note": "The Bucks said Myles Turner will miss at least six weeks with a sprained MCL in his right knee, found on an MRI after he left the 11/28 game at Oklahoma City after 15 minutes.",
+      "note": "Myles Turner was ruled out with a right MCL sprain, and the show said he looks set to miss a couple of weeks. He left early on Nov. 28 against Oklahoma City after only 15 minutes.",
       "new": true
      }
     ],
@@ -948,7 +948,7 @@
     "last": 39.4,
     "before": 21.8,
     "n": 8,
-    "why": "White played 16 to 20 minutes through mid-November but has played 25 to 31 minutes in his last five games, including 31 on 11/28."
+    "why": "The show said Coby White is running a 33 percent usage rate and 35 percent assist rate for Charlotte."
    },
    {
     "player": "Kel'El Ware",
@@ -957,7 +957,7 @@
     "last": 38.5,
     "before": 21.5,
     "n": 18,
-    "why": "With Myles Turner out at least six weeks, Kel'el Ware takes over the center minutes."
+    "why": "With Myles Turner out with an MCL sprain, the show said Turner had been the biggest blocker to Kel'el Ware's minutes."
    },
    {
     "player": "Isaiah Joe",
@@ -966,7 +966,7 @@
     "last": 32.4,
     "before": 16.8,
     "n": 6,
-    "why": "Joe played 33 minutes off the bench on 11/29 with Cade Cunningham out."
+    "why": "The show said it would not play Isaiah Joe if Duncan Robinson returns Monday, because Robinson was questionable."
    },
    {
     "player": "Ousmane Dieng",
@@ -994,7 +994,7 @@
     "last": 30.0,
     "before": 16.8,
     "n": 6,
-    "why": "Joe played 33 minutes off the bench on 11/29 with Cade Cunningham out."
+    "why": "The show said it would not play Isaiah Joe if Duncan Robinson returns Monday, because Robinson was questionable."
    },
    {
     "player": "EJ Harkless",
@@ -1030,48 +1030,48 @@
     "salary": 3500
    },
    {
-    "player": "Julian Champagnie",
-    "team": "SAS",
-    "own": 31.2,
-    "dk": 28.2,
-    "salary": 5200
+    "player": "Day'Ron Sharpe",
+    "team": "BKN",
+    "own": 37.0,
+    "dk": 34.2,
+    "salary": 6000
+   },
+   {
+    "player": "Mikel Brown Jr.",
+    "team": "BKN",
+    "own": 37.0,
+    "dk": 23.1,
+    "salary": 4700
    },
    {
     "player": "Stephon Castle",
     "team": "SAS",
-    "own": 29.5,
+    "own": 34.5,
     "dk": 44.3,
     "salary": 8200
-   },
-   {
-    "player": "Day'Ron Sharpe",
-    "team": "BKN",
-    "own": 29.2,
-    "dk": 34.2,
-    "salary": 6000
    }
   ],
   "leverage": [
    {
-    "player": "Tyler Herro",
-    "team": "MIL",
-    "own": 6.6,
-    "dk": 42.8,
-    "salary": 8000
-   },
-   {
     "player": "Jaime Jaquez Jr",
     "team": "MIL",
-    "own": 3.4,
+    "own": 6.7,
     "dk": 29.9,
     "salary": 5700
    },
    {
     "player": "Kyle Kuzma",
     "team": "MIL",
-    "own": 7.7,
+    "own": 5.8,
     "dk": 27.8,
     "salary": 5300
+   },
+   {
+    "player": "Walker Kessler",
+    "team": "LAL",
+    "own": 6.4,
+    "dk": 37.6,
+    "salary": 7200
    }
   ],
   "last": {
@@ -1171,6 +1171,11 @@
      "player": "Ja'Kobe Walter",
      "team": "TOR",
      "text": "Ja'Kobe Walter is questionable for Toronto against Denver on 11/29. He started his last five games, playing 33 to 38 minutes before dropping to 24 on 11/27, when he got hurt. RJ Barrett (hamstring) and Kawhi Leonard are both out, which is why Walter's role had grown. Dan Besbris said Walter was looking really good with Barrett and Leonard out, but a fringe player who might not play is droppable."
+    },
+    {
+     "player": "Myles Turner",
+     "team": "MIL",
+     "text": "Myles Turner was ruled out with a right MCL sprain, and the show said he looks set to miss a couple of weeks. He left early on Nov. 28 against Oklahoma City after only 15 minutes."
     }
    ]
   },
@@ -2852,8 +2857,8 @@
   [
    "Ajay Mitchell",
    "2026-11-30",
-   "role",
-   "Mitchell has started every game since 11/18 and scored 25 and 24 points in his last two. The show said he is in a really good spot at $6,600 against Brooklyn because the Nets will trap Shai Gilgeous-Alexander every time he touches the ball."
+   "minutes",
+   "Ajay Mitchell has started and played 31 to 35 minutes in four of his last five games with Jalen Williams and Chet Holmgren out. The show said he is priced right for that role at $6,600 because his opportunity stays the same with Shai Gilgeous-Alexander active."
   ],
   [
    "Al Horford",
@@ -3193,9 +3198,9 @@
   ],
   [
    "Austin Reaves",
-   "2026-11-29",
+   "2026-11-30",
    "injury",
-   "Reaves returned on 11/27 and played 36 minutes, then 37 minutes on 11/29. The show does not expect him to play Monday on the second night of the back-to-back, and it said that would be rest rather than a new injury."
+   "The show expects Austin Reaves to sit Monday at Houston because the Lakers are on the second night of a back-to-back after he played 37 minutes at Memphis on Nov. 29. The show said Reaves normally does not play on back-to-backs, although he was not yet ruled out at recording time."
   ],
   [
    "Austin Reaves",
@@ -3442,6 +3447,12 @@
    "2026-11-28",
    "stat",
    "Brandon Miller scored four points on 14 shots against Brooklyn, his second dud of that kind recently. The show said he is shooting about 36 percent from the field and 29 percent from three this season, but his high shot volume and steady minutes keep his floor playable."
+  ],
+  [
+   "Brandon Miller",
+   "2026-11-30",
+   "stat",
+   "Brandon Miller scored only four points on 14 shots in 33 minutes on Nov. 28 against Brooklyn. The show said he still carries about a 32 percent usage rate and expects his shooting to bounce back from about 47 percent true shooting."
   ],
   [
    "Brandon Miller",
@@ -3908,6 +3919,12 @@
   [
    "Coby White",
    "2026-11-30",
+   "usage",
+   "The show said Coby White is running a 33 percent usage rate and 35 percent assist rate for Charlotte. Its main concern is that Brandon Miller and Naz Reid still take big usage, although all three have been shooting poorly this season."
+  ],
+  [
+   "Coby White",
+   "2026-11-30",
    "minutes",
    "White played 16 to 20 minutes through mid-November but has played 25 to 31 minutes in his last five games, including 31 on 11/28. The show said he is off his minutes restriction and should play around 30 minutes."
   ],
@@ -4088,6 +4105,12 @@
   [
    "Daniss Jenkins",
    "2026-11-30",
+   "usage",
+   "Daniss Jenkins has started every game with Cade Cunningham out, and Cunningham was ruled out again for Monday against Denver. The show said Jenkins' assist rate jumps to about 33 percent and his true shooting to 59 percent with Cunningham off the floor. The show called him slightly underpriced despite a poor Friday game."
+  ],
+  [
+   "Daniss Jenkins",
+   "2026-11-30",
    "role",
    "Jenkins started and played 34 minutes on 11/29 with Cade Cunningham, Jalen Duren and Duncan Robinson out. The show said he projects as a great play if the same players sit Monday at Denver, though it expects Denver to double him."
   ],
@@ -4210,6 +4233,12 @@
    "2026-11-28",
    "role",
    "Brooklyn kept its double-big starting lineup with Danny Wolf and Day'Ron Sharpe on 11/28. Sharpe played 29 minutes and posted 19 points, 12 rebounds, 5 assists and 3 steals. The show said the pairing seems to help Sharpe, who often disappears in other games."
+  ],
+  [
+   "Day'Ron Sharpe",
+   "2026-11-30",
+   "usage",
+   "The show said Day'Ron Sharpe has been producing better as the season goes on and is starting at center for Brooklyn. It said his usage is capped by Julius Randle and Michael Porter Jr., plus Mikel Brown and Egor Demin, who are both around 25 percent usage."
   ],
   [
    "Day'Ron Sharpe",
@@ -4466,12 +4495,6 @@
   [
    "Derrick White",
    "2026-11-24",
-   "usage",
-   "The show said Derrick White's usage has dropped back toward third or fourth option levels without his efficiency coming back, and he is shooting about 29 percent from three. It also said Boston's many blowouts have cut into his minutes this season."
-  ],
-  [
-   "Derrick White",
-   "2026-11-24",
    "stat",
    "Derrick White scored six points on 20 percent shooting in 30 minutes. The show said his shooting has now been poor for close to two seasons and that his blocks are also down."
   ],
@@ -4480,6 +4503,12 @@
    "2026-11-29",
    "minutes",
    "Derrick White played 27 minutes in a 21-point loss against SAS on Sunday, 5 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 30.2 DraftKings points likely undersell his normal role."
+  ],
+  [
+   "Derrick White",
+   "2026-11-30",
+   "role",
+   "With Paul George ruled out on Monday, the show said Derrick White rose in its model and expects him to draw more ownership. The show said White was already one of its highest win-rate plays on FanDuel before George was ruled out."
   ],
   [
    "Desmond Bane",
@@ -4717,9 +4746,9 @@
   ],
   [
    "Dylan Harper",
-   "2026-11-29",
+   "2026-11-30",
    "injury",
-   "Harper has returned from his hip issue and played 24 minutes on 11/27 and 27 minutes on 11/29. The show expects him to sit Monday on the second night of San Antonio's back-to-back."
+   "Dylan Harper was also ruled out for Monday's game at Milwaukee. The show said Harper being off the floor matters for Luke Kornet, whose per-minute production rises to about 0.96 DK points with Harper out."
   ],
   [
    "Dylan Harper",
@@ -5067,7 +5096,7 @@
    "Isaiah Hartenstein",
    "2026-11-30",
    "minutes",
-   "Isaiah Hartenstein scored just two points on seven shots on 11/28 but still played 32 minutes. The show said the Thunder keep giving him heavy minutes and expects that to continue, and it called Brooklyn a good matchup."
+   "Isaiah Hartenstein has played 30, 31 and 32 minutes in his last three starts with Aday Mara out. Mara was ruled out again for Monday, and the show said that leaves more big-man minutes for Hartenstein, around 30 minutes unless the game gets out of hand."
   ],
   [
    "Isaiah Jackson",
@@ -5103,7 +5132,7 @@
    "Isaiah Joe",
    "2026-11-30",
    "role",
-   "Joe played 33 minutes off the bench on 11/29 with Cade Cunningham out. The show said it really likes him at $5,200 in a great matchup and expects Denver to guard him rather than leave him open."
+   "The show said it would not play Isaiah Joe if Duncan Robinson returns Monday, because Robinson was questionable. Joe has played 26 to 33 minutes in his last four games with Robinson and Cade Cunningham out, and the show thinks his run is less secure than the market believes."
   ],
   [
    "Isaiah Joe",
@@ -5748,6 +5777,12 @@
    "Jayson Tatum played 31 minutes in a 21-point loss against SAS on Sunday, 6 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 40.2 DraftKings points likely undersell his normal role."
   ],
   [
+   "Jayson Tatum",
+   "2026-11-30",
+   "usage",
+   "Paul George was ruled out for rest on Monday at Dallas. The show said Tatum has actually been less efficient without George this season, at about 52 percent true shooting, so it does not expect a big jump. It expects Derrick White, Payton Pritchard and Sam Hauser to pick up more of the slack."
+  ],
+  [
    "Jerami Grant",
    "2026-11-14",
    "news",
@@ -6091,12 +6126,6 @@
   ],
   [
    "Julian Champagnie",
-   "2026-11-25",
-   "role",
-   "Julian Champagnie has started every Spurs game since Dylan Harper last played on 11/17, logging 25 to 37 minutes in that stretch. The show said he has taken Harper's place and will have even more to do if Victor Wembanyama or De'Aaron Fox sits the Sunday-Monday back-to-back."
-  ],
-  [
-   "Julian Champagnie",
    "2026-11-27",
    "role",
    "Julian Champagnie stayed in the starting lineup on 11/27 even with Dylan Harper back from injury, playing 31 minutes. The show said it is watching whether Champagnie keeps that starting job now that Harper is healthy."
@@ -6106,6 +6135,12 @@
    "2026-11-29",
    "role",
    "Julian Champagnie started on Sunday and posted 14 points and 10 rebounds while Dylan Harper came off the bench. The show said his minutes should be fine as long as Harper stays in a bench role, and it would trust him more if Harper or another Spur sits."
+  ],
+  [
+   "Julian Champagnie",
+   "2026-11-30",
+   "role",
+   "The show's model moved Julian Champagnie up to about a 5x value at $5,200 once Victor Wembanyama and Dylan Harper were taken out. He started and played 30 minutes the last time Wembanyama sat, on Nov. 23."
   ],
   [
    "Julian Strawther",
@@ -6285,13 +6320,7 @@
    "Kel'el Ware",
    "2026-11-30",
    "role",
-   "With Myles Turner out at least six weeks, Kel'el Ware takes over the center minutes. He played 31 minutes on 11/28 after Turner went down, up from 20 to 22 in his previous two games off the bench. Dan Besbris called it Ware season and ranks him a top-50 injury replacement."
-  ],
-  [
-   "Kel'el Ware",
-   "2026-11-30",
-   "news",
-   "Myles Turner is out tonight with a right knee sprain and no timetable. Kel'el Ware, who scored 30 points in 31 minutes after Turner went down Saturday, takes over at center against San Antonio."
+   "With Myles Turner out with an MCL sprain, the show said Turner had been the biggest blocker to Kel'el Ware's minutes. Ware came off the bench on Nov. 28 against Oklahoma City after Turner left early and played 31 minutes with 30 points and 13 rebounds. The show hopes Ware moves into the starting lineup, but it warned the public tends to chase one big game."
   ],
   [
    "Keldon Johnson",
@@ -6310,6 +6339,12 @@
    "2026-11-25",
    "minutes",
    "Keldon Johnson played 33 minutes off the bench on Wednesday and grabbed 12 rebounds, while starter Harrison Barnes played only 15 minutes. Tobias Harris was out with a calf strain."
+  ],
+  [
+   "Keldon Johnson",
+   "2026-11-30",
+   "injury",
+   "The show said Keldon Johnson was downgraded on the injury report before Monday's game at Milwaukee. It said every extra Spurs absence makes Luke Kornet look better."
   ],
   [
    "Kelly Oubre Jr.",
@@ -6900,6 +6935,12 @@
    "The show expects Doncic to play both games of the Lakers' Sunday-Monday back-to-back."
   ],
   [
+   "Luka Doncic",
+   "2026-11-30",
+   "usage",
+   "The show said Luka Doncic gets a usage bump whenever Austin Reaves is out, and Reaves is expected to sit on the back-to-back Monday. The show still called it a tough matchup at Houston with a low Lakers team total of 107.5."
+  ],
+  [
    "Luka Garza",
    "2026-11-21",
    "role",
@@ -6921,7 +6962,7 @@
    "Luke Kornet",
    "2026-11-30",
    "role",
-   "Victor Wembanyama and Dylan Harper are both out against Milwaukee on 11/30, which opens the center job for Luke Kornet. Kornet played only 11 to 13 minutes off the bench in his last three games. Dan Besbris said it is Kornet season too."
+   "Luke Kornet is the likely starting center at Milwaukee with Victor Wembanyama and Dylan Harper ruled out. The last time Wembanyama sat, on Nov. 23 against Sacramento, Kornet made his first start of the season and posted 18 points and 11 rebounds in 29 minutes. The show said he has averaged only about 0.8 DK points per minute this season, mostly away from Wembanyama, and it bumped him to 26 minutes but expects something closer to 22 to 25 minutes."
   ],
   [
    "Malik Monk",
@@ -7395,7 +7436,7 @@
    "Myles Turner",
    "2026-11-30",
    "injury",
-   "The Bucks said Myles Turner will miss at least six weeks with a sprained MCL in his right knee, found on an MRI after he left the 11/28 game at Oklahoma City after 15 minutes."
+   "Myles Turner was ruled out with a right MCL sprain, and the show said he looks set to miss a couple of weeks. He left early on Nov. 28 against Oklahoma City after only 15 minutes."
   ],
   [
    "Myles Turner",
@@ -7546,6 +7587,12 @@
    "2026-11-29",
    "minutes",
    "Nikola Jokic played 39 minutes in Sunday's loss at Toronto, and Denver plays at Detroit on Monday, the second night of a back-to-back."
+  ],
+  [
+   "Nikola Jokic",
+   "2026-11-30",
+   "usage",
+   "The show said Jamal Murray and Aaron Gordon were questionable for Monday at Detroit. It said Jokic's usage climbs to about 35 to 37 percent with Murray or Gordon off the floor, so he becomes a top play if either sits. The show also noted Jokic's per-minute production is down this season at about 1.53 DK points per minute."
   ],
   [
    "Nikola Jokic",
@@ -7854,6 +7901,12 @@
    "Paul Reed outplayed starter John Collins again on 11/29 with 16 points in 28 minutes off the bench. The show said Reed has been a top-65 player over the last two weeks while Jalen Duren is out."
   ],
   [
+   "Paul Reed",
+   "2026-11-30",
+   "injury",
+   "Paul Reed was questionable for Monday against Denver with Jalen Duren already out. The show said that if Reed sits, Detroit would likely lean more on Tolu Smith alongside John Collins, which would leave the Pistons very thin at center against Nikola Jokic."
+  ],
+  [
    "Payton Pritchard",
    "2026-11-24",
    "role",
@@ -7936,6 +7989,12 @@
    "2026-11-29",
    "role",
    "With Austin Reaves out from 11/15 through 11/23, Grimes started all five games and averaged about 36 minutes and 22 points. He moved to the bench for 26 and 24 minutes once Reaves returned. The show made Grimes its top stream for Monday on the belief that Reaves sits the back-to-back."
+  ],
+  [
+   "Quentin Grimes",
+   "2026-11-30",
+   "role",
+   "The show said Quentin Grimes looks better if Austin Reaves sits on the Lakers' back-to-back Monday at Houston. It leaned toward the over on Grimes' props for that reason."
   ],
   [
    "Quenton Jackson",
@@ -8364,6 +8423,12 @@
    "Tarris Reed Jr. got the backup center minutes on 11/23 with Victor Wembanyama out and played 15 minutes."
   ],
   [
+   "Tarris Reed Jr.",
+   "2026-11-30",
+   "minutes",
+   "The show said Tarris Reed Jr. will have to play more with Victor Wembanyama out on Monday. When Wembanyama sat on Nov. 23, Reed played 15 minutes off the bench, well above his usual role of six to 11 minutes."
+  ],
+  [
    "Taylor Hendricks",
    "2026-11-28",
    "role",
@@ -8749,9 +8814,9 @@
   ],
   [
    "Victor Wembanyama",
-   "2026-11-29",
-   "stat",
-   "Sunday's 40-point, 10-rebound, seven-block game against Boston was Victor Wembanyama's fourth career game with 40 points, 10 rebounds and five blocks, and all four have come this season. San Antonio plays at Milwaukee on Monday, the second night of a back-to-back."
+   "2026-11-30",
+   "injury",
+   "Victor Wembanyama was ruled out for Monday's game at Milwaukee while the show was live. He had played at least 31 minutes in each of his last five games, so his absence frees up a large share of the Spurs' frontcourt minutes and usage."
   ],
   [
    "Victor Wembanyama",
@@ -9458,8 +9523,8 @@
    "minutes": "31 avg last 5; 27 on Sunday 11/29",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Derrick White played 27 minutes in a 21-point loss against SAS on Sunday, 5 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 30.2 DraftKings points likely undersell his normal role.",
-   "source": "PBP-1129"
+   "note": "With Paul George ruled out on Monday, the show said Derrick White rose in its model and expects him to draw more ownership. The show said White was already one of its highest win-rate plays on FanDuel before George was ruled out.",
+   "source": "SP-1130"
   },
   {
    "player": "Devin Carter",
@@ -9498,8 +9563,8 @@
    "minutes": "36 avg last 5; 31 on Sunday 11/29",
    "usage": "34% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Jayson Tatum played 31 minutes in a 21-point loss against SAS on Sunday, 6 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 40.2 DraftKings points likely undersell his normal role.",
-   "source": "PBP-1129"
+   "note": "Paul George was ruled out for rest on Monday at Dallas. The show said Tatum has actually been less efficient without George this season, at about 52 percent true shooting, so it does not expect a big jump. It expects Derrick White, Payton Pritchard and Sam Hauser to pick up more of the slack.",
+   "source": "SP-1130"
   },
   {
    "player": "Jordan Walsh",
@@ -10548,8 +10613,8 @@
    "minutes": "25 avg last 5; 28 on Sunday 11/29",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Questionable: Right Wrist Sprain (NBA injury report, 03:45 PM)",
-   "note": "Paul Reed outplayed starter John Collins again on 11/29 with 16 points in 28 minutes off the bench. The show said Reed has been a top-65 player over the last two weeks while Jalen Duren is out.",
-   "source": "LO-1129c"
+   "note": "Paul Reed was questionable for Monday against Denver with Jalen Duren already out. The show said that if Reed sits, Detroit would likely lean more on Tolu Smith alongside John Collins, which would leave the Pistons very thin at center against Nikola Jokic.",
+   "source": "SP-1130"
   },
   {
    "player": "Ronald Holland II",
@@ -11388,8 +11453,8 @@
    "minutes": "36 avg last 5; 36 on Sunday 11/29",
    "usage": "41% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show expects Doncic to play both games of the Lakers' Sunday-Monday back-to-back.",
-   "source": "LO-1129d"
+   "note": "The show said Luka Doncic gets a usage bump whenever Austin Reaves is out, and Reaves is expected to sit on the back-to-back Monday. The show still called it a tough matchup at Houston with a low Lakers team total of 107.5.",
+   "source": "SP-1130"
   },
   {
    "player": "Matisse Thybulle",
@@ -11408,8 +11473,8 @@
    "minutes": "30 avg last 5; 24 on Sunday 11/29",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Available: Right Finger Splint (NBA injury report, 03:45 PM)",
-   "note": "With Austin Reaves out from 11/15 through 11/23, Grimes started all five games and averaged about 36 minutes and 22 points. He moved to the bench for 26 and 24 minutes once Reaves returned. The show made Grimes its top stream for Monday on the belief that Reaves sits the back-to-back.",
-   "source": "LO-1129d"
+   "note": "The show said Quentin Grimes looks better if Austin Reaves sits on the Lakers' back-to-back Monday at Houston. It leaned toward the over on Grimes' props for that reason.",
+   "source": "SP-1130"
   },
   {
    "player": "Sandro Mamukelashvili",
@@ -11898,8 +11963,8 @@
    "minutes": "24 avg last 5; 31 on Saturday 11/28",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Myles Turner is out tonight with a right knee sprain and no timetable. Kel'el Ware, who scored 30 points in 31 minutes after Turner went down Saturday, takes over at center against San Antonio.",
-   "source": "WEB-1130"
+   "note": "With Myles Turner out with an MCL sprain, the show said Turner had been the biggest blocker to Kel'el Ware's minutes. Ware came off the bench on Nov. 28 against Oklahoma City after Turner left early and played 31 minutes with 30 points and 13 rebounds. The show hopes Ware moves into the starting lineup, but it warned the public tends to chase one big game.",
+   "source": "SP-1130"
   },
   {
    "player": "Kevin Porter Jr.",
@@ -12518,8 +12583,8 @@
    "minutes": "30 avg last 5; 33 on Saturday 11/28",
    "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Mitchell has started every game since 11/18 and scored 25 and 24 points in his last two. The show said he is in a really good spot at $6,600 against Brooklyn because the Nets will trap Shai Gilgeous-Alexander every time he touches the ball.",
-   "source": "TL-1129"
+   "note": "Ajay Mitchell has started and played 31 to 35 minutes in four of his last five games with Jalen Williams and Chet Holmgren out. The show said he is priced right for that role at $6,600 because his opportunity stays the same with Shai Gilgeous-Alexander active.",
+   "source": "SP-1130"
   },
   {
    "player": "Alex Caruso",
@@ -12588,8 +12653,8 @@
    "minutes": "29 avg last 5; 32 on Saturday 11/28",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Isaiah Hartenstein scored just two points on seven shots on 11/28 but still played 32 minutes. The show said the Thunder keep giving him heavy minutes and expects that to continue, and it called Brooklyn a good matchup.",
-   "source": "FA-1130"
+   "note": "Isaiah Hartenstein has played 30, 31 and 32 minutes in his last three starts with Aday Mara out. Mara was ruled out again for Monday, and the show said that leaves more big-man minutes for Hartenstein, around 30 minutes unless the game gets out of hand.",
+   "source": "SP-1130"
   },
   {
    "player": "Jalen Williams",
@@ -13608,8 +13673,8 @@
    "minutes": "31 avg last 5; 30 on Sunday 11/29",
    "usage": "17% (our estimate, last 5 games)",
    "status": "Healthy",
-   "note": "Julian Champagnie started on Sunday and posted 14 points and 10 rebounds while Dylan Harper came off the bench. The show said his minutes should be fine as long as Harper stays in a bench role, and it would trust him more if Harper or another Spur sits.",
-   "source": "FA-1130"
+   "note": "The show's model moved Julian Champagnie up to about a 5x value at $5,200 once Victor Wembanyama and Dylan Harper were taken out. He started and played 30 minutes the last time Wembanyama sat, on Nov. 23.",
+   "source": "SP-1130"
   },
   {
    "player": "Keldon Johnson",
@@ -13618,8 +13683,8 @@
    "minutes": "24 avg last 5; 21 on Sunday 11/29",
    "usage": "17% (our estimate, last 5 games)",
    "status": "Questionable: Left Knee Soreness (NBA injury report, 03:45 PM)",
-   "note": "Keldon Johnson played 33 minutes off the bench on Wednesday and grabbed 12 rebounds, while starter Harrison Barnes played only 15 minutes. Tobias Harris was out with a calf strain.",
-   "source": "LO-1126"
+   "note": "The show said Keldon Johnson was downgraded on the injury report before Monday's game at Milwaukee. It said every extra Spurs absence makes Luke Kornet look better.",
+   "source": "SP-1130"
   },
   {
    "player": "Luke Kornet",
@@ -13628,8 +13693,8 @@
    "minutes": "15 avg last 5; 11 on Sunday 11/29",
    "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Victor Wembanyama and Dylan Harper are both out against Milwaukee on 11/30, which opens the center job for Luke Kornet. Kornet played only 11 to 13 minutes off the bench in his last three games. Dan Besbris said it is Kornet season too.",
-   "source": "DB-1130"
+   "note": "Luke Kornet is the likely starting center at Milwaukee with Victor Wembanyama and Dylan Harper ruled out. The last time Wembanyama sat, on Nov. 23 against Sacramento, Kornet made his first start of the season and posted 18 points and 11 rebounds in 29 minutes. The show said he has averaged only about 0.8 DK points per minute this season, mostly away from Wembanyama, and it bumped him to 26 minutes but expects something closer to 22 to 25 minutes.",
+   "source": "SP-1130"
   },
   {
    "player": "Maliq Brown",
@@ -13658,8 +13723,8 @@
    "minutes": "8 avg last 5; 6 on Sunday 11/29",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Tarris Reed Jr. got the backup center minutes on 11/23 with Victor Wembanyama out and played 15 minutes.",
-   "source": "LO-1124"
+   "note": "The show said Tarris Reed Jr. will have to play more with Victor Wembanyama out on Monday. When Wembanyama sat on Nov. 23, Reed played 15 minutes off the bench, well above his usual role of six to 11 minutes.",
+   "source": "SP-1130"
   },
   {
    "player": "Tobias Harris",
@@ -14942,8 +15007,8 @@
    "minutes": "31 avg last 5; 27 on Sunday 11/29",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Derrick White played 27 minutes in a 21-point loss against SAS on Sunday, 5 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 30.2 DraftKings points likely undersell his normal role.",
-   "source": "PBP-1129"
+   "note": "With Paul George ruled out on Monday, the show said Derrick White rose in its model and expects him to draw more ownership. The show said White was already one of its highest win-rate plays on FanDuel before George was ruled out.",
+   "source": "SP-1130"
   },
   {
    "player": "Devin Carter",
@@ -14982,8 +15047,8 @@
    "minutes": "36 avg last 5; 31 on Sunday 11/29",
    "usage": "34% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Jayson Tatum played 31 minutes in a 21-point loss against SAS on Sunday, 6 under his average over his previous 5 games, and sat most of the 5 minutes of garbage time. His 40.2 DraftKings points likely undersell his normal role.",
-   "source": "PBP-1129"
+   "note": "Paul George was ruled out for rest on Monday at Dallas. The show said Tatum has actually been less efficient without George this season, at about 52 percent true shooting, so it does not expect a big jump. It expects Derrick White, Payton Pritchard and Sam Hauser to pick up more of the slack.",
+   "source": "SP-1130"
   },
   {
    "player": "Jordan Walsh",
@@ -16032,8 +16097,8 @@
    "minutes": "25 avg last 5; 28 on Sunday 11/29",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Questionable: Right Wrist Sprain (NBA injury report, 03:45 PM)",
-   "note": "Paul Reed outplayed starter John Collins again on 11/29 with 16 points in 28 minutes off the bench. The show said Reed has been a top-65 player over the last two weeks while Jalen Duren is out.",
-   "source": "LO-1129c"
+   "note": "Paul Reed was questionable for Monday against Denver with Jalen Duren already out. The show said that if Reed sits, Detroit would likely lean more on Tolu Smith alongside John Collins, which would leave the Pistons very thin at center against Nikola Jokic.",
+   "source": "SP-1130"
   },
   {
    "player": "Ronald Holland II",
@@ -16872,8 +16937,8 @@
    "minutes": "36 avg last 5; 36 on Sunday 11/29",
    "usage": "41% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show expects Doncic to play both games of the Lakers' Sunday-Monday back-to-back.",
-   "source": "LO-1129d"
+   "note": "The show said Luka Doncic gets a usage bump whenever Austin Reaves is out, and Reaves is expected to sit on the back-to-back Monday. The show still called it a tough matchup at Houston with a low Lakers team total of 107.5.",
+   "source": "SP-1130"
   },
   {
    "player": "Matisse Thybulle",
@@ -16892,8 +16957,8 @@
    "minutes": "30 avg last 5; 24 on Sunday 11/29",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Available: Right Finger Splint (NBA injury report, 03:45 PM)",
-   "note": "With Austin Reaves out from 11/15 through 11/23, Grimes started all five games and averaged about 36 minutes and 22 points. He moved to the bench for 26 and 24 minutes once Reaves returned. The show made Grimes its top stream for Monday on the belief that Reaves sits the back-to-back.",
-   "source": "LO-1129d"
+   "note": "The show said Quentin Grimes looks better if Austin Reaves sits on the Lakers' back-to-back Monday at Houston. It leaned toward the over on Grimes' props for that reason.",
+   "source": "SP-1130"
   },
   {
    "player": "Sandro Mamukelashvili",
@@ -17382,8 +17447,8 @@
    "minutes": "24 avg last 5; 31 on Saturday 11/28",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Myles Turner is out tonight with a right knee sprain and no timetable. Kel'el Ware, who scored 30 points in 31 minutes after Turner went down Saturday, takes over at center against San Antonio.",
-   "source": "WEB-1130"
+   "note": "With Myles Turner out with an MCL sprain, the show said Turner had been the biggest blocker to Kel'el Ware's minutes. Ware came off the bench on Nov. 28 against Oklahoma City after Turner left early and played 31 minutes with 30 points and 13 rebounds. The show hopes Ware moves into the starting lineup, but it warned the public tends to chase one big game.",
+   "source": "SP-1130"
   },
   {
    "player": "Kevin Porter Jr.",
@@ -18002,8 +18067,8 @@
    "minutes": "30 avg last 5; 33 on Saturday 11/28",
    "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Mitchell has started every game since 11/18 and scored 25 and 24 points in his last two. The show said he is in a really good spot at $6,600 against Brooklyn because the Nets will trap Shai Gilgeous-Alexander every time he touches the ball.",
-   "source": "TL-1129"
+   "note": "Ajay Mitchell has started and played 31 to 35 minutes in four of his last five games with Jalen Williams and Chet Holmgren out. The show said he is priced right for that role at $6,600 because his opportunity stays the same with Shai Gilgeous-Alexander active.",
+   "source": "SP-1130"
   },
   {
    "player": "Alex Caruso",
@@ -18072,8 +18137,8 @@
    "minutes": "29 avg last 5; 32 on Saturday 11/28",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Isaiah Hartenstein scored just two points on seven shots on 11/28 but still played 32 minutes. The show said the Thunder keep giving him heavy minutes and expects that to continue, and it called Brooklyn a good matchup.",
-   "source": "FA-1130"
+   "note": "Isaiah Hartenstein has played 30, 31 and 32 minutes in his last three starts with Aday Mara out. Mara was ruled out again for Monday, and the show said that leaves more big-man minutes for Hartenstein, around 30 minutes unless the game gets out of hand.",
+   "source": "SP-1130"
   },
   {
    "player": "Jalen Williams",
@@ -19092,8 +19157,8 @@
    "minutes": "24 avg last 5; 21 on Sunday 11/29",
    "usage": "17% (our estimate, last 5 games)",
    "status": "Questionable: Left Knee Soreness (NBA injury report, 03:45 PM)",
-   "note": "Keldon Johnson played 33 minutes off the bench on Wednesday and grabbed 12 rebounds, while starter Harrison Barnes played only 15 minutes. Tobias Harris was out with a calf strain.",
-   "source": "LO-1126"
+   "note": "The show said Keldon Johnson was downgraded on the injury report before Monday's game at Milwaukee. It said every extra Spurs absence makes Luke Kornet look better.",
+   "source": "SP-1130"
   },
   {
    "player": "Luke Kornet",
@@ -19102,8 +19167,8 @@
    "minutes": "15 avg last 5; 11 on Sunday 11/29",
    "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Victor Wembanyama and Dylan Harper are both out against Milwaukee on 11/30, which opens the center job for Luke Kornet. Kornet played only 11 to 13 minutes off the bench in his last three games. Dan Besbris said it is Kornet season too.",
-   "source": "DB-1130"
+   "note": "Luke Kornet is the likely starting center at Milwaukee with Victor Wembanyama and Dylan Harper ruled out. The last time Wembanyama sat, on Nov. 23 against Sacramento, Kornet made his first start of the season and posted 18 points and 11 rebounds in 29 minutes. The show said he has averaged only about 0.8 DK points per minute this season, mostly away from Wembanyama, and it bumped him to 26 minutes but expects something closer to 22 to 25 minutes.",
+   "source": "SP-1130"
   },
   {
    "player": "Maliq Brown",
@@ -19132,8 +19197,8 @@
    "minutes": "8 avg last 5; 6 on Sunday 11/29",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Tarris Reed Jr. got the backup center minutes on 11/23 with Victor Wembanyama out and played 15 minutes.",
-   "source": "LO-1124"
+   "note": "The show said Tarris Reed Jr. will have to play more with Victor Wembanyama out on Monday. When Wembanyama sat on Nov. 23, Reed played 15 minutes off the bench, well above his usual role of six to 11 minutes.",
+   "source": "SP-1130"
   },
   {
    "player": "Tobias Harris",
@@ -24335,6 +24400,13 @@
    "show": "Dan Besbris",
    "title": "Dan Besbris update (X post)",
    "url": "https://x.com/DanBesbris/status/2127464114318619111"
+  },
+  {
+   "id": "SP-1130",
+   "date": "2026-11-30",
+   "show": "Splash Play",
+   "title": "NBA DFS Monday 11/30 (DraftKings NBA MUST PLAYS) | NBA DFS Picks",
+   "url": "https://www.youtube.com/watch?v=p7lM08Zd770"
   }
  ],
  "quickhits": {
