@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "6:39 PM ET",
+ "updated": "6:47 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "5:25 AM",
@@ -48,24 +48,19 @@
        "min": 35.7
       },
       {
+       "player": "Kevin Huerter",
+       "min": 27.7
+      },
+      {
+       "player": "Paul Reed",
+       "min": 24.3
+      },
+      {
        "player": "Jalen Duren",
        "min": 19.0
       }
      ],
-     "q": [
-      {
-       "player": "Paul Reed",
-       "min": 22.1
-      },
-      {
-       "player": "Kevin Huerter",
-       "min": 26.4
-      },
-      {
-       "player": "Duncan Robinson",
-       "min": 28.4
-      }
-     ]
+     "q": []
     }
    },
    "key": "Jamal Murray and Christian Braun are out, so Bryce Hopkins and Nikola Jokic and Tyus Jones should play more than usual."
@@ -279,6 +274,30 @@
  ],
  "changed": [
   {
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Quadriceps Strain",
+   "time": "6:48 PM"
+  },
+  {
+   "player": "Paul Reed",
+   "team": "DET",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Wrist Sprain",
+   "time": "6:48 PM"
+  },
+  {
+   "player": "Kevin Huerter",
+   "team": "DET",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Calf Contusion",
+   "time": "6:48 PM"
+  },
+  {
    "player": "Jamal Murray",
    "team": "DEN",
    "status": "Out",
@@ -332,30 +351,6 @@
    "status": "Questionable",
    "was": "Available",
    "why": "Left Knee Soreness",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Dylan Harper",
-   "team": "SAS",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "BOS",
-   "status": "Questionable",
-   "was": "Out",
-   "why": "Illness",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Paul George",
-   "team": "BOS",
-   "status": "Out",
-   "was": "",
-   "why": "Rest",
    "time": "2:55 PM"
   }
  ],
@@ -444,11 +439,48 @@
     {
      "player": "Trevon Brazile",
      "salary": 3000,
-     "much": "+16.1 DK projected vs. last 3"
+     "much": "+16.2 DK projected vs. last 3"
     }
    ],
    "time": "6:18 PM",
    "size": 28.9
+  },
+  {
+   "key": "Paul Reed",
+   "team": "DET",
+   "head": "Paul Reed OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "John Collins",
+     "salary": 5100,
+     "much": "+8.1 DK projected vs. last 3"
+    }
+   ],
+   "time": "6:48 PM",
+   "size": 27.7
+  },
+  {
+   "key": "DET",
+   "team": "DET",
+   "head": "Robinson CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "EJ Harkless",
+     "salary": 3900,
+     "much": "+14.9 DK without Robinson"
+    },
+    {
+     "player": "Isaiah Joe",
+     "salary": 5200,
+     "much": "+14.3 DK without Robinson"
+    }
+   ],
+   "time": "6:48 PM",
+   "size": 27.3
   },
   {
    "key": "Aaron Gordon",
@@ -460,7 +492,7 @@
     {
      "player": "Trevon Brazile",
      "salary": 3000,
-     "much": "+16.1 DK projected vs. last 3"
+     "much": "+16.2 DK projected vs. last 3"
     }
    ],
    "time": "6:18 PM",
@@ -475,6 +507,22 @@
    "names": [],
    "time": "1:55 PM",
    "size": 23.1
+  },
+  {
+   "key": "Kevin Huerter",
+   "team": "DET",
+   "head": "Kevin Huerter OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Ausar Thompson",
+     "salary": 7400,
+     "much": "+9.4 DK projected vs. last 3"
+    }
+   ],
+   "time": "6:48 PM",
+   "size": 21.3
   },
   {
    "key": "DeMar DeRozan",
@@ -498,43 +546,6 @@
    "size": 16.6
   },
   {
-   "key": "Paul Reed",
-   "team": "DET",
-   "head": "Paul Reed QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "John Collins",
-     "salary": 5100,
-     "much": "about +8.6 DK if he sits (estimate)"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 13.9
-  },
-  {
-   "key": "Duncan Robinson",
-   "team": "DET",
-   "head": "Duncan Robinson QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "EJ Harkless",
-     "salary": 3900,
-     "much": "+14.9 DK without him (5 games)"
-    },
-    {
-     "player": "Isaiah Joe",
-     "salary": 5200,
-     "much": "+14.3 DK without him (6 games)"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 13.7
-  },
-  {
    "key": "Jaime Jaquez Jr.",
    "team": "MIL",
    "head": "Jaime Jaquez Jr. QUESTIONABLE",
@@ -554,22 +565,6 @@
    ],
    "time": "2:55 PM",
    "size": 13.4
-  },
-  {
-   "key": "Kevin Huerter",
-   "team": "DET",
-   "head": "Kevin Huerter QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ausar Thompson",
-     "salary": 7400,
-     "much": "about +5.4 DK if he sits (estimate)"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 10.6
   },
   {
    "key": "Keldon Johnson",
@@ -680,7 +675,7 @@
      "much": "+22.9 DK without them (1 game)",
      "score": 22.9,
      "min": 31.0,
-     "dk": 22.9,
+     "dk": 23.1,
      "avg": 8.0
     },
     {
@@ -707,6 +702,73 @@
    "split_of": [
     "DeMar DeRozan",
     "Spencer Jones"
+   ]
+  },
+  {
+   "team": "DET",
+   "outs": [
+    {
+     "player": "Cade Cunningham",
+     "min": 35.7,
+     "note": "Cade Cunningham missed Sunday's game with right knee tendinopathy, his third straight absence. The show said there have been reports he could miss quite a while and does not expect a quick return.",
+     "new": false
+    },
+    {
+     "player": "Kevin Huerter",
+     "min": 27.7,
+     "note": "Kevin Huerter was moved from questionable to out for tonight (left calf contusion) on the NBA's 06:45 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Paul Reed",
+     "min": 24.3,
+     "note": "Paul Reed was moved from questionable to out for tonight (right wrist sprain) on the NBA's 06:45 PM injury report. He had averaged 25 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Jalen Duren",
+     "min": 19.0,
+     "note": "Duren has not played since 10/23. The show expects him to return this week.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 106.7,
+   "benefits": [
+    {
+     "player": "EJ Harkless",
+     "salary": 3900,
+     "why": "17 minutes, up from 3",
+     "much": "+17.5 DK without them (4 games)",
+     "score": 17.5,
+     "min": 17.3,
+     "dk": 19.1,
+     "avg": null
+    },
+    {
+     "player": "Isaiah Joe",
+     "salary": 5200,
+     "why": "26 minutes, up from 17",
+     "much": "+13.2 DK without them (4 games)",
+     "score": 13.2,
+     "min": 31.2,
+     "dk": 32.7,
+     "avg": 22.0
+    },
+    {
+     "player": "Javonte Green",
+     "salary": 4700,
+     "why": "started 3 of 4",
+     "much": "+12.4 DK without them (4 games)",
+     "score": 12.4,
+     "min": 27.9,
+     "dk": 22.7,
+     "avg": 15.0
+    }
+   ],
+   "split_of": [
+    "Cade Cunningham",
+    "Jalen Duren"
    ]
   },
   {
@@ -745,7 +807,7 @@
      "much": "+21.7 DK without them (1 game)",
      "score": 21.7,
      "min": 34.4,
-     "dk": 44.6,
+     "dk": 44.5,
      "avg": 36.3
     },
     {
@@ -811,8 +873,8 @@
      "why": "started 4 of 4",
      "much": "+10.1 DK without him (4 games)",
      "score": 10.1,
-     "min": 21.6,
-     "dk": 15.6,
+     "min": 22.5,
+     "dk": 16.5,
      "avg": 12.7
     },
     {
@@ -821,8 +883,8 @@
      "why": "22 minutes, up from 12",
      "much": "+9.5 DK without him (4 games)",
      "score": 9.5,
-     "min": 14.7,
-     "dk": 9.4,
+     "min": 15.4,
+     "dk": 10.0,
      "avg": 9.5
     },
     {
@@ -831,8 +893,8 @@
      "why": "28 minutes, up from 24",
      "much": "+7.5 DK without him (3 games)",
      "score": 7.5,
-     "min": 24.2,
-     "dk": 22.2,
+     "min": 24.5,
+     "dk": 22.8,
      "avg": 23.0
     }
    ],
@@ -860,7 +922,7 @@
      "much": "+10.5 DK without him (1 game)",
      "score": 10.5,
      "min": 17.2,
-     "dk": 14.2,
+     "dk": 14.1,
      "avg": 10.9
     },
     {
@@ -876,82 +938,6 @@
    ],
    "split_of": [
     "Myles Turner"
-   ]
-  },
-  {
-   "team": "OKC",
-   "outs": [
-    {
-     "player": "Jalen Williams",
-     "min": 31.7,
-     "note": "The show said it does not expect Oklahoma City to get Williams back. The injury report lists him out after left ankle surgery, and he has not played since 10/25.",
-     "new": false
-    },
-    {
-     "player": "Chet Holmgren",
-     "min": 30.0,
-     "note": "Holmgren remained out Wednesday against Atlanta. Isaiah Hartenstein grabbed 17 rebounds in his place.",
-     "new": false
-    },
-    {
-     "player": "Aday Mara",
-     "min": 27.3,
-     "note": "Aday Mara is ruled out Monday against Brooklyn with a right shin contusion, his fifth straight absence. Chet Holmgren and Jaylin Williams are also out, which leaves the center minutes to Isaiah Hartenstein.",
-     "new": false
-    },
-    {
-     "player": "Cason Wallace",
-     "min": 16.3,
-     "note": "The show said Wallace is presumably out for the season. He has not played since Oct. 25.",
-     "new": false
-    },
-    {
-     "player": "Jaylin Williams",
-     "min": 15.0,
-     "note": "Jaylin Williams missed his third straight game on Wednesday with low back spasms.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 120.3,
-   "benefits": [
-    {
-     "player": "Kenrich Williams",
-     "salary": 4800,
-     "why": "25 minutes, up from 21",
-     "much": "+10.2 DK without them (4 games)",
-     "score": 10.2,
-     "min": 24.4,
-     "dk": 21.9,
-     "avg": 18.6
-    },
-    {
-     "player": "Brooks Barnhizer",
-     "salary": 3000,
-     "why": "14 minutes, up from 5",
-     "much": "+9.4 DK without them (2 games)",
-     "score": 9.4,
-     "min": 12.2,
-     "dk": 10.8,
-     "avg": 6.0
-    },
-    {
-     "player": "Alex Caruso",
-     "salary": 5000,
-     "why": "25 minutes, up from 19",
-     "much": "+8.0 DK without them (2 games)",
-     "score": 8.0,
-     "min": 22.8,
-     "dk": 24.3,
-     "avg": 21.0
-    }
-   ],
-   "split_of": [
-    "Jalen Williams",
-    "Chet Holmgren",
-    "Aday Mara",
-    "Jaylin Williams",
-    "Cason Wallace"
    ]
   }
  ],
@@ -1050,21 +1036,14 @@
    "player": "Trevon Brazile",
    "team": "DEN",
    "own": 38.0,
-   "dk": 20.2,
+   "dk": 20.3,
    "salary": 3000
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "own": 37.7,
-   "dk": 20.1,
-   "salary": 3500
   },
   {
    "player": "Day'Ron Sharpe",
    "team": "BKN",
    "own": 37.0,
-   "dk": 34.1,
+   "dk": 34.2,
    "salary": 6000
   },
   {
@@ -1073,6 +1052,13 @@
    "own": 37.0,
    "dk": 23.1,
    "salary": 4700
+  },
+  {
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "own": 36.3,
+   "dk": 20.1,
+   "salary": 3500
   }
  ],
  "leverage": [
@@ -1080,22 +1066,22 @@
    "player": "Bryce Hopkins",
    "team": "DEN",
    "own": 0.9,
-   "dk": 22.9,
+   "dk": 23.1,
    "salary": 3000
   },
   {
    "player": "Isaiah Joe",
    "team": "DET",
-   "own": 2.8,
-   "dk": 27.6,
+   "own": 2.6,
+   "dk": 32.7,
    "salary": 5200
   },
   {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "own": 2.8,
-   "dk": 27.8,
-   "salary": 5300
+   "player": "John Collins",
+   "team": "DET",
+   "own": 2.3,
+   "dk": 28.8,
+   "salary": 5100
   }
  ],
  "last": {
@@ -1203,8 +1189,8 @@
   ]
  },
  "injuries": {
-  "report": "06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_30PM.pdf",
+  "report": "06:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1270,10 +1256,10 @@
       "player": "Trevon Brazile",
       "salary": 3000,
       "why": "subs in for him 11 of 54 times",
-      "much": "+16.1 DK projected vs. last 3",
-      "score": 16.116666666666667,
+      "much": "+16.2 DK projected vs. last 3",
+      "score": 16.21666666666667,
       "min": 23.0,
-      "dk": 20.2,
+      "dk": 20.3,
       "avg": 13.1
      }
     ],
@@ -1306,11 +1292,83 @@
       "player": "Trevon Brazile",
       "salary": 3000,
       "why": "subs in for him 20 of 56 times",
-      "much": "+16.1 DK projected vs. last 3",
-      "score": 16.116666666666667,
+      "much": "+16.2 DK projected vs. last 3",
+      "score": 16.21666666666667,
       "min": 23.0,
-      "dk": 20.2,
+      "dk": 20.3,
       "avg": 13.1
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 21.0,
+     "min": 27,
+     "opp": "ORL",
+     "ha": "vs",
+     "res": "L",
+     "score": "108-101"
+    },
+    "game": "DEN at DET",
+    "time": "2026-12-01T00:00Z",
+    "team": "DET",
+    "player": "Kevin Huerter",
+    "status": "Out",
+    "reason": "Left Calf Contusion",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:48 PM",
+    "salary": 5600,
+    "min": 27.7,
+    "benefits": [
+     {
+      "player": "Ausar Thompson",
+      "salary": 7400,
+      "why": "subs in for him 13 of 81 times",
+      "much": "+9.4 DK projected vs. last 3",
+      "score": 9.383333333333333,
+      "min": 35.7,
+      "dk": 43.3,
+      "avg": 34.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 28.0,
+     "min": 28,
+     "opp": "ORL",
+     "ha": "vs",
+     "res": "L",
+     "score": "108-101"
+    },
+    "game": "DEN at DET",
+    "time": "2026-12-01T00:00Z",
+    "team": "DET",
+    "player": "Paul Reed",
+    "status": "Out",
+    "reason": "Right Wrist Sprain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:48 PM",
+    "salary": 5900,
+    "min": 24.3,
+    "benefits": [
+     {
+      "player": "John Collins",
+      "salary": 5100,
+      "why": "subs in for him 28 of 76 times",
+      "much": "+8.1 DK projected vs. last 3",
+      "score": 8.05,
+      "min": 30.0,
+      "dk": 28.8,
+      "avg": 22.1
      }
     ],
     "estimate": false
@@ -1345,7 +1403,7 @@
       "much": "+22.9 DK without him (1 game)",
       "score": 22.9,
       "min": 31.0,
-      "dk": 22.9,
+      "dk": 23.1,
       "avg": 8.0
      },
      {
@@ -1401,7 +1459,7 @@
       "much": "+10.5 DK without him (7 games)",
       "score": 10.5,
       "min": 23.0,
-      "dk": 20.2,
+      "dk": 20.3,
       "avg": 13.1
      },
      {
@@ -1411,7 +1469,7 @@
       "much": "+8.8 DK without him (5 games)",
       "score": 8.8,
       "min": 31.0,
-      "dk": 22.9,
+      "dk": 23.1,
       "avg": 8.0
      }
     ],
@@ -1431,119 +1489,16 @@
     "time": "2026-12-01T00:00Z",
     "team": "DET",
     "player": "Duncan Robinson",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Quadriceps Strain",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "1:55 PM",
+    "changed_at": "6:48 PM",
     "salary": 4900,
     "min": 30.7,
-    "benefits": [
-     {
-      "player": "EJ Harkless",
-      "salary": 3900,
-      "why": "14 minutes, up from 2",
-      "much": "+14.9 DK without him (5 games)",
-      "score": 14.9,
-      "min": 13.9,
-      "dk": 15.5,
-      "avg": null
-     },
-     {
-      "player": "Isaiah Joe",
-      "salary": 5200,
-      "why": "25 minutes, up from 14",
-      "much": "+14.3 DK without him (6 games)",
-      "score": 14.3,
-      "min": 26.2,
-      "dk": 27.6,
-      "avg": 22.0
-     },
-     {
-      "player": "Javonte Green",
-      "salary": 4700,
-      "why": "25 minutes, up from 17",
-      "much": "+8.0 DK without him (7 games)",
-      "score": 8.0,
-      "min": 23.5,
-      "dk": 19.1,
-      "avg": 15.0
-     }
-    ],
+    "benefits": [],
     "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-29",
-     "dk": 21.0,
-     "min": 27,
-     "opp": "ORL",
-     "ha": "vs",
-     "res": "L",
-     "score": "108-101"
-    },
-    "game": "DEN at DET",
-    "time": "2026-12-01T00:00Z",
-    "team": "DET",
-    "player": "Kevin Huerter",
-    "status": "Questionable",
-    "reason": "Left Calf Contusion",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 5600,
-    "min": 27.7,
-    "benefits": [
-     {
-      "player": "Ausar Thompson",
-      "salary": 7400,
-      "why": "subs in for him 13 of 81 times",
-      "much": "about +5.4 DK",
-      "score": 5.3743295019157085,
-      "min": 29.0,
-      "dk": 35.1,
-      "avg": 34.0
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
-     "date": "2026-11-29",
-     "dk": 28.0,
-     "min": 28,
-     "opp": "ORL",
-     "ha": "vs",
-     "res": "L",
-     "score": "108-101"
-    },
-    "game": "DEN at DET",
-    "time": "2026-12-01T00:00Z",
-    "team": "DET",
-    "player": "Paul Reed",
-    "status": "Questionable",
-    "reason": "Right Wrist Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 5900,
-    "min": 24.3,
-    "benefits": [
-     {
-      "player": "John Collins",
-      "salary": 5100,
-      "why": "subs in for him 28 of 76 times",
-      "much": "about +8.6 DK",
-      "score": 8.630123025405837,
-      "min": 24.1,
-      "dk": 23.2,
-      "avg": 22.1
-     }
-    ],
-    "estimate": true
    },
    {
     "last": {
@@ -1635,7 +1590,7 @@
       "much": "+21.7 DK without him (1 game)",
       "score": 21.7,
       "min": 34.4,
-      "dk": 44.6,
+      "dk": 44.5,
       "avg": 36.3
      },
      {
@@ -1717,7 +1672,7 @@
       "much": "+11.9 DK without him (4 games)",
       "score": 11.9,
       "min": 34.4,
-      "dk": 44.6,
+      "dk": 44.5,
       "avg": 36.3
      },
      {
@@ -1773,7 +1728,7 @@
       "much": "+10.5 DK without him (1 game)",
       "score": 10.5,
       "min": 17.2,
-      "dk": 14.2,
+      "dk": 14.1,
       "avg": 10.9
      },
      {
@@ -1818,8 +1773,8 @@
       "why": "started 4 of 4",
       "much": "+10.1 DK without him (4 games)",
       "score": 10.1,
-      "min": 21.6,
-      "dk": 15.6,
+      "min": 22.5,
+      "dk": 16.5,
       "avg": 12.7
      },
      {
@@ -1828,8 +1783,8 @@
       "why": "22 minutes, up from 12",
       "much": "+9.5 DK without him (4 games)",
       "score": 9.5,
-      "min": 14.7,
-      "dk": 9.4,
+      "min": 15.4,
+      "dk": 10.0,
       "avg": 9.5
      },
      {
@@ -1838,8 +1793,8 @@
       "why": "28 minutes, up from 24",
       "much": "+7.5 DK without him (3 games)",
       "score": 7.5,
-      "min": 24.2,
-      "dk": 22.2,
+      "min": 24.5,
+      "dk": 22.8,
       "avg": 23.0
      }
     ],
@@ -1875,7 +1830,7 @@
       "much": "+37.2 DK without him (1 game)",
       "score": 37.2,
       "min": 17.2,
-      "dk": 14.2,
+      "dk": 14.1,
       "avg": 10.9
      },
      {
@@ -1885,7 +1840,7 @@
       "much": "+31.9 DK without him (1 game)",
       "score": 31.9,
       "min": 31.0,
-      "dk": 38.5,
+      "dk": 38.4,
       "avg": 23.9
      },
      {
@@ -2067,8 +2022,8 @@
       "why": "17 minutes, up from 3",
       "much": "+17.5 DK without him (4 games)",
       "score": 17.5,
-      "min": 13.9,
-      "dk": 15.5,
+      "min": 17.3,
+      "dk": 19.1,
       "avg": null
      },
      {
@@ -2077,8 +2032,8 @@
       "why": "26 minutes, up from 17",
       "much": "+13.2 DK without him (4 games)",
       "score": 13.2,
-      "min": 26.2,
-      "dk": 27.6,
+      "min": 31.2,
+      "dk": 32.7,
       "avg": 22.0
      },
      {
@@ -2087,8 +2042,8 @@
       "why": "started 3 of 4",
       "much": "+12.4 DK without him (4 games)",
       "score": 12.4,
-      "min": 23.5,
-      "dk": 19.1,
+      "min": 27.9,
+      "dk": 22.7,
       "avg": 15.0
      }
     ],
@@ -2124,7 +2079,7 @@
       "much": "+17.4 DK without him (9 games)",
       "score": 17.4,
       "min": 23.4,
-      "dk": 27.4,
+      "dk": 27.5,
       "avg": 26.6
      },
      {
@@ -2134,7 +2089,7 @@
       "much": "+12.6 DK without him (9 games)",
       "score": 12.6,
       "min": 18.5,
-      "dk": 17.0,
+      "dk": 17.1,
       "avg": 14.0
      },
      {
@@ -2179,8 +2134,8 @@
       "why": "30 minutes, up from 26",
       "much": "+9.0 DK without him (16 games)",
       "score": 9.0,
-      "min": 29.0,
-      "dk": 35.1,
+      "min": 35.7,
+      "dk": 43.3,
       "avg": 34.0
      },
      {
@@ -2189,19 +2144,19 @@
       "why": "started 11 of 17",
       "much": "+8.8 DK without him (17 games)",
       "score": 8.8,
-      "min": 29.6,
-      "dk": 28.9,
+      "min": 34.7,
+      "dk": 33.8,
       "avg": 27.7
      },
      {
-      "player": "Isaiah Joe",
-      "salary": 5200,
-      "why": "22 minutes, up from 18",
-      "much": "+5.6 DK without him (7 games)",
-      "score": 5.6,
-      "min": 26.2,
-      "dk": 27.6,
-      "avg": 22.0
+      "player": "John Collins",
+      "salary": 5100,
+      "why": "started, 24 minutes (11/29)",
+      "much": "+8.1 DK projected vs. last 3",
+      "score": 8.05,
+      "min": 30.0,
+      "dk": 28.8,
+      "avg": 22.1
      }
     ],
     "estimate": false
@@ -2236,7 +2191,7 @@
       "much": "+5.9 DK without him (13 games)",
       "score": 5.9,
       "min": 30.7,
-      "dk": 41.3,
+      "dk": 41.4,
       "avg": 46.2
      }
     ],
@@ -2272,7 +2227,7 @@
       "much": "+15.5 DK without him (17 games)",
       "score": 15.5,
       "min": 22.2,
-      "dk": 18.3,
+      "dk": 18.4,
       "avg": 14.9
      },
      {
@@ -2328,7 +2283,7 @@
       "much": "+15.5 DK without him (17 games)",
       "score": 15.5,
       "min": 22.2,
-      "dk": 18.3,
+      "dk": 18.4,
       "avg": 14.9
      },
      {
@@ -2404,7 +2359,7 @@
       "much": "+8.0 DK without him (2 games)",
       "score": 8.0,
       "min": 22.8,
-      "dk": 24.3,
+      "dk": 24.2,
       "avg": 21.0
      }
     ],
@@ -2440,7 +2395,7 @@
       "much": "+9.2 DK without him (5 games)",
       "score": 9.2,
       "min": 28.0,
-      "dk": 34.1,
+      "dk": 34.2,
       "avg": 29.5
      },
      {
@@ -2496,7 +2451,7 @@
       "much": "+15.5 DK without him (17 games)",
       "score": 15.5,
       "min": 22.2,
-      "dk": 18.3,
+      "dk": 18.4,
       "avg": 14.9
      },
      {
@@ -2562,7 +2517,7 @@
       "much": "+7.9 DK without him (11 games)",
       "score": 7.9,
       "min": 22.2,
-      "dk": 18.3,
+      "dk": 18.4,
       "avg": 14.9
      },
      {
@@ -2608,7 +2563,7 @@
       "much": "+5.9 DK without him (2 games)",
       "score": 5.9,
       "min": 28.0,
-      "dk": 34.1,
+      "dk": 34.2,
       "avg": 29.5
      }
     ],
@@ -2668,8 +2623,8 @@
       "why": "32 minutes, up from 27",
       "much": "+5.9 DK without him (12 games)",
       "score": 5.9,
-      "min": 26.7,
-      "dk": 31.2,
+      "min": 27.0,
+      "dk": 31.7,
       "avg": 37.1
      },
      {
@@ -2678,8 +2633,8 @@
       "why": "19 minutes, up from 14",
       "much": "+5.9 DK without him (14 games)",
       "score": 5.9,
-      "min": 15.0,
-      "dk": 13.1,
+      "min": 15.4,
+      "dk": 13.5,
       "avg": 15.9
      }
     ],
