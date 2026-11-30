@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "5:53 PM ET",
+ "updated": "6:02 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "5:25 AM",
@@ -23,26 +23,38 @@
     "DEN": {
      "out": [
       {
-       "player": "Spencer Jones",
-       "min": 16.7
+       "player": "Jamal Murray",
+       "min": 35.0
+      },
+      {
+       "player": "Christian Braun",
+       "min": 30.7
+      },
+      {
+       "player": "Aaron Gordon",
+       "min": 27.7
+      },
+      {
+       "player": "DeMar DeRozan",
+       "min": 20.0
       }
      ],
      "q": [
       {
        "player": "Jamal Murray",
-       "min": 34.6
+       "min": 35.2
       },
       {
        "player": "Christian Braun",
-       "min": 32.9
+       "min": 32.3
       },
       {
        "player": "Aaron Gordon",
-       "min": 25.8
+       "min": 22.7
       },
       {
        "player": "DeMar DeRozan",
-       "min": 23.7
+       "min": 23.5
       }
      ]
     },
@@ -73,7 +85,7 @@
      ]
     }
    },
-   "key": "Cade Cunningham and Jalen Duren are out, so EJ Harkless and Isaiah Joe and Javonte Green should play more than usual."
+   "key": "Jamal Murray and Christian Braun are out, so Bryce Hopkins and Nikola Jokic and Tyus Jones should play more than usual."
   },
   {
    "away": "WAS",
@@ -642,6 +654,79 @@
  ],
  "sits": [
   {
+   "team": "DEN",
+   "outs": [
+    {
+     "player": "Jamal Murray",
+     "min": 35.0,
+     "note": "Listed out. Questionable (NBA injury report, 05:45 PM).",
+     "new": true
+    },
+    {
+     "player": "Christian Braun",
+     "min": 30.7,
+     "note": "Listed out. Questionable: Illness (NBA injury report, 05:45 PM).",
+     "new": true
+    },
+    {
+     "player": "Aaron Gordon",
+     "min": 27.7,
+     "note": "Listed out. Questionable (NBA injury report, 05:45 PM).",
+     "new": true
+    },
+    {
+     "player": "DeMar DeRozan",
+     "min": 20.0,
+     "note": "Listed out. Questionable: Low Back Spasms (NBA injury report, 05:45 PM).",
+     "new": true
+    },
+    {
+     "player": "Spencer Jones",
+     "min": 16.7,
+     "note": "Ruled out tonight (left thumb sprain).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 130.1,
+   "benefits": [
+    {
+     "player": "Bryce Hopkins",
+     "salary": 3000,
+     "why": "28 minutes, up from 11",
+     "much": "+22.9 DK without them (1 game)",
+     "score": 22.9,
+     "min": 11.7,
+     "dk": 7.6,
+     "avg": 8.0
+    },
+    {
+     "player": "Nikola Jokic",
+     "salary": 11700,
+     "why": "same minutes, more production",
+     "much": "+13.5 DK without them (1 game)",
+     "score": 13.5,
+     "min": 36.2,
+     "dk": 55.6,
+     "avg": 56.2
+    },
+    {
+     "player": "Tyus Jones",
+     "salary": 3000,
+     "why": "18 minutes, up from 10",
+     "much": "+12.6 DK without them (1 game)",
+     "score": 12.6,
+     "min": 13.3,
+     "dk": 8.8,
+     "avg": 6.9
+    }
+   ],
+   "split_of": [
+    "DeMar DeRozan",
+    "Spencer Jones"
+   ]
+  },
+  {
    "team": "SAS",
    "outs": [
     {
@@ -808,44 +893,6 @@
    ],
    "split_of": [
     "Myles Turner"
-   ]
-  },
-  {
-   "team": "DEN",
-   "outs": [
-    {
-     "player": "Spencer Jones",
-     "min": 16.7,
-     "note": "Ruled out tonight (left thumb sprain).",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 16.7,
-   "benefits": [
-    {
-     "player": "Trevon Brazile",
-     "salary": 3000,
-     "why": "22 minutes, up from 13",
-     "much": "+10.5 DK without him (7 games)",
-     "score": 10.5,
-     "min": 19.2,
-     "dk": 15.3,
-     "avg": 13.1
-    },
-    {
-     "player": "Bryce Hopkins",
-     "salary": 3000,
-     "why": "19 minutes, up from 3",
-     "much": "+8.8 DK without him (5 games)",
-     "score": 8.8,
-     "min": 16.0,
-     "dk": 10.4,
-     "avg": 8.0
-    }
-   ],
-   "split_of": [
-    "Spencer Jones"
    ]
   },
   {
@@ -1040,32 +1087,32 @@
   {
    "player": "Stephon Castle",
    "team": "SAS",
-   "own": 31.8,
+   "own": 31.9,
    "dk": 44.5,
    "salary": 8200
   }
  ],
  "leverage": [
   {
+   "player": "Tyler Herro",
+   "team": "MIL",
+   "own": 9.1,
+   "dk": 42.6,
+   "salary": 8000
+  },
+  {
    "player": "Walker Kessler",
    "team": "LAL",
-   "own": 6.7,
+   "own": 5.4,
    "dk": 37.8,
    "salary": 7200
   },
   {
    "player": "Kyle Kuzma",
    "team": "MIL",
-   "own": 5.7,
+   "own": 3.4,
    "dk": 27.8,
    "salary": 5300
-  },
-  {
-   "player": "Jaime Jaquez Jr",
-   "team": "MIL",
-   "own": 7.0,
-   "dk": 29.7,
-   "salary": 5700
   }
  ],
  "last": {
@@ -1173,8 +1220,8 @@
   ]
  },
  "injuries": {
-  "report": "05:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_45PM.pdf",
+  "report": "06:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1206,8 +1253,8 @@
       "why": "22 minutes, up from 13",
       "much": "+10.5 DK without him (7 games)",
       "score": 10.5,
-      "min": 19.2,
-      "dk": 15.3,
+      "min": 14.7,
+      "dk": 11.7,
       "avg": 13.1
      },
      {
@@ -1216,8 +1263,8 @@
       "why": "19 minutes, up from 3",
       "much": "+8.8 DK without him (5 games)",
       "score": 8.8,
-      "min": 16.0,
-      "dk": 10.4,
+      "min": 11.7,
+      "dk": 7.6,
       "avg": 8.0
      }
     ],
@@ -1251,9 +1298,9 @@
       "salary": 3000,
       "why": "subs in for him 22 of 50 times",
       "much": "about +10.2 DK",
-      "score": 10.185826771653545,
-      "min": 12.7,
-      "dk": 8.4,
+      "score": 10.189473684210526,
+      "min": 13.3,
+      "dk": 8.8,
       "avg": 6.9
      }
     ],
@@ -1287,9 +1334,9 @@
       "salary": 3000,
       "why": "subs in for him 11 of 54 times",
       "much": "about +5.0 DK",
-      "score": 4.9780092592592595,
-      "min": 19.2,
-      "dk": 15.3,
+      "score": 4.972033257747544,
+      "min": 14.7,
+      "dk": 11.7,
       "avg": 13.1
      }
     ],
@@ -1379,9 +1426,9 @@
       "salary": 3000,
       "why": "subs in for him 20 of 56 times",
       "much": "about +7.9 DK",
-      "score": 7.87388392857143,
-      "min": 19.2,
-      "dk": 15.3,
+      "score": 7.864431486880467,
+      "min": 14.7,
+      "dk": 11.7,
       "avg": 13.1
      }
     ],
@@ -1488,8 +1535,8 @@
       "why": "28 minutes, up from 11",
       "much": "+22.9 DK without him (1 game)",
       "score": 22.9,
-      "min": 16.0,
-      "dk": 10.4,
+      "min": 11.7,
+      "dk": 7.6,
       "avg": 8.0
      },
      {
@@ -1498,8 +1545,8 @@
       "why": "same minutes, more production",
       "much": "+13.5 DK without him (1 game)",
       "score": 13.5,
-      "min": 34.3,
-      "dk": 52.7,
+      "min": 36.2,
+      "dk": 55.6,
       "avg": 56.2
      },
      {
@@ -1508,8 +1555,8 @@
       "why": "18 minutes, up from 10",
       "much": "+12.6 DK without him (1 game)",
       "score": 12.6,
-      "min": 12.7,
-      "dk": 8.4,
+      "min": 13.3,
+      "dk": 8.8,
       "avg": 6.9
      }
     ],
