@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "updated": "7:02 PM ET",
+ "updated": "7:17 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "5:25 AM",
@@ -206,16 +206,15 @@
     "MIL": {
      "out": [
       {
+       "player": "Jaime Jaquez Jr",
+       "min": 31.7
+      },
+      {
        "player": "Myles Turner",
        "min": 23.3
       }
      ],
-     "q": [
-      {
-       "player": "Jaime Jaquez Jr",
-       "min": 29.7
-      }
-     ]
+     "q": []
     }
    },
    "key": "Victor Wembanyama and Dylan Harper are out, so Luke Kornet and Stephon Castle and Julian Champagnie should play more than usual."
@@ -317,6 +316,30 @@
  ],
  "changed": [
   {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:18 PM"
+  },
+  {
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Ankle Sprain",
+   "time": "7:18 PM"
+  },
+  {
+   "player": "Daniel Gafford",
+   "team": "DAL",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Right Shoulder Stinger",
+   "time": "7:18 PM"
+  },
+  {
    "player": "Trey Murphy III",
    "team": "NOP",
    "status": "Out",
@@ -371,30 +394,6 @@
    "was": "Questionable",
    "why": "Right Wrist Sprain",
    "time": "6:48 PM"
-  },
-  {
-   "player": "Kevin Huerter",
-   "team": "DET",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Calf Contusion",
-   "time": "6:48 PM"
-  },
-  {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "",
-   "time": "6:18 PM"
-  },
-  {
-   "player": "Aaron Gordon",
-   "team": "DEN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "",
-   "time": "6:18 PM"
   }
  ],
  "chg": [
@@ -542,6 +541,27 @@
    "size": 27.3
   },
   {
+   "key": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "head": "Jaime Jaquez Jr. OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Ousmane Dieng",
+     "salary": 4000,
+     "much": "+37.2 DK without him (1 game)"
+    },
+    {
+     "player": "Kel'El Ware",
+     "salary": 6000,
+     "much": "+31.9 DK without him (1 game)"
+    }
+   ],
+   "time": "7:18 PM",
+   "size": 26.9
+  },
+  {
    "key": "Aaron Gordon",
    "team": "DEN",
    "head": "Aaron Gordon OUT",
@@ -610,6 +630,27 @@
    "size": 19.9
   },
   {
+   "key": "Caleb Martin",
+   "team": "DAL",
+   "head": "Caleb Martin OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Max Christie",
+     "salary": 3700,
+     "much": "+10.1 DK without him (4 games)"
+    },
+    {
+     "player": "Marcus Sasser",
+     "salary": 3300,
+     "much": "+9.5 DK without him (4 games)"
+    }
+   ],
+   "time": "7:18 PM",
+   "size": 18.2
+  },
+  {
    "key": "DeMar DeRozan",
    "team": "DEN",
    "head": "DeMar DeRozan OUT",
@@ -645,27 +686,6 @@
    ],
    "time": "7:04 PM",
    "size": 15.7
-  },
-  {
-   "key": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "head": "Jaime Jaquez Jr. QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ousmane Dieng",
-     "salary": 4000,
-     "much": "+37.2 DK without him (1 game)"
-    },
-    {
-     "player": "Kel'El Ware",
-     "salary": 6000,
-     "much": "+31.9 DK without him (1 game)"
-    }
-   ],
-   "time": "2:55 PM",
-   "size": 13.4
   },
   {
    "key": "Spencer Jones",
@@ -975,6 +995,60 @@
    ]
   },
   {
+   "team": "MIL",
+   "outs": [
+    {
+     "player": "Jaime Jaquez Jr",
+     "min": 31.7,
+     "note": "Jaime Jaquez Jr. was moved from questionable to out for tonight on the NBA's 07:15 PM injury report. He had averaged 28 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Myles Turner",
+     "min": 23.3,
+     "note": "Myles Turner was ruled out with a right MCL sprain, and the show said he looks set to miss a couple of weeks. He left early on Nov. 28 against Oklahoma City after only 15 minutes.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 55.0,
+   "benefits": [
+    {
+     "player": "Ousmane Dieng",
+     "salary": 4000,
+     "why": "28 minutes, up from 12",
+     "much": "+37.2 DK without them (1 game)",
+     "score": 37.2,
+     "min": 18.2,
+     "dk": 15.0,
+     "avg": 10.9
+    },
+    {
+     "player": "Kel'El Ware",
+     "salary": 6000,
+     "why": "31 minutes, up from 19",
+     "much": "+31.9 DK without them (1 game)",
+     "score": 31.9,
+     "min": 31.0,
+     "dk": 38.4,
+     "avg": 23.9
+    },
+    {
+     "player": "Ryan Rollins",
+     "salary": 6100,
+     "why": "38 minutes, up from 24",
+     "much": "+21.9 DK without them (1 game)",
+     "score": 21.9,
+     "min": 30.0,
+     "dk": 32.3,
+     "avg": 25.3
+    }
+   ],
+   "split_of": [
+    "Jaime Jaquez Jr"
+   ]
+  },
+  {
    "team": "BOS",
    "outs": [
     {
@@ -1000,54 +1074,6 @@
    ],
    "split_of": [
     "Paul George"
-   ]
-  },
-  {
-   "team": "DAL",
-   "outs": [
-    {
-     "player": "Caleb Martin",
-     "min": 24.3,
-     "note": "Caleb Martin is doubtful for Monday with a left ankle sprain after leaving the 11/27 game early. The show said his absence makes Naji Marshall a strong value play.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 24.3,
-   "benefits": [
-    {
-     "player": "Max Christie",
-     "salary": 3700,
-     "why": "started 4 of 4",
-     "much": "+10.1 DK without him (4 games)",
-     "score": 10.1,
-     "min": 22.5,
-     "dk": 16.5,
-     "avg": 12.7
-    },
-    {
-     "player": "Marcus Sasser",
-     "salary": 3300,
-     "why": "22 minutes, up from 12",
-     "much": "+9.5 DK without him (4 games)",
-     "score": 9.5,
-     "min": 15.4,
-     "dk": 10.0,
-     "avg": 9.5
-    },
-    {
-     "player": "Naji Marshall",
-     "salary": 5000,
-     "why": "28 minutes, up from 24",
-     "much": "+7.5 DK without him (3 games)",
-     "score": 7.5,
-     "min": 24.5,
-     "dk": 22.8,
-     "avg": 23.0
-    }
-   ],
-   "split_of": [
-    "Caleb Martin"
    ]
   }
  ],
@@ -1180,18 +1206,18 @@
    "salary": 3000
   },
   {
+   "player": "Kyle Kuzma",
+   "team": "MIL",
+   "own": 3.4,
+   "dk": 30.6,
+   "salary": 5300
+  },
+  {
    "player": "Benedict Mathurin",
    "team": "NOP",
    "own": 1.1,
    "dk": 21.2,
    "salary": 3800
-  },
-  {
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "own": 1.1,
-   "dk": 27.0,
-   "salary": 4900
   }
  ],
  "last": {
@@ -1277,11 +1303,6 @@
   ],
   "injuries": [
    {
-    "player": "Caleb Martin",
-    "team": "DAL",
-    "text": "Caleb Martin is doubtful for Monday with a left ankle sprain after leaving the 11/27 game early. The show said his absence makes Naji Marshall a strong value play."
-   },
-   {
     "player": "Deni Avdija",
     "team": "POR",
     "text": "Deni Avdija went down clutching the back of his right knee at the end of the first half on Sunday after taking a knee to the thigh. He tried to warm up at halftime but left again and did not return; Portland called it a quad contusion."
@@ -1299,8 +1320,8 @@
   ]
  },
  "injuries": {
-  "report": "07:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_00PM.pdf",
+  "report": "07:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1718,6 +1739,62 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 39.2,
+     "min": 35,
+     "opp": "DET",
+     "ha": "@",
+     "res": "L",
+     "score": "113-98"
+    },
+    "game": "SAS at MIL",
+    "time": "2026-12-01T01:00Z",
+    "team": "MIL",
+    "player": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:18 PM",
+    "salary": 5700,
+    "min": 31.7,
+    "benefits": [
+     {
+      "player": "Ousmane Dieng",
+      "salary": 4000,
+      "why": "28 minutes, up from 12",
+      "much": "+37.2 DK without him (1 game)",
+      "score": 37.2,
+      "min": 18.2,
+      "dk": 15.0,
+      "avg": 10.9
+     },
+     {
+      "player": "Kel'El Ware",
+      "salary": 6000,
+      "why": "31 minutes, up from 19",
+      "much": "+31.9 DK without him (1 game)",
+      "score": 31.9,
+      "min": 31.0,
+      "dk": 38.4,
+      "avg": 23.9
+     },
+     {
+      "player": "Ryan Rollins",
+      "salary": 6100,
+      "why": "38 minutes, up from 24",
+      "much": "+21.9 DK without him (1 game)",
+      "score": 21.9,
+      "min": 30.0,
+      "dk": 32.3,
+      "avg": 25.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-29",
      "dk": 22.8,
      "min": 26,
@@ -1810,52 +1887,6 @@
    },
    {
     "last": {
-     "date": "2026-11-28",
-     "dk": 16.8,
-     "min": 15,
-     "opp": "OKC",
-     "ha": "vs",
-     "res": "W",
-     "score": "119-111"
-    },
-    "game": "SAS at MIL",
-    "time": "2026-12-01T01:00Z",
-    "team": "MIL",
-    "player": "Myles Turner",
-    "status": "Out",
-    "reason": "Right MCL Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 5200,
-    "min": 23.3,
-    "benefits": [
-     {
-      "player": "Ousmane Dieng",
-      "salary": 4000,
-      "why": "18 minutes, up from 13",
-      "much": "+10.5 DK without him (1 game)",
-      "score": 10.5,
-      "min": 17.2,
-      "dk": 14.1,
-      "avg": 10.9
-     },
-     {
-      "player": "Nate Ament",
-      "salary": 4200,
-      "why": "started 2 of 2",
-      "much": "+7.5 DK without him (2 games)",
-      "score": 7.5,
-      "min": 16.2,
-      "dk": 11.7,
-      "avg": 13.2
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-27",
      "dk": 16.8,
      "min": 14,
@@ -1868,12 +1899,12 @@
     "time": "2026-12-01T01:00Z",
     "team": "DAL",
     "player": "Caleb Martin",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Ankle Sprain",
     "new": true,
-    "was": "Available",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:18 PM",
     "salary": 4400,
     "min": 24.3,
     "benefits": [
@@ -1912,56 +1943,46 @@
    },
    {
     "last": {
-     "date": "2026-11-27",
-     "dk": 39.2,
-     "min": 35,
-     "opp": "DET",
-     "ha": "@",
-     "res": "L",
-     "score": "113-98"
+     "date": "2026-11-28",
+     "dk": 16.8,
+     "min": 15,
+     "opp": "OKC",
+     "ha": "vs",
+     "res": "W",
+     "score": "119-111"
     },
     "game": "SAS at MIL",
     "time": "2026-12-01T01:00Z",
     "team": "MIL",
-    "player": "Jaime Jaquez Jr.",
-    "status": "Questionable",
-    "reason": "",
+    "player": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
     "new": true,
-    "was": "Out",
+    "was": "",
     "known": true,
-    "changed_at": "2:55 PM",
-    "salary": 5700,
-    "min": 31.7,
+    "changed_at": "",
+    "salary": 5200,
+    "min": 23.3,
     "benefits": [
      {
       "player": "Ousmane Dieng",
       "salary": 4000,
-      "why": "28 minutes, up from 12",
-      "much": "+37.2 DK without him (1 game)",
-      "score": 37.2,
-      "min": 17.2,
-      "dk": 14.1,
+      "why": "18 minutes, up from 13",
+      "much": "+10.5 DK without him (1 game)",
+      "score": 10.5,
+      "min": 18.2,
+      "dk": 15.0,
       "avg": 10.9
      },
      {
-      "player": "Kel'El Ware",
-      "salary": 6000,
-      "why": "31 minutes, up from 19",
-      "much": "+31.9 DK without him (1 game)",
-      "score": 31.9,
-      "min": 31.0,
-      "dk": 38.4,
-      "avg": 23.9
-     },
-     {
-      "player": "Ryan Rollins",
-      "salary": 6100,
-      "why": "38 minutes, up from 24",
-      "much": "+21.9 DK without him (1 game)",
-      "score": 21.9,
-      "min": 27.2,
-      "dk": 29.3,
-      "avg": 25.3
+      "player": "Nate Ament",
+      "salary": 4200,
+      "why": "started 2 of 2",
+      "much": "+7.5 DK without him (2 games)",
+      "score": 7.5,
+      "min": 17.8,
+      "dk": 12.7,
+      "avg": 13.2
      }
     ],
     "estimate": false
@@ -2036,12 +2057,12 @@
     "time": "2026-12-01T01:00Z",
     "team": "DAL",
     "player": "Daniel Gafford",
-    "status": "Probable",
+    "status": "Available",
     "reason": "Right Shoulder Stinger",
     "new": true,
-    "was": "Questionable",
+    "was": "Probable",
     "known": true,
-    "changed_at": "1:55 PM",
+    "changed_at": "7:18 PM",
     "salary": 5100,
     "min": 25.3,
     "benefits": [],
