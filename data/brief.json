@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "updated": "6:56 PM ET",
- "games": 6,
+ "updated": "7:02 PM ET",
+ "games": 7,
  "pending": [],
  "first_report": "5:25 AM",
  "cards": [
@@ -104,7 +104,7 @@
    "away": "OKC",
    "home": "BKN",
    "time": "2026-12-01T00:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 225.5,
    "fav": "OKC",
    "line": 9.5,
@@ -155,7 +155,7 @@
    "away": "LAL",
    "home": "HOU",
    "time": "2026-12-01T00:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 221.5,
    "fav": "HOU",
    "line": 5.5,
@@ -187,7 +187,6 @@
    "away_pts": 118.0,
    "home_pts": 109.5,
    "tags": [
-    "Highest total",
     "SAS on a back-to-back"
    ],
    "teams": {
@@ -202,12 +201,7 @@
        "min": 28.7
       }
      ],
-     "q": [
-      {
-       "player": "Keldon Johnson",
-       "min": 24.3
-      }
-     ]
+     "q": []
     },
     "MIL": {
      "out": [
@@ -270,9 +264,98 @@
     }
    },
    "key": "Paul George is out, so Baylor Scheierman should play more than usual."
+  },
+  {
+   "away": "NOP",
+   "home": "SAC",
+   "time": "2026-12-01T03:00Z",
+   "slate": "main",
+   "ou": 230.5,
+   "fav": "NOP",
+   "line": 1.5,
+   "away_pts": 116.0,
+   "home_pts": 114.5,
+   "tags": [
+    "Highest total",
+    "Close game",
+    "Both teams on a back-to-back"
+   ],
+   "teams": {
+    "NOP": {
+     "out": [
+      {
+       "player": "Trey Murphy III",
+       "min": 34.7
+      },
+      {
+       "player": "Herbert Jones",
+       "min": 29.0
+      },
+      {
+       "player": "Dejounte Murray",
+       "min": 24.7
+      },
+      {
+       "player": "Yves Missi",
+       "min": 21.7
+      }
+     ],
+     "q": []
+    },
+    "SAC": {
+     "out": [
+      {
+       "player": "Zach LaVine",
+       "min": 33.0
+      }
+     ],
+     "q": []
+    }
+   },
+   "key": "Trey Murphy III and Herbert Jones are out, so Saddiq Bey and Jeremiah Fears and Derik Queen should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Trey Murphy III",
+   "team": "NOP",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Yves Missi",
+   "team": "NOP",
+   "status": "Out",
+   "was": "",
+   "why": "Left Knee Soreness",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Probable",
+   "was": "Out",
+   "why": "Left Plantar Fasciitis",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Herbert Jones",
+   "team": "NOP",
+   "status": "Out",
+   "was": "",
+   "why": "Right Knee Tendinitis",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Keldon Johnson",
+   "team": "SAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "-",
+   "time": "7:04 PM"
+  },
   {
    "player": "Duncan Robinson",
    "team": "DET",
@@ -312,46 +395,6 @@
    "was": "Questionable",
    "why": "",
    "time": "6:18 PM"
-  },
-  {
-   "player": "DeMar DeRozan",
-   "team": "DEN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Low Back Spasms",
-   "time": "6:18 PM"
-  },
-  {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:18 PM"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "status": "Questionable",
-   "was": "Out",
-   "why": "",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Victor Wembanyama",
-   "team": "SAS",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Keldon Johnson",
-   "team": "SAS",
-   "status": "Questionable",
-   "was": "Available",
-   "why": "Left Knee Soreness",
-   "time": "2:55 PM"
   }
  ],
  "chg": [
@@ -428,6 +471,22 @@
    ],
    "time": "2:55 PM",
    "size": 33.6
+  },
+  {
+   "key": "Trey Murphy III",
+   "team": "NOP",
+   "head": "Trey Murphy III OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Derik Queen",
+     "salary": 5400,
+     "much": "+5.0 DK projected vs. last 3"
+    }
+   ],
+   "time": "7:04 PM",
+   "size": 31.5
   },
   {
    "key": "Christian Braun",
@@ -509,6 +568,22 @@
    "size": 23.1
   },
   {
+   "key": "Yves Missi",
+   "team": "NOP",
+   "head": "Yves Missi OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Karlo Matkovic",
+     "salary": 3100,
+     "much": "+9.0 DK without him (11 games)"
+    }
+   ],
+   "time": "7:04 PM",
+   "size": 22.1
+  },
+  {
    "key": "Kevin Huerter",
    "team": "DET",
    "head": "Kevin Huerter OUT",
@@ -523,6 +598,16 @@
    ],
    "time": "6:48 PM",
    "size": 21.3
+  },
+  {
+   "key": "SAS",
+   "team": "SAS",
+   "head": "Johnson CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "7:04 PM",
+   "size": 19.9
   },
   {
    "key": "DeMar DeRozan",
@@ -546,6 +631,22 @@
    "size": 16.6
   },
   {
+   "key": "Herbert Jones",
+   "team": "NOP",
+   "head": "Herbert Jones OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Saddiq Bey",
+     "salary": 6200,
+     "much": "+12.7 DK projected vs. last 3"
+    }
+   ],
+   "time": "7:04 PM",
+   "size": 15.7
+  },
+  {
    "key": "Jaime Jaquez Jr.",
    "team": "MIL",
    "head": "Jaime Jaquez Jr. QUESTIONABLE",
@@ -565,27 +666,6 @@
    ],
    "time": "2:55 PM",
    "size": 13.4
-  },
-  {
-   "key": "Keldon Johnson",
-   "team": "SAS",
-   "head": "Keldon Johnson QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Julian Champagnie",
-     "salary": 5200,
-     "much": "about +10.2 DK if he sits (estimate)"
-    },
-    {
-     "player": "Harrison Barnes",
-     "salary": 3700,
-     "much": "about +5.6 DK if he sits (estimate)"
-    }
-   ],
-   "time": "2:55 PM",
-   "size": 9.9
   },
   {
    "key": "Spencer Jones",
@@ -702,6 +782,74 @@
    "split_of": [
     "DeMar DeRozan",
     "Spencer Jones"
+   ]
+  },
+  {
+   "team": "NOP",
+   "outs": [
+    {
+     "player": "Trey Murphy III",
+     "min": 34.7,
+     "note": "Ruled out tonight.",
+     "new": true
+    },
+    {
+     "player": "Herbert Jones",
+     "min": 29.0,
+     "note": "Ruled out tonight (right knee tendinitis).",
+     "new": true
+    },
+    {
+     "player": "Dejounte Murray",
+     "min": 24.7,
+     "note": "Ruled out tonight (left ankle sprain).",
+     "new": false
+    },
+    {
+     "player": "Yves Missi",
+     "min": 21.7,
+     "note": "Ruled out tonight (left knee soreness).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 110.1,
+   "benefits": [
+    {
+     "player": "Saddiq Bey",
+     "salary": 6200,
+     "why": "started that game",
+     "much": "+22.1 DK without them (1 game)",
+     "score": 22.1,
+     "min": 41.6,
+     "dk": 38.8,
+     "avg": 28.0
+    },
+    {
+     "player": "Jeremiah Fears",
+     "salary": 7400,
+     "why": "34 minutes, up from 31",
+     "much": "+7.2 DK without them (1 game)",
+     "score": 7.2,
+     "min": 34.5,
+     "dk": 37.8,
+     "avg": 32.9
+    },
+    {
+     "player": "Derik Queen",
+     "salary": 5400,
+     "why": "started, 35 minutes (11/21)",
+     "much": "+5.0 DK projected vs. last 3",
+     "score": 5.049999999999997,
+     "min": 30.8,
+     "dk": 38.8,
+     "avg": 27.6
+    }
+   ],
+   "split_of": [
+    "Trey Murphy III",
+    "Dejounte Murray",
+    "Yves Missi"
    ]
   },
   {
@@ -901,44 +1049,6 @@
    "split_of": [
     "Caleb Martin"
    ]
-  },
-  {
-   "team": "MIL",
-   "outs": [
-    {
-     "player": "Myles Turner",
-     "min": 23.3,
-     "note": "Myles Turner was ruled out with a right MCL sprain, and the show said he looks set to miss a couple of weeks. He left early on Nov. 28 against Oklahoma City after only 15 minutes.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 23.3,
-   "benefits": [
-    {
-     "player": "Ousmane Dieng",
-     "salary": 4000,
-     "why": "18 minutes, up from 13",
-     "much": "+10.5 DK without him (1 game)",
-     "score": 10.5,
-     "min": 17.2,
-     "dk": 14.1,
-     "avg": 10.9
-    },
-    {
-     "player": "Nate Ament",
-     "salary": 4200,
-     "why": "started 2 of 2",
-     "much": "+7.5 DK without him (2 games)",
-     "score": 7.5,
-     "min": 16.2,
-     "dk": 11.7,
-     "avg": 13.2
-    }
-   ],
-   "split_of": [
-    "Myles Turner"
-   ]
   }
  ],
  "hot": [
@@ -1033,55 +1143,55 @@
  ],
  "chalk": [
   {
-   "player": "Trevon Brazile",
-   "team": "DEN",
-   "own": 38.0,
-   "dk": 20.3,
-   "salary": 3000
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "own": 40.0,
+   "dk": 57.7,
+   "salary": 12000
   },
   {
-   "player": "Day'Ron Sharpe",
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "own": 40.0,
+   "dk": 44.0,
+   "salary": 9500
+  },
+  {
+   "player": "Keon Ellis",
    "team": "BKN",
-   "own": 37.0,
-   "dk": 34.2,
-   "salary": 6000
+   "own": 40.0,
+   "dk": 13.6,
+   "salary": 3400
   },
   {
-   "player": "Mikel Brown Jr.",
-   "team": "BKN",
-   "own": 37.0,
-   "dk": 23.1,
-   "salary": 4700
-  },
-  {
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "own": 36.6,
-   "dk": 20.1,
-   "salary": 3500
+   "player": "Jabari Smith",
+   "team": "HOU",
+   "own": 39.3,
+   "dk": 26.0,
+   "salary": 6300
   }
  ],
  "leverage": [
   {
    "player": "Bryce Hopkins",
    "team": "DEN",
-   "own": 0.9,
+   "own": 1.1,
    "dk": 23.1,
    "salary": 3000
   },
   {
-   "player": "Duncan Robinson",
-   "team": "DET",
-   "own": 3.7,
-   "dk": 27.0,
-   "salary": 4900
+   "player": "Benedict Mathurin",
+   "team": "NOP",
+   "own": 1.1,
+   "dk": 21.2,
+   "salary": 3800
   },
   {
-   "player": "PJ Washington",
-   "team": "DAL",
-   "own": 0.9,
-   "dk": 28.9,
-   "salary": 5400
+   "player": "Duncan Robinson",
+   "team": "DET",
+   "own": 1.1,
+   "dk": 27.0,
+   "salary": 4900
   }
  ],
  "last": {
@@ -1189,8 +1299,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1213,7 +1323,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:18 PM",
-    "salary": 8700,
+    "salary": null,
     "min": 35.0,
     "benefits": [
      {
@@ -1249,7 +1359,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:18 PM",
-    "salary": 5900,
+    "salary": null,
     "min": 30.7,
     "benefits": [
      {
@@ -1285,7 +1395,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:18 PM",
-    "salary": 5500,
+    "salary": null,
     "min": 27.7,
     "benefits": [
      {
@@ -1321,7 +1431,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:48 PM",
-    "salary": 5600,
+    "salary": null,
     "min": 27.7,
     "benefits": [
      {
@@ -1357,7 +1467,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:48 PM",
-    "salary": 5900,
+    "salary": null,
     "min": 24.3,
     "benefits": [
      {
@@ -1393,7 +1503,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:18 PM",
-    "salary": 4200,
+    "salary": null,
     "min": 20.0,
     "benefits": [
      {
@@ -1449,7 +1559,7 @@
     "was": "",
     "known": true,
     "changed_at": "1:55 PM",
-    "salary": 3300,
+    "salary": null,
     "min": 16.7,
     "benefits": [
      {
@@ -1858,62 +1968,6 @@
    },
    {
     "last": {
-     "date": "2026-11-29",
-     "dk": 14.5,
-     "min": 21,
-     "opp": "BOS",
-     "ha": "vs",
-     "res": "W",
-     "score": "126-105"
-    },
-    "game": "SAS at MIL",
-    "time": "2026-12-01T01:00Z",
-    "team": "SAS",
-    "player": "Keldon Johnson",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "2:55 PM",
-    "salary": 4800,
-    "min": 24.3,
-    "benefits": [
-     {
-      "player": "Julian Champagnie",
-      "salary": 5200,
-      "why": "plays his position (F), 31 minutes tonight",
-      "much": "about +10.2 DK",
-      "score": 10.162745098039215,
-      "min": 30.8,
-      "dk": 28.4,
-      "avg": 22.6
-     },
-     {
-      "player": "Harrison Barnes",
-      "salary": 3700,
-      "why": "plays his position (F), 23 minutes tonight",
-      "much": "about +5.6 DK",
-      "score": 5.582352941176471,
-      "min": 23.0,
-      "dk": 15.6,
-      "avg": 8.4
-     },
-     {
-      "player": "Carter Bryant",
-      "salary": 3300,
-      "why": "plays his position (F), 14 minutes tonight",
-      "much": "about +4.0 DK",
-      "score": 3.972058823529411,
-      "min": 14.2,
-      "dk": 11.1,
-      "avg": 8.3
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
      "date": "2026-11-18",
      "dk": 11.5,
      "min": 16,
@@ -1995,6 +2049,164 @@
    },
    {
     "last": {
+     "date": "2026-11-29",
+     "dk": 14.5,
+     "min": 21,
+     "opp": "BOS",
+     "ha": "vs",
+     "res": "W",
+     "score": "126-105"
+    },
+    "game": "SAS at MIL",
+    "time": "2026-12-01T01:00Z",
+    "team": "SAS",
+    "player": "Keldon Johnson",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 4800,
+    "min": 24.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 44.8,
+     "min": 35,
+     "opp": "POR",
+     "ha": "@",
+     "res": "L",
+     "score": "112-109"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "NOP",
+    "player": "Trey Murphy III",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 6900,
+    "min": 34.7,
+    "benefits": [
+     {
+      "player": "Derik Queen",
+      "salary": 5400,
+      "why": "started, 35 minutes (11/21)",
+      "much": "+5.0 DK projected vs. last 3",
+      "score": 5.049999999999997,
+      "min": 30.8,
+      "dk": 38.8,
+      "avg": 27.6
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 14.8,
+     "min": 32,
+     "opp": "POR",
+     "ha": "@",
+     "res": "L",
+     "score": "112-109"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "NOP",
+    "player": "Herbert Jones",
+    "status": "Out",
+    "reason": "Right Knee Tendinitis",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 4300,
+    "min": 29.0,
+    "benefits": [
+     {
+      "player": "Saddiq Bey",
+      "salary": 6200,
+      "why": "Show: 40 minutes off the bench (11/23)",
+      "much": "+12.7 DK projected vs. last 3",
+      "score": 12.716666666666665,
+      "min": 41.6,
+      "dk": 38.8,
+      "avg": 28.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 8.2,
+     "min": 12,
+     "opp": "POR",
+     "ha": "@",
+     "res": "L",
+     "score": "112-109"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "NOP",
+    "player": "Yves Missi",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 5200,
+    "min": 21.7,
+    "benefits": [
+     {
+      "player": "Karlo Matkovic",
+      "salary": 3100,
+      "why": "started 8 of 11",
+      "much": "+9.0 DK without him (11 games)",
+      "score": 9.0,
+      "min": 18.0,
+      "dk": 15.4,
+      "avg": 13.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-13",
+     "dk": -0.5,
+     "min": 10,
+     "opp": "MEM",
+     "ha": "vs",
+     "res": "L",
+     "score": "142-111"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "NOP",
+    "player": "Bennedict Mathurin",
+    "status": "Probable",
+    "reason": "Left Plantar Fasciitis",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 3800,
+    "min": 14.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-22",
      "dk": 34.0,
      "min": 33,
@@ -2013,7 +2225,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9400,
+    "salary": null,
     "min": 35.7,
     "benefits": [
      {
@@ -2069,7 +2281,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 5100,
+    "salary": null,
     "min": 26.0,
     "benefits": [
      {
@@ -2125,7 +2337,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6200,
+    "salary": null,
     "min": 19.0,
     "benefits": [
      {
@@ -2181,7 +2393,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -2639,6 +2851,118 @@
      }
     ],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-23",
+     "dk": 31.0,
+     "min": 30,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "123-107"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "SAC",
+    "player": "Zach LaVine",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6400,
+    "min": 33.0,
+    "benefits": [
+     {
+      "player": "Daeqwon Plowden",
+      "salary": 3000,
+      "why": "24 minutes, up from 8",
+      "much": "+15.4 DK without him (1 game)",
+      "score": 15.4,
+      "min": 3.0,
+      "dk": 2.5,
+      "avg": 5.4
+     },
+     {
+      "player": "Darius Acuff Jr.",
+      "salary": 9000,
+      "why": "37 minutes, 24 shots (11/25)",
+      "much": "+10.2 DK projected vs. last 3",
+      "score": 10.216666666666661,
+      "min": 37.7,
+      "dk": 44.8,
+      "avg": 41.7
+     },
+     {
+      "player": "Malik Monk",
+      "salary": 4400,
+      "why": "23 minutes, up from 15",
+      "much": "+8.6 DK without him (3 games)",
+      "score": 8.6,
+      "min": 22.6,
+      "dk": 22.9,
+      "avg": 16.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-11",
+     "dk": 15.0,
+     "min": 28,
+     "opp": "BKN",
+     "ha": "vs",
+     "res": "L",
+     "score": "145-111"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-01T03:00Z",
+    "team": "NOP",
+    "player": "Dejounte Murray",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6300,
+    "min": 24.7,
+    "benefits": [
+     {
+      "player": "Jeremiah Fears",
+      "salary": 7400,
+      "why": "34 minutes, up from 28",
+      "much": "+11.8 DK without him (12 games)",
+      "score": 11.8,
+      "min": 34.5,
+      "dk": 37.8,
+      "avg": 32.9
+     },
+     {
+      "player": "Jordan Poole",
+      "salary": 4900,
+      "why": "25 minutes, up from 20",
+      "much": "+10.1 DK without him (9 games)",
+      "score": 10.1,
+      "min": 30.3,
+      "dk": 30.4,
+      "avg": 22.5
+     },
+     {
+      "player": "Saddiq Bey",
+      "salary": 6200,
+      "why": "started 7 of 12",
+      "much": "+6.6 DK without him (12 games)",
+      "score": 6.6,
+      "min": 41.6,
+      "dk": 38.8,
+      "avg": 28.0
+     }
+    ],
+    "estimate": false
    }
   ],
   "minor": [
@@ -2700,6 +3024,16 @@
    {
     "player": "Jayden Quaintance",
     "team": "SAS",
+    "status": "Out"
+   },
+   {
+    "player": "Maxime Raynaud",
+    "team": "SAC",
+    "status": "Out"
+   },
+   {
+    "player": "Ben Simmons",
+    "team": "SAC",
     "status": "Out"
    }
   ]
