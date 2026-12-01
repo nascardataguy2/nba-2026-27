@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "4:53 PM ET",
+ "updated": "5:02 PM ET",
  "games": 8,
  "pending": [],
  "first_report": "5:37 AM",
@@ -40,10 +40,15 @@
        "min": 30.0
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "James Harden",
+       "min": 32.2
+      }
+     ]
     }
    },
-   "key": "Evan Mobley is out, so James Harden and Craig Porter Jr. and Tyrese Proctor should play more than usual."
+   "key": "Evan Mobley is out, so Craig Porter Jr. and Tyrese Proctor and Jaylon Tyson should play more than usual."
   },
   {
    "away": "MEM",
@@ -373,6 +378,14 @@
  ],
  "changed": [
   {
+   "player": "James Harden",
+   "team": "CLE",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "5:04 PM"
+  },
+  {
    "player": "Robert Williams III",
    "team": "POR",
    "status": "Out",
@@ -516,6 +529,27 @@
    ],
    "time": "4:42 PM",
    "size": 19.0
+  },
+  {
+   "key": "James Harden",
+   "team": "CLE",
+   "head": "James Harden QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Tyrese Proctor",
+     "salary": 4700,
+     "much": "+41.8 DK without him (1 game)"
+    },
+    {
+     "player": "Thomas Bryant",
+     "salary": 3400,
+     "much": "+25.7 DK without him (1 game)"
+    }
+   ],
+   "time": "5:04 PM",
+   "size": 18.3
   },
   {
    "key": "Nickeil Alexander-Walker",
@@ -1020,14 +1054,14 @@
   {
    "player": "Brook Lopez",
    "team": "LAC",
-   "own": 4.6,
+   "own": 4.3,
    "dk": 29.9,
    "salary": 5600
   },
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 4.4,
+   "own": 3.7,
    "dk": 33.6,
    "salary": 6300
   },
@@ -1137,10 +1171,66 @@
   ]
  },
  "injuries": {
-  "report": "04:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_04_45PM.pdf",
+  "report": "05:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf",
   "pending": [],
   "rows": [
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 38.5,
+     "min": 34,
+     "opp": "MIA",
+     "ha": "vs",
+     "res": "L",
+     "score": "124-119"
+    },
+    "game": "IND at CLE",
+    "time": "2026-12-02T00:00Z",
+    "team": "CLE",
+    "player": "James Harden",
+    "status": "Questionable",
+    "reason": "Illness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "5:04 PM",
+    "salary": 7800,
+    "min": 35.7,
+    "benefits": [
+     {
+      "player": "Tyrese Proctor",
+      "salary": 4700,
+      "why": "started that game",
+      "much": "+41.8 DK without him (1 game)",
+      "score": 41.8,
+      "min": 19.4,
+      "dk": 17.1,
+      "avg": 17.7
+     },
+     {
+      "player": "Thomas Bryant",
+      "salary": 3400,
+      "why": "started that game",
+      "much": "+25.7 DK without him (1 game)",
+      "score": 25.7,
+      "min": 13.1,
+      "dk": 13.9,
+      "avg": 15.4
+     },
+     {
+      "player": "Craig Porter Jr.",
+      "salary": 3100,
+      "why": "28 minutes, up from 10",
+      "much": "+23.4 DK without him (1 game)",
+      "score": 23.4,
+      "min": 14.2,
+      "dk": 11.2,
+      "avg": 9.2
+     }
+    ],
+    "estimate": false
+   },
    {
     "last": {
      "date": "2026-11-29",
@@ -1949,16 +2039,6 @@
     "min": 30.0,
     "benefits": [
      {
-      "player": "James Harden",
-      "salary": 7800,
-      "why": "36 minutes, up from 33",
-      "much": "+9.2 DK without him (7 games)",
-      "score": 9.2,
-      "min": 32.2,
-      "dk": 35.6,
-      "avg": 36.7
-     },
-     {
       "player": "Craig Porter Jr.",
       "salary": 3100,
       "why": "16 minutes, up from 10",
@@ -1977,6 +2057,16 @@
       "min": 19.4,
       "dk": 17.1,
       "avg": 17.7
+     },
+     {
+      "player": "Jaylon Tyson",
+      "salary": 4500,
+      "why": "started, 25 minutes (11/29)",
+      "much": "+4.2 DK projected vs. last 3",
+      "score": 4.166666666666666,
+      "min": 22.4,
+      "dk": 17.5,
+      "avg": 17.6
      }
     ],
     "estimate": false
@@ -2577,7 +2667,7 @@
     "team": "CHI",
     "player": "Caleb Wilson",
     "status": "Out",
-    "reason": "",
+    "reason": "Right Metacarpal",
     "new": false,
     "was": "",
     "known": true,
