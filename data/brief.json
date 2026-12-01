@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "6:18 PM ET",
+ "updated": "6:32 PM ET",
  "games": 8,
  "pending": [],
  "first_report": "5:37 AM",
@@ -76,12 +76,7 @@
        "min": 14.7
       }
      ],
-     "q": [
-      {
-       "player": "Isaiah Stewart",
-       "min": 17.5
-      }
-     ]
+     "q": []
     },
     "PHI": {
      "out": [
@@ -364,6 +359,14 @@
  ],
  "changed": [
   {
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "6:33 PM"
+  },
+  {
    "player": "Leonard Miller",
    "team": "CHI",
    "status": "Out",
@@ -434,14 +437,6 @@
    "was": "",
    "why": "Illness",
    "time": "5:04 PM"
-  },
-  {
-   "player": "Robert Williams III",
-   "team": "POR",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Gastrointestinal Illness",
-   "time": "4:42 PM"
   }
  ],
  "chg": [
@@ -554,6 +549,16 @@
    ],
    "time": "4:42 PM",
    "size": 19.0
+  },
+  {
+   "key": "MEM",
+   "team": "MEM",
+   "head": "Stewart CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "6:33 PM",
+   "size": 18.5
   },
   {
    "key": "Yanic Konan Niederhauser",
@@ -1154,8 +1159,8 @@
   ]
  },
  "injuries": {
-  "report": "06:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf",
+  "report": "06:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1216,42 +1221,6 @@
    },
    {
     "last": {
-     "date": "2026-11-29",
-     "dk": 22.8,
-     "min": 19,
-     "opp": "LAL",
-     "ha": "vs",
-     "res": "L",
-     "score": "103-95"
-    },
-    "game": "MEM at PHI",
-    "time": "2026-12-02T00:00Z",
-    "team": "MEM",
-    "player": "Isaiah Stewart",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "",
-    "salary": 4100,
-    "min": 18.0,
-    "benefits": [
-     {
-      "player": "Quinten Post",
-      "salary": 3100,
-      "why": "plays his position (C), 14 minutes tonight",
-      "much": "about +14.9 DK",
-      "score": 14.914285714285713,
-      "min": 14.0,
-      "dk": 11.6,
-      "avg": 8.4
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-10-26",
      "dk": 48.5,
      "min": 35,
@@ -1272,6 +1241,31 @@
     "changed_at": "6:04 PM",
     "salary": 8300,
     "min": 32.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 22.8,
+     "min": 19,
+     "opp": "LAL",
+     "ha": "vs",
+     "res": "L",
+     "score": "103-95"
+    },
+    "game": "MEM at PHI",
+    "time": "2026-12-02T00:00Z",
+    "team": "MEM",
+    "player": "Isaiah Stewart",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:33 PM",
+    "salary": 4100,
+    "min": 18.0,
     "benefits": [],
     "estimate": false
    },
