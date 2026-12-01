@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "8:53 AM ET",
+ "updated": "9:53 AM ET",
  "games": 8,
  "pending": [
   "HOU"
@@ -52,11 +52,11 @@
    "home": "PHI",
    "time": "2026-12-02T00:00Z",
    "slate": "main",
-   "ou": 227.5,
+   "ou": 226.5,
    "fav": "PHI",
-   "line": 6.5,
-   "away_pts": 110.5,
-   "home_pts": 117.0,
+   "line": 4.5,
+   "away_pts": 111.0,
+   "home_pts": 115.5,
    "tags": [],
    "teams": {
     "MEM": {
@@ -106,11 +106,11 @@
    "home": "MIA",
    "time": "2026-12-02T00:30Z",
    "slate": "main",
-   "ou": 235.5,
+   "ou": 233.5,
    "fav": "MIA",
    "line": 1.5,
-   "away_pts": 117.0,
-   "home_pts": 118.5,
+   "away_pts": 116.0,
+   "home_pts": 117.5,
    "tags": [
     "Close game"
    ],
@@ -149,11 +149,11 @@
    "home": "CHI",
    "time": "2026-12-02T01:00Z",
    "slate": "main",
-   "ou": 221.5,
+   "ou": 222.5,
    "fav": "NYK",
    "line": 8.5,
-   "away_pts": 115.0,
-   "home_pts": 106.5,
+   "away_pts": 115.5,
+   "home_pts": 107.0,
    "tags": [],
    "teams": {
     "NYK": {
@@ -202,11 +202,10 @@
    "slate": "main",
    "ou": 216.5,
    "fav": "HOU",
-   "line": 6.5,
-   "away_pts": 105.0,
-   "home_pts": 111.5,
+   "line": 5.5,
+   "away_pts": 105.5,
+   "home_pts": 111.0,
    "tags": [
-    "Lowest total",
     "HOU on a back-to-back"
    ],
    "teams": {
@@ -270,12 +269,10 @@
    "slate": "late",
    "ou": 216.5,
    "fav": "GSW",
-   "line": 3.5,
-   "away_pts": 106.5,
-   "home_pts": 110.0,
-   "tags": [
-    "Lowest total"
-   ],
+   "line": 4.5,
+   "away_pts": 106.0,
+   "home_pts": 110.5,
+   "tags": [],
    "teams": {
     "UTA": {
      "out": [
@@ -324,12 +321,15 @@
    "home": "POR",
    "time": "2026-12-02T04:00Z",
    "slate": "late",
-   "ou": 219.5,
+   "ou": 215.5,
    "fav": "POR",
-   "line": 3.5,
-   "away_pts": 108.0,
-   "home_pts": 111.5,
-   "tags": [],
+   "line": 2.5,
+   "away_pts": 106.5,
+   "home_pts": 109.0,
+   "tags": [
+    "Lowest total",
+    "Close game"
+   ],
    "teams": {
     "MIN": {
      "out": [
@@ -811,25 +811,25 @@
  ],
  "chalk": [
   {
-   "player": "Ayo Dosunmu",
+   "player": "Trey Lyles",
    "team": "MIN",
    "own": 40.0,
+   "dk": 17.7,
+   "salary": 3800
+  },
+  {
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "own": 38.8,
    "dk": 39.8,
    "salary": 8000
   },
   {
    "player": "Deni Avdija",
    "team": "POR",
-   "own": 40.0,
+   "own": 38.2,
    "dk": 37.5,
    "salary": 9800
-  },
-  {
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "own": 38.6,
-   "dk": 29.2,
-   "salary": 6300
   },
   {
    "player": "Nah'Shon Hyland",
@@ -843,21 +843,21 @@
   {
    "player": "Karl-Anthony Towns",
    "team": "NYK",
-   "own": 8.9,
+   "own": 9.3,
    "dk": 53.6,
    "salary": 9800
   },
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 3.8,
+   "own": 4.5,
    "dk": 33.4,
    "salary": 6300
   },
   {
    "player": "Buddy Hield",
    "team": "CHI",
-   "own": 6.7,
+   "own": 7.9,
    "dk": 28.3,
    "salary": 5500
   }
@@ -873,7 +873,7 @@
     "pts": 28.0,
     "reb": 18.0,
     "ast": 5.0,
-    "why": "He played 36 minutes, 6 fewer than we projected. The shows projected him at 10% owned."
+    "why": "Nikola Jokic had 28 points and a season-high-tying 18 rebounds in 36 minutes Monday while Denver played without Jamal Murray, Aaron Gordon, Christian Braun and DeMar DeRozan. The shows projected him at 10% owned."
    },
    {
     "player": "Stephon Castle",
@@ -892,7 +892,8 @@
     "min": 38.0,
     "pts": 34.0,
     "reb": 12.0,
-    "ast": 5.0
+    "ast": 5.0,
+    "why": "Zion Williamson scored 34 points with 12 rebounds Monday at Sacramento, his first 30-point game of the season, in 38 minutes."
    },
    {
     "player": "Isaiah Joe",
@@ -902,7 +903,7 @@
     "pts": 18.0,
     "reb": 8.0,
     "ast": 10.0,
-    "why": "With Kevin Huerter out, he played 31 minutes (we projected 31)."
+    "why": "Isaiah Joe started Monday with Cade Cunningham out for a fourth straight game and Kevin Huerter also out, and he had 18 points and 10 assists in 31 minutes as a secondary ball handler."
    },
    {
     "player": "Devin Vassell",
@@ -921,7 +922,7 @@
     "team": "DEN",
     "min": 35.0,
     "proj": 11.0,
-    "why": "Ryan Nembhard started and played 35 minutes with eight assists while Jamal Murray rested."
+    "why": "Ryan Nembhard started at point guard Monday with Jamal Murray out and played 35 minutes with eight assists, after averaging about 6 minutes over his previous five games."
    },
    {
     "player": "Grant Nelson",
@@ -935,14 +936,14 @@
     "team": "DET",
     "min": 21.0,
     "proj": 37.7,
-    "why": "He played 21 minutes, 17 fewer than we projected."
+    "why": "Duncan Robinson returned and started Monday after missing seven straight games with a left quadriceps strain, playing 21 minutes."
    },
    {
     "player": "Domantas Sabonis",
     "team": "SAC",
     "min": 16.0,
     "proj": 32.6,
-    "why": "Domantas Sabonis played only 16 minutes and sat for most of the second half as Sacramento went with Dylan Cardwell."
+    "why": "Domantas Sabonis played only 16 minutes Monday; he picked up three early fouls and did not return after leaving midway through the third quarter, and no reason was given."
    }
   ],
   "injuries": [
@@ -959,8 +960,8 @@
   ]
  },
  "injuries": {
-  "report": "08:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_45AM.pdf",
+  "report": "09:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_09_45AM.pdf",
   "pending": [
    "HOU"
   ],
