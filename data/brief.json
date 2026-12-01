@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "12:53 PM ET",
+ "updated": "1:54 PM ET",
  "games": 8,
  "pending": [
   "HOU"
@@ -12,11 +12,11 @@
    "home": "CLE",
    "time": "2026-12-02T00:00Z",
    "slate": "main",
-   "ou": 237.5,
+   "ou": 238.5,
    "fav": "CLE",
    "line": 3.5,
-   "away_pts": 117.0,
-   "home_pts": 120.5,
+   "away_pts": 117.5,
+   "home_pts": 121.0,
    "tags": [
     "Highest total"
    ],
@@ -106,14 +106,12 @@
    "home": "MIA",
    "time": "2026-12-02T00:30Z",
    "slate": "main",
-   "ou": 233.5,
+   "ou": 235.5,
    "fav": "MIA",
-   "line": 1.5,
+   "line": 3.5,
    "away_pts": 116.0,
-   "home_pts": 117.5,
-   "tags": [
-    "Close game"
-   ],
+   "home_pts": 119.5,
+   "tags": [],
    "teams": {
     "ATL": {
      "out": [
@@ -126,15 +124,16 @@
        "min": 15.3
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Nickeil Alexander-Walker",
+       "min": 29.7
+      }
+     ]
     },
     "MIA": {
      "out": [],
      "q": [
-      {
-       "player": "Giannis Antetokounmpo",
-       "min": 32.8
-      },
       {
        "player": "Pelle Larsson",
        "min": 28.1
@@ -149,30 +148,25 @@
    "home": "CHI",
    "time": "2026-12-02T01:00Z",
    "slate": "main",
-   "ou": 222.5,
+   "ou": 221.5,
    "fav": "NYK",
    "line": 8.5,
-   "away_pts": 115.5,
-   "home_pts": 107.0,
+   "away_pts": 115.0,
+   "home_pts": 106.5,
    "tags": [],
    "teams": {
     "NYK": {
      "out": [
       {
+       "player": "Josh Hart",
+       "min": 35.7
+      },
+      {
        "player": "Andre Drummond",
        "min": 17.0
       }
      ],
-     "q": [
-      {
-       "player": "Josh Hart",
-       "min": 32.9
-      },
-      {
-       "player": "Jordan Clarkson",
-       "min": 6.1
-      }
-     ]
+     "q": []
     },
     "CHI": {
      "out": [
@@ -200,12 +194,13 @@
    "home": "HOU",
    "time": "2026-12-02T01:30Z",
    "slate": "main",
-   "ou": 216.5,
+   "ou": 213.5,
    "fav": "HOU",
-   "line": 5.5,
-   "away_pts": 105.5,
-   "home_pts": 111.0,
+   "line": 6.5,
+   "away_pts": 103.5,
+   "home_pts": 110.0,
    "tags": [
+    "Lowest total",
     "HOU on a back-to-back"
    ],
    "teams": {
@@ -272,11 +267,11 @@
    "home": "GSW",
    "time": "2026-12-02T03:00Z",
    "slate": "late",
-   "ou": 216.5,
+   "ou": 215.5,
    "fav": "GSW",
    "line": 4.5,
-   "away_pts": 106.0,
-   "home_pts": 110.5,
+   "away_pts": 105.5,
+   "home_pts": 110.0,
    "tags": [],
    "teams": {
     "UTA": {
@@ -326,13 +321,12 @@
    "home": "POR",
    "time": "2026-12-02T04:00Z",
    "slate": "late",
-   "ou": 215.5,
+   "ou": 217.5,
    "fav": "POR",
    "line": 2.5,
-   "away_pts": 106.5,
-   "home_pts": 109.0,
+   "away_pts": 107.5,
+   "home_pts": 110.0,
    "tags": [
-    "Lowest total",
     "Close game"
    ],
    "teams": {
@@ -381,6 +375,38 @@
  ],
  "changed": [
   {
+   "player": "Josh Hart",
+   "team": "NYK",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Calf Tightness",
+   "time": "1:55 PM"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "team": "NYK",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Plantar Fasciitis",
+   "time": "1:55 PM"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "",
+   "time": "1:55 PM"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "1:55 PM"
+  },
+  {
    "player": "Josh Giddey",
    "team": "CHI",
    "status": "Available",
@@ -389,8 +415,117 @@
    "time": "12:41 PM"
   }
  ],
- "chg": [],
+ "chg": [
+  {
+   "key": "MIA",
+   "team": "MIA",
+   "head": "Antetokounmpo CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Bam Adebayo",
+     "salary": 8100,
+     "much": "+33.1 DK without Antetokounmpo"
+    },
+    {
+     "player": "Simone Fontecchio",
+     "salary": 3000,
+     "much": "+5.9 DK without Antetokounmpo"
+    }
+   ],
+   "time": "1:55 PM",
+   "size": 56.7
+  },
+  {
+   "key": "Josh Hart",
+   "team": "NYK",
+   "head": "Josh Hart OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jalen Brunson",
+     "salary": 8800,
+     "much": "+10.0 DK projected vs. last 3"
+    },
+    {
+     "player": "Miles McBride",
+     "salary": 3500,
+     "much": "+5.8 DK projected vs. last 3"
+    }
+   ],
+   "time": "1:55 PM",
+   "size": 26.4
+  },
+  {
+   "key": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "head": "Nickeil Alexander-Walker QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Dyson Daniels",
+     "salary": 7100,
+     "much": "about +6.9 DK if he sits (estimate)"
+    },
+    {
+     "player": "Luguentz Dort",
+     "salary": 3900,
+     "much": "about +4.5 DK if he sits (estimate)"
+    }
+   ],
+   "time": "1:55 PM",
+   "size": 16.8
+  }
+ ],
  "sits": [
+  {
+   "team": "NYK",
+   "outs": [
+    {
+     "player": "Josh Hart",
+     "min": 35.7,
+     "note": "Josh Hart was moved from questionable to out for tonight (left calf tightness) on the NBA's 01:45 PM injury report. He had averaged 34 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Andre Drummond",
+     "min": 17.0,
+     "note": "Drummond is still out for Tuesday with a concussion. James Wiseman has taken the backup center minutes while he is out.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 52.7,
+   "benefits": [
+    {
+     "player": "Miles McBride",
+     "salary": 3500,
+     "why": "same minutes, more production",
+     "much": "+6.9 DK without them (1 game)",
+     "score": 6.9,
+     "min": 20.5,
+     "dk": 15.6,
+     "avg": 12.8
+    },
+    {
+     "player": "Pacome Dadiet",
+     "salary": 3200,
+     "why": "19 minutes, up from 10",
+     "much": "+6.7 DK without them (1 game)",
+     "score": 6.7,
+     "min": 14.9,
+     "dk": 11.4,
+     "avg": 8.3
+    }
+   ],
+   "split_of": [
+    "Josh Hart",
+    "Andre Drummond"
+   ]
+  },
   {
    "team": "UTA",
    "outs": [
@@ -672,61 +807,6 @@
     "Norman Powell",
     "Caleb Wilson"
    ]
-  },
-  {
-   "team": "ATL",
-   "outs": [
-    {
-     "player": "CJ McCollum",
-     "min": 28.7,
-     "note": "CJ McCollum missed his fifth straight game for Atlanta on Sunday with a calf strain.",
-     "new": false
-    },
-    {
-     "player": "Asa Newell",
-     "min": 15.3,
-     "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 44.0,
-   "benefits": [
-    {
-     "player": "Dyson Daniels",
-     "salary": 7100,
-     "why": "35 minutes, up from 30",
-     "much": "+7.1 DK without them (5 games)",
-     "score": 7.1,
-     "min": 34.8,
-     "dk": 37.9,
-     "avg": 34.8
-    },
-    {
-     "player": "Corey Kispert",
-     "salary": 3200,
-     "why": "17 minutes, up from 11",
-     "much": "+6.9 DK without them (5 games)",
-     "score": 6.9,
-     "min": 16.9,
-     "dk": 18.4,
-     "avg": 15.1
-    },
-    {
-     "player": "Kingston Flemings",
-     "salary": 4500,
-     "why": "started, 30 minutes (11/29)",
-     "much": "+3.2 DK projected vs. last 3",
-     "score": 3.2333333333333307,
-     "min": 26.6,
-     "dk": 21.4,
-     "avg": 18.3
-    }
-   ],
-   "split_of": [
-    "CJ McCollum",
-    "Asa Newell"
-   ]
   }
  ],
  "hot": [
@@ -738,15 +818,6 @@
    "before": 6.2,
    "n": 11,
    "why": "Kyle Filipowski has played 24 and 21 minutes off the bench in his last two games, up from 9 minutes on 11/22."
-  },
-  {
-   "player": "Josh Hart",
-   "team": "NYK",
-   "kind": "hot",
-   "last": 40.1,
-   "before": 23.2,
-   "n": 13,
-   "why": "Josh Hart did not play on 11/29, the night OG Anunoby returned from a stretch of missed games."
   },
   {
    "player": "De'Anthony Melton",
@@ -774,6 +845,15 @@
    "before": 31.3,
    "n": 15,
    "why": "Caleb Wilson and Norman Powell are both out, and Giddey played 34 minutes on 11/25."
+  },
+  {
+   "player": "Scoot Henderson",
+   "team": "POR",
+   "kind": "hot",
+   "last": 30.7,
+   "before": 16.0,
+   "n": 17,
+   "why": "Scoot Henderson has come off the bench for 31 and 34 minutes in his last two games, and the show said four of his last five games have been strong."
   }
  ],
  "minutes": [
@@ -814,13 +894,13 @@
    "why": "Hield moved into the starting lineup when Norman Powell got hurt and has started the last four games."
   },
   {
-   "player": "Tre Jones",
-   "team": "CHI",
+   "player": "Pacome Dadiet",
+   "team": "NYK",
    "kind": "up",
-   "last": 27.7,
-   "before": 18.9,
-   "n": 16,
-   "why": "Jones started on 11/28 against Indiana because Josh Giddey was out with an ankle injury, and he played 36 minutes with 19 points and 8 assists."
+   "last": 18.0,
+   "before": 7.5,
+   "n": 6,
+   "why": "Pacome Dadiet was the first Knicks player off the bench on 11/29 and played 19 minutes."
   }
  ],
  "chalk": [
@@ -832,18 +912,18 @@
    "salary": 4100
   },
   {
-   "player": "Trey Lyles",
-   "team": "MIN",
-   "own": 40.0,
-   "dk": 17.7,
-   "salary": 3800
-  },
-  {
    "player": "Ayo Dosunmu",
    "team": "MIN",
-   "own": 38.3,
+   "own": 40.0,
    "dk": 39.9,
    "salary": 8000
+  },
+  {
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "own": 38.6,
+   "dk": 29.2,
+   "salary": 6300
   },
   {
    "player": "Nah'Shon Hyland",
@@ -857,7 +937,7 @@
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 1.7,
+   "own": 2.5,
    "dk": 33.4,
    "salary": 6300
   },
@@ -917,7 +997,7 @@
     "pts": 18.0,
     "reb": 8.0,
     "ast": 10.0,
-    "why": "Isaiah Joe started Monday with Cade Cunningham out for a fourth straight game and Kevin Huerter also out, and he had 18 points and 10 assists in 31 minutes as a secondary ball handler."
+    "why": "Isaiah Joe moved into the starting lineup on 11/30 with Kevin Huerter and Paul Reed both out, and he played 31 minutes."
    },
    {
     "player": "Devin Vassell",
@@ -927,7 +1007,7 @@
     "pts": 17.0,
     "reb": 4.0,
     "ast": 9.0,
-    "why": "Devin Vassell played 36 minutes and handled the ball more because San Antonio's two highest-usage players, Victor Wembanyama and Dylan Harper, rested."
+    "why": "Devin Vassell played 36 minutes on 11/30 with Victor Wembanyama and Dylan Harper both out."
    }
   ],
   "surprise": [
@@ -974,8 +1054,8 @@
   ]
  },
  "injuries": {
-  "report": "12:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_45PM.pdf",
+  "report": "01:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_45PM.pdf",
   "pending": [
    "HOU"
   ],
@@ -1125,52 +1205,6 @@
    {
     "last": {
      "date": "2026-11-29",
-     "dk": 57.2,
-     "min": 32,
-     "opp": "CLE",
-     "ha": "@",
-     "res": "W",
-     "score": "124-119"
-    },
-    "game": "ATL at MIA",
-    "time": "2026-12-02T00:30Z",
-    "team": "MIA",
-    "player": "Giannis Antetokounmpo",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "",
-    "salary": 11300,
-    "min": 33.3,
-    "benefits": [
-     {
-      "player": "Bam Adebayo",
-      "salary": 8100,
-      "why": "37 minutes, up from 33",
-      "much": "+33.1 DK without him (1 game)",
-      "score": 33.1,
-      "min": 34.9,
-      "dk": 43.1,
-      "avg": 40.4
-     },
-     {
-      "player": "Simone Fontecchio",
-      "salary": 3000,
-      "why": "15 minutes, up from 8",
-      "much": "+5.9 DK without him (1 game)",
-      "score": 5.9,
-      "min": 12.8,
-      "dk": 10.6,
-      "avg": 7.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-29",
      "dk": 27.0,
      "min": 30,
      "opp": "CLE",
@@ -1226,6 +1260,77 @@
    },
    {
     "last": {
+     "date": "2026-11-29",
+     "dk": 25.5,
+     "min": 27,
+     "opp": "NYK",
+     "ha": "@",
+     "res": "W",
+     "score": "132-108"
+    },
+    "game": "ATL at MIA",
+    "time": "2026-12-02T00:30Z",
+    "team": "ATL",
+    "player": "Nickeil Alexander-Walker",
+    "status": "Questionable",
+    "reason": "Illness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "1:55 PM",
+    "salary": 7000,
+    "min": 29.0,
+    "benefits": [
+     {
+      "player": "Dyson Daniels",
+      "salary": 7100,
+      "why": "subs in for him 14 of 64 times",
+      "much": "about +6.9 DK",
+      "score": 6.908854166666667,
+      "min": 34.8,
+      "dk": 37.9,
+      "avg": 34.8
+     },
+     {
+      "player": "Luguentz Dort",
+      "salary": 3900,
+      "why": "subs in for him 13 of 64 times",
+      "much": "about +4.5 DK",
+      "score": 4.516839664310954,
+      "min": 28.3,
+      "dk": 21.7,
+      "avg": 19.3
+     }
+    ],
+    "estimate": true
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 57.2,
+     "min": 32,
+     "opp": "CLE",
+     "ha": "@",
+     "res": "W",
+     "score": "124-119"
+    },
+    "game": "ATL at MIA",
+    "time": "2026-12-02T00:30Z",
+    "team": "MIA",
+    "player": "Giannis Antetokounmpo",
+    "status": "Probable",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "1:55 PM",
+    "salary": 11300,
+    "min": 33.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-27",
      "dk": 29.2,
      "min": 32,
@@ -1238,46 +1343,71 @@
     "time": "2026-12-02T01:00Z",
     "team": "NYK",
     "player": "Josh Hart",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Calf Tightness",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "1:55 PM",
     "salary": 6500,
     "min": 35.7,
     "benefits": [
      {
       "player": "Jalen Brunson",
       "salary": 8800,
-      "why": "plays his position (G), 34 minutes tonight",
-      "much": "about +11.9 DK",
-      "score": 11.946047008547007,
-      "min": 34.3,
-      "dk": 41.8,
+      "why": "projected 38 minutes tonight, up from 35",
+      "much": "+10.0 DK projected vs. last 3",
+      "score": 10.0,
+      "min": 37.7,
+      "dk": 46.0,
       "avg": 41.1
      },
      {
-      "player": "Mikal Bridges",
-      "salary": 5100,
-      "why": "plays his position (G), 30 minutes tonight",
-      "much": "about +6.5 DK",
-      "score": 6.487446581196581,
-      "min": 30.2,
-      "dk": 22.7,
-      "avg": 19.8
+      "player": "Miles McBride",
+      "salary": 3500,
+      "why": "projected 20 minutes tonight, up from 13",
+      "much": "+5.8 DK projected vs. last 3",
+      "score": 5.85,
+      "min": 20.5,
+      "dk": 15.6,
+      "avg": 12.8
      },
      {
-      "player": "Landry Shamet",
-      "salary": 4900,
-      "why": "plays his position (G), 31 minutes tonight",
-      "much": "about +6.0 DK",
-      "score": 6.001602564102563,
-      "min": 31.1,
-      "dk": 21.0,
-      "avg": 18.4
+      "player": "Tyler Kolek",
+      "salary": 3600,
+      "why": "projected 9 minutes tonight",
+      "much": "+4.6 DK projected vs. last 3",
+      "score": 4.566666666666667,
+      "min": 8.9,
+      "dk": 8.9,
+      "avg": 12.3
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 8.2,
+     "min": 7,
+     "opp": "ATL",
+     "ha": "vs",
+     "res": "L",
+     "score": "132-108"
+    },
+    "game": "NYK at CHI",
+    "time": "2026-12-02T01:00Z",
+    "team": "NYK",
+    "player": "Jordan Clarkson",
+    "status": "Out",
+    "reason": "Right Plantar Fasciitis",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "1:55 PM",
+    "salary": 3000,
+    "min": 7.3,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1302,31 +1432,6 @@
     "changed_at": "",
     "salary": 3000,
     "min": 8.3,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-29",
-     "dk": 8.2,
-     "min": 7,
-     "opp": "ATL",
-     "ha": "vs",
-     "res": "L",
-     "score": "132-108"
-    },
-    "game": "NYK at CHI",
-    "time": "2026-12-02T01:00Z",
-    "team": "NYK",
-    "player": "Jordan Clarkson",
-    "status": "Questionable",
-    "reason": "Right Plantar Fasciitis",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 7.3,
     "benefits": [],
     "estimate": false
    },
@@ -2425,8 +2530,8 @@
       "why": "same minutes, more production",
       "much": "+6.9 DK without him (1 game)",
       "score": 6.9,
-      "min": 14.8,
-      "dk": 11.2,
+      "min": 20.5,
+      "dk": 15.6,
       "avg": 12.8
      },
      {
@@ -2435,9 +2540,19 @@
       "why": "32 minutes, up from 27",
       "much": "+5.8 DK without him (2 games)",
       "score": 5.8,
-      "min": 30.2,
-      "dk": 22.7,
+      "min": 32.8,
+      "dk": 24.7,
       "avg": 19.8
+     },
+     {
+      "player": "Pacome Dadiet",
+      "salary": 3200,
+      "why": "20 minutes, up from 8",
+      "much": "+5.7 DK without him (2 games)",
+      "score": 5.7,
+      "min": 14.9,
+      "dk": 11.4,
+      "avg": 8.3
      }
     ],
     "estimate": false
