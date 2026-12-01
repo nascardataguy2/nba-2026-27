@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "3:53 PM ET",
+ "updated": "4:41 PM ET",
  "games": 8,
  "pending": [],
  "first_report": "5:37 AM",
@@ -352,6 +352,10 @@
        "min": 32.0
       },
       {
+       "player": "Robert Williams",
+       "min": 17.7
+      },
+      {
        "player": "Vit Krejci",
        "min": 12.7
       }
@@ -359,11 +363,7 @@
      "q": [
       {
        "player": "Deni Avdija",
-       "min": 27.9
-      },
-      {
-       "player": "Robert Williams",
-       "min": 17.2
+       "min": 27.6
       }
      ]
     }
@@ -372,6 +372,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Robert Williams III",
+   "team": "POR",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Gastrointestinal Illness",
+   "time": "4:42 PM"
+  },
   {
    "player": "Yanic Konan Niederhauser",
    "team": "LAC",
@@ -489,6 +497,27 @@
    "size": 26.4
   },
   {
+   "key": "Robert Williams III",
+   "team": "POR",
+   "head": "Robert Williams III OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5600,
+     "much": "+13.1 DK without him (4 games)"
+    },
+    {
+     "player": "Sidy Cissoko",
+     "salary": 4800,
+     "much": "+5.3 DK without him (4 games)"
+    }
+   ],
+   "time": "4:42 PM",
+   "size": 19.0
+  },
+  {
    "key": "Nickeil Alexander-Walker",
    "team": "ATL",
    "head": "Nickeil Alexander-Walker QUESTIONABLE",
@@ -585,6 +614,61 @@
    "split_of": [
     "Josh Hart",
     "Andre Drummond"
+   ]
+  },
+  {
+   "team": "POR",
+   "outs": [
+    {
+     "player": "Damian Lillard",
+     "min": 32.0,
+     "note": "Damian Lillard is out again on Tuesday with right calf tightness, which would be his third straight missed game. The show said it is effectively a strain and expects him to miss about another week, although Portland has not given an update.",
+     "new": false
+    },
+    {
+     "player": "Robert Williams",
+     "min": 17.7,
+     "note": "Robert Williams III was moved from questionable to out for tonight (gastrointestinal illness) on the NBA's 04:30 PM injury report. He had averaged 17 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 49.7,
+   "benefits": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5600,
+     "why": "34 minutes, up from 24",
+     "much": "+18.0 DK without them (1 game)",
+     "score": 18.0,
+     "min": 31.1,
+     "dk": 23.9,
+     "avg": 18.2
+    },
+    {
+     "player": "Sidy Cissoko",
+     "salary": 4800,
+     "why": "36 minutes, up from 25",
+     "much": "+16.6 DK without them (1 game)",
+     "score": 16.6,
+     "min": 32.9,
+     "dk": 23.5,
+     "avg": 18.8
+    },
+    {
+     "player": "Ja Morant",
+     "salary": 6000,
+     "why": "started, 28 minutes (11/29)",
+     "much": "+15.5 DK without them (1 game)",
+     "score": 15.5,
+     "min": 28.5,
+     "dk": 34.9,
+     "avg": 32.4
+    }
+   ],
+   "split_of": [
+    "Damian Lillard",
+    "Robert Williams"
    ]
   },
   {
@@ -806,61 +890,6 @@
     "RJ Barrett",
     "Kawhi Leonard"
    ]
-  },
-  {
-   "team": "PHI",
-   "outs": [
-    {
-     "player": "Dean Wade",
-     "min": 28.7,
-     "note": "Wade is out again Tuesday with a hamstring injury. He has now missed the 11/27 and 11/28 games as well.",
-     "new": false
-    },
-    {
-     "player": "Jaylen Brown",
-     "min": 26.3,
-     "note": "Brown remains out for Tuesday with his hamstring problem. The show mocked Philadelphia's earlier claim that imaging showed no new injury. He has not played since leaving early after 17 minutes on 11/25.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 55.0,
-   "benefits": [
-    {
-     "player": "Joel Embiid",
-     "salary": 8700,
-     "why": "same minutes, more production",
-     "much": "+13.9 DK without them (3 games)",
-     "score": 13.9,
-     "min": 32.4,
-     "dk": 42.8,
-     "avg": 40.9
-    },
-    {
-     "player": "Dom Barlow",
-     "salary": 3700,
-     "why": "started 1 of 2",
-     "much": "+7.2 DK without them (2 games)",
-     "score": 7.2,
-     "min": 17.9,
-     "dk": 16.7,
-     "avg": null
-    },
-    {
-     "player": "Anfernee Simons",
-     "salary": 4300,
-     "why": "27 minutes, up from 21",
-     "much": "+6.5 DK without them (4 games)",
-     "score": 6.5,
-     "min": 26.0,
-     "dk": 20.5,
-     "avg": 16.8
-    }
-   ],
-   "split_of": [
-    "Dean Wade",
-    "Jaylen Brown"
-   ]
   }
  ],
  "hot": [
@@ -983,7 +1012,7 @@
    "player": "Ja Morant",
    "team": "POR",
    "own": 38.0,
-   "dk": 32.6,
+   "dk": 34.9,
    "salary": 6000
   }
  ],
@@ -991,14 +1020,14 @@
   {
    "player": "Brook Lopez",
    "team": "LAC",
-   "own": 3.6,
+   "own": 4.6,
    "dk": 29.9,
    "salary": 5600
   },
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 4.1,
+   "own": 4.4,
    "dk": 33.6,
    "salary": 6300
   },
@@ -1108,8 +1137,8 @@
   ]
  },
  "injuries": {
-  "report": "03:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_03_45PM.pdf",
+  "report": "04:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_04_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1760,6 +1789,52 @@
    },
    {
     "last": {
+     "date": "2026-11-27",
+     "dk": 23.5,
+     "min": 16,
+     "opp": "GSW",
+     "ha": "vs",
+     "res": "W",
+     "score": "116-94"
+    },
+    "game": "MIN at POR",
+    "time": "2026-12-02T04:00Z",
+    "team": "POR",
+    "player": "Robert Williams III",
+    "status": "Out",
+    "reason": "Gastrointestinal Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:42 PM",
+    "salary": 4300,
+    "min": 17.7,
+    "benefits": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5600,
+      "why": "28 minutes, up from 23",
+      "much": "+13.1 DK without him (4 games)",
+      "score": 13.1,
+      "min": 31.1,
+      "dk": 23.9,
+      "avg": 18.2
+     },
+     {
+      "player": "Sidy Cissoko",
+      "salary": 4800,
+      "why": "same minutes, more production",
+      "much": "+5.3 DK without him (4 games)",
+      "score": 5.3,
+      "min": 32.9,
+      "dk": 23.5,
+      "avg": 18.8
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-29",
      "dk": 15.2,
      "min": 15,
@@ -1787,8 +1862,8 @@
       "why": "31 minutes, up from 28",
       "much": "+16.5 DK without him (2 games)",
       "score": 16.5,
-      "min": 31.6,
-      "dk": 31.9,
+      "min": 33.6,
+      "dk": 33.9,
       "avg": 29.0
      },
      {
@@ -1797,8 +1872,8 @@
       "why": "28 minutes, up from 24",
       "much": "+13.4 DK without him (2 games)",
       "score": 13.4,
-      "min": 29.2,
-      "dk": 22.5,
+      "min": 31.1,
+      "dk": 23.9,
       "avg": 18.2
      },
      {
@@ -1807,8 +1882,8 @@
       "why": "35 minutes, up from 30",
       "much": "+11.7 DK without him (2 games)",
       "score": 11.7,
-      "min": 30.5,
-      "dk": 22.8,
+      "min": 33.4,
+      "dk": 25.0,
       "avg": 22.5
      }
     ],
@@ -1843,55 +1918,9 @@
       "why": "same minutes, more production",
       "much": "+5.7 DK without him (14 games)",
       "score": 5.7,
-      "min": 31.6,
-      "dk": 31.9,
+      "min": 33.6,
+      "dk": 33.9,
       "avg": 29.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
-     "dk": 23.5,
-     "min": 16,
-     "opp": "GSW",
-     "ha": "vs",
-     "res": "W",
-     "score": "116-94"
-    },
-    "game": "MIN at POR",
-    "time": "2026-12-02T04:00Z",
-    "team": "POR",
-    "player": "Robert Williams III",
-    "status": "Questionable",
-    "reason": "Gastrointestinal Illness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4300,
-    "min": 17.7,
-    "benefits": [
-     {
-      "player": "Scoot Henderson",
-      "salary": 5600,
-      "why": "28 minutes, up from 23",
-      "much": "+13.1 DK without him (4 games)",
-      "score": 13.1,
-      "min": 29.2,
-      "dk": 22.5,
-      "avg": 18.2
-     },
-     {
-      "player": "Sidy Cissoko",
-      "salary": 4800,
-      "why": "same minutes, more production",
-      "much": "+5.3 DK without him (4 games)",
-      "score": 5.3,
-      "min": 30.2,
-      "dk": 21.6,
-      "avg": 18.8
      }
     ],
     "estimate": false
@@ -3046,8 +3075,8 @@
       "why": "32 minutes, up from 23",
       "much": "+21.1 DK without him (2 games)",
       "score": 21.1,
-      "min": 29.2,
-      "dk": 22.5,
+      "min": 31.1,
+      "dk": 23.9,
       "avg": 18.2
      },
      {
@@ -3056,8 +3085,8 @@
       "why": "started, 28 minutes (11/29)",
       "much": "+15.5 DK without him (1 game)",
       "score": 15.5,
-      "min": 26.7,
-      "dk": 32.6,
+      "min": 28.5,
+      "dk": 34.9,
       "avg": 32.4
      },
      {
@@ -3066,8 +3095,8 @@
       "why": "same minutes, more production",
       "much": "+6.3 DK without him (2 games)",
       "score": 6.3,
-      "min": 30.5,
-      "dk": 22.8,
+      "min": 33.4,
+      "dk": 25.0,
       "avg": 22.5
      }
     ],
@@ -3194,8 +3223,8 @@
       "why": "same minutes, more production",
       "much": "+15.5 DK without him (1 game)",
       "score": 15.5,
-      "min": 26.7,
-      "dk": 32.6,
+      "min": 28.5,
+      "dk": 34.9,
       "avg": 32.4
      },
      {
@@ -3204,8 +3233,8 @@
       "why": "25 minutes, up from 22",
       "much": "+5.9 DK without him (13 games)",
       "score": 5.9,
-      "min": 29.2,
-      "dk": 22.5,
+      "min": 31.1,
+      "dk": 23.9,
       "avg": 18.2
      }
     ],
