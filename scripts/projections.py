@@ -518,9 +518,25 @@ def main():
 
     def stale_out(team, name):
         return today_rep and norm(name) not in official and not (amap.get(norm(name)) or {}).get("out")
+    # Each team's most recent game date in the box scores, to tell whether an "out" player
+    # also sat his team's last game. 12/2: LaMelo Ball had missed three straight, Minnesota
+    # had not filed yet, and he was projected for 27 minutes while his team listed him out.
+    last_team_game = {}
+    for (nk_, tm_), gl_ in bx.items():
+        for x in gl_:
+            if x["date"] > last_team_game.get(tm_, ""):
+                last_team_game[tm_] = x["date"]
+
+    def sat_last(team, name):
+        lg = last_team_game.get(team)
+        if not lg:
+            return False
+        return not any(x["date"] == lg and x["min"] > 0 for x in bx.get((norm(name), team), []))
     for r in rows:
         if r["inj"] == "O" and stale_out(r["team"], r["player"]):
-            if r["team"] in pending:
+            if r["team"] in pending and sat_last(r["team"], r["player"]):
+                r["why"].append("DailyFantasyFuel lists him out and he missed his team's last game. His team has not filed today's injury report yet, so he stays out until it does.")
+            elif r["team"] in pending:
                 r["inj"] = "Q"
                 r["why"].append("DailyFantasyFuel still lists him out from his last game, but his team has not filed today's injury report yet.")
             else:
