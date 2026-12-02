@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "9:02 PM ET",
+ "updated": "9:19 PM ET",
  "games": 8,
  "pending": [],
  "first_report": "5:37 AM",
@@ -316,6 +316,10 @@
        "min": 32.0
       },
       {
+       "player": "Chris Youngblood",
+       "min": 18.3
+      },
+      {
        "player": "Robert Williams",
        "min": 17.7
       },
@@ -324,22 +328,29 @@
        "min": 12.7
       }
      ],
-     "q": [
-      {
-       "player": "Deni Avdija",
-       "min": 26.4
-      },
-      {
-       "player": "Chris Youngblood",
-       "min": 5.6
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Anthony Edwards and LaMelo Ball are out, so Ayo Dosunmu and Rudy Gobert and Nah'Shon Hyland should play more than usual."
+   "key": "Damian Lillard and Chris Youngblood are out, so Scoot Henderson and Sidy Cissoko and Ja Morant should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Chris Youngblood",
+   "team": "POR",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "9:21 PM"
+  },
+  {
+   "player": "Deni Avdija",
+   "team": "POR",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "9:21 PM"
+  },
   {
    "player": "Gui Santos",
    "team": "GSW",
@@ -403,22 +414,6 @@
    "was": "Questionable",
    "why": "Illness",
    "time": "6:04 PM"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "status": "Available",
-   "was": "Probable",
-   "why": "",
-   "time": "6:04 PM"
-  },
-  {
-   "player": "James Harden",
-   "team": "CLE",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:04 PM"
   }
  ],
  "chg": [
@@ -463,6 +458,27 @@
    ],
    "time": "8:49 PM",
    "size": 70.5
+  },
+  {
+   "key": "POR",
+   "team": "POR",
+   "head": "Avdija CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Jrue Holiday",
+     "salary": 6900,
+     "much": "+16.5 DK without Avdija"
+    },
+    {
+     "player": "Scoot Henderson",
+     "salary": 5600,
+     "much": "+13.4 DK without Avdija"
+    }
+   ],
+   "time": "9:21 PM",
+   "size": 43.7
   },
   {
    "key": "James Harden",
@@ -545,9 +561,9 @@
      "much": "+13.1 DK without him (4 games)"
     },
     {
-     "player": "Sidy Cissoko",
-     "salary": 4800,
-     "much": "+5.3 DK without him (4 games)"
+     "player": "Micah Potter",
+     "salary": 3500,
+     "much": "+5.7 DK without him (3 games)"
     }
    ],
    "time": "4:42 PM",
@@ -574,6 +590,27 @@
    "size": 13.9
   },
   {
+   "key": "Chris Youngblood",
+   "team": "POR",
+   "head": "Chris Youngblood OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jrue Holiday",
+     "salary": 6900,
+     "much": "+5.7 DK without him (14 games)"
+    },
+    {
+     "player": "Deni Avdija",
+     "salary": 9800,
+     "much": "+5.0 DK without him (12 games)"
+    }
+   ],
+   "time": "9:21 PM",
+   "size": 10.8
+  },
+  {
    "key": "Yanic Konan Niederhauser",
    "team": "LAC",
    "head": "Yanic Konan Niederhauser OUT",
@@ -596,6 +633,68 @@
   }
  ],
  "sits": [
+  {
+   "team": "POR",
+   "outs": [
+    {
+     "player": "Damian Lillard",
+     "min": 32.0,
+     "note": "Damian Lillard missed Portland's games on 11/27 and 11/29 and is listed as Out on the 12/1 NBA injury report with no reason given. Yahoo NBA's Steve Jones Jr. said that when Lillard has been out, Jrue Holiday and Scoot Henderson have stepped up, and the box scores show both played 31 to 34 minutes in those two games.",
+     "new": false
+    },
+    {
+     "player": "Chris Youngblood",
+     "min": 18.3,
+     "note": "The show thinks Chris Youngblood will be out a while longer. He has a right heel contusion and has not played in Portland's recent games.",
+     "new": true
+    },
+    {
+     "player": "Robert Williams",
+     "min": 17.7,
+     "note": "Robert Williams III has been Portland's backup center behind Donovan Clingan, playing 14 to 21 minutes off the bench in every game he has appeared in. Yahoo NBA's Nekias Duncan and Steve Jones Jr. said Williams does the same rim-protecting job when Clingan sits, with a bit more versatility. Williams is listed as Out on the 12/1 injury report with a gastrointestinal illness, and when he did not play on 11/29 Clingan logged 36 minutes.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 68.0,
+   "benefits": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5600,
+     "why": "34 minutes, up from 24",
+     "much": "+18.0 DK without them (1 game)",
+     "score": 18.0,
+     "min": 30.3,
+     "dk": 23.5,
+     "avg": 18.2
+    },
+    {
+     "player": "Sidy Cissoko",
+     "salary": 4800,
+     "why": "36 minutes, up from 25",
+     "much": "+16.6 DK without them (1 game)",
+     "score": 16.6,
+     "min": 32.1,
+     "dk": 23.3,
+     "avg": 18.8
+    },
+    {
+     "player": "Ja Morant",
+     "salary": 6000,
+     "why": "started, 28 minutes (11/29)",
+     "much": "+15.5 DK without them (1 game)",
+     "score": 15.5,
+     "min": 27.6,
+     "dk": 34.0,
+     "avg": 32.4
+    }
+   ],
+   "split_of": [
+    "Damian Lillard",
+    "Robert Williams",
+    "Chris Youngblood"
+   ]
+  },
   {
    "team": "CLE",
    "outs": [
@@ -707,61 +806,6 @@
    ]
   },
   {
-   "team": "POR",
-   "outs": [
-    {
-     "player": "Damian Lillard",
-     "min": 32.0,
-     "note": "Damian Lillard missed Portland's games on 11/27 and 11/29 and is listed as Out on the 12/1 NBA injury report with no reason given. Yahoo NBA's Steve Jones Jr. said that when Lillard has been out, Jrue Holiday and Scoot Henderson have stepped up, and the box scores show both played 31 to 34 minutes in those two games.",
-     "new": false
-    },
-    {
-     "player": "Robert Williams",
-     "min": 17.7,
-     "note": "Robert Williams III has been Portland's backup center behind Donovan Clingan, playing 14 to 21 minutes off the bench in every game he has appeared in. Yahoo NBA's Nekias Duncan and Steve Jones Jr. said Williams does the same rim-protecting job when Clingan sits, with a bit more versatility. Williams is listed as Out on the 12/1 injury report with a gastrointestinal illness, and when he did not play on 11/29 Clingan logged 36 minutes.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 49.7,
-   "benefits": [
-    {
-     "player": "Scoot Henderson",
-     "salary": 5600,
-     "why": "34 minutes, up from 24",
-     "much": "+18.0 DK without them (1 game)",
-     "score": 18.0,
-     "min": 30.3,
-     "dk": 23.5,
-     "avg": 18.2
-    },
-    {
-     "player": "Sidy Cissoko",
-     "salary": 4800,
-     "why": "36 minutes, up from 25",
-     "much": "+16.6 DK without them (1 game)",
-     "score": 16.6,
-     "min": 32.1,
-     "dk": 23.3,
-     "avg": 18.8
-    },
-    {
-     "player": "Ja Morant",
-     "salary": 6000,
-     "why": "started, 28 minutes (11/29)",
-     "much": "+15.5 DK without them (1 game)",
-     "score": 15.5,
-     "min": 27.6,
-     "dk": 34.0,
-     "avg": 32.4
-    }
-   ],
-   "split_of": [
-    "Damian Lillard",
-    "Robert Williams"
-   ]
-  },
-  {
    "team": "HOU",
    "outs": [
     {
@@ -861,7 +905,7 @@
      "much": "+5.1 DK without them (1 game)",
      "score": 5.1,
      "min": 14.5,
-     "dk": 15.1,
+     "dk": 15.2,
      "avg": 11.0
     }
    ],
@@ -917,7 +961,7 @@
      "much": "+8.3 DK without them (2 games)",
      "score": 8.3,
      "min": 19.0,
-     "dk": 25.4,
+     "dk": 25.0,
      "avg": null
     }
    ],
@@ -1055,14 +1099,14 @@
   {
    "player": "Donovan Clingan",
    "team": "POR",
-   "own": 3.0,
-   "dk": 44.2,
+   "own": 3.4,
+   "dk": 44.3,
    "salary": 7900
   },
   {
    "player": "Terrence Shannon Jr.",
    "team": "MIN",
-   "own": 4.3,
+   "own": 4.5,
    "dk": 28.3,
    "salary": 5600
   },
@@ -1172,8 +1216,8 @@
   ]
  },
  "injuries": {
-  "report": "09:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_09_00PM.pdf",
+  "report": "09:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_09_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1732,6 +1776,52 @@
    },
    {
     "last": {
+     "date": "2026-11-10",
+     "dk": 12.2,
+     "min": 14,
+     "opp": "OKC",
+     "ha": "vs",
+     "res": "W",
+     "score": "123-103"
+    },
+    "game": "MIN at POR",
+    "time": "2026-12-02T04:00Z",
+    "team": "POR",
+    "player": "Chris Youngblood",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "9:21 PM",
+    "salary": 3000,
+    "min": 18.3,
+    "benefits": [
+     {
+      "player": "Jrue Holiday",
+      "salary": 6900,
+      "why": "same minutes, more production",
+      "much": "+5.7 DK without him (14 games)",
+      "score": 5.7,
+      "min": 32.7,
+      "dk": 33.4,
+      "avg": 29.0
+     },
+     {
+      "player": "Deni Avdija",
+      "salary": 9800,
+      "why": "same minutes, more production",
+      "much": "+5.0 DK without him (12 games)",
+      "score": 5.0,
+      "min": 26.4,
+      "dk": 36.0,
+      "avg": 43.7
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-27",
      "dk": 23.5,
      "min": 16,
@@ -1764,6 +1854,16 @@
       "avg": 18.2
      },
      {
+      "player": "Micah Potter",
+      "salary": 3500,
+      "why": "13 minutes, up from 6",
+      "much": "+5.7 DK without him (3 games)",
+      "score": 5.7,
+      "min": 5.6,
+      "dk": 6.3,
+      "avg": 7.7
+     },
+     {
       "player": "Sidy Cissoko",
       "salary": 4800,
       "why": "same minutes, more production",
@@ -1790,82 +1890,15 @@
     "time": "2026-12-02T04:00Z",
     "team": "POR",
     "player": "Deni Avdija",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "9:21 PM",
     "salary": 9800,
     "min": 29.3,
-    "benefits": [
-     {
-      "player": "Jrue Holiday",
-      "salary": 6900,
-      "why": "31 minutes, up from 28",
-      "much": "+16.5 DK without him (2 games)",
-      "score": 16.5,
-      "min": 32.7,
-      "dk": 33.4,
-      "avg": 29.0
-     },
-     {
-      "player": "Scoot Henderson",
-      "salary": 5600,
-      "why": "28 minutes, up from 24",
-      "much": "+13.4 DK without him (2 games)",
-      "score": 13.4,
-      "min": 30.3,
-      "dk": 23.5,
-      "avg": 18.2
-     },
-     {
-      "player": "Toumani Camara",
-      "salary": 5900,
-      "why": "35 minutes, up from 30",
-      "much": "+11.7 DK without him (2 games)",
-      "score": 11.7,
-      "min": 32.4,
-      "dk": 24.7,
-      "avg": 22.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-10",
-     "dk": 12.2,
-     "min": 14,
-     "opp": "OKC",
-     "ha": "vs",
-     "res": "W",
-     "score": "123-103"
-    },
-    "game": "MIN at POR",
-    "time": "2026-12-02T04:00Z",
-    "team": "POR",
-    "player": "Chris Youngblood",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 18.3,
-    "benefits": [
-     {
-      "player": "Jrue Holiday",
-      "salary": 6900,
-      "why": "same minutes, more production",
-      "much": "+5.7 DK without him (14 games)",
-      "score": 5.7,
-      "min": 32.7,
-      "dk": 33.4,
-      "avg": 29.0
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2759,7 +2792,7 @@
       "much": "+13.2 DK without him (8 games)",
       "score": 13.2,
       "min": 14.5,
-      "dk": 15.1,
+      "dk": 15.2,
       "avg": 11.0
      },
      {
@@ -2825,7 +2858,7 @@
       "much": "+5.1 DK without him (1 game)",
       "score": 5.1,
       "min": 14.5,
-      "dk": 15.1,
+      "dk": 15.2,
       "avg": 11.0
      }
     ],
@@ -2861,7 +2894,7 @@
       "much": "+11.1 DK without him (11 games)",
       "score": 11.1,
       "min": 14.5,
-      "dk": 15.1,
+      "dk": 15.2,
       "avg": 11.0
      },
      {
@@ -2881,7 +2914,7 @@
       "much": "+7.6 DK without him (17 games)",
       "score": 7.6,
       "min": 14.2,
-      "dk": 8.7,
+      "dk": 8.8,
       "avg": 11.0
      }
     ],
@@ -2917,7 +2950,7 @@
       "much": "+9.5 DK without him (10 games)",
       "score": 9.5,
       "min": 24.4,
-      "dk": 25.7,
+      "dk": 25.6,
       "avg": 23.6
      },
      {
@@ -2973,7 +3006,7 @@
       "much": "+13.8 DK without him (17 games)",
       "score": 13.8,
       "min": 19.0,
-      "dk": 25.4,
+      "dk": 25.0,
       "avg": null
      },
      {
@@ -3043,14 +3076,14 @@
       "avg": 32.4
      },
      {
-      "player": "Toumani Camara",
-      "salary": 5900,
-      "why": "same minutes, more production",
-      "much": "+6.3 DK without him (2 games)",
-      "score": 6.3,
-      "min": 32.4,
-      "dk": 24.7,
-      "avg": 22.5
+      "player": "Micah Potter",
+      "salary": 3500,
+      "why": "15 minutes, up from 6",
+      "much": "+13.4 DK without him (2 games)",
+      "score": 13.4,
+      "min": 5.6,
+      "dk": 6.3,
+      "avg": 7.7
      }
     ],
     "estimate": false
@@ -3105,7 +3138,7 @@
       "much": "+8.3 DK without him (2 games)",
       "score": 8.3,
       "min": 19.0,
-      "dk": 25.4,
+      "dk": 25.0,
       "avg": null
      }
     ],
