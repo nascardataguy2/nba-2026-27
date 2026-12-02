@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "5:03 PM ET",
+ "updated": "5:17 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "5:26 AM",
@@ -527,6 +527,14 @@
  ],
  "changed": [
   {
+   "player": "LeBron James",
+   "team": "PHI",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "",
+   "time": "5:19 PM"
+  },
+  {
    "player": "Brandon Ingram",
    "team": "LAC",
    "status": "Out",
@@ -597,14 +605,6 @@
    "was": "Out",
    "why": "Left Calf Tightness",
    "time": "1:55 PM"
-  },
-  {
-   "player": "Yves Missi",
-   "team": "NOP",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Left Knee Soreness",
-   "time": "1:55 PM"
   }
  ],
  "chg": [
@@ -674,8 +674,8 @@
   {
    "key": "LeBron James",
    "team": "PHI",
-   "head": "LeBron James DOUBTFUL",
-   "st": "Doubtful",
+   "head": "LeBron James OUT",
+   "st": "Out",
    "act": "Play",
    "names": [
     {
@@ -689,7 +689,7 @@
      "much": "+6.2 DK without him (5 games)"
     }
    ],
-   "time": "1:55 PM",
+   "time": "5:19 PM",
    "size": 39.7
   },
   {
@@ -994,7 +994,7 @@
     {
      "player": "LeBron James",
      "min": 33.3,
-     "note": "LeBron James returned on 12/1 after sitting on 11/28, and he played 38 minutes. The show said Philadelphia will sit him again on Wednesday 12/2.",
+     "note": "LeBron James was moved from doubtful to out for tonight on the NBA's 05:15 PM injury report. He had averaged 33 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -1565,8 +1565,8 @@
   ]
  },
  "injuries": {
-  "report": "05:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_00PM.pdf",
+  "report": "05:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1621,6 +1621,62 @@
       "min": 22.6,
       "dk": 18.2,
       "avg": 15.4
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-01",
+     "dk": 40.2,
+     "min": 38,
+     "opp": "MEM",
+     "ha": "vs",
+     "res": "W",
+     "score": "103-97"
+    },
+    "game": "DEN at PHI",
+    "time": "2026-12-03T00:00Z",
+    "team": "PHI",
+    "player": "LeBron James",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "5:19 PM",
+    "salary": 8400,
+    "min": 33.3,
+    "benefits": [
+     {
+      "player": "Rayan Rupert",
+      "salary": 3900,
+      "why": "27 minutes, up from 4",
+      "much": "+17.1 DK without him (1 game)",
+      "score": 17.1,
+      "min": 19.0,
+      "dk": 16.9,
+      "avg": 10.3
+     },
+     {
+      "player": "VJ Edgecombe",
+      "salary": 6900,
+      "why": "same minutes, more production",
+      "much": "+6.2 DK without him (5 games)",
+      "score": 6.2,
+      "min": 37.1,
+      "dk": 36.7,
+      "avg": 32.3
+     },
+     {
+      "player": "Jabari Walker",
+      "salary": 4700,
+      "why": "same minutes, more production",
+      "much": "+5.4 DK without him (5 games)",
+      "score": 5.4,
+      "min": 21.8,
+      "dk": 21.6,
+      "avg": 14.6
      }
     ],
     "estimate": false
@@ -1723,62 +1779,6 @@
       "min": 35.6,
       "dk": 43.0,
       "avg": 40.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-01",
-     "dk": 40.2,
-     "min": 38,
-     "opp": "MEM",
-     "ha": "vs",
-     "res": "W",
-     "score": "103-97"
-    },
-    "game": "DEN at PHI",
-    "time": "2026-12-03T00:00Z",
-    "team": "PHI",
-    "player": "LeBron James",
-    "status": "Doubtful",
-    "reason": "",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 8400,
-    "min": 33.3,
-    "benefits": [
-     {
-      "player": "Rayan Rupert",
-      "salary": 3900,
-      "why": "27 minutes, up from 4",
-      "much": "+17.1 DK without him (1 game)",
-      "score": 17.1,
-      "min": 19.0,
-      "dk": 16.9,
-      "avg": 10.3
-     },
-     {
-      "player": "VJ Edgecombe",
-      "salary": 6900,
-      "why": "same minutes, more production",
-      "much": "+6.2 DK without him (5 games)",
-      "score": 6.2,
-      "min": 37.1,
-      "dk": 36.7,
-      "avg": 32.3
-     },
-     {
-      "player": "Jabari Walker",
-      "salary": 4700,
-      "why": "same minutes, more production",
-      "much": "+5.4 DK without him (5 games)",
-      "score": 5.4,
-      "min": 21.8,
-      "dk": 21.6,
-      "avg": 14.6
      }
     ],
     "estimate": false
