@@ -766,18 +766,39 @@ def main():
                 r["min"] = min(MAX_MIN, pmax.get(norm(r["player"]), MAX_MIN), r["min"] * k)
     # Nobody is projected past his own minutes high from his last 10 games (Zion at 39.7 on
     # 11/13 when his high was 38). Minutes cut this way go to teammates still under theirs.
+    # The cap only takes minutes that a teammate under his own high can absorb. When nobody can
+    # (12/2: Quickley and Murray-Boyles out, Shead's bench high of 26 capped him and Toronto
+    # added up to 220), the rest stays with the capped players, still under the 36 ceiling.
     for team, tr in by_team.items():
-        over = 0.0
+        capped = []
         for r in tr:
             cap_ = pmax.get(norm(r["player"]))
             if cap_ and r["min"] > cap_ and not r.get("fixed"):
-                over += r["min"] - cap_
-                r["min"] = cap_
-        if over > 0.05:
-            pool = [r for r in tr if r["min"] > 0 and not r.get("fixed") and r["min"] < pmax.get(norm(r["player"]), MAX_MIN)]
-            tot = sum(r["min"] for r in pool)
+                capped.append((r, r["min"] - cap_))
+        over = sum(x for _, x in capped)
+        if over <= 0.05:
+            continue
+        pool = [r for r in tr if r["min"] > 0 and not r.get("fixed") and r not in [c for c, _ in capped]
+                and r["min"] < pmax.get(norm(r["player"]), MAX_MIN)]
+        room = sum(pmax.get(norm(r["player"]), MAX_MIN) - r["min"] for r in pool)
+        move = min(over, room)
+        if move <= 0.05:
+            continue
+        for r, x in capped:
+            r["min"] -= move * x / over
+        tot = sum(r["min"] for r in pool)
+        left = move
+        for _ in range(8):
+            if left <= 0.05 or tot <= 0:
+                break
+            given = 0.0
             for r in pool:
-                r["min"] = min(pmax.get(norm(r["player"]), MAX_MIN), r["min"] + over * r["min"] / tot)
+                add = min(left * r["min"] / tot, pmax.get(norm(r["player"]), MAX_MIN) - r["min"])
+                r["min"] += add
+                given += add
+            left -= given
+            pool = [r for r in pool if r["min"] < pmax.get(norm(r["player"]), MAX_MIN) - 0.01]
+            tot = sum(r["min"] for r in pool)
 
     # 4) Scale the stat line and DK points to the new minutes.
     for r in rows:

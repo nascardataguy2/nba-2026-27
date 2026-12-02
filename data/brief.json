@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "4:14 PM ET",
+ "updated": "4:23 PM ET",
  "games": 11,
  "pending": [
   "MIN",
@@ -413,7 +413,7 @@
      "q": [
       {
        "player": "Scottie Barnes",
-       "min": 38.0
+       "min": 38.7
       }
      ]
     },
@@ -432,7 +432,7 @@
      ]
     }
    },
-   "key": "RJ Barrett and Immanuel Quickley are out, so Allen Graves and Jakob Poeltl and Jamal Shead should play more than usual."
+   "key": "RJ Barrett and Immanuel Quickley are out, so Jamal Shead and Allen Graves and Jakob Poeltl should play more than usual."
   },
   {
    "away": "SAC",
@@ -1003,7 +1003,7 @@
     {
      "player": "Immanuel Quickley",
      "min": 34.7,
-     "note": "Ruled out tonight.",
+     "note": "Immanuel Quickley was ruled out for the 12/2 game at San Antonio, according to news that broke during the show. He had started and played 33 minutes on 12/1 at Houston. The show said Jamal Shead takes over at point guard.",
      "new": true
     },
     {
@@ -1015,7 +1015,7 @@
     {
      "player": "Collin Murray-Boyles",
      "min": 25.7,
-     "note": "Ruled out tonight.",
+     "note": "Collin Murray-Boyles was ruled out for the 12/2 game at San Antonio, according to the show. He had played 24 to 27 minutes off the bench in each of his last four games, so his frontcourt minutes open up for Toronto tonight.",
      "new": true
     }
    ],
@@ -1023,13 +1023,23 @@
    "lost": 124.1,
    "benefits": [
     {
+     "player": "Jamal Shead",
+     "salary": 4400,
+     "why": "Show: starts, about 35 projected minutes (12/02)",
+     "much": "+15.5 DK projected vs. last 3",
+     "score": 15.51666666666667,
+     "min": 34.7,
+     "dk": 33.1,
+     "avg": 21.1
+    },
+    {
      "player": "Allen Graves",
      "salary": 5000,
      "why": "started 5 of 6",
      "much": "+12.1 DK without them (6 games)",
      "score": 12.1,
-     "min": 33.0,
-     "dk": 26.2,
+     "min": 35.6,
+     "dk": 28.3,
      "avg": 14.5
     },
     {
@@ -1038,19 +1048,9 @@
      "why": "30 minutes, up from 23",
      "much": "+10.1 DK without them (6 games)",
      "score": 10.1,
-     "min": 35.0,
-     "dk": 36.2,
+     "min": 35.9,
+     "dk": 37.1,
      "avg": 24.4
-    },
-    {
-     "player": "Jamal Shead",
-     "salary": 4400,
-     "why": "Show: possible 26 minutes and 7 assists (11/29)",
-     "much": "+7.2 DK projected vs. last 3",
-     "score": 7.216666666666669,
-     "min": 26.0,
-     "dk": 24.8,
-     "avg": 21.1
     }
    ],
    "split_of": [
@@ -1173,7 +1173,7 @@
     {
      "player": "Stephon Castle",
      "min": 34.3,
-     "note": "Castle is out on Wednesday 12/2 for hip injury management, his first missed game of the season.",
+     "note": "Stephon Castle was reported out for San Antonio's 12/2 game against Toronto. He had played 36 minutes on 11/30 against Milwaukee. The show noted that Castle's absence makes the Spurs' defense a little weaker for Jamal Shead's matchup.",
      "new": true
     }
    ],
@@ -1250,7 +1250,7 @@
    "last": 41.2,
    "before": 18.6,
    "n": 7,
-   "why": "Isaiah Joe started on 11/30 against Denver with Cade Cunningham, Kevin Huerter and Jalen Duren all out, and he played 31 minutes."
+   "why": "Isaiah Joe started on 11/30 against Denver with Cade Cunningham out and posted 10 assists in 31 minutes."
   },
   {
    "player": "Kel'El Ware",
@@ -1268,7 +1268,7 @@
    "last": 28.0,
    "before": 8.4,
    "n": 9,
-   "why": "Ousmane Dieng played 28 and 31 minutes in Milwaukee's last two games while Jaime Jaquez Jr. was out."
+   "why": "The show pointed out that Ousmane Dieng is listed as a center on DraftKings, which it called a bit odd."
   },
   {
    "player": "Ryan Rollins",
@@ -1323,7 +1323,7 @@
    "last": 30.3,
    "before": 18.7,
    "n": 7,
-   "why": "Isaiah Joe started on 11/30 against Denver with Cade Cunningham, Kevin Huerter and Jalen Duren all out, and he played 31 minutes."
+   "why": "Isaiah Joe started on 11/30 against Denver with Cade Cunningham out and posted 10 assists in 31 minutes."
   },
   {
    "player": "Allen Graves",
@@ -1336,6 +1336,13 @@
   }
  ],
  "chalk": [
+  {
+   "player": "Jamal Shead",
+   "team": "TOR",
+   "own": 60.0,
+   "dk": 33.1,
+   "salary": 4400
+  },
   {
    "player": "De'Andre Hunter",
    "team": "SAC",
@@ -1351,13 +1358,6 @@
    "salary": 4800
   },
   {
-   "player": "Jamal Shead",
-   "team": "TOR",
-   "own": 38.0,
-   "dk": 24.8,
-   "salary": 4400
-  },
-  {
    "player": "Precious Achiuwa",
    "team": "SAC",
    "own": 38.0,
@@ -1370,21 +1370,21 @@
    "player": "Jamison Battle",
    "team": "TOR",
    "own": 0.8,
-   "dk": 24.9,
+   "dk": 25.2,
    "salary": 4000
   },
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
    "own": 0.8,
-   "dk": 36.2,
+   "dk": 37.1,
    "salary": 5900
   },
   {
    "player": "Scottie Barnes",
    "team": "TOR",
-   "own": 8.3,
-   "dk": 54.6,
+   "own": 8.1,
+   "dk": 55.6,
    "salary": 9400
   }
  ],
@@ -1910,8 +1910,8 @@
       "why": "started 2 of 2",
       "much": "+25.6 DK without him (2 games)",
       "score": 25.6,
-      "min": 26.0,
-      "dk": 24.8,
+      "min": 34.7,
+      "dk": 33.1,
       "avg": 21.1
      },
      {
@@ -1920,8 +1920,8 @@
       "why": "31 minutes, up from 24",
       "much": "+19.7 DK without him (2 games)",
       "score": 19.7,
-      "min": 35.0,
-      "dk": 36.2,
+      "min": 35.9,
+      "dk": 37.1,
       "avg": 24.4
      },
      {
@@ -1930,8 +1930,8 @@
       "why": "14 minutes, up from 9",
       "much": "+8.8 DK without him (1 game)",
       "score": 8.8,
-      "min": 17.0,
-      "dk": 20.1,
+      "min": 17.1,
+      "dk": 20.2,
       "avg": 10.3
      }
     ],
@@ -2114,8 +2114,8 @@
       "why": "started 1 of 2",
       "much": "+13.9 DK without him (2 games)",
       "score": 13.9,
-      "min": 33.0,
-      "dk": 26.2,
+      "min": 35.6,
+      "dk": 28.3,
       "avg": 14.5
      },
      {
@@ -2124,8 +2124,8 @@
       "why": "32 minutes, up from 24",
       "much": "+11.5 DK without him (2 games)",
       "score": 11.5,
-      "min": 35.0,
-      "dk": 36.2,
+      "min": 35.9,
+      "dk": 37.1,
       "avg": 24.4
      },
      {
@@ -2134,8 +2134,8 @@
       "why": "15 minutes, up from 8",
       "much": "+8.1 DK without him (2 games)",
       "score": 8.1,
-      "min": 17.0,
-      "dk": 20.1,
+      "min": 17.1,
+      "dk": 20.2,
       "avg": 10.3
      }
     ],
@@ -2343,8 +2343,8 @@
       "why": "28 minutes, up from 21",
       "much": "+10.6 DK without him (5 games)",
       "score": 10.6,
-      "min": 26.0,
-      "dk": 24.8,
+      "min": 34.7,
+      "dk": 33.1,
       "avg": 21.1
      },
      {
@@ -2353,8 +2353,8 @@
       "why": "30 minutes, up from 24",
       "much": "+10.0 DK without him (5 games)",
       "score": 10.0,
-      "min": 35.0,
-      "dk": 36.2,
+      "min": 35.9,
+      "dk": 37.1,
       "avg": 24.4
      },
      {
@@ -2363,8 +2363,8 @@
       "why": "16 minutes, up from 8",
       "much": "+8.8 DK without him (2 games)",
       "score": 8.8,
-      "min": 17.0,
-      "dk": 20.1,
+      "min": 17.1,
+      "dk": 20.2,
       "avg": 10.3
      }
     ],
@@ -3143,13 +3143,23 @@
     "min": 37.7,
     "benefits": [
      {
+      "player": "Jamal Shead",
+      "salary": 4400,
+      "why": "Show: possible 26 minutes and 7 assists (11/29)",
+      "much": "+15.5 DK projected vs. last 3",
+      "score": 15.51666666666667,
+      "min": 34.7,
+      "dk": 33.1,
+      "avg": 21.1
+     },
+     {
       "player": "Allen Graves",
       "salary": 5000,
       "why": "started 5 of 6",
       "much": "+12.1 DK without him (6 games)",
       "score": 12.1,
-      "min": 33.0,
-      "dk": 26.2,
+      "min": 35.6,
+      "dk": 28.3,
       "avg": 14.5
      },
      {
@@ -3158,19 +3168,9 @@
       "why": "30 minutes, up from 23",
       "much": "+10.1 DK without him (6 games)",
       "score": 10.1,
-      "min": 35.0,
-      "dk": 36.2,
+      "min": 35.9,
+      "dk": 37.1,
       "avg": 24.4
-     },
-     {
-      "player": "Jamal Shead",
-      "salary": 4400,
-      "why": "Show: possible 26 minutes and 7 assists (11/29)",
-      "much": "+7.2 DK projected vs. last 3",
-      "score": 7.216666666666669,
-      "min": 26.0,
-      "dk": 24.8,
-      "avg": 21.1
      }
     ],
     "estimate": false
@@ -3418,9 +3418,19 @@
       "why": "23 minutes, up from 20",
       "much": "+8.8 DK without him (18 games)",
       "score": 8.8,
-      "min": 26.0,
-      "dk": 24.8,
+      "min": 34.7,
+      "dk": 33.1,
       "avg": 21.1
+     },
+     {
+      "player": "Allen Graves",
+      "salary": 5000,
+      "why": "started, 33 minutes (11/27)",
+      "much": "+6.9 DK projected vs. last 3",
+      "score": 6.883333333333333,
+      "min": 35.6,
+      "dk": 28.3,
+      "avg": 14.5
      },
      {
       "player": "Trayce Jackson-Davis",
@@ -3428,19 +3438,9 @@
       "why": "10 minutes, up from 6",
       "much": "+6.1 DK without him (12 games)",
       "score": 6.1,
-      "min": 17.0,
-      "dk": 20.1,
+      "min": 17.1,
+      "dk": 20.2,
       "avg": 10.3
-     },
-     {
-      "player": "Jakob Poeltl",
-      "salary": 5900,
-      "why": "same minutes, more production",
-      "much": "+5.9 DK without him (16 games)",
-      "score": 5.9,
-      "min": 35.0,
-      "dk": 36.2,
-      "avg": 24.4
      }
     ],
     "estimate": false
