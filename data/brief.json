@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "5:17 PM ET",
+ "updated": "5:32 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "5:26 AM",
@@ -310,12 +310,7 @@
        "min": 17.0
       }
      ],
-     "q": [
-      {
-       "player": "Josh Hart",
-       "min": 33.6
-      }
-     ]
+     "q": []
     },
     "MIL": {
      "out": [
@@ -527,6 +522,14 @@
  ],
  "changed": [
   {
+   "player": "Josh Hart",
+   "team": "NYK",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "Left Calf Tightness",
+   "time": "5:34 PM"
+  },
+  {
    "player": "LeBron James",
    "team": "PHI",
    "status": "Out",
@@ -596,14 +599,6 @@
    "status": "Questionable",
    "was": "",
    "why": "Right Knee Soreness",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "Josh Hart",
-   "team": "NYK",
-   "status": "Questionable",
-   "was": "Out",
-   "why": "Left Calf Tightness",
    "time": "1:55 PM"
   }
  ],
@@ -733,6 +728,22 @@
    ],
    "time": "4:42 PM",
    "size": 33.3
+  },
+  {
+   "key": "NYK",
+   "team": "NYK",
+   "head": "Hart CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Mikal Bridges",
+     "salary": 5000,
+     "much": "+6.5 DK without Hart"
+    }
+   ],
+   "time": "5:34 PM",
+   "size": 26.4
   },
   {
    "key": "Scottie Barnes",
@@ -906,22 +917,6 @@
    ],
    "time": "4:42 PM",
    "size": 13.6
-  },
-  {
-   "key": "Josh Hart",
-   "team": "NYK",
-   "head": "Josh Hart QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Mikal Bridges",
-     "salary": 5000,
-     "much": "+6.5 DK without him (5 games)"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 13.2
   },
   {
    "key": "Jalen Green",
@@ -1456,7 +1451,7 @@
   {
    "player": "Scottie Barnes",
    "team": "TOR",
-   "own": 7.9,
+   "own": 8.0,
    "dk": 55.6,
    "salary": 9400
   }
@@ -1565,8 +1560,8 @@
   ]
  },
  "injuries": {
-  "report": "05:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_15PM.pdf",
+  "report": "05:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -2442,42 +2437,6 @@
    },
    {
     "last": {
-     "date": "2026-11-27",
-     "dk": 29.2,
-     "min": 32,
-     "opp": "MIA",
-     "ha": "vs",
-     "res": "L",
-     "score": "108-105"
-    },
-    "game": "NYK at MIL",
-    "time": "2026-12-03T01:00Z",
-    "team": "NYK",
-    "player": "Josh Hart",
-    "status": "Questionable",
-    "reason": "Left Calf Tightness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 6400,
-    "min": 35.7,
-    "benefits": [
-     {
-      "player": "Mikal Bridges",
-      "salary": 5000,
-      "why": "same minutes, more production",
-      "much": "+6.5 DK without him (5 games)",
-      "score": 6.5,
-      "min": 32.0,
-      "dk": 24.6,
-      "avg": 20.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-30",
      "dk": 41.8,
      "min": 35,
@@ -2632,6 +2591,31 @@
       "avg": 34.4
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 29.2,
+     "min": 32,
+     "opp": "MIA",
+     "ha": "vs",
+     "res": "L",
+     "score": "108-105"
+    },
+    "game": "NYK at MIL",
+    "time": "2026-12-03T01:00Z",
+    "team": "NYK",
+    "player": "Josh Hart",
+    "status": "Probable",
+    "reason": "Left Calf Tightness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "5:34 PM",
+    "salary": 6400,
+    "min": 35.7,
+    "benefits": [],
     "estimate": false
    },
    {
