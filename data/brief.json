@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "8:56 AM ET",
+ "updated": "9:54 AM ET",
  "games": 11,
  "pending": [
   "PHI",
@@ -20,11 +20,11 @@
    "home": "PHI",
    "time": "2026-12-03T00:00Z",
    "slate": "main",
-   "ou": 226.5,
+   "ou": 227.5,
    "fav": "DEN",
    "line": 6.5,
-   "away_pts": 116.5,
-   "home_pts": 110.0,
+   "away_pts": 117.0,
+   "home_pts": 110.5,
    "tags": [
     "PHI on a back-to-back"
    ],
@@ -46,6 +46,14 @@
     "PHI": {
      "out": [],
      "q": [
+      {
+       "player": "Joel Embiid",
+       "min": 30.9
+      },
+      {
+       "player": "LeBron James",
+       "min": 32.5
+      },
       {
        "player": "Dean Wade",
        "min": 24.2
@@ -141,12 +149,11 @@
    "slate": "main",
    "ou": 229.5,
    "fav": "LAL",
-   "line": 9.5,
-   "away_pts": 119.5,
-   "home_pts": 110.0,
+   "line": 8.5,
+   "away_pts": 119.0,
+   "home_pts": 110.5,
    "tags": [
-    "Highest total",
-    "Blowout risk"
+    "Highest total"
    ],
    "teams": {
     "LAL": {
@@ -184,11 +191,11 @@
    "home": "ATL",
    "time": "2026-12-03T01:00Z",
    "slate": "main",
-   "ou": 228.5,
+   "ou": 226.5,
    "fav": "ATL",
    "line": 6.5,
-   "away_pts": 111.0,
-   "home_pts": 117.5,
+   "away_pts": 110.0,
+   "home_pts": 116.5,
    "tags": [
     "Both teams on a back-to-back"
    ],
@@ -214,11 +221,11 @@
    "home": "OKC",
    "time": "2026-12-03T01:00Z",
    "slate": "main",
-   "ou": 221.5,
+   "ou": 222.5,
    "fav": "OKC",
    "line": 11.5,
-   "away_pts": 105.0,
-   "home_pts": 116.5,
+   "away_pts": 105.5,
+   "home_pts": 117.0,
    "tags": [
     "Blowout risk"
    ],
@@ -313,11 +320,11 @@
    "home": "DAL",
    "time": "2026-12-03T01:00Z",
    "slate": "main",
-   "ou": 218.5,
+   "ou": 217.5,
    "fav": "DAL",
    "line": 1.5,
-   "away_pts": 108.5,
-   "home_pts": 110.0,
+   "away_pts": 108.0,
+   "home_pts": 109.5,
    "tags": [
     "Close game"
    ],
@@ -352,11 +359,11 @@
    "home": "SAS",
    "time": "2026-12-03T01:00Z",
    "slate": "main",
-   "ou": 216.5,
+   "ou": 214.5,
    "fav": "SAS",
    "line": 13.5,
-   "away_pts": 101.5,
-   "home_pts": 115.0,
+   "away_pts": 100.5,
+   "home_pts": 114.0,
    "tags": [
     "Blowout risk",
     "TOR on a back-to-back"
@@ -419,11 +426,11 @@
    "home": "LAC",
    "time": "2026-12-03T03:30Z",
    "slate": "late",
-   "ou": 216.5,
+   "ou": 214.5,
    "fav": "MIN",
    "line": 4.5,
-   "away_pts": 110.5,
-   "home_pts": 106.0,
+   "away_pts": 109.5,
+   "home_pts": 105.0,
    "tags": [
     "Both teams on a back-to-back"
    ],
@@ -667,7 +674,7 @@
     {
      "player": "Zach LaVine",
      "min": 33.0,
-     "note": "Zach LaVine did not play on 11/30 and has not played since 11/23 because of right knee pain. The show said Darius Acuff Jr. is the only Sacramento player it trusts right now.",
+     "note": "LaVine is out for a fourth straight game on Wednesday 12/2 with right patellofemoral pain syndrome. His next chance to return is Sunday against Denver.",
      "new": false
     }
    ],
@@ -852,11 +859,11 @@
  ],
  "chalk": [
   {
-   "player": "Brook Lopez",
-   "team": "LAC",
-   "own": 38.5,
-   "dk": 23.9,
-   "salary": 5300
+   "player": "Devin Booker",
+   "team": "PHX",
+   "own": 38.0,
+   "dk": 40.4,
+   "salary": 8400
   },
   {
    "player": "Kelly Oubre Jr.",
@@ -866,32 +873,25 @@
    "salary": 4800
   },
   {
-   "player": "Jalen Green",
-   "team": "PHX",
-   "own": 38.0,
-   "dk": 24.1,
-   "salary": 5400
+   "player": "Brook Lopez",
+   "team": "LAC",
+   "own": 36.4,
+   "dk": 23.9,
+   "salary": 5300
   },
   {
-   "player": "Emanuel Sharp",
-   "team": "SAC",
-   "own": 36.5,
-   "dk": 12.3,
-   "salary": 3400
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "own": 36.1,
+   "dk": 36.7,
+   "salary": 7800
   }
  ],
  "leverage": [
   {
-   "player": "Luguentz Dort",
-   "team": "ATL",
-   "own": 7.8,
-   "dk": 25.7,
-   "salary": 4000
-  },
-  {
    "player": "Immanuel Quickley",
    "team": "TOR",
-   "own": 8.6,
+   "own": 8.1,
    "dk": 47.0,
    "salary": 7700
   },
@@ -901,6 +901,13 @@
    "own": 0.8,
    "dk": 30.6,
    "salary": 5200
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "own": 5.2,
+   "dk": 29.7,
+   "salary": 5100
   }
  ],
  "last": {
@@ -914,7 +921,7 @@
     "pts": 39.0,
     "reb": 4.0,
     "ast": 9.0,
-    "why": "The show said Scottie Barnes got hurt in the 12/1 game at Houston, but he returned and played 38 minutes with 39 points, nine assists and four steals plus blocks. The shows projected him at 20% owned."
+    "why": "Barnes appeared to hurt his right knee early in the fourth quarter on Tuesday 12/1 when Steven Adams knocked him to the floor. The shows projected him at 20% owned."
    },
    {
     "player": "Deni Avdija",
@@ -924,7 +931,7 @@
     "pts": 20.0,
     "reb": 15.0,
     "ast": 7.0,
-    "why": "Deni Avdija played on 12/1 after leaving early on 11/29, when he played only 15 minutes."
+    "why": "Avdija left Sunday's game with a right quad contusion, then was cleared and played 35 minutes on Tuesday 12/1."
    },
    {
     "player": "Karl-Anthony Towns",
@@ -985,6 +992,11 @@
   ],
   "injuries": [
    {
+    "player": "Deni Avdija",
+    "team": "POR",
+    "text": "Avdija left Sunday's game with a right quad contusion, then was cleared and played 35 minutes on Tuesday 12/1."
+   },
+   {
     "player": "Jaylen Brown",
     "team": "PHI",
     "text": "Jaylen Brown has missed Philadelphia's last three games and has not played since leaving the 11/25 game. The show does not think he plays on Wednesday."
@@ -998,17 +1010,12 @@
     "player": "Nolan Traore",
     "team": "BKN",
     "text": "Nolan Traore has not played since 11/20 because of a right hamstring strain, and he is listed as out for 12/2. The show said Brooklyn had been bringing Mikel Brown Jr. along slowly before Traore got hurt, and Brown has started every game since 11/23 in a bigger role. The show said Brown is not ready for that role yet."
-   },
-   {
-    "player": "Scottie Barnes",
-    "team": "TOR",
-    "text": "The show said Scottie Barnes got hurt in the 12/1 game at Houston, but he returned and played 38 minutes with 39 points, nine assists and four steals plus blocks. He has scored 31, 34, 41 and 39 points in his last four games. The show said it thinks he is about 50/50 for the second night of the back-to-back at San Antonio on 12/2."
    }
   ]
  },
  "injuries": {
-  "report": "08:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_08_45AM.pdf",
+  "report": "09:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_09_45AM.pdf",
   "pending": [
    "PHI",
    "MEM",
