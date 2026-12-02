@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "updated": "8:32 PM ET",
+ "updated": "8:48 PM ET",
  "games": 8,
  "pending": [],
  "first_report": "5:37 AM",
@@ -273,20 +273,7 @@
        "min": 21.0
       }
      ],
-     "q": [
-      {
-       "player": "Brandin Podziemski",
-       "min": 31.0
-      },
-      {
-       "player": "De'Anthony Melton",
-       "min": 24.4
-      },
-      {
-       "player": "Gui Santos",
-       "min": 17.0
-      }
-     ]
+     "q": []
     }
    },
    "key": "Lauri Markkanen and Svi Mykhailiuk are out, so Keyonte George and Josh Green and Kyle Filipowski should play more than usual."
@@ -354,6 +341,30 @@
  ],
  "changed": [
   {
+   "player": "Gui Santos",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Knee Soreness",
+   "time": "8:49 PM"
+  },
+  {
+   "player": "Brandin Podziemski",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "8:49 PM"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Ankle Soreness",
+   "time": "8:49 PM"
+  },
+  {
    "player": "Allen Graves",
    "team": "TOR",
    "status": "Available",
@@ -408,30 +419,6 @@
    "was": "Questionable",
    "why": "Illness",
    "time": "6:04 PM"
-  },
-  {
-   "player": "T.J. McConnell",
-   "team": "IND",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "",
-   "time": "6:04 PM"
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Left Hamstring Strain",
-   "time": "6:04 PM"
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Hip Inflammation",
-   "time": "5:48 PM"
   }
  ],
  "chg": [
@@ -455,6 +442,27 @@
    ],
    "time": "5:48 PM",
    "size": 79.6
+  },
+  {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Podziemski, Melton, Santos CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Brandon Williams",
+     "salary": 4100,
+     "much": "+16.1 DK without Podziemski"
+    },
+    {
+     "player": "Georges Niang",
+     "salary": 3300,
+     "much": "+9.5 DK without Santos"
+    }
+   ],
+   "time": "8:49 PM",
+   "size": 70.5
   },
   {
    "key": "James Harden",
@@ -1164,8 +1172,8 @@
   ]
  },
  "injuries": {
-  "report": "08:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_30PM.pdf",
+  "report": "08:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_08_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1661,36 +1669,15 @@
     "time": "2026-12-02T03:00Z",
     "team": "GSW",
     "player": "Brandin Podziemski",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:49 PM",
     "salary": 7100,
     "min": 33.7,
-    "benefits": [
-     {
-      "player": "Brandon Williams",
-      "salary": 4100,
-      "why": "started 1 of 2",
-      "much": "+16.1 DK without him (2 games)",
-      "score": 16.1,
-      "min": 14.2,
-      "dk": 16.7,
-      "avg": 18.5
-     },
-     {
-      "player": "Will Richard",
-      "salary": 3600,
-      "why": "started 1 of 2",
-      "much": "+6.3 DK without him (2 games)",
-      "score": 6.3,
-      "min": 19.2,
-      "dk": 13.1,
-      "avg": 12.7
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1707,27 +1694,16 @@
     "time": "2026-12-02T03:00Z",
     "team": "GSW",
     "player": "De'Anthony Melton",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Right Ankle Soreness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:49 PM",
     "salary": 5900,
     "min": 28.0,
-    "benefits": [
-     {
-      "player": "Will Richard",
-      "salary": 3600,
-      "why": "subs in for him 22 of 101 times",
-      "much": "about +4.2 DK",
-      "score": 4.161303630363037,
-      "min": 19.2,
-      "dk": 13.1,
-      "avg": 12.7
-     }
-    ],
-    "estimate": true
+    "benefits": [],
+    "estimate": false
    },
    {
     "last": {
@@ -1743,26 +1719,15 @@
     "time": "2026-12-02T03:00Z",
     "team": "GSW",
     "player": "Gui Santos",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Knee Soreness",
     "new": true,
-    "was": "Available",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:49 PM",
     "salary": 4600,
     "min": 16.3,
-    "benefits": [
-     {
-      "player": "Georges Niang",
-      "salary": 3300,
-      "why": "22 minutes, up from 17",
-      "much": "+9.5 DK without him (3 games)",
-      "score": 9.5,
-      "min": 16.0,
-      "dk": 12.5,
-      "avg": 13.7
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2945,6 +2910,16 @@
     "salary": 8200,
     "min": 21.0,
     "benefits": [
+     {
+      "player": "De'Anthony Melton",
+      "salary": 5900,
+      "why": "started 7 of 10",
+      "much": "+9.5 DK without him (10 games)",
+      "score": 9.5,
+      "min": 24.4,
+      "dk": 25.7,
+      "avg": 23.6
+     },
      {
       "player": "Charles Bassey",
       "salary": 5400,
