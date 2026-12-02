@@ -1,9 +1,8 @@
 {
  "date": "2026-12-02",
- "updated": "2:54 PM ET",
+ "updated": "3:53 PM ET",
  "games": 11,
  "pending": [
-  "PHX",
   "MIN",
   "LAC"
  ],
@@ -461,7 +460,12 @@
     },
     "PHX": {
      "out": [],
-     "q": []
+     "q": [
+      {
+       "player": "Jalen Green",
+       "min": 26.0
+      }
+     ]
     }
    },
    "key": "Zach LaVine is out, so Malik Monk and Emanuel Sharp and Precious Achiuwa should play more than usual."
@@ -508,6 +512,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Jalen Green",
+   "team": "PHX",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "3:55 PM"
+  },
   {
    "player": "Matisse Thybulle",
    "team": "LAL",
@@ -578,14 +590,6 @@
    "status": "Questionable",
    "was": "Out",
    "why": "Right Great Toe Sprain",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "T.J. McConnell",
-   "team": "IND",
-   "status": "Out",
-   "was": "Available",
-   "why": "",
    "time": "1:55 PM"
   }
  ],
@@ -841,6 +845,27 @@
    ],
    "time": "1:55 PM",
    "size": 13.2
+  },
+  {
+   "key": "Jalen Green",
+   "team": "PHX",
+   "head": "Jalen Green QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Collin Gillespie",
+     "salary": 4800,
+     "much": "about +8.1 DK if he sits (estimate)"
+    },
+    {
+     "player": "Ryan Dunn",
+     "salary": 3100,
+     "much": "about +3.2 DK if he sits (estimate)"
+    }
+   ],
+   "time": "3:55 PM",
+   "size": 12.1
   },
   {
    "key": "Bennedict Mathurin",
@@ -1307,6 +1332,20 @@
  ],
  "chalk": [
   {
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "own": 38.5,
+   "dk": 28.9,
+   "salary": 6300
+  },
+  {
+   "player": "Collin Gillespie",
+   "team": "PHX",
+   "own": 38.4,
+   "dk": 23.1,
+   "salary": 4800
+  },
+  {
    "player": "Devin Booker",
    "team": "PHX",
    "own": 38.0,
@@ -1319,41 +1358,27 @@
    "own": 38.0,
    "dk": 24.8,
    "salary": 4400
-  },
-  {
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "own": 37.5,
-   "dk": 28.9,
-   "salary": 6300
-  },
-  {
-   "player": "Ayo Dosunmu",
-   "team": "MIN",
-   "own": 37.3,
-   "dk": 36.8,
-   "salary": 7800
   }
  ],
  "leverage": [
   {
    "player": "Jamison Battle",
    "team": "TOR",
-   "own": 0.9,
+   "own": 0.8,
    "dk": 24.9,
    "salary": 4000
   },
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 4.3,
+   "own": 4.5,
    "dk": 36.2,
    "salary": 5900
   },
   {
    "player": "Scottie Barnes",
    "team": "TOR",
-   "own": 8.7,
+   "own": 8.4,
    "dk": 54.6,
    "salary": 9400
   }
@@ -1462,10 +1487,9 @@
   ]
  },
  "injuries": {
-  "report": "02:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_45PM.pdf",
+  "report": "03:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_45PM.pdf",
   "pending": [
-   "PHX",
    "MIN",
    "LAC"
   ],
@@ -2473,7 +2497,7 @@
       "much": "+21.8 DK without him (2 games)",
       "score": 21.8,
       "min": 32.5,
-      "dk": 33.8,
+      "dk": 33.7,
       "avg": 26.3
      }
     ],
@@ -2609,6 +2633,52 @@
     "min": 22.0,
     "benefits": [],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-01",
+     "dk": 26.8,
+     "min": 30,
+     "opp": "LAC",
+     "ha": "vs",
+     "res": "L",
+     "score": "104-94"
+    },
+    "game": "SAC at PHX",
+    "time": "2026-12-03T02:00Z",
+    "team": "PHX",
+    "player": "Jalen Green",
+    "status": "Questionable",
+    "reason": "Illness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "3:55 PM",
+    "salary": 5400,
+    "min": 24.3,
+    "benefits": [
+     {
+      "player": "Collin Gillespie",
+      "salary": 4800,
+      "why": "Show: about 33 minutes (11/29)",
+      "much": "about +8.1 DK",
+      "score": 8.062248995983936,
+      "min": 24.9,
+      "dk": 23.1,
+      "avg": 22.5
+     },
+     {
+      "player": "Ryan Dunn",
+      "salary": 3100,
+      "why": "subs in for him 11 of 70 times",
+      "much": "about +3.2 DK",
+      "score": 3.1915260592425945,
+      "min": 12.7,
+      "dk": 10.6,
+      "avg": 12.4
+     }
+    ],
+    "estimate": true
    },
    {
     "last": {
@@ -3512,7 +3582,7 @@
       "much": "+9.9 DK without him (3 games)",
       "score": 9.9,
       "min": 32.5,
-      "dk": 33.8,
+      "dk": 33.7,
       "avg": 26.3
      },
      {
@@ -4016,6 +4086,11 @@
    {
     "player": "Ben Simmons",
     "team": "SAC",
+    "status": "Out"
+   },
+   {
+    "player": "Mark Williams",
+    "team": "PHX",
     "status": "Out"
    }
   ]
