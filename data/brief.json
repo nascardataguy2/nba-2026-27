@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "1:54 PM ET",
+ "updated": "2:54 PM ET",
  "games": 11,
  "pending": [
   "PHX",
@@ -168,12 +168,7 @@
    "teams": {
     "LAL": {
      "out": [],
-     "q": [
-      {
-       "player": "Matisse Thybulle",
-       "min": 18.1
-      }
-     ]
+     "q": []
     },
     "NOP": {
      "out": [
@@ -514,6 +509,14 @@
  ],
  "changed": [
   {
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Finger Splint",
+   "time": "2:56 PM"
+  },
+  {
    "player": "Immanuel Quickley",
    "team": "TOR",
    "status": "Out",
@@ -579,14 +582,6 @@
   },
   {
    "player": "T.J. McConnell",
-   "team": "IND",
-   "status": "Out",
-   "was": "Available",
-   "why": "",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "Tyrese Haliburton",
    "team": "IND",
    "status": "Out",
    "was": "Available",
@@ -799,6 +794,16 @@
    ],
    "time": "1:55 PM",
    "size": 19.3
+  },
+  {
+   "key": "LAL",
+   "team": "LAL",
+   "head": "Thybulle CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "2:56 PM",
+   "size": 18.8
   },
   {
    "key": "Herbert Jones",
@@ -1309,11 +1314,11 @@
    "salary": 8400
   },
   {
-   "player": "Mikel Brown Jr.",
-   "team": "BKN",
+   "player": "Jamal Shead",
+   "team": "TOR",
    "own": 38.0,
-   "dk": 23.4,
-   "salary": 4500
+   "dk": 24.8,
+   "salary": 4400
   },
   {
    "player": "Rudy Gobert",
@@ -1334,21 +1339,21 @@
   {
    "player": "Jamison Battle",
    "team": "TOR",
-   "own": 0.8,
+   "own": 0.9,
    "dk": 24.9,
    "salary": 4000
   },
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 6.8,
+   "own": 4.3,
    "dk": 36.2,
    "salary": 5900
   },
   {
    "player": "Scottie Barnes",
    "team": "TOR",
-   "own": 9.1,
+   "own": 8.7,
    "dk": 54.6,
    "salary": 9400
   }
@@ -1457,8 +1462,8 @@
   ]
  },
  "injuries": {
-  "report": "01:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf",
+  "report": "02:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_45PM.pdf",
   "pending": [
    "PHX",
    "MIN",
@@ -2476,52 +2481,6 @@
    },
    {
     "last": {
-     "date": "2026-11-30",
-     "dk": 23.5,
-     "min": 22,
-     "opp": "HOU",
-     "ha": "@",
-     "res": "L",
-     "score": "110-105"
-    },
-    "game": "LAL at NOP",
-    "time": "2026-12-03T01:00Z",
-    "team": "LAL",
-    "player": "Matisse Thybulle",
-    "status": "Questionable",
-    "reason": "Back Spasm",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 4100,
-    "min": 22.0,
-    "benefits": [
-     {
-      "player": "Sandro Mamukelashvili",
-      "salary": 4000,
-      "why": "subs in for him 27 of 91 times",
-      "much": "about +5.8 DK",
-      "score": 5.806015037593984,
-      "min": 19.0,
-      "dk": 16.9,
-      "avg": 19.4
-     },
-     {
-      "player": "Quentin Grimes",
-      "salary": 6100,
-      "why": "subs in for him 19 of 91 times",
-      "much": "about +3.6 DK",
-      "score": 3.5806870295059277,
-      "min": 25.4,
-      "dk": 19.8,
-      "avg": 21.9
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
      "date": "2026-11-13",
      "dk": 20.8,
      "min": 18,
@@ -2623,6 +2582,31 @@
     "changed_at": "1:55 PM",
     "salary": 5200,
     "min": 21.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-30",
+     "dk": 23.5,
+     "min": 22,
+     "opp": "HOU",
+     "ha": "@",
+     "res": "L",
+     "score": "110-105"
+    },
+    "game": "LAL at NOP",
+    "time": "2026-12-03T01:00Z",
+    "team": "LAL",
+    "player": "Matisse Thybulle",
+    "status": "Available",
+    "reason": "Left Finger Splint",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "2:56 PM",
+    "salary": 4100,
+    "min": 22.0,
     "benefits": [],
     "estimate": false
    },
@@ -3957,6 +3941,11 @@
    {
     "player": "Kon Knueppel",
     "team": "CHA",
+    "status": "Out"
+   },
+   {
+    "player": "Kasparas Jakucionis",
+    "team": "MIL",
     "status": "Out"
    },
    {
