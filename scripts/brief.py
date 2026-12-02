@@ -607,7 +607,7 @@ def main():
     # Why he is trending, in 1-2 short sentences: what the shows and helpers said this week first,
     # then research (who was out in his last 3 games, a change in his starts). No line if no reason.
     facts = load_json(os.path.join(D, "role_facts.json"), [])
-    SHOWS = ("LO-", "OMS-", "FA-", "SE-", "DB-", "SP-", "STK-", "RW-", "TL-", "N2S-")
+    SHOWS = ("LO-", "OMS-", "FA-", "SE-", "DB-", "SP-", "STK-", "RW-", "TL-", "N2S-", "YN-")
     RESEARCH = ("ESPN-", "WEB-", "NBA-INJ", "BLOW", "WOWY")
     week = str(datetime.strptime(day, "%Y-%m-%d").date() - timedelta(days=7))
 
