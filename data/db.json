@@ -2,7 +2,7 @@
  "updated": "2026-12-02",
  "brief": {
   "date": "2026-12-02",
-  "updated": "8:47 PM ET",
+  "updated": "8:55 PM ET",
   "games": 11,
   "pending": [],
   "first_report": "5:26 AM",
@@ -478,6 +478,10 @@
      "LAC": {
       "out": [
        {
+        "player": "Rui Hachimura",
+        "min": 34.3
+       },
+       {
         "player": "Brandon Ingram",
         "min": 32.0
        },
@@ -489,12 +493,12 @@
       "q": [
        {
         "player": "Rui Hachimura",
-        "min": 30.9
+        "min": 32.8
        }
       ]
      }
     },
-    "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Ayo Dosunmu and Trey Lyles should play more than usual."
+    "key": "Rui Hachimura and Brandon Ingram are out, so Kobe Sanders and Derrick Jones Jr. and Max Strus should play more than usual."
    }
   ],
   "changed": [
@@ -1204,6 +1208,61 @@
     ]
    },
    {
+    "team": "LAC",
+    "outs": [
+     {
+      "player": "Rui Hachimura",
+      "min": 34.3,
+      "note": "Listed out. Questionable (NBA injury report, 08:45 PM).",
+      "new": true
+     },
+     {
+      "player": "Brandon Ingram",
+      "min": 32.0,
+      "note": "Ruled out tonight.",
+      "new": true
+     }
+    ],
+    "new": true,
+    "lost": 66.3,
+    "benefits": [
+     {
+      "player": "Kobe Sanders",
+      "salary": 3000,
+      "why": "started 2 of 2",
+      "much": "+18.2 DK without them (2 games)",
+      "score": 18.2,
+      "min": 24.8,
+      "dk": 18.4,
+      "avg": 13.9
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "salary": 4300,
+      "why": "same minutes, more production",
+      "much": "+13.0 DK without them (1 game)",
+      "score": 13.0,
+      "min": 26.9,
+      "dk": 20.7,
+      "avg": 21.4
+     },
+     {
+      "player": "Max Strus",
+      "salary": 4400,
+      "why": "same minutes, more production",
+      "much": "+8.7 DK without them (1 game)",
+      "score": 8.7,
+      "min": 21.9,
+      "dk": 18.0,
+      "avg": 20.0
+     }
+    ],
+    "split_of": [
+     "Rui Hachimura",
+     "Brandon Ingram"
+    ]
+   },
+   {
     "team": "DET",
     "outs": [
      {
@@ -1366,32 +1425,6 @@
     "split_of": [
      "Karl-Anthony Towns"
     ]
-   },
-   {
-    "team": "SAS",
-    "outs": [
-     {
-      "player": "Stephon Castle",
-      "min": 34.3,
-      "note": "Stephon Castle was reported out for San Antonio's 12/2 game against Toronto. He had played 36 minutes on 11/30 against Milwaukee. The show noted that Castle's absence makes the Spurs' defense a little weaker for Jamal Shead's matchup.",
-      "new": true
-     }
-    ],
-    "new": true,
-    "lost": 34.3,
-    "benefits": [
-     {
-      "player": "De'Aaron Fox",
-      "salary": 6200,
-      "why": "subs in for him 21 of 91 times",
-      "much": "+12.0 DK projected vs. last 3",
-      "score": 12.01666666666667,
-      "min": 31.2,
-      "dk": 30.6,
-      "avg": 26.8
-     }
-    ],
-    "split_of": []
    }
   ],
   "hot": [
@@ -1489,6 +1522,13 @@
   ],
   "chalk": [
    {
+    "player": "Devin Booker",
+    "team": "PHX",
+    "own": 38.0,
+    "dk": 43.8,
+    "salary": 8400
+   },
+   {
     "player": "Jamal Shead",
     "team": "TOR",
     "own": 38.0,
@@ -1498,21 +1538,14 @@
    {
     "player": "Kris Murray",
     "team": "MEM",
-    "own": 38.0,
+    "own": 37.7,
     "dk": 20.5,
     "salary": 4200
    },
    {
-    "player": "Devin Booker",
-    "team": "PHX",
-    "own": 34.9,
-    "dk": 43.8,
-    "salary": 8400
-   },
-   {
     "player": "Tyus Jones",
     "team": "DEN",
-    "own": 34.4,
+    "own": 37.0,
     "dk": 8.7,
     "salary": 3000
    }
@@ -1521,22 +1554,22 @@
    {
     "player": "Luke Kennard",
     "team": "PHX",
-    "own": 5.5,
+    "own": 1.2,
     "dk": 18.3,
     "salary": 3200
    },
    {
-    "player": "Precious Achiuwa",
-    "team": "SAC",
-    "own": 7.7,
-    "dk": 22.2,
-    "salary": 4000
+    "player": "Oso Ighodaro",
+    "team": "PHX",
+    "own": 8.7,
+    "dk": 25.3,
+    "salary": 4500
    },
    {
-    "player": "Luguentz Dort",
-    "team": "ATL",
-    "own": 2.5,
-    "dk": 21.5,
+    "player": "Precious Achiuwa",
+    "team": "SAC",
+    "own": 3.7,
+    "dk": 22.2,
     "salary": 4000
    }
   ],
@@ -2722,8 +2755,8 @@
        "why": "22 minutes, up from 6",
        "much": "+14.0 DK without him (15 games)",
        "score": 14.0,
-       "min": 18.9,
-       "dk": 14.0,
+       "min": 24.8,
+       "dk": 18.4,
        "avg": 13.9
       },
       {
@@ -2732,8 +2765,8 @@
        "why": "22 minutes, up from 17",
        "much": "+11.3 DK without him (15 games)",
        "score": 11.3,
-       "min": 19.0,
-       "dk": 17.9,
+       "min": 18.9,
+       "dk": 17.8,
        "avg": 19.8
       },
       {
@@ -2742,8 +2775,8 @@
        "why": "same minutes, more production",
        "much": "+9.1 DK without him (15 games)",
        "score": 9.1,
-       "min": 29.6,
-       "dk": 31.1,
+       "min": 24.5,
+       "dk": 25.8,
        "avg": 26.0
       }
      ],
@@ -2778,8 +2811,8 @@
        "why": "started 2 of 2",
        "much": "+18.2 DK without him (2 games)",
        "score": 18.2,
-       "min": 18.9,
-       "dk": 14.0,
+       "min": 24.8,
+       "dk": 18.4,
        "avg": 13.9
       },
       {
@@ -2788,8 +2821,8 @@
        "why": "same minutes, more production",
        "much": "+13.0 DK without him (1 game)",
        "score": 13.0,
-       "min": 28.0,
-       "dk": 21.6,
+       "min": 26.9,
+       "dk": 20.7,
        "avg": 21.4
       },
       {
@@ -2798,8 +2831,8 @@
        "why": "same minutes, more production",
        "much": "+8.7 DK without him (1 game)",
        "score": 8.7,
-       "min": 25.2,
-       "dk": 20.7,
+       "min": 21.9,
+       "dk": 18.0,
        "avg": 20.0
       }
      ],
@@ -4354,8 +4387,8 @@
        "why": "22 minutes, up from 11",
        "much": "+10.9 DK without him (14 games)",
        "score": 10.9,
-       "min": 18.9,
-       "dk": 14.0,
+       "min": 24.8,
+       "dk": 18.4,
        "avg": 13.9
       },
       {
@@ -4364,8 +4397,8 @@
        "why": "29 minutes, up from 26",
        "much": "+8.0 DK without him (14 games)",
        "score": 8.0,
-       "min": 28.0,
-       "dk": 21.6,
+       "min": 26.9,
+       "dk": 20.7,
        "avg": 21.4
       },
       {
@@ -4374,8 +4407,8 @@
        "why": "19 minutes, up from 10",
        "much": "+7.6 DK without him (14 games)",
        "score": 7.6,
-       "min": 16.7,
-       "dk": 18.9,
+       "min": 19.0,
+       "dk": 21.6,
        "avg": 19.1
       }
      ],
