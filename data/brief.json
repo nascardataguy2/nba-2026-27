@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "3:53 PM ET",
+ "updated": "4:40 PM ET",
  "games": 3,
  "pending": [],
  "first_report": "6:23 AM",
@@ -122,22 +122,37 @@
        "min": 32.0
       },
       {
+       "player": "Robert Williams",
+       "min": 17.7
+      },
+      {
        "player": "Vit Krejci",
        "min": 12.7
       }
      ],
-     "q": [
-      {
-       "player": "Robert Williams",
-       "min": 17.2
-      }
-     ]
+     "q": []
     }
    },
    "key": "Lauri Markkanen and Svi Mykhailiuk are out, so Ace Bailey and Brice Sensabaugh and Keyonte George should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Chris Youngblood",
+   "team": "POR",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "4:41 PM"
+  },
+  {
+   "player": "Robert Williams III",
+   "team": "POR",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Gastrointestinal Illness",
+   "time": "4:41 PM"
+  },
   {
    "player": "Leonard Miller",
    "team": "CHI",
@@ -147,7 +162,45 @@
    "time": "1:16 PM"
   }
  ],
- "chg": [],
+ "chg": [
+  {
+   "key": "Robert Williams III",
+   "team": "POR",
+   "head": "Robert Williams III OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5500,
+     "much": "+12.4 DK without him (5 games)"
+    }
+   ],
+   "time": "4:41 PM",
+   "size": 19.0
+  },
+  {
+   "key": "POR",
+   "team": "POR",
+   "head": "Youngblood CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Deni Avdija",
+     "salary": 9500,
+     "much": "+5.7 DK without Youngblood"
+    },
+    {
+     "player": "Jrue Holiday",
+     "salary": 6700,
+     "much": "+5.4 DK without Youngblood"
+    }
+   ],
+   "time": "4:41 PM",
+   "size": 10.8
+  }
+ ],
  "sits": [
   {
    "team": "UTA",
@@ -218,6 +271,61 @@
    ]
   },
   {
+   "team": "POR",
+   "outs": [
+    {
+     "player": "Damian Lillard",
+     "min": 32.0,
+     "note": "Lillard is ruled out for 12/3 against Utah, and it will be his fourth straight missed game since he last played on 11/25. The show said there is no Dame right now, which leaves Ja Morant as the main ball handler.",
+     "new": false
+    },
+    {
+     "player": "Robert Williams",
+     "min": 17.7,
+     "note": "Robert Williams III was moved from questionable to out for tonight (gastrointestinal illness) on the NBA's 04:30 PM injury report. He had averaged 17 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 49.7,
+   "benefits": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5500,
+     "why": "31 minutes, up from 24",
+     "much": "+13.0 DK without them (2 games)",
+     "score": 13.0,
+     "min": 30.6,
+     "dk": 23.9,
+     "avg": 18.5
+    },
+    {
+     "player": "Donovan Clingan",
+     "salary": 7800,
+     "why": "36 minutes, up from 26",
+     "much": "+11.1 DK without them (2 games)",
+     "score": 11.1,
+     "min": 34.0,
+     "dk": 43.7,
+     "avg": 35.2
+    },
+    {
+     "player": "Jrue Holiday",
+     "salary": 6700,
+     "why": "bench, 34 minutes (11/29)",
+     "much": "+3.3 DK projected vs. last 3",
+     "score": 3.2666666666666693,
+     "min": 32.7,
+     "dk": 32.6,
+     "avg": 28.8
+    }
+   ],
+   "split_of": [
+    "Damian Lillard",
+    "Robert Williams"
+   ]
+  },
+  {
    "team": "CHI",
    "outs": [
     {
@@ -270,54 +378,6 @@
    "split_of": [
     "Norman Powell",
     "Caleb Wilson"
-   ]
-  },
-  {
-   "team": "POR",
-   "outs": [
-    {
-     "player": "Damian Lillard",
-     "min": 32.0,
-     "note": "Lillard is ruled out for 12/3 against Utah, and it will be his fourth straight missed game since he last played on 11/25. The show said there is no Dame right now, which leaves Ja Morant as the main ball handler.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 32.0,
-   "benefits": [
-    {
-     "player": "Scoot Henderson",
-     "salary": 5500,
-     "why": "31 minutes, up from 23",
-     "much": "+17.1 DK without him (3 games)",
-     "score": 17.1,
-     "min": 28.8,
-     "dk": 22.5,
-     "avg": 18.5
-    },
-    {
-     "player": "Toumani Camara",
-     "salary": 5700,
-     "why": "34 minutes, up from 30",
-     "much": "+8.7 DK without him (3 games)",
-     "score": 8.7,
-     "min": 32.2,
-     "dk": 24.5,
-     "avg": 23.1
-    },
-    {
-     "player": "Donovan Clingan",
-     "salary": 7800,
-     "why": "34 minutes, up from 26",
-     "much": "+8.0 DK without him (3 games)",
-     "score": 8.0,
-     "min": 31.4,
-     "dk": 40.4,
-     "avg": 35.2
-    }
-   ],
-   "split_of": [
-    "Damian Lillard"
    ]
   },
   {
@@ -490,7 +550,7 @@
    "player": "Ja Morant",
    "team": "POR",
    "own": 55.0,
-   "dk": 30.6,
+   "dk": 33.3,
    "salary": 5900
   },
   {
@@ -512,7 +572,7 @@
   {
    "player": "Jaxson Hayes",
    "team": "UTA",
-   "own": 2.2,
+   "own": 1.3,
    "dk": 27.2,
    "salary": 4900
   },
@@ -529,13 +589,6 @@
    "own": 5.0,
    "dk": 39.0,
    "salary": 7300
-  },
-  {
-   "player": "Ace Bailey",
-   "team": "UTA",
-   "own": 0.9,
-   "dk": 30.2,
-   "salary": 6400
   }
  ],
  "last": {
@@ -635,8 +688,8 @@
   ]
  },
  "injuries": {
-  "report": "03:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_03_45PM.pdf",
+  "report": "04:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -743,52 +796,6 @@
    },
    {
     "last": {
-     "date": "2026-11-10",
-     "dk": 12.2,
-     "min": 14,
-     "opp": "OKC",
-     "ha": "vs",
-     "res": "W",
-     "score": "123-103"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "POR",
-    "player": "Chris Youngblood",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 18.3,
-    "benefits": [
-     {
-      "player": "Deni Avdija",
-      "salary": 9500,
-      "why": "same minutes, more production",
-      "much": "+5.7 DK without him (13 games)",
-      "score": 5.7,
-      "min": 28.4,
-      "dk": 38.6,
-      "avg": 44.2
-     },
-     {
-      "player": "Jrue Holiday",
-      "salary": 6700,
-      "why": "same minutes, more production",
-      "much": "+5.4 DK without him (15 games)",
-      "score": 5.4,
-      "min": 30.9,
-      "dk": 30.7,
-      "avg": 28.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-27",
      "dk": 23.5,
      "min": 16,
@@ -801,12 +808,12 @@
     "time": "2026-12-04T03:00Z",
     "team": "POR",
     "player": "Robert Williams III",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Gastrointestinal Illness",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "4:41 PM",
     "salary": 4100,
     "min": 17.7,
     "benefits": [
@@ -816,11 +823,36 @@
       "why": "28 minutes, up from 23",
       "much": "+12.4 DK without him (5 games)",
       "score": 12.4,
-      "min": 28.8,
-      "dk": 22.5,
+      "min": 30.6,
+      "dk": 23.9,
       "avg": 18.5
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-10",
+     "dk": 12.2,
+     "min": 14,
+     "opp": "OKC",
+     "ha": "vs",
+     "res": "W",
+     "score": "123-103"
+    },
+    "game": "UTA at POR",
+    "time": "2026-12-04T03:00Z",
+    "team": "POR",
+    "player": "Chris Youngblood",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "4:41 PM",
+    "salary": 3000,
+    "min": 18.3,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1102,8 +1134,8 @@
       "why": "31 minutes, up from 23",
       "much": "+17.1 DK without him (3 games)",
       "score": 17.1,
-      "min": 28.8,
-      "dk": 22.5,
+      "min": 30.6,
+      "dk": 23.9,
       "avg": 18.5
      },
      {
@@ -1112,8 +1144,8 @@
       "why": "34 minutes, up from 30",
       "much": "+8.7 DK without him (3 games)",
       "score": 8.7,
-      "min": 32.2,
-      "dk": 24.5,
+      "min": 35.3,
+      "dk": 26.8,
       "avg": 23.1
      },
      {
@@ -1122,8 +1154,8 @@
       "why": "34 minutes, up from 26",
       "much": "+8.0 DK without him (3 games)",
       "score": 8.0,
-      "min": 31.4,
-      "dk": 40.4,
+      "min": 34.0,
+      "dk": 43.7,
       "avg": 35.2
      }
     ],
@@ -1270,8 +1302,8 @@
       "why": "25 minutes, up from 22",
       "much": "+6.2 DK without him (14 games)",
       "score": 6.2,
-      "min": 28.8,
-      "dk": 22.5,
+      "min": 30.6,
+      "dk": 23.9,
       "avg": 18.5
      }
     ],
