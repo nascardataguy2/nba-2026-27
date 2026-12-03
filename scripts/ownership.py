@@ -219,10 +219,14 @@ def field_view(doc):
                     pass
     except Exception as e:  # DFF down: fall back to our projections
         print("ownership: DFF projections unavailable (%s); using ours" % e)
+    lasts = {}
+    for p in doc["players"]:
+        ln = norm(p["player"]).split(" ")[-1]
+        lasts[ln] = lasts.get(ln, 0) + 1
     for p in doc["players"]:
         f = dff.get(norm(p["player"]))
-        if not f:  # spelling differs: same last name, one match
-            last = norm(p["player"]).split(" ")[-1]
+        last = norm(p["player"]).split(" ")[-1]
+        if not f and lasts.get(last, 0) == 1:  # spelling differs: same last name, one match on both sides
             c = [v for k, v in dff.items() if k.split(" ")[-1] == last]
             f = c[0] if len(c) == 1 else None
         p["_fdk"] = f if f and f > 0 else (p.get("dk") or 0)
