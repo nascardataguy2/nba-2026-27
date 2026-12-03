@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "7:03 PM ET",
+ "updated": "7:18 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "5:26 AM",
@@ -309,12 +309,7 @@
        "min": 23.3
       }
      ],
-     "q": [
-      {
-       "player": "Jaime Jaquez Jr",
-       "min": 29.7
-      }
-     ]
+     "q": []
     }
    },
    "key": "Karl-Anthony Towns and Andre Drummond are out, so James Wiseman and Landry Shamet and Jalen Brunson should play more than usual."
@@ -502,6 +497,14 @@
  ],
  "changed": [
   {
+   "player": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:19 PM"
+  },
+  {
    "player": "Julian Champagnie",
    "team": "SAS",
    "status": "Available",
@@ -571,14 +574,6 @@
    "status": "Available",
    "was": "Questionable",
    "why": "Right Wrist Sprain",
-   "time": "6:19 PM"
-  },
-  {
-   "player": "Kevin Huerter",
-   "team": "DET",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Calf Contusion",
    "time": "6:19 PM"
   }
  ],
@@ -792,6 +787,27 @@
    ],
    "time": "7:05 PM",
    "size": 28.9
+  },
+  {
+   "key": "MIL",
+   "team": "MIL",
+   "head": "Jr. CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Ousmane Dieng",
+     "salary": 3900,
+     "much": "+34.5 DK without Jr."
+    },
+    {
+     "player": "Kel'El Ware",
+     "salary": 6400,
+     "much": "+30.6 DK without Jr."
+    }
+   ],
+   "time": "7:19 PM",
+   "size": 26.9
   },
   {
    "key": "NYK",
@@ -1586,18 +1602,18 @@
     "proj": 22.4
    },
    {
-    "player": "Pacome Dadiet",
-    "team": "NYK",
-    "min": 5.0,
-    "proj": 18.4,
-    "why": "He played 5 minutes, 13 fewer than we projected."
-   },
-   {
     "player": "Brook Lopez",
     "team": "LAC",
     "min": 15.0,
     "proj": 28.4,
     "why": "Brook Lopez started but played only 15 minutes on 12/1, after playing 28 minutes in each of his previous two games."
+   },
+   {
+    "player": "Pacome Dadiet",
+    "team": "NYK",
+    "min": 5.0,
+    "proj": 18.4,
+    "why": "He played 5 minutes, 13 fewer than we projected."
    },
    {
     "player": "Brice Sensabaugh",
@@ -1631,8 +1647,8 @@
   ]
  },
  "injuries": {
-  "report": "07:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
+  "report": "07:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -2472,62 +2488,6 @@
    {
     "last": {
      "date": "2026-11-27",
-     "dk": 39.2,
-     "min": 35,
-     "opp": "DET",
-     "ha": "@",
-     "res": "L",
-     "score": "113-98"
-    },
-    "game": "NYK at MIL",
-    "time": "2026-12-03T01:00Z",
-    "team": "MIL",
-    "player": "Jaime Jaquez Jr.",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 5500,
-    "min": 31.7,
-    "benefits": [
-     {
-      "player": "Ousmane Dieng",
-      "salary": 3900,
-      "why": "30 minutes, up from 12",
-      "much": "+34.5 DK without him (2 games)",
-      "score": 34.5,
-      "min": 20.9,
-      "dk": 18.5,
-      "avg": 13.3
-     },
-     {
-      "player": "Kel'El Ware",
-      "salary": 6400,
-      "why": "started 1 of 2",
-      "much": "+30.6 DK without him (2 games)",
-      "score": 30.6,
-      "min": 31.0,
-      "dk": 38.5,
-      "avg": 25.2
-     },
-     {
-      "player": "Ryan Rollins",
-      "salary": 6000,
-      "why": "36 minutes, up from 24",
-      "much": "+21.8 DK without him (2 games)",
-      "score": 21.8,
-      "min": 32.4,
-      "dk": 34.4,
-      "avg": 26.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
      "dk": 29.2,
      "min": 32,
      "opp": "MIA",
@@ -2597,6 +2557,31 @@
     "changed_at": "7:05 PM",
     "salary": 5200,
     "min": 32.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-27",
+     "dk": 39.2,
+     "min": 35,
+     "opp": "DET",
+     "ha": "@",
+     "res": "L",
+     "score": "113-98"
+    },
+    "game": "NYK at MIL",
+    "time": "2026-12-03T01:00Z",
+    "team": "MIL",
+    "player": "Jaime Jaquez Jr.",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:19 PM",
+    "salary": 5500,
+    "min": 31.7,
     "benefits": [],
     "estimate": false
    },
