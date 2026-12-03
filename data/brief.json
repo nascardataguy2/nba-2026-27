@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "9:02 PM ET",
+ "updated": "9:17 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "5:26 AM",
@@ -462,16 +462,15 @@
        "min": 30.3
       },
       {
+       "player": "Rudy Gobert",
+       "min": 30.0
+      },
+      {
        "player": "Jaylen Clark",
        "min": 13.7
       }
      ],
-     "q": [
-      {
-       "player": "Rudy Gobert",
-       "min": 30.2
-      }
-     ]
+     "q": []
     },
     "LAC": {
      "out": [
@@ -488,18 +487,29 @@
        "min": 12.0
       }
      ],
-     "q": [
-      {
-       "player": "Rui Hachimura",
-       "min": 32.8
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Rui Hachimura and Brandon Ingram are out, so Kobe Sanders and Derrick Jones Jr. and Max Strus should play more than usual."
+   "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Ayo Dosunmu and Trey Lyles should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Rui Hachimura",
+   "team": "LAC",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "9:19 PM"
+  },
+  {
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "9:19 PM"
+  },
   {
    "player": "Josh Hart",
    "team": "NYK",
@@ -562,22 +572,6 @@
    "status": "Available",
    "was": "Probable",
    "why": "",
-   "time": "7:05 PM"
-  },
-  {
-   "player": "Yves Missi",
-   "team": "NOP",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Left Knee Soreness",
-   "time": "7:05 PM"
-  },
-  {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
    "time": "7:05 PM"
   }
  ],
@@ -793,6 +787,48 @@
    "size": 28.9
   },
   {
+   "key": "Rui Hachimura",
+   "team": "LAC",
+   "head": "Rui Hachimura OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Kobe Sanders",
+     "salary": 3000,
+     "much": "+18.2 DK without him (2 games)"
+    },
+    {
+     "player": "Derrick Jones Jr.",
+     "salary": 4300,
+     "much": "+13.0 DK without him (1 game)"
+    }
+   ],
+   "time": "9:19 PM",
+   "size": 28.1
+  },
+  {
+   "key": "Rudy Gobert",
+   "team": "MIN",
+   "head": "Rudy Gobert OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7800,
+     "much": "+15.9 DK without him (1 game)"
+    },
+    {
+     "player": "Joan Beringer",
+     "salary": 4000,
+     "much": "+8.2 DK without him (1 game)"
+    }
+   ],
+   "time": "9:19 PM",
+   "size": 27.3
+  },
+  {
    "key": "MIL",
    "team": "MIL",
    "head": "Jr. CLEARED",
@@ -992,48 +1028,6 @@
    "size": 15.7
   },
   {
-   "key": "Rui Hachimura",
-   "team": "LAC",
-   "head": "Rui Hachimura QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Kobe Sanders",
-     "salary": 3000,
-     "much": "+18.2 DK without him (2 games)"
-    },
-    {
-     "player": "Derrick Jones Jr.",
-     "salary": 4300,
-     "much": "+13.0 DK without him (1 game)"
-    }
-   ],
-   "time": "4:42 PM",
-   "size": 14.0
-  },
-  {
-   "key": "Rudy Gobert",
-   "team": "MIN",
-   "head": "Rudy Gobert QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ayo Dosunmu",
-     "salary": 7800,
-     "much": "+15.9 DK without him (1 game)"
-    },
-    {
-     "player": "Joan Beringer",
-     "salary": 4000,
-     "much": "+8.2 DK without him (1 game)"
-    }
-   ],
-   "time": "4:42 PM",
-   "size": 13.6
-  },
-  {
    "key": "Bennedict Mathurin",
    "team": "NOP",
    "head": "Bennedict Mathurin OUT",
@@ -1206,12 +1200,73 @@
    ]
   },
   {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "Anthony Edwards has missed Minnesota's last 18 games and has not played since 10/26. The show said Edwards is not expected back until January, which keeps extra minutes and usage available for Ayo Dosunmu until then.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "LaMelo Ball has missed Minnesota's last three games, including 12/1. The show listed him as questionable for Wednesday and expects him to be limited to about 26 minutes if he plays.",
+     "new": false
+    },
+    {
+     "player": "Rudy Gobert",
+     "min": 30.0,
+     "note": "Rudy Gobert was moved from questionable to out for tonight on the NBA's 09:15 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 94.3,
+   "benefits": [
+    {
+     "player": "Nah'Shon Hyland",
+     "salary": 5200,
+     "why": "25 minutes, up from 14",
+     "much": "+12.1 DK without them (3 games)",
+     "score": 12.1,
+     "min": 22.3,
+     "dk": 29.6,
+     "avg": null
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7800,
+     "why": "37 minutes, up from 32",
+     "much": "+8.6 DK without them (3 games)",
+     "score": 8.6,
+     "min": 39.0,
+     "dk": 40.8,
+     "avg": 33.1
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 3800,
+     "why": "23 minutes, up from 19",
+     "much": "+6.3 DK without them (3 games)",
+     "score": 6.3,
+     "min": 27.0,
+     "dk": 22.7,
+     "avg": 15.9
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball"
+   ]
+  },
+  {
    "team": "LAC",
    "outs": [
     {
      "player": "Rui Hachimura",
      "min": 34.3,
-     "note": "Listed out. Questionable (NBA injury report, 08:45 PM).",
+     "note": "Rui Hachimura was moved from questionable to out for tonight on the NBA's 09:15 PM injury report. He had averaged 34 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -1230,8 +1285,8 @@
      "why": "started 2 of 2",
      "much": "+18.2 DK without them (2 games)",
      "score": 18.2,
-     "min": 24.8,
-     "dk": 18.4,
+     "min": 26.0,
+     "dk": 19.3,
      "avg": 13.9
     },
     {
@@ -1240,8 +1295,8 @@
      "why": "same minutes, more production",
      "much": "+13.0 DK without them (1 game)",
      "score": 13.0,
-     "min": 26.9,
-     "dk": 20.7,
+     "min": 29.0,
+     "dk": 22.4,
      "avg": 21.4
     },
     {
@@ -1250,8 +1305,8 @@
      "why": "same minutes, more production",
      "much": "+8.7 DK without them (1 game)",
      "score": 8.7,
-     "min": 21.9,
-     "dk": 18.0,
+     "min": 25.6,
+     "dk": 21.0,
      "avg": 20.0
     }
    ],
@@ -1369,60 +1424,6 @@
     "Dejounte Murray",
     "Herbert Jones"
    ]
-  },
-  {
-   "team": "NYK",
-   "outs": [
-    {
-     "player": "Karl-Anthony Towns",
-     "min": 33.0,
-     "note": "Ruled out tonight.",
-     "new": true
-    },
-    {
-     "player": "Andre Drummond",
-     "min": 17.0,
-     "note": "Yahoo NBA's Kevin O'Connor said New York misses Andre Drummond's rebounding when Karl-Anthony Towns is off the floor. Drummond has not played since 11/25 and is listed out with a concussion.",
-     "new": false
-    }
-   ],
-   "new": true,
-   "lost": 50.0,
-   "benefits": [
-    {
-     "player": "James Wiseman",
-     "salary": 3200,
-     "why": "25 minutes, up from 8",
-     "much": "+11.5 DK without them (1 game)",
-     "score": 11.5,
-     "min": 23.0,
-     "dk": 25.0,
-     "avg": 10.5
-    },
-    {
-     "player": "Landry Shamet",
-     "salary": 4800,
-     "why": "started that game",
-     "much": "+10.7 DK without them (1 game)",
-     "score": 10.7,
-     "min": 32.1,
-     "dk": 22.1,
-     "avg": 18.6
-    },
-    {
-     "player": "Jalen Brunson",
-     "salary": 8700,
-     "why": "same minutes, more production",
-     "much": "+7.0 DK without them (1 game)",
-     "score": 7.0,
-     "min": 37.4,
-     "dk": 45.7,
-     "avg": 41.1
-    }
-   ],
-   "split_of": [
-    "Karl-Anthony Towns"
-   ]
   }
  ],
  "hot": [
@@ -1536,39 +1537,39 @@
   {
    "player": "Kris Murray",
    "team": "MEM",
-   "own": 38.0,
+   "own": 37.8,
    "dk": 20.5,
    "salary": 4200
   },
   {
    "player": "Tyus Jones",
    "team": "DEN",
-   "own": 36.9,
+   "own": 35.9,
    "dk": 8.7,
    "salary": 3000
   }
  ],
  "leverage": [
   {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "own": 1.2,
+   "dk": 26.3,
+   "salary": 4000
+  },
+  {
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "own": 1.2,
+   "dk": 22.7,
+   "salary": 3800
+  },
+  {
    "player": "Luke Kennard",
    "team": "PHX",
-   "own": 2.0,
+   "own": 3.2,
    "dk": 18.3,
    "salary": 3200
-  },
-  {
-   "player": "Oso Ighodaro",
-   "team": "PHX",
-   "own": 8.6,
-   "dk": 25.3,
-   "salary": 4500
-  },
-  {
-   "player": "Precious Achiuwa",
-   "team": "SAC",
-   "own": 1.2,
-   "dk": 22.2,
-   "salary": 4000
   }
  ],
  "last": {
@@ -1675,8 +1676,8 @@
   ]
  },
  "injuries": {
-  "report": "09:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_09_00PM.pdf",
+  "report": "09:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_09_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -2727,6 +2728,62 @@
    {
     "last": {
      "date": "2026-12-01",
+     "dk": 26.5,
+     "min": 32,
+     "opp": "PHX",
+     "ha": "@",
+     "res": "W",
+     "score": "104-94"
+    },
+    "game": "MIN at LAC",
+    "time": "2026-12-03T03:30Z",
+    "team": "LAC",
+    "player": "Rui Hachimura",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "9:19 PM",
+    "salary": null,
+    "min": 34.3,
+    "benefits": [
+     {
+      "player": "Kobe Sanders",
+      "salary": 3000,
+      "why": "started 2 of 2",
+      "much": "+18.2 DK without him (2 games)",
+      "score": 18.2,
+      "min": 26.0,
+      "dk": 19.3,
+      "avg": 13.9
+     },
+     {
+      "player": "Derrick Jones Jr.",
+      "salary": 4300,
+      "why": "same minutes, more production",
+      "much": "+13.0 DK without him (1 game)",
+      "score": 13.0,
+      "min": 29.0,
+      "dk": 22.4,
+      "avg": 21.4
+     },
+     {
+      "player": "Max Strus",
+      "salary": 4400,
+      "why": "same minutes, more production",
+      "much": "+8.7 DK without him (1 game)",
+      "score": 8.7,
+      "min": 25.6,
+      "dk": 21.0,
+      "avg": 20.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-01",
      "dk": 51.0,
      "min": 34,
      "opp": "PHX",
@@ -2753,8 +2810,8 @@
       "why": "22 minutes, up from 6",
       "much": "+14.0 DK without him (15 games)",
       "score": 14.0,
-      "min": 24.8,
-      "dk": 18.4,
+      "min": 26.0,
+      "dk": 19.3,
       "avg": 13.9
      },
      {
@@ -2763,8 +2820,8 @@
       "why": "22 minutes, up from 17",
       "much": "+11.3 DK without him (15 games)",
       "score": 11.3,
-      "min": 18.9,
-      "dk": 17.8,
+      "min": 21.8,
+      "dk": 20.5,
       "avg": 19.8
      },
      {
@@ -2773,65 +2830,9 @@
       "why": "same minutes, more production",
       "much": "+9.1 DK without him (15 games)",
       "score": 9.1,
-      "min": 24.5,
-      "dk": 25.8,
+      "min": 28.6,
+      "dk": 30.0,
       "avg": 26.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-01",
-     "dk": 26.5,
-     "min": 32,
-     "opp": "PHX",
-     "ha": "@",
-     "res": "W",
-     "score": "104-94"
-    },
-    "game": "MIN at LAC",
-    "time": "2026-12-03T03:30Z",
-    "team": "LAC",
-    "player": "Rui Hachimura",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "4:42 PM",
-    "salary": 5700,
-    "min": 34.3,
-    "benefits": [
-     {
-      "player": "Kobe Sanders",
-      "salary": 3000,
-      "why": "started 2 of 2",
-      "much": "+18.2 DK without him (2 games)",
-      "score": 18.2,
-      "min": 24.8,
-      "dk": 18.4,
-      "avg": 13.9
-     },
-     {
-      "player": "Derrick Jones Jr.",
-      "salary": 4300,
-      "why": "same minutes, more production",
-      "much": "+13.0 DK without him (1 game)",
-      "score": 13.0,
-      "min": 26.9,
-      "dk": 20.7,
-      "avg": 21.4
-     },
-     {
-      "player": "Max Strus",
-      "salary": 4400,
-      "why": "same minutes, more production",
-      "much": "+8.7 DK without him (1 game)",
-      "score": 8.7,
-      "min": 21.9,
-      "dk": 18.0,
-      "avg": 20.0
      }
     ],
     "estimate": false
@@ -2850,13 +2851,13 @@
     "time": "2026-12-03T03:30Z",
     "team": "MIN",
     "player": "Rudy Gobert",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "4:42 PM",
-    "salary": 6300,
+    "changed_at": "9:19 PM",
+    "salary": null,
     "min": 30.0,
     "benefits": [
      {
@@ -2865,8 +2866,8 @@
       "why": "38 minutes, up from 32",
       "much": "+15.9 DK without him (1 game)",
       "score": 15.9,
-      "min": 37.1,
-      "dk": 38.8,
+      "min": 39.0,
+      "dk": 40.8,
       "avg": 33.1
      },
      {
@@ -2875,8 +2876,8 @@
       "why": "started that game",
       "much": "+8.2 DK without him (1 game)",
       "score": 8.2,
-      "min": 17.0,
-      "dk": 17.1,
+      "min": 26.0,
+      "dk": 26.3,
       "avg": 16.7
      },
      {
@@ -2885,8 +2886,8 @@
       "why": "40 minutes, up from 31",
       "much": "+6.4 DK without him (1 game)",
       "score": 6.4,
-      "min": 34.3,
-      "dk": 32.3,
+      "min": 37.2,
+      "dk": 35.0,
       "avg": 28.0
      }
     ],
@@ -4237,8 +4238,8 @@
       "why": "18 minutes, up from 8",
       "much": "+14.7 DK without him (18 games)",
       "score": 14.7,
-      "min": 19.0,
-      "dk": 25.2,
+      "min": 22.3,
+      "dk": 29.6,
       "avg": null
      },
      {
@@ -4247,19 +4248,19 @@
       "why": "started 18 of 18",
       "much": "+10.2 DK without him (18 games)",
       "score": 10.2,
-      "min": 37.1,
-      "dk": 38.8,
+      "min": 39.0,
+      "dk": 40.8,
       "avg": 33.1
      },
      {
-      "player": "Trey Lyles",
-      "salary": 3800,
-      "why": "21 minutes, up from 14",
-      "much": "+6.0 DK without him (18 games)",
-      "score": 6.0,
-      "min": 22.2,
-      "dk": 18.7,
-      "avg": 15.9
+      "player": "Terrence Shannon Jr.",
+      "salary": 5800,
+      "why": "24 minutes off the bench (11/23)",
+      "much": "+7.9 DK projected vs. last 3",
+      "score": 7.883333333333329,
+      "min": 34.1,
+      "dk": 33.3,
+      "avg": 22.7
      }
     ],
     "estimate": false
@@ -4293,8 +4294,8 @@
       "why": "25 minutes, up from 14",
       "much": "+12.1 DK without him (3 games)",
       "score": 12.1,
-      "min": 19.0,
-      "dk": 25.2,
+      "min": 22.3,
+      "dk": 29.6,
       "avg": null
      },
      {
@@ -4303,8 +4304,8 @@
       "why": "37 minutes, up from 32",
       "much": "+8.6 DK without him (3 games)",
       "score": 8.6,
-      "min": 37.1,
-      "dk": 38.8,
+      "min": 39.0,
+      "dk": 40.8,
       "avg": 33.1
      },
      {
@@ -4313,8 +4314,8 @@
       "why": "23 minutes, up from 19",
       "much": "+6.3 DK without him (3 games)",
       "score": 6.3,
-      "min": 22.2,
-      "dk": 18.7,
+      "min": 27.0,
+      "dk": 22.7,
       "avg": 15.9
      }
     ],
@@ -4349,8 +4350,8 @@
       "why": "26 minutes, up from 21",
       "much": "+7.1 DK without him (10 games)",
       "score": 7.1,
-      "min": 29.4,
-      "dk": 28.7,
+      "min": 34.1,
+      "dk": 33.3,
       "avg": 22.7
      }
     ],
@@ -4385,8 +4386,8 @@
       "why": "22 minutes, up from 11",
       "much": "+10.9 DK without him (14 games)",
       "score": 10.9,
-      "min": 24.8,
-      "dk": 18.4,
+      "min": 26.0,
+      "dk": 19.3,
       "avg": 13.9
      },
      {
@@ -4395,8 +4396,8 @@
       "why": "29 minutes, up from 26",
       "much": "+8.0 DK without him (14 games)",
       "score": 8.0,
-      "min": 26.9,
-      "dk": 20.7,
+      "min": 29.0,
+      "dk": 22.4,
       "avg": 21.4
      },
      {
