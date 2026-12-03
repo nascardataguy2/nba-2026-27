@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "updated": "6:54 PM ET",
+ "updated": "6:59 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "5:26 AM",
@@ -376,22 +376,22 @@
        "min": 37.7
       },
       {
+       "player": "Scottie Barnes",
+       "min": 37.3
+      },
+      {
        "player": "Immanuel Quickley",
        "min": 34.7
       },
       {
        "player": "Kawhi Leonard",
        "min": 26.0
-      },
-      {
-       "player": "Collin Murray-Boyles",
-       "min": 25.7
       }
      ],
      "q": [
       {
        "player": "Scottie Barnes",
-       "min": 38.7
+       "min": 38.0
       }
      ]
     },
@@ -410,7 +410,7 @@
      ]
     }
    },
-   "key": "RJ Barrett and Immanuel Quickley are out, so Jamal Shead and Allen Graves and Jakob Poeltl should play more than usual."
+   "key": "RJ Barrett and Scottie Barnes are out, so Ja'Kobe Walter and Jamison Battle and Jakob Poeltl should play more than usual."
   },
   {
    "away": "SAC",
@@ -970,6 +970,79 @@
  ],
  "sits": [
   {
+   "team": "TOR",
+   "outs": [
+    {
+     "player": "RJ Barrett",
+     "min": 37.7,
+     "note": "Barrett is expected to begin practicing this week after a mild right hamstring strain. He has not played since 11/17.",
+     "new": false
+    },
+    {
+     "player": "Scottie Barnes",
+     "min": 37.3,
+     "note": "The show said Scottie Barnes carried a questionable tag for the 12/2 game at San Antonio on the second night of a back-to-back. He played 36 to 38 minutes in each of his last five games, and the show said he tends to play through everything. The show added that if Barnes sits, every remaining Raptor, especially Jamal Shead, looks a lot better.",
+     "new": true
+    },
+    {
+     "player": "Immanuel Quickley",
+     "min": 34.7,
+     "note": "Immanuel Quickley was ruled out for the 12/2 game at San Antonio, according to news that broke during the show. He had started and played 33 minutes on 12/1 at Houston. The show said Jamal Shead takes over at point guard.",
+     "new": true
+    },
+    {
+     "player": "Kawhi Leonard",
+     "min": 26.0,
+     "note": "Leonard is set to be cleared for live contact this week after left knee swelling. He has not played since 10/23, and Toronto has not given a return date.",
+     "new": false
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "min": 25.7,
+     "note": "Collin Murray-Boyles was ruled out for the 12/2 game at San Antonio, according to the show. He had played 24 to 27 minutes off the bench in each of his last four games, so his frontcourt minutes open up for Toronto tonight.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 161.4,
+   "benefits": [
+    {
+     "player": "Ja'Kobe Walter",
+     "salary": 5400,
+     "why": "38 minutes, up from 31",
+     "much": "+19.8 DK without them (1 game)",
+     "score": 19.8,
+     "min": 38.0,
+     "dk": 29.2,
+     "avg": 23.5
+    },
+    {
+     "player": "Jamison Battle",
+     "salary": 4000,
+     "why": "started that game",
+     "much": "+16.7 DK without them (1 game)",
+     "score": 16.7,
+     "min": 33.1,
+     "dk": 24.9,
+     "avg": 13.9
+    },
+    {
+     "player": "Jakob Poeltl",
+     "salary": 5900,
+     "why": "29 minutes, up from 25",
+     "much": "+9.4 DK without them (1 game)",
+     "score": 9.4,
+     "min": 35.9,
+     "dk": 37.1,
+     "avg": 24.4
+    }
+   ],
+   "split_of": [
+    "Scottie Barnes",
+    "RJ Barrett"
+   ]
+  },
+  {
    "team": "PHI",
    "outs": [
     {
@@ -1043,72 +1116,6 @@
     "Dean Wade",
     "Jaylen Brown",
     "Dominick Barlow"
-   ]
-  },
-  {
-   "team": "TOR",
-   "outs": [
-    {
-     "player": "RJ Barrett",
-     "min": 37.7,
-     "note": "Barrett is expected to begin practicing this week after a mild right hamstring strain. He has not played since 11/17.",
-     "new": false
-    },
-    {
-     "player": "Immanuel Quickley",
-     "min": 34.7,
-     "note": "Immanuel Quickley was ruled out for the 12/2 game at San Antonio, according to news that broke during the show. He had started and played 33 minutes on 12/1 at Houston. The show said Jamal Shead takes over at point guard.",
-     "new": true
-    },
-    {
-     "player": "Kawhi Leonard",
-     "min": 26.0,
-     "note": "Leonard is set to be cleared for live contact this week after left knee swelling. He has not played since 10/23, and Toronto has not given a return date.",
-     "new": false
-    },
-    {
-     "player": "Collin Murray-Boyles",
-     "min": 25.7,
-     "note": "Collin Murray-Boyles was ruled out for the 12/2 game at San Antonio, according to the show. He had played 24 to 27 minutes off the bench in each of his last four games, so his frontcourt minutes open up for Toronto tonight.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 124.1,
-   "benefits": [
-    {
-     "player": "Jamal Shead",
-     "salary": 4400,
-     "why": "Show: starts, about 35 projected minutes (12/02)",
-     "much": "+15.5 DK projected vs. last 3",
-     "score": 15.51666666666667,
-     "min": 34.7,
-     "dk": 33.1,
-     "avg": 21.1
-    },
-    {
-     "player": "Allen Graves",
-     "salary": 5000,
-     "why": "started 5 of 6",
-     "much": "+12.1 DK without them (6 games)",
-     "score": 12.1,
-     "min": 35.6,
-     "dk": 28.3,
-     "avg": 14.5
-    },
-    {
-     "player": "Jakob Poeltl",
-     "salary": 5900,
-     "why": "30 minutes, up from 23",
-     "much": "+10.1 DK without them (6 games)",
-     "score": 10.1,
-     "min": 35.9,
-     "dk": 37.1,
-     "avg": 24.4
-    }
-   ],
-   "split_of": [
-    "RJ Barrett"
    ]
   },
   {
@@ -1394,7 +1401,7 @@
    "player": "Jamal Shead",
    "team": "TOR",
    "own": 60.0,
-   "dk": 33.1,
+   "dk": 34.1,
    "salary": 4400
   },
   {
@@ -1421,25 +1428,25 @@
  ],
  "leverage": [
   {
-   "player": "Jakob Poeltl",
-   "team": "TOR",
-   "own": 0.8,
-   "dk": 37.1,
-   "salary": 5900
-  },
-  {
-   "player": "Jamison Battle",
-   "team": "TOR",
-   "own": 0.8,
-   "dk": 25.1,
-   "salary": 4000
+   "player": "Kel'El Ware",
+   "team": "MIL",
+   "own": 7.9,
+   "dk": 38.5,
+   "salary": 6400
   },
   {
    "player": "Allen Graves",
    "team": "TOR",
-   "own": 1.8,
-   "dk": 28.3,
+   "own": 5.9,
+   "dk": 28.2,
    "salary": 5000
+  },
+  {
+   "player": "PJ Washington",
+   "team": "DAL",
+   "own": 0.6,
+   "dk": 28.1,
+   "salary": 5100
   }
  ],
  "last": {
@@ -1899,8 +1906,8 @@
       "why": "started 2 of 2",
       "much": "+25.6 DK without him (2 games)",
       "score": 25.6,
-      "min": 34.7,
-      "dk": 33.1,
+      "min": 35.8,
+      "dk": 34.1,
       "avg": 21.1
      },
      {
@@ -1919,8 +1926,8 @@
       "why": "14 minutes, up from 9",
       "much": "+8.8 DK without him (1 game)",
       "score": 8.8,
-      "min": 17.1,
-      "dk": 20.2,
+      "min": 17.0,
+      "dk": 20.1,
       "avg": 10.3
      }
     ],
@@ -2104,7 +2111,7 @@
       "much": "+13.9 DK without him (2 games)",
       "score": 13.9,
       "min": 35.6,
-      "dk": 28.3,
+      "dk": 28.2,
       "avg": 14.5
      },
      {
@@ -2123,8 +2130,8 @@
       "why": "15 minutes, up from 8",
       "much": "+8.1 DK without him (2 games)",
       "score": 8.1,
-      "min": 17.1,
-      "dk": 20.2,
+      "min": 17.0,
+      "dk": 20.1,
       "avg": 10.3
      }
     ],
@@ -2332,8 +2339,8 @@
       "why": "28 minutes, up from 21",
       "much": "+10.6 DK without him (5 games)",
       "score": 10.6,
-      "min": 34.7,
-      "dk": 33.1,
+      "min": 35.8,
+      "dk": 34.1,
       "avg": 21.1
      },
      {
@@ -2352,8 +2359,8 @@
       "why": "16 minutes, up from 8",
       "much": "+8.8 DK without him (2 games)",
       "score": 8.8,
-      "min": 17.1,
-      "dk": 20.2,
+      "min": 17.0,
+      "dk": 20.1,
       "avg": 10.3
      }
     ],
@@ -3261,10 +3268,10 @@
       "player": "Jamal Shead",
       "salary": 4400,
       "why": "Show: possible 26 minutes and 7 assists (11/29)",
-      "much": "+15.5 DK projected vs. last 3",
-      "score": 15.51666666666667,
-      "min": 34.7,
-      "dk": 33.1,
+      "much": "+16.5 DK projected vs. last 3",
+      "score": 16.51666666666667,
+      "min": 35.8,
+      "dk": 34.1,
       "avg": 21.1
      },
      {
@@ -3274,7 +3281,7 @@
       "much": "+12.1 DK without him (6 games)",
       "score": 12.1,
       "min": 35.6,
-      "dk": 28.3,
+      "dk": 28.2,
       "avg": 14.5
      },
      {
@@ -3533,18 +3540,18 @@
       "why": "23 minutes, up from 20",
       "much": "+8.8 DK without him (18 games)",
       "score": 8.8,
-      "min": 34.7,
-      "dk": 33.1,
+      "min": 35.8,
+      "dk": 34.1,
       "avg": 21.1
      },
      {
       "player": "Allen Graves",
       "salary": 5000,
       "why": "started, 33 minutes (11/27)",
-      "much": "+6.9 DK projected vs. last 3",
-      "score": 6.883333333333333,
+      "much": "+6.8 DK projected vs. last 3",
+      "score": 6.783333333333331,
       "min": 35.6,
-      "dk": 28.3,
+      "dk": 28.2,
       "avg": 14.5
      },
      {
@@ -3553,8 +3560,8 @@
       "why": "10 minutes, up from 6",
       "much": "+6.1 DK without him (12 games)",
       "score": 6.1,
-      "min": 17.1,
-      "dk": 20.2,
+      "min": 17.0,
+      "dk": 20.1,
       "avg": 10.3
      }
     ],
