@@ -343,9 +343,14 @@ def main():
         return
     games = espn_games(day)
     dks = dk_salaries(day)
+    # 12/4: the baseline table often posts after 6 AM ET while salaries, Vegas lines and the
+    # DK slate are already up. Instead of leaving yesterday's slate on the site, build an early
+    # projection for every player from his last 3 box scores; the next hourly run replaces it
+    # once the baseline posts.
+    early = False
     if not sl:
-        print("Baseline projections are not posted for", day, "yet; keeping the current file.")
-        return
+        print("Baseline projections are not posted for", day, "yet; building early projections from box scores.")
+        early = True
     if not dff:
         raise SystemExit("missing data: dff %d rows" % len(dff))
 
@@ -358,8 +363,10 @@ def main():
     if today_pairs:
         fresh = [x for x in sl if x["game"] and (fix_team(x["game"].partition("@")[0]), fix_team(x["game"].partition("@")[2])) in today_pairs]
         if not fresh:
-            print("Baseline projections are not posted for", day, "yet; keeping the current file.")
-            return
+            print("Baseline projections are not posted for", day, "yet; building early projections from box scores.")
+            early = True
+    if early:
+        sl = []
     if dff and not any(r["date"] == day for r in dff):
         print("Salary/Vegas page not posted for", day, "yet; keeping the current file.")
         return
@@ -442,7 +449,8 @@ def main():
                    "min": sum(x["min"] for x in g) / n, "ast": sum(x.get("ast", 0) for x in g) / n,
                    "reb": sum(x.get("reb", 0) for x in g) / n, "blk": sum(x.get("blk", 0) for x in g) / n,
                    "stl": sum(x.get("stl", 0) for x in g) / n, "to": sum(x.get("to", 0) for x in g) / n,
-                   "fga": 0.0, "fta": 0.0, "added": len(g), "back": g[-1]["date"] if back else ""})
+                   "fga": 0.0, "fta": 0.0, "added": len(g), "early": len(g) if early else 0,
+                   "back": g[-1]["date"] if back else ""})
         have.add((k, d["team"]))
         added.append(d["player"])
     if added:
@@ -470,6 +478,8 @@ def main():
         r = dict(s)
         r["base"] = s["min"]
         r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") else []
+        if s.get("early"):
+            r["why"] = ["Early projection from his last %d games; the full model replaces it when its baseline posts." % s["early"]]
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
         dk = dks.get((k, s["team"]))
