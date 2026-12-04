@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "updated": "7:26 PM ET",
+ "updated": "7:33 PM ET",
  "games": 3,
  "pending": [],
  "first_report": "6:23 AM",
@@ -56,12 +56,7 @@
        "min": 30.0
       }
      ],
-     "q": [
-      {
-       "player": "James Harden",
-       "min": 32.1
-      }
-     ]
+     "q": []
     },
     "CHI": {
      "out": [
@@ -138,6 +133,14 @@
  ],
  "changed": [
   {
+   "player": "James Harden",
+   "team": "CLE",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "7:33 PM"
+  },
+  {
    "player": "Chris Youngblood",
    "team": "POR",
    "status": "Available",
@@ -163,6 +166,27 @@
   }
  ],
  "chg": [
+  {
+   "key": "CLE",
+   "team": "CLE",
+   "head": "Harden CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Sam Merrill",
+     "salary": 4100,
+     "much": "+19.6 DK without Harden"
+    },
+    {
+     "player": "Tyrese Proctor",
+     "salary": 4000,
+     "much": "+17.8 DK without Harden"
+    }
+   ],
+   "time": "7:33 PM",
+   "size": 36.7
+  },
   {
    "key": "Robert Williams III",
    "team": "POR",
@@ -389,6 +413,16 @@
    "lost": 30.0,
    "benefits": [
     {
+     "player": "James Harden",
+     "salary": 7500,
+     "why": "36 minutes, up from 33",
+     "much": "+9.2 DK without him (7 games)",
+     "score": 9.2,
+     "min": 32.1,
+     "dk": 35.5,
+     "avg": 36.7
+    },
+    {
      "player": "Craig Porter Jr.",
      "salary": 3000,
      "why": "14 minutes, up from 10",
@@ -567,7 +601,7 @@
   {
    "player": "Jaxson Hayes",
    "team": "UTA",
-   "own": 2.8,
+   "own": 2.6,
    "dk": 27.4,
    "salary": 4900
   },
@@ -683,8 +717,8 @@
   ]
  },
  "injuries": {
-  "report": "07:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_07_15PM.pdf",
+  "report": "07:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_07_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -701,46 +735,15 @@
     "time": "2026-12-04T01:00Z",
     "team": "CLE",
     "player": "James Harden",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Illness",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:33 PM",
     "salary": 7500,
     "min": 35.7,
-    "benefits": [
-     {
-      "player": "Sam Merrill",
-      "salary": 4100,
-      "why": "started that game",
-      "much": "+19.6 DK without him (1 game)",
-      "score": 19.6,
-      "min": 21.6,
-      "dk": 16.0,
-      "avg": 17.5
-     },
-     {
-      "player": "Tyrese Proctor",
-      "salary": 4000,
-      "why": "started 1 of 2",
-      "much": "+17.8 DK without him (2 games)",
-      "score": 17.8,
-      "min": 18.7,
-      "dk": 16.2,
-      "avg": 17.3
-     },
-     {
-      "player": "Thomas Bryant",
-      "salary": 3400,
-      "why": "started 1 of 2",
-      "much": "+13.5 DK without him (2 games)",
-      "score": 13.5,
-      "min": 13.6,
-      "dk": 14.4,
-      "avg": 15.3
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -880,7 +883,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -975,6 +978,16 @@
     "salary": 7000,
     "min": 30.0,
     "benefits": [
+     {
+      "player": "James Harden",
+      "salary": 7500,
+      "why": "36 minutes, up from 33",
+      "much": "+9.2 DK without him (7 games)",
+      "score": 9.2,
+      "min": 32.1,
+      "dk": 35.5,
+      "avg": 36.7
+     },
      {
       "player": "Craig Porter Jr.",
       "salary": 3000,
