@@ -2,7 +2,14 @@
  "date": "2026-12-03",
  "updated": "9:55 PM ET",
  "games": 3,
- "pending": [],
+ "pending": [
+  "CHI",
+  "CLE",
+  "MIA",
+  "POR",
+  "UTA",
+  "WAS"
+ ],
  "first_report": "6:23 AM",
  "cards": [
   {
@@ -149,14 +156,6 @@
    "time": "4:41 PM"
   },
   {
-   "player": "Robert Williams III",
-   "team": "POR",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Gastrointestinal Illness",
-   "time": "4:41 PM"
-  },
-  {
    "player": "Leonard Miller",
    "team": "CHI",
    "status": "Available",
@@ -186,27 +185,6 @@
    ],
    "time": "7:33 PM",
    "size": 36.7
-  },
-  {
-   "key": "Robert Williams III",
-   "team": "POR",
-   "head": "Robert Williams III OUT",
-   "st": "Out",
-   "act": "Play",
-   "names": [
-    {
-     "player": "Chris Youngblood",
-     "salary": 3000,
-     "much": "+17.7 DK without him (1 game)"
-    },
-    {
-     "player": "Scoot Henderson",
-     "salary": 5500,
-     "much": "+12.4 DK without him (5 games)"
-    }
-   ],
-   "time": "4:41 PM",
-   "size": 19.0
   },
   {
    "key": "POR",
@@ -256,10 +234,10 @@
      "player": "Josh Green",
      "min": 18.7,
      "note": "The show said Josh Green hurt his ankle on 12/1, when he left after three minutes. Utah is also without Svi Mykhailiuk with a calf strain and Jaren Jackson Jr., who has not played since 10/26 with a knee injury. The show said Brice Sensabaugh should see more minutes while those players are out.",
-     "new": true
+     "new": false
     }
    ],
-   "new": true,
+   "new": false,
    "lost": 107.0,
    "benefits": [
     {
@@ -270,7 +248,7 @@
      "score": 8.6,
      "min": 33.2,
      "dk": 30.3,
-     "avg": 28.1
+     "avg": 28.5
     },
     {
      "player": "Brice Sensabaugh",
@@ -280,7 +258,7 @@
      "score": 7.3,
      "min": 29.2,
      "dk": 29.4,
-     "avg": 20.0
+     "avg": 20.2
     },
     {
      "player": "Keyonte George",
@@ -290,7 +268,7 @@
      "score": 6.5,
      "min": 40.0,
      "dk": 44.1,
-     "avg": 38.0
+     "avg": 37.5
     }
    ],
    "split_of": [
@@ -300,57 +278,12 @@
    ]
   },
   {
-   "team": "POR",
-   "outs": [
-    {
-     "player": "Damian Lillard",
-     "min": 32.0,
-     "note": "Lillard is ruled out for 12/3 against Utah, and it will be his fourth straight missed game since he last played on 11/25. The show said there is no Dame right now, which leaves Ja Morant as the main ball handler.",
-     "new": false
-    },
-    {
-     "player": "Robert Williams",
-     "min": 17.7,
-     "note": "Robert Williams III was moved from questionable to out for tonight (gastrointestinal illness) on the NBA's 04:30 PM injury report. He had averaged 17 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 49.7,
-   "benefits": [
-    {
-     "player": "Scoot Henderson",
-     "salary": 5500,
-     "why": "31 minutes, up from 24",
-     "much": "+13.0 DK without them (2 games)",
-     "score": 13.0,
-     "min": 30.0,
-     "dk": 23.6,
-     "avg": 18.5
-    },
-    {
-     "player": "Donovan Clingan",
-     "salary": 7800,
-     "why": "36 minutes, up from 26",
-     "much": "+11.1 DK without them (2 games)",
-     "score": 11.1,
-     "min": 33.4,
-     "dk": 43.8,
-     "avg": 35.2
-    }
-   ],
-   "split_of": [
-    "Damian Lillard",
-    "Robert Williams"
-   ]
-  },
-  {
    "team": "CHI",
    "outs": [
     {
      "player": "Norman Powell",
      "min": 30.7,
-     "note": "Powell is out for Thursday with a right hamstring strain and has not played since 11/20. Leonard Miller is listed as probable.",
+     "note": "Ruled out tonight (right hamstring strain).",
      "new": false
     },
     {
@@ -371,7 +304,7 @@
      "score": 16.5,
      "min": 26.2,
      "dk": 26.3,
-     "avg": 19.9
+     "avg": 20.6
     },
     {
      "player": "Josh Giddey",
@@ -381,7 +314,7 @@
      "score": 11.7,
      "min": 29.4,
      "dk": 35.5,
-     "avg": 33.7
+     "avg": 33.6
     },
     {
      "player": "Tre Jones",
@@ -391,7 +324,7 @@
      "score": 8.7,
      "min": 22.3,
      "dk": 25.1,
-     "avg": 23.4
+     "avg": 23.3
     }
    ],
    "split_of": [
@@ -400,12 +333,57 @@
    ]
   },
   {
+   "team": "POR",
+   "outs": [
+    {
+     "player": "Damian Lillard",
+     "min": 32.0,
+     "note": "Ruled out tonight.",
+     "new": false
+    },
+    {
+     "player": "Robert Williams",
+     "min": 17.7,
+     "note": "Ruled out tonight (gastrointestinal illness).",
+     "new": false
+    }
+   ],
+   "new": false,
+   "lost": 49.7,
+   "benefits": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5500,
+     "why": "31 minutes, up from 24",
+     "much": "+13.0 DK without them (2 games)",
+     "score": 13.0,
+     "min": 30.0,
+     "dk": 23.6,
+     "avg": 19.3
+    },
+    {
+     "player": "Donovan Clingan",
+     "salary": 7800,
+     "why": "36 minutes, up from 26",
+     "much": "+11.1 DK without them (2 games)",
+     "score": 11.1,
+     "min": 33.4,
+     "dk": 43.8,
+     "avg": 35.2
+    }
+   ],
+   "split_of": [
+    "Damian Lillard",
+    "Robert Williams"
+   ]
+  },
+  {
    "team": "CLE",
    "outs": [
     {
      "player": "Evan Mobley",
      "min": 30.0,
-     "note": "Mobley is ruled out for 12/3 at Chicago with a left great toe sprain. The show said Cleveland's defense is unremarkable without him, which helps the Chicago side of the highest-total game on the slate.",
+     "note": "Ruled out tonight (left great toe sprain).",
      "new": false
     }
    ],
@@ -420,7 +398,7 @@
      "score": 9.2,
      "min": 32.1,
      "dk": 35.5,
-     "avg": 36.7
+     "avg": 36.9
     },
     {
      "player": "Craig Porter Jr.",
@@ -430,7 +408,7 @@
      "score": 6.0,
      "min": 11.6,
      "dk": 9.0,
-     "avg": 8.6
+     "avg": 8.2
     },
     {
      "player": "Tyrese Proctor",
@@ -440,7 +418,7 @@
      "score": 5.2,
      "min": 18.7,
      "dk": 16.2,
-     "avg": 17.3
+     "avg": 16.7
     }
    ],
    "split_of": [
@@ -468,7 +446,7 @@
      "score": 6.1,
      "min": 31.8,
      "dk": 42.9,
-     "avg": 46.4
+     "avg": 46.7
     }
    ],
    "split_of": [
@@ -519,7 +497,7 @@
    "last": 9.5,
    "before": 18.6,
    "n": 17,
-   "why": "The show said Proctor becomes worth a look at his low salary if James Harden is out."
+   "why": "Proctor started from 11/16 to 11/20 but has come off the bench since 11/23, playing 16 to 21 minutes."
   }
  ],
  "minutes": [
@@ -538,7 +516,7 @@
    "last": 26.7,
    "before": 18.2,
    "n": 19,
-   "why": "The show said Sensabaugh started the second half on 12/1 in place of Josh Green, who left after 3 minutes with a sprained ankle, and Sensabaugh finished with 34 minutes off the bench."
+   "why": "Sensabaugh's bench minutes have climbed from 20 to 26 to 34 over Utah's last three games."
   },
   {
    "player": "Donovan Clingan",
@@ -599,13 +577,6 @@
  ],
  "leverage": [
   {
-   "player": "Jaxson Hayes",
-   "team": "UTA",
-   "own": 2.4,
-   "dk": 27.4,
-   "salary": 4900
-  },
-  {
    "player": "Keyonte George",
    "team": "UTA",
    "own": 5.0,
@@ -618,6 +589,13 @@
    "own": 5.0,
    "dk": 39.3,
    "salary": 7300
+  },
+  {
+   "player": "Jrue Holiday",
+   "team": "POR",
+   "own": 9.1,
+   "dk": 32.3,
+   "salary": 6700
   }
  ],
  "last": {
@@ -717,658 +695,17 @@
   ]
  },
  "injuries": {
-  "report": "09:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_45PM.pdf",
-  "pending": [],
-  "rows": [
-   {
-    "last": {
-     "date": "2026-11-29",
-     "dk": 38.5,
-     "min": 34,
-     "opp": "MIA",
-     "ha": "vs",
-     "res": "L",
-     "score": "124-119"
-    },
-    "game": "CLE at CHI",
-    "time": "2026-12-04T01:00Z",
-    "team": "CLE",
-    "player": "James Harden",
-    "status": "Available",
-    "reason": "Illness",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "7:33 PM",
-    "salary": 7500,
-    "min": 35.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-01",
-     "dk": 3.5,
-     "min": 3,
-     "opp": "GSW",
-     "ha": "@",
-     "res": "W",
-     "score": "114-110"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "UTA",
-    "player": "Josh Green",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 18.7,
-    "benefits": [
-     {
-      "player": "Jaxson Hayes",
-      "salary": 4900,
-      "why": "same minutes, more production",
-      "much": "+8.4 DK without him (2 games)",
-      "score": 8.4,
-      "min": 29.6,
-      "dk": 27.4,
-      "avg": 22.3
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5300,
-      "why": "Show: about 30 minutes, possible start (12/03)",
-      "much": "+3.5 DK projected vs. last 3",
-      "score": 3.4833333333333307,
-      "min": 29.2,
-      "dk": 29.4,
-      "avg": 20.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
-     "dk": 23.5,
-     "min": 16,
-     "opp": "GSW",
-     "ha": "vs",
-     "res": "W",
-     "score": "116-94"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "POR",
-    "player": "Robert Williams III",
-    "status": "Out",
-    "reason": "Gastrointestinal Illness",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "4:41 PM",
-    "salary": null,
-    "min": 17.7,
-    "benefits": [
-     {
-      "player": "Chris Youngblood",
-      "salary": 3000,
-      "why": "30 minutes, up from 10",
-      "much": "+17.7 DK without him (1 game)",
-      "score": 17.7,
-      "min": 5.9,
-      "dk": 5.2,
-      "avg": 10.8
-     },
-     {
-      "player": "Scoot Henderson",
-      "salary": 5500,
-      "why": "28 minutes, up from 23",
-      "much": "+12.4 DK without him (5 games)",
-      "score": 12.4,
-      "min": 30.0,
-      "dk": 23.6,
-      "avg": 18.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-10",
-     "dk": 12.2,
-     "min": 14,
-     "opp": "OKC",
-     "ha": "vs",
-     "res": "W",
-     "score": "123-103"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "POR",
-    "player": "Chris Youngblood",
-    "status": "Available",
-    "reason": "",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "4:41 PM",
-    "salary": 3000,
-    "min": 18.3,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-10-26",
-     "dk": 4.5,
-     "min": 4,
-     "opp": "CHA",
-     "ha": "@",
-     "res": "L",
-     "score": "110-103"
-    },
-    "game": "WAS at MIA",
-    "time": "2026-12-04T00:30Z",
-    "team": "WAS",
-    "player": "Justin Champagnie",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 17.7,
-    "benefits": [
-     {
-      "player": "Anthony Davis",
-      "salary": 8700,
-      "why": "same minutes, more production",
-      "much": "+6.1 DK without him (14 games)",
-      "score": 6.1,
-      "min": 31.8,
-      "dk": 42.9,
-      "avg": 46.4
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-20",
-     "dk": 24.8,
-     "min": 33,
-     "opp": "WAS",
-     "ha": "vs",
-     "res": "L",
-     "score": "98-94"
-    },
-    "game": "CLE at CHI",
-    "time": "2026-12-04T01:00Z",
-    "team": "CHI",
-    "player": "Norman Powell",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 30.7,
-    "benefits": [
-     {
-      "player": "Buddy Hield",
-      "salary": 5400,
-      "why": "started 5 of 5",
-      "much": "+16.5 DK without him (5 games)",
-      "score": 16.5,
-      "min": 26.2,
-      "dk": 26.3,
-      "avg": 19.9
-     },
-     {
-      "player": "Josh Giddey",
-      "salary": 7400,
-      "why": "31 minutes, up from 28",
-      "much": "+9.8 DK without him (6 games)",
-      "score": 9.8,
-      "min": 29.4,
-      "dk": 35.5,
-      "avg": 33.7
-     },
-     {
-      "player": "Noa Essengue",
-      "salary": 3400,
-      "why": "same minutes, more production",
-      "much": "+6.5 DK without him (7 games)",
-      "score": 6.5,
-      "min": 11.4,
-      "dk": 10.7,
-      "avg": 11.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-11",
-     "dk": 22.8,
-     "min": 33,
-     "opp": "NYK",
-     "ha": "@",
-     "res": "W",
-     "score": "115-107"
-    },
-    "game": "CLE at CHI",
-    "time": "2026-12-04T01:00Z",
-    "team": "CLE",
-    "player": "Evan Mobley",
-    "status": "Out",
-    "reason": "Left Great Toe Sprain",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 30.0,
-    "benefits": [
-     {
-      "player": "James Harden",
-      "salary": 7500,
-      "why": "36 minutes, up from 33",
-      "much": "+9.2 DK without him (7 games)",
-      "score": 9.2,
-      "min": 32.1,
-      "dk": 35.5,
-      "avg": 36.7
-     },
-     {
-      "player": "Craig Porter Jr.",
-      "salary": 3000,
-      "why": "14 minutes, up from 10",
-      "much": "+6.0 DK without him (5 games)",
-      "score": 6.0,
-      "min": 11.6,
-      "dk": 9.0,
-      "avg": 8.6
-     },
-     {
-      "player": "Tyrese Proctor",
-      "salary": 4000,
-      "why": "24 minutes, up from 17",
-      "much": "+5.2 DK without him (9 games)",
-      "score": 5.2,
-      "min": 18.7,
-      "dk": 16.2,
-      "avg": 17.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-11",
-     "dk": 23.2,
-     "min": 15,
-     "opp": "SAS",
-     "ha": "vs",
-     "res": "L",
-     "score": "124-119"
-    },
-    "game": "CLE at CHI",
-    "time": "2026-12-04T01:00Z",
-    "team": "CHI",
-    "player": "Caleb Wilson",
-    "status": "Out",
-    "reason": "",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 23.0,
-    "benefits": [
-     {
-      "player": "Buddy Hield",
-      "salary": 5400,
-      "why": "started 5 of 10",
-      "much": "+15.2 DK without him (10 games)",
-      "score": 15.2,
-      "min": 26.2,
-      "dk": 26.3,
-      "avg": 19.9
-     },
-     {
-      "player": "Isaac Okoro",
-      "salary": 4400,
-      "why": "started 10 of 10",
-      "much": "+11.1 DK without him (10 games)",
-      "score": 11.1,
-      "min": 28.4,
-      "dk": 18.0,
-      "avg": 15.8
-     },
-     {
-      "player": "Josh Giddey",
-      "salary": 7400,
-      "why": "same minutes, more production",
-      "much": "+9.2 DK without him (9 games)",
-      "score": 9.2,
-      "min": 29.4,
-      "dk": 35.5,
-      "avg": 33.7
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-06",
-     "dk": 38.5,
-     "min": 34,
-     "opp": "DAL",
-     "ha": "@",
-     "res": "L",
-     "score": "112-100"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "UTA",
-    "player": "Lauri Markkanen",
-    "status": "Out",
-    "reason": "Right Hand Fracture",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 34.7,
-    "benefits": [
-     {
-      "player": "Kyle Filipowski",
-      "salary": 3600,
-      "why": "13 minutes, up from 7",
-      "much": "+12.9 DK without him (9 games)",
-      "score": 12.9,
-      "min": 17.7,
-      "dk": 19.1,
-      "avg": 11.2
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5300,
-      "why": "22 minutes, up from 14",
-      "much": "+10.7 DK without him (14 games)",
-      "score": 10.7,
-      "min": 29.2,
-      "dk": 29.4,
-      "avg": 20.0
-     },
-     {
-      "player": "Darryn Peterson",
-      "salary": 7300,
-      "why": "same minutes, more production",
-      "much": "+5.2 DK without him (14 games)",
-      "score": 5.2,
-      "min": 38.7,
-      "dk": 39.3,
-      "avg": 31.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-25",
-     "dk": 48.8,
-     "min": 34,
-     "opp": "SAS",
-     "ha": "vs",
-     "res": "W",
-     "score": "116-111"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "POR",
-    "player": "Damian Lillard",
-    "status": "Out",
-    "reason": "",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 32.0,
-    "benefits": [
-     {
-      "player": "Scoot Henderson",
-      "salary": 5500,
-      "why": "31 minutes, up from 23",
-      "much": "+17.1 DK without him (3 games)",
-      "score": 17.1,
-      "min": 30.0,
-      "dk": 23.6,
-      "avg": 18.5
-     },
-     {
-      "player": "Toumani Camara",
-      "salary": 5700,
-      "why": "34 minutes, up from 30",
-      "much": "+8.7 DK without him (3 games)",
-      "score": 8.7,
-      "min": 34.4,
-      "dk": 26.6,
-      "avg": 23.1
-     },
-     {
-      "player": "Donovan Clingan",
-      "salary": 7800,
-      "why": "34 minutes, up from 26",
-      "much": "+8.0 DK without him (3 games)",
-      "score": 8.0,
-      "min": 33.4,
-      "dk": 43.8,
-      "avg": 35.2
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-27",
-     "dk": 21.5,
-     "min": 28,
-     "opp": "DEN",
-     "ha": "vs",
-     "res": "L",
-     "score": "120-107"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "UTA",
-    "player": "Svi Mykhailiuk",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 28.3,
-    "benefits": [
-     {
-      "player": "Ace Bailey",
-      "salary": 6400,
-      "why": "34 minutes, up from 30",
-      "much": "+8.6 DK without him (2 games)",
-      "score": 8.6,
-      "min": 33.2,
-      "dk": 30.3,
-      "avg": 28.1
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5300,
-      "why": "30 minutes, up from 18",
-      "much": "+7.3 DK without him (2 games)",
-      "score": 7.3,
-      "min": 29.2,
-      "dk": 29.4,
-      "avg": 20.0
-     },
-     {
-      "player": "Keyonte George",
-      "salary": 8000,
-      "why": "40 minutes, up from 33",
-      "much": "+6.5 DK without him (2 games)",
-      "score": 6.5,
-      "min": 40.0,
-      "dk": 44.1,
-      "avg": 38.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-10-26",
-     "dk": 12.8,
-     "min": 10,
-     "opp": "MEM",
-     "ha": "vs",
-     "res": "L",
-     "score": "110-105"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "UTA",
-    "player": "Jaren Jackson Jr.",
-    "status": "Out",
-    "reason": "Right MCL Tear",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 25.3,
-    "benefits": [
-     {
-      "player": "Kyle Filipowski",
-      "salary": 3600,
-      "why": "same minutes, more production",
-      "much": "+11.1 DK without him (12 games)",
-      "score": 11.1,
-      "min": 17.7,
-      "dk": 19.1,
-      "avg": 11.2
-     },
-     {
-      "player": "Darryn Peterson",
-      "salary": 7300,
-      "why": "same minutes, more production",
-      "much": "+10.0 DK without him (18 games)",
-      "score": 10.0,
-      "min": 38.7,
-      "dk": 39.3,
-      "avg": 31.5
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5300,
-      "why": "20 minutes, up from 14",
-      "much": "+7.7 DK without him (18 games)",
-      "score": 7.7,
-      "min": 29.2,
-      "dk": 29.4,
-      "avg": 20.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-04",
-     "dk": 12.2,
-     "min": 12,
-     "opp": "PHX",
-     "ha": "@",
-     "res": "W",
-     "score": "132-119"
-    },
-    "game": "UTA at POR",
-    "time": "2026-12-04T03:00Z",
-    "team": "POR",
-    "player": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 12.7,
-    "benefits": [
-     {
-      "player": "Chris Youngblood",
-      "salary": 3000,
-      "why": "18 minutes, up from 9",
-      "much": "+10.8 DK without him (3 games)",
-      "score": 10.8,
-      "min": 5.9,
-      "dk": 5.2,
-      "avg": 10.8
-     },
-     {
-      "player": "Scoot Henderson",
-      "salary": 5500,
-      "why": "25 minutes, up from 22",
-      "much": "+6.2 DK without him (14 games)",
-      "score": 6.2,
-      "min": 30.0,
-      "dk": 23.6,
-      "avg": 18.5
-     }
-    ],
-    "estimate": false
-   }
+  "report": "01:15 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_01_15AM.pdf",
+  "pending": [
+   "CHI",
+   "CLE",
+   "MIA",
+   "POR",
+   "UTA",
+   "WAS"
   ],
-  "minor": [
-   {
-    "player": "Leonard Miller",
-    "team": "CHI",
-    "status": "Available"
-   },
-   {
-    "player": "Tristan Vukcevic",
-    "team": "WAS",
-    "status": "Out"
-   },
-   {
-    "player": "Jamir Watkins",
-    "team": "WAS",
-    "status": "Out"
-   },
-   {
-    "player": "Nae'Qwan Tomlin",
-    "team": "CLE",
-    "status": "Out"
-   },
-   {
-    "player": "Shaedon Sharpe",
-    "team": "POR",
-    "status": "Out"
-   },
-   {
-    "player": "Hansen Yang",
-    "team": "POR",
-    "status": "Out"
-   }
-  ]
+  "rows": [],
+  "minor": []
  }
 }
