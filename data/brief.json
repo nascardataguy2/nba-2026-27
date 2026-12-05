@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "updated": "5:18 AM ET",
+ "updated": "6:18 AM ET",
  "games": 2,
  "pending": [],
  "first_report": "2:18 AM",
@@ -35,7 +35,7 @@
      "q": []
     }
    },
-   "key": "Cade Cunningham and Jalen Duren are out, so Isaiah Joe and Javonte Green and Chaz Lanier should play more than usual."
+   "key": "Cade Cunningham and Jalen Duren are out, so Isaiah Joe and EJ Harkless and Javonte Green should play more than usual."
   },
   {
    "away": "MEM",
@@ -86,16 +86,16 @@
      "q": [
       {
        "player": "Jrue Holiday",
-       "min": 30.9
+       "min": 28.2
       },
       {
        "player": "Robert Williams",
-       "min": 18.1
+       "min": 16.2
       }
      ]
     }
    },
-   "key": "Cameron Boozer and Jerami Grant are out, so Kris Murray should play more than usual."
+   "key": "Cameron Boozer and Jerami Grant are out, so Kris Murray and Cam Spencer should play more than usual."
   }
  ],
  "changed": [],
@@ -126,9 +126,19 @@
      "why": "started 3 of 6",
      "much": "+16.9 DK without them (6 games)",
      "score": 16.9,
-     "min": 30.6,
-     "dk": 35.7,
+     "min": 28.0,
+     "dk": 29.3,
      "avg": 25.3
+    },
+    {
+     "player": "EJ Harkless",
+     "salary": 3500,
+     "why": "16 minutes, up from 3",
+     "much": "+15.9 DK without them (6 games)",
+     "score": 15.9,
+     "min": 14.5,
+     "dk": 13.2,
+     "avg": null
     },
     {
      "player": "Javonte Green",
@@ -136,19 +146,9 @@
      "why": "started 3 of 6",
      "much": "+8.4 DK without them (6 games)",
      "score": 8.4,
-     "min": 19.7,
-     "dk": 18.1,
+     "min": 19.4,
+     "dk": 15.2,
      "avg": 14.8
-    },
-    {
-     "player": "Chaz Lanier",
-     "salary": 3000,
-     "why": "14 minutes, up from 8",
-     "much": "+5.8 DK without them (4 games)",
-     "score": 5.8,
-     "min": 4.5,
-     "dk": 3.0,
-     "avg": 6.2
     }
    ],
    "split_of": [
@@ -181,9 +181,19 @@
      "why": "started 6 of 7",
      "much": "+14.5 DK without them (7 games)",
      "score": 14.5,
-     "min": 29.4,
-     "dk": 21.7,
+     "min": 28.1,
+     "dk": 20.1,
      "avg": 11.6
+    },
+    {
+     "player": "Cam Spencer",
+     "salary": 5300,
+     "why": "bench, 28 minutes (11/27)",
+     "much": "+3.9 DK projected vs. last 3",
+     "score": 3.916666666666668,
+     "min": 26.0,
+     "dk": 30.0,
+     "avg": 26.7
     }
    ],
    "split_of": [
@@ -210,8 +220,8 @@
      "why": "32 minutes, up from 23",
      "much": "+17.6 DK without him (4 games)",
      "score": 17.6,
-     "min": 31.6,
-     "dk": 31.8,
+     "min": 27.8,
+     "dk": 21.8,
      "avg": 19.3
     },
     {
@@ -220,8 +230,8 @@
      "why": "34 minutes, up from 30",
      "much": "+11.1 DK without him (4 games)",
      "score": 11.1,
-     "min": 34.4,
-     "dk": 30.4,
+     "min": 31.1,
+     "dk": 24.1,
      "avg": 23.9
     },
     {
@@ -230,8 +240,8 @@
      "why": "14 minutes, up from 6",
      "much": "+9.1 DK without him (4 games)",
      "score": 9.1,
-     "min": 5.3,
-     "dk": 4.3,
+     "min": 12.8,
+     "dk": 11.6,
      "avg": 8.1
     }
    ],
@@ -325,51 +335,50 @@
    "why": "Henderson has played 28 to 34 minutes off Portland's bench in the last four games, including 26 points on 12/3."
   },
   {
-   "player": "Donovan Clingan",
+   "player": "Micah Potter",
    "team": "POR",
    "kind": "up",
-   "last": 34.0,
-   "before": 26.2,
-   "n": 19,
-   "why": "Clingan has played 35 and 36 minutes in the two games since Ja Morant returned."
+   "last": 15.0,
+   "before": 7.0,
+   "n": 10
   }
  ],
  "chalk": [
   {
+   "player": "Donovan Clingan",
+   "team": "POR",
+   "own": 38.0,
+   "dk": 37.7,
+   "salary": 7600
+  },
+  {
    "player": "Cedric Coward",
    "team": "MEM",
-   "own": 38.0,
-   "dk": 34.6,
+   "own": 37.7,
+   "dk": 37.1,
    "salary": 7000
   },
   {
    "player": "Deni Avdija",
    "team": "POR",
-   "own": 36.7,
-   "dk": 43.4,
+   "own": 37.4,
+   "dk": 37.5,
    "salary": 9200
   },
   {
    "player": "Jrue Holiday",
    "team": "POR",
-   "own": 35.7,
-   "dk": 27.1,
+   "own": 35.8,
+   "dk": 28.1,
    "salary": 6500
-  },
-  {
-   "player": "Donovan Clingan",
-   "team": "POR",
-   "own": 35.1,
-   "dk": 41.8,
-   "salary": 7600
   }
  ],
  "leverage": [
   {
    "player": "Kevin Huerter",
    "team": "DET",
-   "own": 1.7,
-   "dk": 22.1,
+   "own": 1.8,
+   "dk": 21.6,
    "salary": 5000
   }
  ],
@@ -455,8 +464,8 @@
   ]
  },
  "injuries": {
-  "report": "05:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_05_15AM.pdf",
+  "report": "06:15 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_15AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -511,20 +520,20 @@
       "player": "Donovan Clingan",
       "salary": 7600,
       "why": "subs in for him 13 of 78 times",
-      "much": "about +6.3 DK",
-      "score": 6.308126036484245,
-      "min": 33.5,
-      "dk": 41.8,
+      "much": "about +6.4 DK",
+      "score": 6.417321361765807,
+      "min": 29.7,
+      "dk": 37.7,
       "avg": 35.2
      },
      {
       "player": "Sidy Cissoko",
       "salary": 4400,
       "why": "subs in for him 13 of 78 times",
-      "much": "about +3.2 DK",
-      "score": 3.166105499438833,
-      "min": 29.7,
-      "dk": 18.6,
+      "much": "about +3.5 DK",
+      "score": 3.4925784563189146,
+      "min": 26.2,
+      "dk": 18.1,
       "avg": 18.0
      }
     ],
@@ -559,8 +568,8 @@
       "why": "29 minutes, up from 23",
       "much": "+13.6 DK without him (6 games)",
       "score": 13.6,
-      "min": 31.6,
-      "dk": 31.8,
+      "min": 27.8,
+      "dk": 21.8,
       "avg": 19.3
      },
      {
@@ -569,19 +578,19 @@
       "why": "same minutes, more production",
       "much": "+6.0 DK without him (6 games)",
       "score": 6.0,
-      "min": 34.4,
-      "dk": 30.4,
+      "min": 31.1,
+      "dk": 24.1,
       "avg": 23.9
      },
      {
-      "player": "Micah Potter",
-      "salary": 3500,
-      "why": "14 minutes, up from 6",
-      "much": "+5.0 DK without him (5 games)",
-      "score": 5.0,
-      "min": 5.3,
-      "dk": 4.3,
-      "avg": 8.1
+      "player": "Chris Youngblood",
+      "salary": 3000,
+      "why": "19 minutes, up from 10",
+      "much": "+6.0 DK without him (2 games)",
+      "score": 6.0,
+      "min": 9.7,
+      "dk": 7.1,
+      "avg": 9.5
      }
     ],
     "estimate": false
@@ -615,9 +624,19 @@
       "why": "started 3 of 6",
       "much": "+16.9 DK without him (6 games)",
       "score": 16.9,
-      "min": 30.6,
-      "dk": 35.7,
+      "min": 28.0,
+      "dk": 29.3,
       "avg": 25.3
+     },
+     {
+      "player": "EJ Harkless",
+      "salary": 3500,
+      "why": "16 minutes, up from 3",
+      "much": "+15.9 DK without him (6 games)",
+      "score": 15.9,
+      "min": 14.5,
+      "dk": 13.2,
+      "avg": null
      },
      {
       "player": "Javonte Green",
@@ -625,19 +644,9 @@
       "why": "started 3 of 6",
       "much": "+8.4 DK without him (6 games)",
       "score": 8.4,
-      "min": 19.7,
-      "dk": 18.1,
+      "min": 19.4,
+      "dk": 15.2,
       "avg": 14.8
-     },
-     {
-      "player": "Chaz Lanier",
-      "salary": 3000,
-      "why": "14 minutes, up from 8",
-      "much": "+5.8 DK without him (4 games)",
-      "score": 5.8,
-      "min": 4.5,
-      "dk": 3.0,
-      "avg": 6.2
      }
     ],
     "estimate": false
@@ -671,8 +680,8 @@
       "why": "25 minutes, up from 18",
       "much": "+9.4 DK without him (9 games)",
       "score": 9.4,
-      "min": 30.6,
-      "dk": 35.7,
+      "min": 28.0,
+      "dk": 29.3,
       "avg": 25.3
      },
      {
@@ -681,8 +690,8 @@
       "why": "30 minutes, up from 26",
       "much": "+8.4 DK without him (18 games)",
       "score": 8.4,
-      "min": 32.0,
-      "dk": 31.0,
+      "min": 30.5,
+      "dk": 34.2,
       "avg": 33.5
      },
      {
@@ -691,8 +700,8 @@
       "why": "started 13 of 19",
       "much": "+8.2 DK without him (19 games)",
       "score": 8.2,
-      "min": 33.7,
-      "dk": 21.6,
+      "min": 32.1,
+      "dk": 28.5,
       "avg": 27.3
      }
     ],
@@ -727,8 +736,8 @@
       "why": "32 minutes, up from 23",
       "much": "+17.6 DK without him (4 games)",
       "score": 17.6,
-      "min": 31.6,
-      "dk": 31.8,
+      "min": 27.8,
+      "dk": 21.8,
       "avg": 19.3
      },
      {
@@ -737,8 +746,8 @@
       "why": "34 minutes, up from 30",
       "much": "+11.1 DK without him (4 games)",
       "score": 11.1,
-      "min": 34.4,
-      "dk": 30.4,
+      "min": 31.1,
+      "dk": 24.1,
       "avg": 23.9
      },
      {
@@ -747,8 +756,8 @@
       "why": "14 minutes, up from 6",
       "much": "+9.1 DK without him (4 games)",
       "score": 9.1,
-      "min": 5.3,
-      "dk": 4.3,
+      "min": 12.8,
+      "dk": 11.6,
       "avg": 8.1
      }
     ],
@@ -783,9 +792,19 @@
       "why": "started 6 of 7",
       "much": "+14.5 DK without him (7 games)",
       "score": 14.5,
-      "min": 29.4,
-      "dk": 21.7,
+      "min": 28.1,
+      "dk": 20.1,
       "avg": 11.6
+     },
+     {
+      "player": "Cam Spencer",
+      "salary": 5300,
+      "why": "bench, 28 minutes (11/27)",
+      "much": "+3.9 DK projected vs. last 3",
+      "score": 3.916666666666668,
+      "min": 26.0,
+      "dk": 30.0,
+      "avg": 26.7
      }
     ],
     "estimate": false
@@ -819,8 +838,8 @@
       "why": "started 6 of 8",
       "much": "+15.3 DK without him (8 games)",
       "score": 15.3,
-      "min": 29.4,
-      "dk": 21.7,
+      "min": 28.1,
+      "dk": 20.1,
       "avg": 11.6
      },
      {
@@ -829,8 +848,8 @@
       "why": "same minutes, more production",
       "much": "+5.0 DK without him (8 games)",
       "score": 5.0,
-      "min": 29.9,
-      "dk": 34.6,
+      "min": 29.6,
+      "dk": 37.1,
       "avg": 35.2
      }
     ],
@@ -865,8 +884,8 @@
       "why": "19 minutes, up from 5",
       "much": "+16.7 DK without him (16 games)",
       "score": 16.7,
-      "min": 23.1,
-      "dk": 22.4,
+      "min": 23.3,
+      "dk": 21.8,
       "avg": 16.1
      },
      {
@@ -875,8 +894,8 @@
       "why": "25 minutes, up from 18",
       "much": "+8.3 DK without him (18 games)",
       "score": 8.3,
-      "min": 26.6,
-      "dk": 25.7,
+      "min": 26.0,
+      "dk": 30.0,
       "avg": 26.7
      },
      {
@@ -885,8 +904,8 @@
       "why": "18 minutes, up from 8",
       "much": "+8.2 DK without him (17 games)",
       "score": 8.2,
-      "min": 29.4,
-      "dk": 21.7,
+      "min": 28.1,
+      "dk": 20.1,
       "avg": 11.6
      }
     ],
@@ -921,8 +940,8 @@
       "why": "started 6 of 11",
       "much": "+7.3 DK without him (11 games)",
       "score": 7.3,
-      "min": 29.4,
-      "dk": 21.7,
+      "min": 28.1,
+      "dk": 20.1,
       "avg": 11.6
      },
      {
@@ -931,8 +950,8 @@
       "why": "13 minutes, up from 3",
       "much": "+6.5 DK without him (9 games)",
       "score": 6.5,
-      "min": 15.0,
-      "dk": 12.9,
+      "min": 2.4,
+      "dk": 2.0,
       "avg": 7.0
      }
     ],
@@ -962,13 +981,23 @@
     "min": 12.7,
     "benefits": [
      {
+      "player": "Chris Youngblood",
+      "salary": 3000,
+      "why": "16 minutes, up from 9",
+      "much": "+7.3 DK without him (4 games)",
+      "score": 7.3,
+      "min": 9.7,
+      "dk": 7.1,
+      "avg": 9.5
+     },
+     {
       "player": "Scoot Henderson",
       "salary": 5200,
       "why": "26 minutes, up from 22",
       "much": "+7.2 DK without him (15 games)",
       "score": 7.2,
-      "min": 31.6,
-      "dk": 31.8,
+      "min": 27.8,
+      "dk": 21.8,
       "avg": 19.3
      }
     ],
