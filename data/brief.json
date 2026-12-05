@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "updated": "8:33 PM ET",
+ "updated": "8:48 PM ET",
  "games": 2,
  "pending": [],
  "first_report": "5:31 AM",
@@ -82,8 +82,55 @@
    "key": "Caleb Martin is out, so Max Christie and Cooper Flagg should play more than usual."
   }
  ],
- "changed": [],
- "chg": [],
+ "changed": [
+  {
+   "player": "Marcus Sasser",
+   "team": "DAL",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "",
+   "time": "8:48 PM"
+  },
+  {
+   "player": "Caleb Martin",
+   "team": "DAL",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Ankle Sprain",
+   "time": "8:48 PM"
+  },
+  {
+   "player": "Tobi Lawal",
+   "team": "DAL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Groin Strain",
+   "time": "8:48 PM"
+  }
+ ],
+ "chg": [
+  {
+   "key": "Caleb Martin",
+   "team": "DAL",
+   "head": "Caleb Martin OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Max Christie",
+     "salary": 3300,
+     "much": "+10.0 DK without him (6 games)"
+    },
+    {
+     "player": "Cooper Flagg",
+     "salary": 9500,
+     "much": "+5.4 DK without him (5 games)"
+    }
+   ],
+   "time": "8:48 PM",
+   "size": 18.2
+  }
+ ],
  "sits": [
   {
    "team": "DAL",
@@ -91,7 +138,7 @@
     {
      "player": "Caleb Martin",
      "min": 24.3,
-     "note": "Martin was listed as doubtful for the 12/4 NBA Cup quarterfinal at San Antonio. He has not played since 11/27, when he started and played 14 minutes.",
+     "note": "Caleb Martin was moved from doubtful to out for tonight (left ankle sprain) on the NBA's 08:45 PM injury report. He had averaged 23 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     }
    ],
@@ -389,8 +436,8 @@
   "injuries": []
  },
  "injuries": {
-  "report": "08:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_30PM.pdf",
+  "report": "08:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -407,12 +454,12 @@
     "time": "2026-12-05T02:30Z",
     "team": "DAL",
     "player": "Caleb Martin",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Ankle Sprain",
     "new": true,
-    "was": "Out",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:48 PM",
     "salary": null,
     "min": 24.3,
     "benefits": [
@@ -453,39 +500,14 @@
     "time": "2026-12-05T02:30Z",
     "team": "DAL",
     "player": "Marcus Sasser",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:48 PM",
     "salary": null,
     "min": 7.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-15",
-     "dk": 4.5,
-     "min": 9,
-     "opp": "BOS",
-     "ha": "@",
-     "res": "L",
-     "score": "131-94"
-    },
-    "game": "SAS at DAL",
-    "time": "2026-12-05T02:30Z",
-    "team": "DAL",
-    "player": "Tobi Lawal",
-    "status": "Questionable",
-    "reason": "Right Groin Strain",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 8.7,
     "benefits": [],
     "estimate": false
    },
@@ -731,6 +753,11 @@
    }
   ],
   "minor": [
+   {
+    "player": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Available"
+   },
    {
     "player": "Ariel Hukporti",
     "team": "PHI",

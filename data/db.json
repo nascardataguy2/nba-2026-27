@@ -2,7 +2,7 @@
  "updated": "2026-12-04",
  "brief": {
   "date": "2026-12-04",
-  "updated": "8:33 PM ET",
+  "updated": "8:48 PM ET",
   "games": 2,
   "pending": [],
   "first_report": "5:31 AM",
@@ -84,8 +84,55 @@
     "key": "Caleb Martin is out, so Max Christie and Cooper Flagg should play more than usual."
    }
   ],
-  "changed": [],
-  "chg": [],
+  "changed": [
+   {
+    "player": "Marcus Sasser",
+    "team": "DAL",
+    "status": "Out",
+    "was": "Doubtful",
+    "why": "",
+    "time": "8:48 PM"
+   },
+   {
+    "player": "Caleb Martin",
+    "team": "DAL",
+    "status": "Out",
+    "was": "Doubtful",
+    "why": "Left Ankle Sprain",
+    "time": "8:48 PM"
+   },
+   {
+    "player": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Available",
+    "was": "Questionable",
+    "why": "Right Groin Strain",
+    "time": "8:48 PM"
+   }
+  ],
+  "chg": [
+   {
+    "key": "Caleb Martin",
+    "team": "DAL",
+    "head": "Caleb Martin OUT",
+    "st": "Out",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Max Christie",
+      "salary": 3300,
+      "much": "+10.0 DK without him (6 games)"
+     },
+     {
+      "player": "Cooper Flagg",
+      "salary": 9500,
+      "much": "+5.4 DK without him (5 games)"
+     }
+    ],
+    "time": "8:48 PM",
+    "size": 18.2
+   }
+  ],
   "sits": [
    {
     "team": "DAL",
@@ -93,7 +140,7 @@
      {
       "player": "Caleb Martin",
       "min": 24.3,
-      "note": "Martin was listed as doubtful for the 12/4 NBA Cup quarterfinal at San Antonio. He has not played since 11/27, when he started and played 14 minutes.",
+      "note": "Caleb Martin was moved from doubtful to out for tonight (left ankle sprain) on the NBA's 08:45 PM injury report. He had averaged 23 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
       "new": true
      }
     ],
@@ -391,8 +438,8 @@
    "injuries": []
   },
   "injuries": {
-   "report": "08:30 PM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_30PM.pdf",
+   "report": "08:45 PM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_45PM.pdf",
    "pending": [],
    "rows": [
     {
@@ -409,12 +456,12 @@
      "time": "2026-12-05T02:30Z",
      "team": "DAL",
      "player": "Caleb Martin",
-     "status": "Doubtful",
+     "status": "Out",
      "reason": "Left Ankle Sprain",
      "new": true,
-     "was": "Out",
+     "was": "Doubtful",
      "known": true,
-     "changed_at": "",
+     "changed_at": "8:48 PM",
      "salary": null,
      "min": 24.3,
      "benefits": [
@@ -455,39 +502,14 @@
      "time": "2026-12-05T02:30Z",
      "team": "DAL",
      "player": "Marcus Sasser",
-     "status": "Doubtful",
+     "status": "Out",
      "reason": "",
      "new": true,
-     "was": "Out",
+     "was": "Doubtful",
      "known": true,
-     "changed_at": "",
+     "changed_at": "8:48 PM",
      "salary": null,
      "min": 7.7,
-     "benefits": [],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-15",
-      "dk": 4.5,
-      "min": 9,
-      "opp": "BOS",
-      "ha": "@",
-      "res": "L",
-      "score": "131-94"
-     },
-     "game": "SAS at DAL",
-     "time": "2026-12-05T02:30Z",
-     "team": "DAL",
-     "player": "Tobi Lawal",
-     "status": "Questionable",
-     "reason": "Right Groin Strain",
-     "new": true,
-     "was": "Out",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 8.7,
      "benefits": [],
      "estimate": false
     },
@@ -733,6 +755,11 @@
     }
    ],
    "minor": [
+    {
+     "player": "Tobi Lawal",
+     "team": "DAL",
+     "status": "Available"
+    },
     {
      "player": "Ariel Hukporti",
      "team": "PHI",
@@ -1658,7 +1685,7 @@
    "Caleb Martin",
    "2026-12-04",
    "injury",
-   "Martin was listed as doubtful for the 12/4 NBA Cup quarterfinal at San Antonio. He has not played since 11/27, when he started and played 14 minutes."
+   "Caleb Martin was moved from doubtful to out for tonight (left ankle sprain) on the NBA's 08:45 PM injury report. He had averaged 23 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
   ],
   [
    "Caleb Martin",
@@ -6904,7 +6931,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 12 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Great Toe Surgery (NBA injury report, 08:45 PM)",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -6914,7 +6941,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "Missed his team's last 7 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 08:45 PM)",
    "note": "He is ruled out tonight (left calf strain). Flemings would likely start, though Dort could start instead.",
    "source": "AUTO-1204"
   },
@@ -6954,7 +6981,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -7004,7 +7031,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Foot Fracture (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Foot Fracture (NBA injury report, 08:45 PM)",
    "note": "Gueye remains out with a left foot fracture. The show confirmed he will not play Friday.",
    "source": "LO-1203b"
   },
@@ -7894,7 +7921,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 2 games; before that 23 avg last 5; 14 on Friday 11/27",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Doubtful: Left Ankle Sprain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Ankle Sprain (NBA injury report, 08:45 PM)",
    "note": "Doubtful tonight (left ankle sprain).",
    "source": "AUTO-1204"
   },
@@ -7924,7 +7951,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Foot Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Foot Surgery (NBA injury report, 08:45 PM)",
    "note": "Lively remains out after right foot surgery and has not played this season. The show said there has been no update on when he will return.",
    "source": "LO-1203b"
   },
@@ -7954,7 +7981,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last game; before that 8 avg last 5; 1 on Monday 11/30",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Doubtful (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Sasser was listed as doubtful for the 12/4 game at San Antonio. He has played only fringe minutes lately, including 1 minute on 11/30, so the show said his status does not open anything up.",
    "source": "STK-1204"
   },
@@ -8024,7 +8051,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 17 games; before that 12 avg last 4; 6 on Monday 10/26",
    "usage": "20% (our estimate, last 4 games)",
-   "status": "Out: Right Knee Sprain (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Knee Sprain (NBA injury report, 08:45 PM)",
    "note": "The show said Sergio de Larrea will miss at least another week with a sprained knee, and he has not played since Oct. 26.",
    "source": "OMS-1101"
   },
@@ -8034,7 +8061,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 6 avg last 5; 9 on Sunday 11/15",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Questionable: Right Groin Strain (NBA injury report, 08:30 PM)",
+   "status": "Available: Right Groin Strain (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -10694,7 +10721,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -10714,7 +10741,7 @@
    "role": "Started 2 of last 5 (F)",
    "minutes": "Missed his team's last 4 games; before that 31 avg last 5; 26 on Wednesday 11/25",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Wade remained out for Philadelphia's 12/4 game against Atlanta. He has not played since 11/25, which leaves the Sixers short on frontcourt size and helps explain Dominick Barlow's role.",
    "source": "STK-1204"
   },
@@ -10744,7 +10771,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 4 games; before that 29 avg last 5; 17 on Wednesday 11/25",
    "usage": "29% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Jaylen Brown has not played since 11/25 and was listed by the show as the one Sixer missing for the 12/4 NBA Cup quarterfinal at Atlanta. The show said the rest of the Sixers are back to full strength after a skeleton crew beat Denver on 12/2.",
    "source": "SP-1204"
   },
@@ -11414,7 +11441,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -11494,7 +11521,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 08:45 PM)",
    "note": "He is ruled out tonight (left calf strain).",
    "source": "AUTO-1204"
   },
@@ -12438,7 +12465,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 12 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Great Toe Surgery (NBA injury report, 08:45 PM)",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -12448,7 +12475,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "Missed his team's last 7 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 08:45 PM)",
    "note": "He is ruled out tonight (left calf strain). Flemings would likely start, though Dort could start instead.",
    "source": "AUTO-1204"
   },
@@ -12488,7 +12515,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -12538,7 +12565,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Foot Fracture (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Foot Fracture (NBA injury report, 08:45 PM)",
    "note": "Gueye remains out with a left foot fracture. The show confirmed he will not play Friday.",
    "source": "LO-1203b"
   },
@@ -13428,7 +13455,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 2 games; before that 23 avg last 5; 14 on Friday 11/27",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Doubtful: Left Ankle Sprain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Ankle Sprain (NBA injury report, 08:45 PM)",
    "note": "Doubtful tonight (left ankle sprain).",
    "source": "AUTO-1204"
   },
@@ -13458,7 +13485,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Foot Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Foot Surgery (NBA injury report, 08:45 PM)",
    "note": "Lively remains out after right foot surgery and has not played this season. The show said there has been no update on when he will return.",
    "source": "LO-1203b"
   },
@@ -13488,7 +13515,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last game; before that 8 avg last 5; 1 on Monday 11/30",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Doubtful (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Sasser was listed as doubtful for the 12/4 game at San Antonio. He has played only fringe minutes lately, including 1 minute on 11/30, so the show said his status does not open anything up.",
    "source": "STK-1204"
   },
@@ -13558,7 +13585,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 17 games; before that 12 avg last 4; 6 on Monday 10/26",
    "usage": "20% (our estimate, last 4 games)",
-   "status": "Out: Right Knee Sprain (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Knee Sprain (NBA injury report, 08:45 PM)",
    "note": "The show said Sergio de Larrea will miss at least another week with a sprained knee, and he has not played since Oct. 26.",
    "source": "OMS-1101"
   },
@@ -13568,7 +13595,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 6 avg last 5; 9 on Sunday 11/15",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Questionable: Right Groin Strain (NBA injury report, 08:30 PM)",
+   "status": "Available: Right Groin Strain (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -16228,7 +16255,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -16248,7 +16275,7 @@
    "role": "Started 2 of last 5 (F)",
    "minutes": "Missed his team's last 4 games; before that 31 avg last 5; 26 on Wednesday 11/25",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Wade remained out for Philadelphia's 12/4 game against Atlanta. He has not played since 11/25, which leaves the Sixers short on frontcourt size and helps explain Dominick Barlow's role.",
    "source": "STK-1204"
   },
@@ -16278,7 +16305,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 4 games; before that 29 avg last 5; 17 on Wednesday 11/25",
    "usage": "29% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 08:30 PM)",
+   "status": "Out (NBA injury report, 08:45 PM)",
    "note": "Jaylen Brown has not played since 11/25 and was listed by the show as the one Sixer missing for the 12/4 NBA Cup quarterfinal at Atlanta. The show said the rest of the Sixers are back to full strength after a skeleton crew beat Denver on 12/2.",
    "source": "SP-1204"
   },
@@ -16948,7 +16975,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 08:30 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 08:45 PM)",
    "note": "",
    "source": ""
   },
@@ -17028,7 +17055,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 08:30 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 08:45 PM)",
    "note": "He is ruled out tonight (left calf strain).",
    "source": "AUTO-1204"
   },
