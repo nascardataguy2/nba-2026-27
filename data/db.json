@@ -2,7 +2,7 @@
  "updated": "2026-12-05",
  "brief": {
   "date": "2026-12-05",
-  "updated": "3:53 PM ET",
+  "updated": "4:13 PM ET",
   "games": 2,
   "pending": [],
   "first_report": "2:18 AM",
@@ -81,26 +81,37 @@
         "min": 32.0
        },
        {
+        "player": "Jrue Holiday",
+        "min": 30.3
+       },
+       {
         "player": "Vit Krejci",
         "min": 12.7
        }
       ],
-      "q": [
-       {
-        "player": "Jrue Holiday",
-        "min": 28.2
-       },
-       {
-        "player": "Robert Williams",
-        "min": 16.2
-       }
-      ]
+      "q": []
      }
     },
-    "key": "Cameron Boozer and Jerami Grant are out, so Kris Murray and Cam Spencer should play more than usual."
+    "key": "Damian Lillard and Jrue Holiday are out, so Scoot Henderson and Toumani Camara and Micah Potter should play more than usual."
    }
   ],
   "changed": [
+   {
+    "player": "Robert Williams III",
+    "team": "POR",
+    "status": "Available",
+    "was": "Questionable",
+    "why": "Gastrointestinal Illness",
+    "time": "4:14 PM"
+   },
+   {
+    "player": "Jrue Holiday",
+    "team": "POR",
+    "status": "Out",
+    "was": "Questionable",
+    "why": "",
+    "time": "4:14 PM"
+   },
    {
     "player": "Ebuka Okorie",
     "team": "DET",
@@ -110,8 +121,100 @@
     "time": "12:53 PM"
    }
   ],
-  "chg": [],
+  "chg": [
+   {
+    "key": "Jrue Holiday",
+    "team": "POR",
+    "head": "Jrue Holiday OUT",
+    "st": "Out",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Deni Avdija",
+      "salary": 9200,
+      "much": "+7.2 DK projected vs. last 3"
+     }
+    ],
+    "time": "4:14 PM",
+    "size": 28.5
+   },
+   {
+    "key": "POR",
+    "team": "POR",
+    "head": "III CLEARED",
+    "st": "Probable",
+    "act": "Less value",
+    "names": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5200,
+      "much": "+13.6 DK without III"
+     },
+     {
+      "player": "Toumani Camara",
+      "salary": 5500,
+      "much": "+6.0 DK without III"
+     }
+    ],
+    "time": "4:14 PM",
+    "size": 19.0
+   }
+  ],
   "sits": [
+   {
+    "team": "POR",
+    "outs": [
+     {
+      "player": "Damian Lillard",
+      "min": 32.0,
+      "note": "Portland ruled Lillard out of Saturday's Cup quarterfinal against Memphis as it manages his right calf injury. He has not played since Nov. 25.",
+      "new": false
+     },
+     {
+      "player": "Jrue Holiday",
+      "min": 30.3,
+      "note": "Jrue Holiday was moved from questionable to out for tonight on the NBA's 04:00 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+      "new": true
+     }
+    ],
+    "new": true,
+    "lost": 62.3,
+    "benefits": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5200,
+      "why": "32 minutes, up from 23",
+      "much": "+17.6 DK without them (4 games)",
+      "score": 17.6,
+      "min": 29.2,
+      "dk": 23.0,
+      "avg": 19.3
+     },
+     {
+      "player": "Toumani Camara",
+      "salary": 5500,
+      "why": "34 minutes, up from 30",
+      "much": "+11.1 DK without them (4 games)",
+      "score": 11.1,
+      "min": 35.2,
+      "dk": 27.4,
+      "avg": 23.9
+     },
+     {
+      "player": "Micah Potter",
+      "salary": 3500,
+      "why": "14 minutes, up from 6",
+      "much": "+9.1 DK without them (4 games)",
+      "score": 9.1,
+      "min": 12.7,
+      "dk": 11.5,
+      "avg": 8.1
+     }
+    ],
+    "split_of": [
+     "Damian Lillard"
+    ]
+   },
    {
     "team": "DET",
     "outs": [
@@ -211,54 +314,6 @@
      "Cameron Boozer",
      "Jerami Grant"
     ]
-   },
-   {
-    "team": "POR",
-    "outs": [
-     {
-      "player": "Damian Lillard",
-      "min": 32.0,
-      "note": "Portland ruled Lillard out of Saturday's Cup quarterfinal against Memphis as it manages his right calf injury. He has not played since Nov. 25.",
-      "new": false
-     }
-    ],
-    "new": false,
-    "lost": 32.0,
-    "benefits": [
-     {
-      "player": "Scoot Henderson",
-      "salary": 5200,
-      "why": "32 minutes, up from 23",
-      "much": "+17.6 DK without him (4 games)",
-      "score": 17.6,
-      "min": 27.8,
-      "dk": 21.8,
-      "avg": 19.3
-     },
-     {
-      "player": "Toumani Camara",
-      "salary": 5500,
-      "why": "34 minutes, up from 30",
-      "much": "+11.1 DK without him (4 games)",
-      "score": 11.1,
-      "min": 31.1,
-      "dk": 24.2,
-      "avg": 23.9
-     },
-     {
-      "player": "Micah Potter",
-      "salary": 3500,
-      "why": "14 minutes, up from 6",
-      "much": "+9.1 DK without him (4 games)",
-      "score": 9.1,
-      "min": 12.8,
-      "dk": 11.6,
-      "avg": 8.1
-     }
-    ],
-    "split_of": [
-     "Damian Lillard"
-    ]
    }
   ],
   "hot": [
@@ -337,6 +392,14 @@
     "why": "Robinson has started both games since returning on 11/30 after not playing since 11/14, and he played 27 minutes on 12/2."
    },
    {
+    "player": "Chris Youngblood",
+    "team": "POR",
+    "kind": "up",
+    "last": 17.3,
+    "before": 9.2,
+    "n": 4
+   },
+   {
     "player": "Scoot Henderson",
     "team": "POR",
     "kind": "up",
@@ -344,51 +407,43 @@
     "before": 23.6,
     "n": 19,
     "why": "Henderson has played 28 to 34 minutes off Portland's bench in the last four games, including 26 points on 12/3."
-   },
-   {
-    "player": "Micah Potter",
-    "team": "POR",
-    "kind": "up",
-    "last": 15.0,
-    "before": 7.0,
-    "n": 10
    }
   ],
   "chalk": [
    {
-    "player": "Jrue Holiday",
-    "team": "POR",
+    "player": "Paul George",
+    "team": "BOS",
     "own": 40.0,
-    "dk": 28.0,
-    "salary": 6500
+    "dk": 34.5,
+    "salary": 7400
    },
    {
-    "player": "Toumani Camara",
-    "team": "POR",
+    "player": "Daniss Jenkins",
+    "team": "DET",
     "own": 40.0,
-    "dk": 24.2,
-    "salary": 5500
-   },
-   {
-    "player": "Ja Morant",
-    "team": "POR",
-    "own": 38.0,
-    "dk": 27.9,
-    "salary": 6000
+    "dk": 28.1,
+    "salary": 6300
    },
    {
     "player": "Scoot Henderson",
     "team": "POR",
-    "own": 37.0,
-    "dk": 21.8,
+    "own": 40.0,
+    "dk": 23.0,
     "salary": 5200
+   },
+   {
+    "player": "Duncan Robinson",
+    "team": "DET",
+    "own": 40.0,
+    "dk": 19.5,
+    "salary": 4500
    }
   ],
   "leverage": [
    {
     "player": "Kevin Huerter",
     "team": "DET",
-    "own": 2.0,
+    "own": 3.3,
     "dk": 21.3,
     "salary": 5000
    }
@@ -475,8 +530,8 @@
    ]
   },
   "injuries": {
-   "report": "03:45 PM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_03_45PM.pdf",
+   "report": "04:00 PM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
    "pending": [],
    "rows": [
     {
@@ -493,37 +548,27 @@
      "time": "2026-12-06T03:00Z",
      "team": "POR",
      "player": "Jrue Holiday",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "",
      "new": true,
-     "was": "",
+     "was": "Questionable",
      "known": true,
-     "changed_at": "",
+     "changed_at": "4:14 PM",
      "salary": 6500,
      "min": 30.3,
      "benefits": [
       {
-       "player": "Donovan Clingan",
-       "salary": 7600,
-       "why": "subs in for him 13 of 78 times",
-       "much": "about +6.4 DK",
-       "score": 6.417321361765807,
-       "min": 29.7,
-       "dk": 37.7,
-       "avg": 35.2
-      },
-      {
-       "player": "Sidy Cissoko",
-       "salary": 4400,
-       "why": "subs in for him 13 of 78 times",
-       "much": "about +3.5 DK",
-       "score": 3.4925784563189146,
-       "min": 26.2,
-       "dk": 18.1,
-       "avg": 18.0
+       "player": "Deni Avdija",
+       "salary": 9200,
+       "why": "projected 36 minutes tonight, up from 31",
+       "much": "+7.2 DK projected vs. last 3",
+       "score": 7.166666666666664,
+       "min": 35.5,
+       "dk": 48.5,
+       "avg": 44.7
       }
      ],
-     "estimate": true
+     "estimate": false
     },
     {
      "last": {
@@ -539,46 +584,15 @@
      "time": "2026-12-06T03:00Z",
      "team": "POR",
      "player": "Robert Williams III",
-     "status": "Questionable",
+     "status": "Available",
      "reason": "Gastrointestinal Illness",
      "new": true,
-     "was": "Out",
+     "was": "Questionable",
      "known": true,
-     "changed_at": "",
+     "changed_at": "4:14 PM",
      "salary": 4200,
      "min": 17.7,
-     "benefits": [
-      {
-       "player": "Scoot Henderson",
-       "salary": 5200,
-       "why": "29 minutes, up from 23",
-       "much": "+13.6 DK without him (6 games)",
-       "score": 13.6,
-       "min": 27.8,
-       "dk": 21.8,
-       "avg": 19.3
-      },
-      {
-       "player": "Toumani Camara",
-       "salary": 5500,
-       "why": "same minutes, more production",
-       "much": "+6.0 DK without him (6 games)",
-       "score": 6.0,
-       "min": 31.1,
-       "dk": 24.2,
-       "avg": 23.9
-      },
-      {
-       "player": "Chris Youngblood",
-       "salary": 3000,
-       "why": "19 minutes, up from 10",
-       "much": "+6.0 DK without him (2 games)",
-       "score": 6.0,
-       "min": 9.7,
-       "dk": 7.0,
-       "avg": 9.5
-      }
-     ],
+     "benefits": [],
      "estimate": false
     },
     {
@@ -722,8 +736,8 @@
        "why": "32 minutes, up from 23",
        "much": "+17.6 DK without him (4 games)",
        "score": 17.6,
-       "min": 27.8,
-       "dk": 21.8,
+       "min": 29.2,
+       "dk": 23.0,
        "avg": 19.3
       },
       {
@@ -732,8 +746,8 @@
        "why": "34 minutes, up from 30",
        "much": "+11.1 DK without him (4 games)",
        "score": 11.1,
-       "min": 31.1,
-       "dk": 24.2,
+       "min": 35.2,
+       "dk": 27.4,
        "avg": 23.9
       },
       {
@@ -742,8 +756,8 @@
        "why": "14 minutes, up from 6",
        "much": "+9.1 DK without him (4 games)",
        "score": 9.1,
-       "min": 12.8,
-       "dk": 11.6,
+       "min": 12.7,
+       "dk": 11.5,
        "avg": 8.1
       }
      ],
@@ -972,8 +986,8 @@
        "why": "16 minutes, up from 9",
        "much": "+7.3 DK without him (4 games)",
        "score": 7.3,
-       "min": 9.7,
-       "dk": 7.0,
+       "min": 14.4,
+       "dk": 10.4,
        "avg": 9.5
       },
       {
@@ -982,8 +996,8 @@
        "why": "26 minutes, up from 22",
        "much": "+7.2 DK without him (15 games)",
        "score": 7.2,
-       "min": 27.8,
-       "dk": 21.8,
+       "min": 29.2,
+       "dk": 23.0,
        "avg": 19.3
       }
      ],
@@ -4185,7 +4199,7 @@
    "Jrue Holiday",
    "2026-12-05",
    "injury",
-   "Holiday's questionable tag for Saturday against Memphis is for a shoulder injury, and he is a game-time decision."
+   "Jrue Holiday was moved from questionable to out for tonight on the NBA's 04:00 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
   ],
   [
    "Jrue Holiday",
@@ -8345,7 +8359,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 5 games; before that 38 avg last 5; 33 on Sunday 11/22",
    "usage": "31% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight. Jenkins averaged 15 points and 7 assists in 31 minutes when Cade sat late last season.",
    "source": "AUTO-1205"
   },
@@ -8385,7 +8399,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 11 games; before that 4 avg last 5; 6 on Monday 11/9",
    "usage": "32% (our estimate, last 5 games)",
-   "status": "Available: Left Oblique Strain (NBA injury report, 03:45 PM)",
+   "status": "Available: Left Oblique Strain (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -8405,7 +8419,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 9 games; before that 3 avg last 5; 2 on Saturday 11/14",
    "usage": "11% (our estimate, last 5 games)",
-   "status": "Out: Coach's Decision (NBA injury report, 03:45 PM)",
+   "status": "Out: Coach's Decision (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -8425,7 +8439,7 @@
    "role": "Started 2 of last 2 (C)",
    "minutes": "Missed his team's last 19 games; before that 19 avg last 2; 10 on Friday 10/23",
    "usage": "24% (our estimate, last 2 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Duren is ruled out again, so John Collins starts at center and splits the minutes with Paul Reed, with whoever is playing better closing the game.",
    "source": "TL-1205"
   },
@@ -8485,7 +8499,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 9 games; before that 7 avg last 3; 8 on Saturday 11/14",
    "usage": "14% (our estimate, last 3 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -9375,7 +9389,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 7 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Boozer has not played since 11/19. Tory Langley said Boozer is expected to remain out on 12/2 against Detroit.",
    "source": "TL-1202"
   },
@@ -9395,7 +9409,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 10 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -9445,7 +9459,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 03:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight (left calf strain).",
    "source": "AUTO-1205"
   },
@@ -9455,7 +9469,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 4 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 03:45 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -9505,7 +9519,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 03:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -9515,7 +9529,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 18 games; before that 16 avg last 5; 14 on Thursday 10/29",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -11115,7 +11129,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 4 games; before that 32 avg last 5; 34 on Wednesday 11/25",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Portland ruled Lillard out of the Cup quarterfinal against Memphis to manage his right calf injury, and he has not played since Nov. 25. Deni Avdija, Toumani Camara and Scoot Henderson have carried more of the offense without him.",
    "source": "WEB-1205"
   },
@@ -11175,7 +11189,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "31 avg last 5; 27 on Thursday 12/3",
    "usage": "22% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Holiday is questionable with a shoulder injury and is a game-time decision. He has come off the bench in Portland's last three games, and Scoot Henderson gets more guard minutes if he sits.",
    "source": "WEB-1205"
   },
@@ -11195,7 +11209,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 3 games; before that 17 avg last 5; 16 on Friday 11/27",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Questionable: Gastrointestinal Illness (NBA injury report, 03:45 PM)",
+   "status": "Available: Gastrointestinal Illness (NBA injury report, 04:00 PM)",
    "note": "Williams is questionable with a gastrointestinal illness and has not played since Nov. 27. If he sits, Donovan Clingan and Micah Potter keep the center minutes.",
    "source": "WEB-1205"
   },
@@ -11215,7 +11229,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1203"
   },
@@ -11245,7 +11259,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 15 games; before that 11 avg last 5; 12 on Wednesday 11/4",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Out: Left Ankle Fracture (NBA injury report, 03:45 PM)",
+   "status": "Out: Left Ankle Fracture (NBA injury report, 04:00 PM)",
    "note": "The show said Krejci broke his leg, which further thins the Blazers' wing depth.",
    "source": "LO-1105"
   },
@@ -12238,12 +12252,12 @@
   {
    "team": "POR",
    "starters": "Toumani Camara (31), Donovan Clingan (27), Sidy Cissoko (26), Deni Avdija (32), Ja Morant (27)",
-   "bench": "Scoot Henderson (25), Jrue Holiday (28), Micah Potter (9), Branden Carlson (9), Chris Youngblood (13)",
+   "bench": "Scoot Henderson (25), Micah Potter (9), Branden Carlson (9), Chris Youngblood (13)",
    "backup_c": "Micah Potter",
    "coach": "Micah Nori",
    "notes": "Shaedon Sharpe tore his meniscus and is out for basically the whole season. Holiday moves to the three in a low-usage role, and Morant's usage should fall about five points.",
    "source": "ESPN-1021",
-   "out": "Damian Lillard, Vit Krejci",
+   "out": "Damian Lillard, Jrue Holiday, Vit Krejci",
    "depth_through": "2026-12-03",
    "games": 22
   },
@@ -13879,7 +13893,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 5 games; before that 38 avg last 5; 33 on Sunday 11/22",
    "usage": "31% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight. Jenkins averaged 15 points and 7 assists in 31 minutes when Cade sat late last season.",
    "source": "AUTO-1205"
   },
@@ -13919,7 +13933,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 11 games; before that 4 avg last 5; 6 on Monday 11/9",
    "usage": "32% (our estimate, last 5 games)",
-   "status": "Available: Left Oblique Strain (NBA injury report, 03:45 PM)",
+   "status": "Available: Left Oblique Strain (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -13939,7 +13953,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 9 games; before that 3 avg last 5; 2 on Saturday 11/14",
    "usage": "11% (our estimate, last 5 games)",
-   "status": "Out: Coach's Decision (NBA injury report, 03:45 PM)",
+   "status": "Out: Coach's Decision (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -13959,7 +13973,7 @@
    "role": "Started 2 of last 2 (C)",
    "minutes": "Missed his team's last 19 games; before that 19 avg last 2; 10 on Friday 10/23",
    "usage": "24% (our estimate, last 2 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Duren is ruled out again, so John Collins starts at center and splits the minutes with Paul Reed, with whoever is playing better closing the game.",
    "source": "TL-1205"
   },
@@ -14019,7 +14033,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 9 games; before that 7 avg last 3; 8 on Saturday 11/14",
    "usage": "14% (our estimate, last 3 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -14909,7 +14923,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 7 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Boozer has not played since 11/19. Tory Langley said Boozer is expected to remain out on 12/2 against Detroit.",
    "source": "TL-1202"
   },
@@ -14929,7 +14943,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 10 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -14979,7 +14993,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 03:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight (left calf strain).",
    "source": "AUTO-1205"
   },
@@ -14989,7 +15003,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 4 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 03:45 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -15039,7 +15053,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 03:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 04:00 PM)",
    "note": "",
    "source": ""
   },
@@ -15049,7 +15063,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 18 games; before that 16 avg last 5; 14 on Thursday 10/29",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -16649,7 +16663,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 4 games; before that 32 avg last 5; 34 on Wednesday 11/25",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Portland ruled Lillard out of the Cup quarterfinal against Memphis to manage his right calf injury, and he has not played since Nov. 25. Deni Avdija, Toumani Camara and Scoot Henderson have carried more of the offense without him.",
    "source": "WEB-1205"
   },
@@ -16709,7 +16723,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "31 avg last 5; 27 on Thursday 12/3",
    "usage": "22% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "Holiday is questionable with a shoulder injury and is a game-time decision. He has come off the bench in Portland's last three games, and Scoot Henderson gets more guard minutes if he sits.",
    "source": "WEB-1205"
   },
@@ -16729,7 +16743,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 3 games; before that 17 avg last 5; 16 on Friday 11/27",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Questionable: Gastrointestinal Illness (NBA injury report, 03:45 PM)",
+   "status": "Available: Gastrointestinal Illness (NBA injury report, 04:00 PM)",
    "note": "Williams is questionable with a gastrointestinal illness and has not played since Nov. 27. If he sits, Donovan Clingan and Micah Potter keep the center minutes.",
    "source": "WEB-1205"
   },
@@ -16749,7 +16763,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 03:45 PM)",
+   "status": "Out (NBA injury report, 04:00 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1203"
   },
@@ -16779,7 +16793,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 15 games; before that 11 avg last 5; 12 on Wednesday 11/4",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Out: Left Ankle Fracture (NBA injury report, 03:45 PM)",
+   "status": "Out: Left Ankle Fracture (NBA injury report, 04:00 PM)",
    "note": "The show said Krejci broke his leg, which further thins the Blazers' wing depth.",
    "source": "LO-1105"
   },
