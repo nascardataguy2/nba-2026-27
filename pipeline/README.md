@@ -1,0 +1,37 @@
+# nbadfs.com daily pipeline
+
+How the daily show bundles from Grok get into the site. Read this first in a new chat.
+
+## Setup (once per new chat)
+- Clone the repo to `/home/claude/nba-2026-27` (the prompt template uses that path).
+- `mkdir -p /tmp/claude-0/log && cp pipeline/prompt_tpl.txt /tmp/claude-0/log/` (helpers write their output files there).
+- Find the last transcript number: `ls transcripts/extra | sort -V | tail -1` (files are `xNNN_DATE.txt`). Number new ones from the next number up.
+
+## Daily bundle (`fresh_DATE.txt`)
+1. Split on lines starting with `===` into `transcripts/extra/xNNN_DATE.txt`, using the date in each header.
+2. Load last night's box scores: `python3 scripts/results.py --date <last night>`.
+3. Build one prompt per transcript:
+   `sed -e "s/{X}/xNNN/g" -e "s/{D}/DATE/g" -e "s/{L}/LNNN/g" -e "s/{N}/NNN/g" /tmp/claude-0/log/prompt_tpl.txt > /tmp/claude-0/log/pNNN.txt`
+4. Run one general-purpose helper per one or two transcripts. Each one reads its prompt and writes `LNNN.json` (notes), `RNNN.json` (if-he-sits facts) and `ONNN.json` (show ownership) in /tmp/claude-0/log.
+   - DFS slate shows only: record clearly stated DraftKings ownership for one named player. Skip FanDuel, ranges, group statements, sim win rates, exposures, leverage and "unowned". Never invent numbers.
+5. `sed -i 's/Mohamed Bamba/Mo Bamba/g'` on the L and R files.
+6. Write a config and merge:
+   `{"shows":[["xNNN","Show Name","PFX-"]],"logs":["LNNN"],"out":"/tmp/claude-0/log/KNNN.json"}`
+   `python3 pipeline/merge_bundle.py cfg.json`
+7. Append R files to `data/role_facts.json`, deduped on (team, out, gains, date), indent=1.
+8. Ownership: `python3 pipeline/own_merge.py /tmp/claude-0/log/ONNN.json PFX-MMDD DATE` (keeps the first number per player; falls back to team + last name for site nicknames such as Dom Barlow).
+9. Run in order: `scripts/playerlog.py --add KNNN.json`, `scripts/player_db.py`, `scripts/night_why.py` (when a recap is included), `scripts/ownership.py`, `scripts/brief.py`, `scripts/build.py`.
+10. Commit as nascardataguy2 (`git -c user.name="nascardataguy2" -c user.email="nascardataguy2@users.noreply.github.com" commit`), then `git pull -q --rebase -X theirs && git push -q`. Confirm live on nascardataguy2.github.io/nba-2026-27.
+
+## Show prefixes
+LO- Locked On, OMS- Old Man Squad, FA- Fantasy Alarm, RW- RotoWire, SE- Sports Ethos, TL- Tory Langley, N2S- Number Two Sports, YN- Yahoo NBA, SP- Splash Play, STK- Stokastic, DB- Dan Besbris (X posts and recaps).
+
+## Midday updates
+- Besbris X posts (`updates_*.txt`): save as the next transcript, write short notes by hand in an L file only when the post names a player fact, then merge as above.
+- Stokastic and Splash Play slate shows arrive in the afternoon; same steps, one helper each.
+
+## Standing facts
+Keep the confirmed facts in `prompt_tpl.txt` current (trades, coaching changes, long injuries). Teams always come from box scores, never from the shows or memory.
+
+## Projections
+`scripts/projections.py` runs hourly in GitHub Actions. When its baseline table is late, it posts early projections from each player's last 3 games, and the next run replaces them.
