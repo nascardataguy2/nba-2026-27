@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated": "11:53 AM ET",
+ "updated": "12:40 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "2:19 AM",
@@ -38,7 +38,7 @@
      ]
     }
    },
-   "key": "Alperen Sengun has the top projection in this game at 45.4 DK points."
+   "key": "Alperen Sengun has the top projection in this game at 45.5 DK points."
   },
   {
    "away": "MIL",
@@ -148,14 +148,13 @@
       {
        "player": "Justin Champagnie",
        "min": 17.7
-      }
-     ],
-     "q": [
+      },
       {
        "player": "Deandre Ayton",
-       "min": 11.0
+       "min": 13.7
       }
-     ]
+     ],
+     "q": []
     },
     "NYK": {
      "out": [],
@@ -247,14 +246,74 @@
        "min": 13.7
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Jaden McDaniels",
+       "min": 31.7
+      }
+     ]
     }
    },
    "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Joan Beringer and Rudy Gobert should play more than usual."
   }
  ],
- "changed": [],
- "chg": [],
+ "changed": [
+  {
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "12:41 PM"
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "WAS",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "12:41 PM"
+  }
+ ],
+ "chg": [
+  {
+   "key": "Jaden McDaniels",
+   "team": "MIN",
+   "head": "Jaden McDaniels QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 8100,
+     "much": "about +11.0 DK if he sits (estimate)"
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4000,
+     "much": "about +4.8 DK if he sits (estimate)"
+    }
+   ],
+   "time": "12:41 PM",
+   "size": 18.0
+  },
+  {
+   "key": "Deandre Ayton",
+   "team": "WAS",
+   "head": "Deandre Ayton OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Alex Sarr",
+     "salary": 5100,
+     "much": "+14.9 DK projected vs. last 3"
+    }
+   ],
+   "time": "12:41 PM",
+   "size": 9.9
+  }
+ ],
  "sits": [
   {
    "team": "UTA",
@@ -294,7 +353,7 @@
      "much": "+18.2 DK without them (1 game)",
      "score": 18.2,
      "min": 21.8,
-     "dk": 20.9,
+     "dk": 21.0,
      "avg": 23.2
     },
     {
@@ -363,7 +422,7 @@
      "much": "+7.7 DK without them (13 games)",
      "score": 7.7,
      "min": 22.0,
-     "dk": 17.1,
+     "dk": 17.0,
      "avg": 15.1
     },
     {
@@ -383,7 +442,7 @@
      "much": "+6.3 DK without them (13 games)",
      "score": 6.3,
      "min": 23.4,
-     "dk": 19.9,
+     "dk": 19.8,
      "avg": 18.5
     }
    ],
@@ -469,7 +528,7 @@
      "much": "+13.3 DK without him (18 games)",
      "score": 13.3,
      "min": 35.9,
-     "dk": 46.9,
+     "dk": 47.0,
      "avg": 47.5
     },
     {
@@ -489,7 +548,7 @@
      "much": "+10.2 DK without him (15 games)",
      "score": 10.2,
      "min": 16.5,
-     "dk": 15.5,
+     "dk": 15.4,
      "avg": 11.6
     }
    ],
@@ -565,7 +624,7 @@
      "much": "+7.1 DK without him (4 games)",
      "score": 7.1,
      "min": 32.1,
-     "dk": 33.4,
+     "dk": 33.3,
      "avg": 26.2
     }
    ],
@@ -669,25 +728,25 @@
  ],
  "chalk": [
   {
-   "player": "Alperen Sengun",
-   "team": "HOU",
-   "own": 40.0,
-   "dk": 45.4,
-   "salary": 9500
-  },
-  {
-   "player": "Jordan Goodwin",
+   "player": "Devin Booker",
    "team": "PHX",
    "own": 40.0,
-   "dk": 21.1,
-   "salary": 4200
+   "dk": 38.7,
+   "salary": 8600
   },
   {
-   "player": "Kyle Kuzma",
+   "player": "Khaman Maluach",
+   "team": "PHX",
+   "own": 39.5,
+   "dk": 17.6,
+   "salary": 3800
+  },
+  {
+   "player": "Kel'El Ware",
    "team": "MIL",
    "own": 38.0,
-   "dk": 26.1,
-   "salary": 5100
+   "dk": 35.7,
+   "salary": 6700
   },
   {
    "player": "Craig Porter Jr.",
@@ -699,6 +758,13 @@
  ],
  "leverage": [
   {
+   "player": "Alex Sarr",
+   "team": "WAS",
+   "own": 1.1,
+   "dk": 32.1,
+   "salary": 5100
+  },
+  {
    "player": "Joan Beringer",
    "team": "MIN",
    "own": 1.1,
@@ -706,18 +772,11 @@
    "salary": 4500
   },
   {
-   "player": "Ousmane Dieng",
-   "team": "MIL",
-   "own": 2.2,
-   "dk": 19.4,
-   "salary": 3900
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "own": 8.7,
-   "dk": 28.8,
-   "salary": 6000
+   "player": "Alex Caruso",
+   "team": "OKC",
+   "own": 6.2,
+   "dk": 23.7,
+   "salary": 5000
   }
  ],
  "last": {
@@ -810,8 +869,8 @@
   ]
  },
  "injuries": {
-  "report": "11:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_11_45AM.pdf",
+  "report": "12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -873,6 +932,42 @@
     "salary": 3000,
     "min": 9.3,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 6.5,
+     "min": 10,
+     "opp": "MIA",
+     "ha": "@",
+     "res": "L",
+     "score": "123-121"
+    },
+    "game": "WAS at NYK",
+    "time": "2026-12-06T23:00Z",
+    "team": "WAS",
+    "player": "Deandre Ayton",
+    "status": "Out",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "12:41 PM",
+    "salary": 3300,
+    "min": 13.7,
+    "benefits": [
+     {
+      "player": "Alex Sarr",
+      "salary": 5100,
+      "why": "subs in for him 21 of 60 times",
+      "much": "+14.9 DK projected vs. last 3",
+      "score": 14.850000000000001,
+      "min": 34.8,
+      "dk": 32.1,
+      "avg": 24.6
+     }
+    ],
     "estimate": false
    },
    {
@@ -961,7 +1056,7 @@
       "much": "+16.3 DK without him (3 games)",
       "score": 16.3,
       "min": 19.2,
-      "dk": 15.9,
+      "dk": 15.8,
       "avg": 16.7
      },
      {
@@ -989,46 +1084,42 @@
    },
    {
     "last": {
-     "date": "2026-12-03",
-     "dk": 6.5,
-     "min": 10,
-     "opp": "MIA",
-     "ha": "@",
-     "res": "L",
-     "score": "123-121"
+     "date": "2026-12-02",
+     "dk": 39.5,
+     "min": 37
     },
-    "game": "WAS at NYK",
-    "time": "2026-12-06T23:00Z",
-    "team": "WAS",
-    "player": "Deandre Ayton",
+    "game": "LAC at MIN",
+    "time": "2026-12-07T00:00Z",
+    "team": "MIN",
+    "player": "Jaden McDaniels",
     "status": "Questionable",
     "reason": "Illness",
     "new": true,
     "was": "",
     "known": true,
-    "changed_at": "",
-    "salary": 3300,
-    "min": 13.7,
+    "changed_at": "12:41 PM",
+    "salary": 8300,
+    "min": 32.0,
     "benefits": [
      {
-      "player": "Alex Sarr",
-      "salary": 5100,
-      "why": "subs in for him 21 of 60 times",
-      "much": "about +4.4 DK",
-      "score": 4.430464480874317,
-      "min": 24.4,
-      "dk": 22.6,
-      "avg": 24.6
+      "player": "Ayo Dosunmu",
+      "salary": 8100,
+      "why": "subs in for him 22 of 67 times",
+      "much": "about +11.0 DK",
+      "score": 11.017825159914715,
+      "min": 35.0,
+      "dk": 36.7,
+      "avg": 32.5
      },
      {
-      "player": "Anthony Davis",
-      "salary": 8700,
-      "why": "subs in for him 12 of 60 times",
-      "much": "about +3.6 DK",
-      "score": 3.6161490683229816,
-      "min": 32.2,
-      "dk": 42.6,
-      "avg": 46.7
+      "player": "Trey Lyles",
+      "salary": 4000,
+      "why": "subs in for him 12 of 67 times",
+      "much": "about +4.8 DK",
+      "score": 4.776119402985074,
+      "min": 21.6,
+      "dk": 18.0,
+      "avg": 15.6
      }
     ],
     "estimate": true
@@ -1073,7 +1164,7 @@
       "much": "+10.8 DK without him (15 games)",
       "score": 10.8,
       "min": 24.6,
-      "dk": 24.8,
+      "dk": 24.9,
       "avg": 20.2
      },
      {
@@ -1129,7 +1220,7 @@
       "much": "+6.8 DK without him (3 games)",
       "score": 6.8,
       "min": 24.6,
-      "dk": 24.8,
+      "dk": 24.9,
       "avg": 20.2
      },
      {
@@ -1195,7 +1286,7 @@
       "much": "+7.9 DK without him (19 games)",
       "score": 7.9,
       "min": 24.6,
-      "dk": 24.8,
+      "dk": 24.9,
       "avg": 20.2
      }
     ],
@@ -1251,7 +1342,7 @@
       "much": "+7.1 DK without him (4 games)",
       "score": 7.1,
       "min": 32.1,
-      "dk": 33.4,
+      "dk": 33.3,
       "avg": 26.2
      }
     ],
@@ -1287,7 +1378,7 @@
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
       "min": 21.8,
-      "dk": 20.9,
+      "dk": 21.0,
       "avg": 23.2
      }
     ],
@@ -1323,7 +1414,7 @@
       "much": "+13.3 DK without him (18 games)",
       "score": 13.3,
       "min": 35.9,
-      "dk": 46.9,
+      "dk": 47.0,
       "avg": 47.5
      },
      {
@@ -1343,7 +1434,7 @@
       "much": "+10.2 DK without him (15 games)",
       "score": 10.2,
       "min": 16.5,
-      "dk": 15.5,
+      "dk": 15.4,
       "avg": 11.6
      }
     ],
@@ -1414,8 +1505,8 @@
       "why": "same minutes, more production",
       "much": "+6.3 DK without him (15 games)",
       "score": 6.3,
-      "min": 32.2,
-      "dk": 42.6,
+      "min": 32.1,
+      "dk": 42.3,
       "avg": 46.7
      }
     ],
@@ -1465,14 +1556,14 @@
       "avg": 32.5
      },
      {
-      "player": "Jaden McDaniels",
-      "salary": 8300,
-      "why": "same minutes, more production",
-      "much": "+5.7 DK without him (19 games)",
-      "score": 5.7,
-      "min": 31.7,
-      "dk": 34.6,
-      "avg": 36.0
+      "player": "Trey Lyles",
+      "salary": 4000,
+      "why": "21 minutes, up from 14",
+      "much": "+5.6 DK without him (19 games)",
+      "score": 5.6,
+      "min": 21.6,
+      "dk": 18.0,
+      "avg": 15.6
      }
     ],
     "estimate": false
@@ -1507,7 +1598,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.6,
+      "dk": 27.7,
       "avg": 25.0
      },
      {
@@ -1517,7 +1608,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1527,7 +1618,7 @@
       "much": "+14.9 DK without him (19 games)",
       "score": 14.9,
       "min": 23.4,
-      "dk": 19.9,
+      "dk": 19.8,
       "avg": 18.5
      }
     ],
@@ -1619,7 +1710,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.6,
+      "dk": 27.7,
       "avg": 25.0
      },
      {
@@ -1629,7 +1720,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1639,7 +1730,7 @@
       "much": "+14.9 DK without him (19 games)",
       "score": 14.9,
       "min": 23.4,
-      "dk": 19.9,
+      "dk": 19.8,
       "avg": 18.5
      }
     ],
@@ -1675,7 +1766,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.6,
+      "dk": 27.7,
       "avg": 25.0
      },
      {
@@ -1685,7 +1776,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1695,7 +1786,7 @@
       "much": "+14.9 DK without him (19 games)",
       "score": 14.9,
       "min": 23.4,
-      "dk": 19.9,
+      "dk": 19.8,
       "avg": 18.5
      }
     ],
@@ -1731,7 +1822,7 @@
       "much": "+7.7 DK without him (13 games)",
       "score": 7.7,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1751,7 +1842,7 @@
       "much": "+6.3 DK without him (13 games)",
       "score": 6.3,
       "min": 23.4,
-      "dk": 19.9,
+      "dk": 19.8,
       "avg": 18.5
      }
     ],
