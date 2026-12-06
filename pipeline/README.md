@@ -4,6 +4,8 @@ How the daily show bundles from Grok get into the site. Read this first in a new
 
 ## Setup (once per new chat)
 - Clone the repo to `/home/claude/nba-2026-27` (the prompt template uses that path).
+- `pip install --break-system-packages highspy` (scripts/ownership.py needs it).
+- `mkdir -p transcripts/extra` (transcripts are not kept in git).
 - `mkdir -p /tmp/claude-0/log && cp pipeline/prompt_tpl.txt /tmp/claude-0/log/` (helpers write their output files there).
 - Find the last transcript number: `ls transcripts/extra | sort -V | tail -1` (files are `xNNN_DATE.txt`). Number new ones from the next number up.
 
