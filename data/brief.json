@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated": "1:53 PM ET",
+ "updated": "3:25 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "2:19 AM",
@@ -21,21 +21,11 @@
    "teams": {
     "PHX": {
      "out": [],
-     "q": [
-      {
-       "player": "Dejounte Murray",
-       "min": 23.0
-      }
-     ]
+     "q": []
     },
     "HOU": {
      "out": [],
-     "q": [
-      {
-       "player": "Tari Eason",
-       "min": 18.6
-      }
-     ]
+     "q": []
     }
    },
    "key": "Alperen Sengun has the top projection in this game at 45.5 DK points."
@@ -262,6 +252,30 @@
  ],
  "changed": [
   {
+   "player": "Tari Eason",
+   "team": "HOU",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "3:26 PM"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "team": "HOU",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "3:26 PM"
+  },
+  {
+   "player": "Dejounte Murray",
+   "team": "PHX",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "3:26 PM"
+  },
+  {
    "player": "Meleek Thomas",
    "team": "CLE",
    "status": "Questionable",
@@ -287,6 +301,16 @@
   }
  ],
  "chg": [
+  {
+   "key": "HOU",
+   "team": "HOU",
+   "head": "Eason CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "3:26 PM",
+   "size": 23.6
+  },
   {
    "key": "Jaden McDaniels",
    "team": "MIN",
@@ -395,7 +419,7 @@
      "much": "+11.0 DK without them (1 game)",
      "score": 11.0,
      "min": 31.7,
-     "dk": 32.6,
+     "dk": 32.5,
      "avg": 31.9
     },
     {
@@ -511,7 +535,7 @@
      "much": "+15.6 DK without them (4 games)",
      "score": 15.6,
      "min": 19.0,
-     "dk": 27.7,
+     "dk": 27.6,
      "avg": null
     },
     {
@@ -580,7 +604,7 @@
      "much": "+10.2 DK without him (15 games)",
      "score": 10.2,
      "min": 16.5,
-     "dk": 15.4,
+     "dk": 15.5,
      "avg": 11.6
     }
    ],
@@ -646,7 +670,7 @@
      "much": "+11.7 DK without him (4 games)",
      "score": 11.7,
      "min": 28.5,
-     "dk": 35.7,
+     "dk": 35.8,
      "avg": 26.2
     },
     {
@@ -656,7 +680,7 @@
      "much": "+7.1 DK without him (4 games)",
      "score": 7.1,
      "min": 32.1,
-     "dk": 33.3,
+     "dk": 33.4,
      "avg": 26.2
     }
    ],
@@ -760,25 +784,18 @@
  ],
  "chalk": [
   {
-   "player": "Devin Booker",
-   "team": "PHX",
+   "player": "Amen Thompson",
+   "team": "HOU",
    "own": 40.0,
-   "dk": 38.7,
-   "salary": 8600
+   "dk": 31.8,
+   "salary": 7100
   },
   {
-   "player": "Khaman Maluach",
+   "player": "Collin Gillespie",
    "team": "PHX",
-   "own": 38.5,
-   "dk": 17.6,
-   "salary": 3800
-  },
-  {
-   "player": "Kel'El Ware",
-   "team": "MIL",
    "own": 38.0,
-   "dk": 35.7,
-   "salary": 6700
+   "dk": 24.4,
+   "salary": 5000
   },
   {
    "player": "Craig Porter Jr.",
@@ -786,29 +803,36 @@
    "own": 38.0,
    "dk": 7.6,
    "salary": 3000
+  },
+  {
+   "player": "Kel'El Ware",
+   "team": "MIL",
+   "own": 37.0,
+   "dk": 35.8,
+   "salary": 6700
   }
  ],
  "leverage": [
   {
    "player": "Alex Sarr",
    "team": "WAS",
-   "own": 1.3,
+   "own": 1.8,
    "dk": 32.1,
    "salary": 5100
   },
   {
    "player": "Joan Beringer",
    "team": "MIN",
-   "own": 1.1,
+   "own": 1.8,
    "dk": 24.0,
    "salary": 4500
   },
   {
-   "player": "Alex Caruso",
-   "team": "OKC",
-   "own": 5.8,
-   "dk": 23.7,
-   "salary": 5000
+   "player": "Ousmane Dieng",
+   "team": "MIL",
+   "own": 9.0,
+   "dk": 19.4,
+   "salary": 3900
   }
  ],
  "last": {
@@ -901,8 +925,8 @@
   ]
  },
  "injuries": {
-  "report": "01:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_01_45PM.pdf",
+  "report": "03:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -919,50 +943,14 @@
     "time": "2026-12-06T20:30Z",
     "team": "HOU",
     "player": "Tari Eason",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Illness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "3:26 PM",
     "salary": 4600,
     "min": 21.0,
-    "benefits": [
-     {
-      "player": "Amen Thompson",
-      "salary": 7100,
-      "why": "subs in for him 13 of 80 times",
-      "much": "about +3.4 DK",
-      "score": 3.445,
-      "min": 31.5,
-      "dk": 31.8,
-      "avg": 33.0
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
-     "date": "2026-11-28",
-     "dk": 6.5,
-     "min": 5,
-     "opp": "PHI",
-     "ha": "vs",
-     "res": "W",
-     "score": "131-93"
-    },
-    "game": "PHX at HOU",
-    "time": "2026-12-06T20:30Z",
-    "team": "HOU",
-    "player": "Isaiah Crawford",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 9.3,
     "benefits": [],
     "estimate": false
    },
@@ -1042,7 +1030,7 @@
       "much": "+11.6 DK without him (4 games)",
       "score": 11.6,
       "min": 31.1,
-      "dk": 27.6,
+      "dk": 27.5,
       "avg": 26.8
      },
      {
@@ -1161,10 +1149,10 @@
       "player": "Peyton Watson",
       "salary": 5600,
       "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +3.1 DK",
-      "score": 3.062271062271063,
+      "much": "about +3.0 DK",
+      "score": 3.0488400488400487,
       "min": 25.3,
-      "dk": 22.8,
+      "dk": 22.7,
       "avg": 25.2
      }
     ],
@@ -1194,9 +1182,9 @@
       "salary": 8100,
       "why": "subs in for him 22 of 67 times",
       "much": "about +11.0 DK",
-      "score": 11.017825159914715,
+      "score": 10.987803837953091,
       "min": 35.0,
-      "dk": 36.7,
+      "dk": 36.6,
       "avg": 32.5
      },
      {
@@ -1252,7 +1240,7 @@
       "much": "+10.8 DK without him (15 games)",
       "score": 10.8,
       "min": 24.6,
-      "dk": 24.9,
+      "dk": 24.8,
       "avg": 20.2
      },
      {
@@ -1262,7 +1250,7 @@
       "much": "+5.8 DK without him (15 games)",
       "score": 5.8,
       "min": 31.7,
-      "dk": 32.6,
+      "dk": 32.5,
       "avg": 31.9
      }
     ],
@@ -1308,7 +1296,7 @@
       "much": "+6.8 DK without him (3 games)",
       "score": 6.8,
       "min": 24.6,
-      "dk": 24.9,
+      "dk": 24.8,
       "avg": 20.2
      },
      {
@@ -1318,7 +1306,7 @@
       "much": "+5.1 DK without him (3 games)",
       "score": 5.1,
       "min": 31.7,
-      "dk": 32.6,
+      "dk": 32.5,
       "avg": 31.9
      }
     ],
@@ -1364,7 +1352,7 @@
       "much": "+10.4 DK without him (19 games)",
       "score": 10.4,
       "min": 31.7,
-      "dk": 32.6,
+      "dk": 32.5,
       "avg": 31.9
      },
      {
@@ -1374,7 +1362,7 @@
       "much": "+7.9 DK without him (19 games)",
       "score": 7.9,
       "min": 24.6,
-      "dk": 24.9,
+      "dk": 24.8,
       "avg": 20.2
      }
     ],
@@ -1420,7 +1408,7 @@
       "much": "+11.7 DK without him (4 games)",
       "score": 11.7,
       "min": 28.5,
-      "dk": 35.7,
+      "dk": 35.8,
       "avg": 26.2
      },
      {
@@ -1430,7 +1418,7 @@
       "much": "+7.1 DK without him (4 games)",
       "score": 7.1,
       "min": 32.1,
-      "dk": 33.3,
+      "dk": 33.4,
       "avg": 26.2
      }
     ],
@@ -1522,7 +1510,7 @@
       "much": "+10.2 DK without him (15 games)",
       "score": 10.2,
       "min": 16.5,
-      "dk": 15.4,
+      "dk": 15.5,
       "avg": 11.6
      }
     ],
@@ -1594,7 +1582,7 @@
       "much": "+6.3 DK without him (15 games)",
       "score": 6.3,
       "min": 32.1,
-      "dk": 42.3,
+      "dk": 42.4,
       "avg": 46.7
      }
     ],
@@ -1630,7 +1618,7 @@
       "much": "+15.8 DK without him (19 games)",
       "score": 15.8,
       "min": 19.0,
-      "dk": 27.7,
+      "dk": 27.6,
       "avg": null
      },
      {
@@ -1640,7 +1628,7 @@
       "much": "+9.3 DK without him (19 games)",
       "score": 9.3,
       "min": 35.0,
-      "dk": 36.7,
+      "dk": 36.6,
       "avg": 32.5
      },
      {
@@ -1686,7 +1674,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.7,
+      "dk": 27.6,
       "avg": 25.0
      },
      {
@@ -1742,7 +1730,7 @@
       "much": "+15.6 DK without him (4 games)",
       "score": 15.6,
       "min": 19.0,
-      "dk": 27.7,
+      "dk": 27.6,
       "avg": null
      },
      {
@@ -1798,7 +1786,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.7,
+      "dk": 27.6,
       "avg": 25.0
      },
      {
@@ -1854,7 +1842,7 @@
       "much": "+18.3 DK without him (14 games)",
       "score": 18.3,
       "min": 24.9,
-      "dk": 27.7,
+      "dk": 27.6,
       "avg": 25.0
      },
      {
@@ -2060,7 +2048,12 @@
    {
     "player": "Dejounte Murray",
     "team": "PHX",
-    "status": "Questionable"
+    "status": "Out"
+   },
+   {
+    "player": "Isaiah Crawford",
+    "team": "HOU",
+    "status": "Available"
    },
    {
     "player": "Kasparas Jakucionis",
