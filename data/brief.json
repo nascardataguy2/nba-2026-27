@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated": "5:03 PM ET",
+ "updated": "5:17 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "2:19 AM",
@@ -105,21 +105,16 @@
       {
        "player": "Evan Mobley",
        "min": 30.0
-      }
-     ],
-     "q": [
-      {
-       "player": "Jarrett Allen",
-       "min": 28.3
       },
       {
        "player": "Meleek Thomas",
-       "min": 20.0
+       "min": 22.0
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Paolo Banchero is out, so Franz Wagner and Desmond Bane and Nikola Vucevic should play more than usual."
+   "key": "Evan Mobley and Meleek Thomas are out, so James Harden should play more than usual."
   },
   {
    "away": "WAS",
@@ -252,6 +247,22 @@
  ],
  "changed": [
   {
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "5:18 PM"
+  },
+  {
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Oblique Strain",
+   "time": "5:18 PM"
+  },
+  {
    "player": "OG Anunoby",
    "team": "NYK",
    "status": "Out",
@@ -339,6 +350,27 @@
    "size": 31.3
   },
   {
+   "key": "CLE",
+   "team": "CLE",
+   "head": "Allen CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Tyrese Proctor",
+     "salary": 3800,
+     "much": "+16.3 DK without Allen"
+    },
+    {
+     "player": "Jaylon Tyson",
+     "salary": 4800,
+     "much": "+12.6 DK without Allen"
+    }
+   ],
+   "time": "5:18 PM",
+   "size": 30.7
+  },
+  {
    "key": "HOU",
    "team": "HOU",
    "head": "Eason CLEARED",
@@ -347,6 +379,27 @@
    "names": [],
    "time": "3:26 PM",
    "size": 23.6
+  },
+  {
+   "key": "Meleek Thomas",
+   "team": "CLE",
+   "head": "Meleek Thomas OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Tyrese Proctor",
+     "salary": 3800,
+     "much": "+8.6 DK projected vs. last 3"
+    },
+    {
+     "player": "Craig Porter Jr.",
+     "salary": 3000,
+     "much": "+3.6 DK projected vs. last 3"
+    }
+   ],
+   "time": "5:18 PM",
+   "size": 21.7
   },
   {
    "key": "Jaden McDaniels",
@@ -370,27 +423,6 @@
    "size": 18.0
   },
   {
-   "key": "Meleek Thomas",
-   "team": "CLE",
-   "head": "Meleek Thomas QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Donovan Mitchell",
-     "salary": 9000,
-     "much": "about +5.4 DK"
-    },
-    {
-     "player": "James Harden",
-     "salary": 7700,
-     "much": "about +4.7 DK"
-    }
-   ],
-   "time": "12:54 PM",
-   "size": 10.8
-  },
-  {
    "key": "Deandre Ayton",
    "team": "WAS",
    "head": "Deandre Ayton OUT",
@@ -400,7 +432,7 @@
     {
      "player": "Alex Sarr",
      "salary": 5100,
-     "much": "+14.9 DK projected vs. last 3"
+     "much": "+15.0 DK projected vs. last 3"
     }
    ],
    "time": "12:41 PM",
@@ -408,6 +440,40 @@
   }
  ],
  "sits": [
+  {
+   "team": "CLE",
+   "outs": [
+    {
+     "player": "Evan Mobley",
+     "min": 30.0,
+     "note": "Mobley missed his 10th straight game on Thursday 12/3 with a sprained left big toe.",
+     "new": false
+    },
+    {
+     "player": "Meleek Thomas",
+     "min": 22.0,
+     "note": "Meleek Thomas was moved from questionable to out for tonight (illness) on the NBA's 05:15 PM injury report. He had averaged 21 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 52.0,
+   "benefits": [
+    {
+     "player": "James Harden",
+     "salary": 7700,
+     "why": "same minutes, more production",
+     "much": "+8.9 DK without them (8 games)",
+     "score": 8.9,
+     "min": 34.1,
+     "dk": 37.5,
+     "avg": 36.9
+    }
+   ],
+   "split_of": [
+    "Evan Mobley"
+   ]
+  },
   {
    "team": "NYK",
    "outs": [
@@ -427,8 +493,8 @@
      "why": "18 minutes, up from 10",
      "much": "+13.2 DK without him (4 games)",
      "score": 13.2,
-     "min": 16.4,
-     "dk": 14.6,
+     "min": 16.8,
+     "dk": 15.5,
      "avg": 10.6
     },
     {
@@ -437,8 +503,8 @@
      "why": "36 minutes, up from 30",
      "much": "+11.6 DK without him (4 games)",
      "score": 11.6,
-     "min": 36.1,
-     "dk": 31.9,
+     "min": 34.4,
+     "dk": 31.1,
      "avg": 26.8
     },
     {
@@ -447,8 +513,8 @@
      "why": "started 4 of 4",
      "much": "+8.1 DK without him (4 games)",
      "score": 8.1,
-     "min": 34.0,
-     "dk": 23.0,
+     "min": 32.4,
+     "dk": 22.3,
      "avg": 18.7
     }
    ],
@@ -563,7 +629,7 @@
      "much": "+7.7 DK without them (13 games)",
      "score": 7.7,
      "min": 22.0,
-     "dk": 17.1,
+     "dk": 17.0,
      "avg": 15.1
     },
     {
@@ -679,7 +745,7 @@
      "much": "+13.2 DK without him (17 games)",
      "score": 13.2,
      "min": 34.3,
-     "dk": 32.7,
+     "dk": 32.6,
      "avg": 31.9
     },
     {
@@ -695,34 +761,6 @@
    ],
    "split_of": [
     "Paolo Banchero"
-   ]
-  },
-  {
-   "team": "CLE",
-   "outs": [
-    {
-     "player": "Evan Mobley",
-     "min": 30.0,
-     "note": "Mobley missed his 10th straight game on Thursday 12/3 with a sprained left big toe.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 30.0,
-   "benefits": [
-    {
-     "player": "James Harden",
-     "salary": 7700,
-     "why": "same minutes, more production",
-     "much": "+8.9 DK without him (8 games)",
-     "score": 8.9,
-     "min": 31.7,
-     "dk": 34.8,
-     "avg": 36.9
-    }
-   ],
-   "split_of": [
-    "Evan Mobley"
    ]
   }
  ],
@@ -821,23 +859,23 @@
  ],
  "chalk": [
   {
-   "player": "Dillon Brooks",
-   "team": "PHX",
-   "own": 40.0,
-   "dk": 25.0,
-   "salary": 5500
-  },
-  {
    "player": "Miles Bridges",
    "team": "PHX",
-   "own": 39.9,
+   "own": 38.6,
    "dk": 31.0,
    "salary": 6800
   },
   {
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "own": 38.6,
+   "dk": 25.0,
+   "salary": 5500
+  },
+  {
    "player": "Ace Bailey",
    "team": "UTA",
-   "own": 39.1,
+   "own": 38.4,
    "dk": 28.3,
    "salary": 6400
   },
@@ -853,8 +891,8 @@
   {
    "player": "Alex Sarr",
    "team": "WAS",
-   "own": 5.5,
-   "dk": 32.1,
+   "own": 6.2,
+   "dk": 32.3,
    "salary": 5100
   },
   {
@@ -867,8 +905,8 @@
   {
    "player": "Landry Shamet",
    "team": "NYK",
-   "own": 8.3,
-   "dk": 23.0,
+   "own": 9.0,
+   "dk": 22.3,
    "salary": 4600
   }
  ],
@@ -962,8 +1000,8 @@
   ]
  },
  "injuries": {
-  "report": "05:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_00PM.pdf",
+  "report": "05:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1020,8 +1058,8 @@
       "why": "18 minutes, up from 10",
       "much": "+13.2 DK without him (4 games)",
       "score": 13.2,
-      "min": 16.4,
-      "dk": 14.6,
+      "min": 16.8,
+      "dk": 15.5,
       "avg": 10.6
      },
      {
@@ -1030,8 +1068,8 @@
       "why": "36 minutes, up from 30",
       "much": "+11.6 DK without him (4 games)",
       "score": 11.6,
-      "min": 36.1,
-      "dk": 31.9,
+      "min": 34.4,
+      "dk": 31.1,
       "avg": 26.8
      },
      {
@@ -1040,9 +1078,65 @@
       "why": "started 4 of 4",
       "much": "+8.1 DK without him (4 games)",
       "score": 8.1,
-      "min": 34.0,
-      "dk": 23.0,
+      "min": 32.4,
+      "dk": 22.3,
       "avg": 18.7
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 11.5,
+     "min": 16,
+     "opp": "CHI",
+     "ha": "@",
+     "res": "W",
+     "score": "116-104"
+    },
+    "game": "ORL at CLE",
+    "time": "2026-12-06T23:00Z",
+    "team": "CLE",
+    "player": "Meleek Thomas",
+    "status": "Out",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "5:18 PM",
+    "salary": 4400,
+    "min": 22.0,
+    "benefits": [
+     {
+      "player": "Tyrese Proctor",
+      "salary": 3800,
+      "why": "projected 21 minutes tonight, up from 19",
+      "much": "+8.6 DK projected vs. last 3",
+      "score": 8.566666666666665,
+      "min": 21.2,
+      "dk": 17.4,
+      "avg": 16.7
+     },
+     {
+      "player": "Craig Porter Jr.",
+      "salary": 3000,
+      "why": "projected 11 minutes tonight",
+      "much": "+3.6 DK projected vs. last 3",
+      "score": 3.6333333333333337,
+      "min": 11.3,
+      "dk": 8.8,
+      "avg": 8.2
+     },
+     {
+      "player": "Jaylon Tyson",
+      "salary": 4800,
+      "why": "projected 27 minutes tonight, up from 25",
+      "much": "+1.0 DK projected vs. last 3",
+      "score": 1.0166666666666693,
+      "min": 27.3,
+      "dk": 20.6,
+      "avg": 17.9
      }
     ],
     "estimate": false
@@ -1074,10 +1168,10 @@
       "player": "Alex Sarr",
       "salary": 5100,
       "why": "subs in for him 21 of 60 times",
-      "much": "+14.9 DK projected vs. last 3",
-      "score": 14.850000000000001,
+      "much": "+15.0 DK projected vs. last 3",
+      "score": 15.049999999999997,
       "min": 34.8,
-      "dk": 32.1,
+      "dk": 32.3,
       "avg": 24.6
      }
     ],
@@ -1097,102 +1191,15 @@
     "time": "2026-12-06T23:00Z",
     "team": "CLE",
     "player": "Jarrett Allen",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Right Oblique Strain",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "5:18 PM",
     "salary": 6500,
     "min": 32.3,
-    "benefits": [
-     {
-      "player": "Tyrese Proctor",
-      "salary": 3800,
-      "why": "25 minutes, up from 19",
-      "much": "+16.3 DK without him (3 games)",
-      "score": 16.3,
-      "min": 19.2,
-      "dk": 15.8,
-      "avg": 16.7
-     },
-     {
-      "player": "Jaylon Tyson",
-      "salary": 4800,
-      "why": "started that game",
-      "much": "+12.6 DK without him (1 game)",
-      "score": 12.6,
-      "min": 24.6,
-      "dk": 18.5,
-      "avg": 17.9
-     },
-     {
-      "player": "Thomas Bryant",
-      "salary": 3300,
-      "why": "19 minutes, up from 13",
-      "much": "+9.9 DK without him (3 games)",
-      "score": 9.9,
-      "min": 13.8,
-      "dk": 14.5,
-      "avg": 15.4
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-03",
-     "dk": 11.5,
-     "min": 16,
-     "opp": "CHI",
-     "ha": "@",
-     "res": "W",
-     "score": "116-104"
-    },
-    "game": "ORL at CLE",
-    "time": "2026-12-06T23:00Z",
-    "team": "CLE",
-    "player": "Meleek Thomas",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "12:54 PM",
-    "salary": 4400,
-    "min": 22.0,
-    "benefits": [
-     {
-      "player": "Donovan Mitchell",
-      "salary": 9000,
-      "why": "plays his position (G), 32 minutes tonight",
-      "much": "about +5.4 DK",
-      "score": 5.372405372405372,
-      "min": 31.6,
-      "dk": 40.0,
-      "avg": 42.4
-     },
-     {
-      "player": "James Harden",
-      "salary": 7700,
-      "why": "plays his position (G), 32 minutes tonight",
-      "much": "about +4.7 DK",
-      "score": 4.6739926739926725,
-      "min": 31.7,
-      "dk": 34.8,
-      "avg": 36.9
-     },
-     {
-      "player": "Peyton Watson",
-      "salary": 5600,
-      "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +3.1 DK",
-      "score": 3.062271062271063,
-      "min": 25.3,
-      "dk": 22.8,
-      "avg": 25.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1537,7 +1544,7 @@
       "much": "+13.2 DK without him (17 games)",
       "score": 13.2,
       "min": 34.3,
-      "dk": 32.7,
+      "dk": 32.6,
       "avg": 31.9
      },
      {
@@ -1582,8 +1589,8 @@
       "why": "same minutes, more production",
       "much": "+8.9 DK without him (8 games)",
       "score": 8.9,
-      "min": 31.7,
-      "dk": 34.8,
+      "min": 34.1,
+      "dk": 37.5,
       "avg": 36.9
      }
     ],
@@ -1619,7 +1626,7 @@
       "much": "+6.3 DK without him (15 games)",
       "score": 6.3,
       "min": 32.1,
-      "dk": 42.4,
+      "dk": 42.6,
       "avg": 46.7
      }
     ],
@@ -1721,7 +1728,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1833,7 +1840,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1889,7 +1896,7 @@
       "much": "+15.5 DK without him (19 games)",
       "score": 15.5,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
@@ -1935,7 +1942,7 @@
       "much": "+7.7 DK without him (13 games)",
       "score": 7.7,
       "min": 22.0,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 15.1
      },
      {
