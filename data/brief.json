@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "updated": "5:23 PM ET",
+ "updated": "5:32 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "2:19 AM",
@@ -228,6 +228,10 @@
        "min": 34.0
       },
       {
+       "player": "Jaden McDaniels",
+       "min": 32.0
+      },
+      {
        "player": "LaMelo Ball",
        "min": 30.3
       },
@@ -236,18 +240,21 @@
        "min": 13.7
       }
      ],
-     "q": [
-      {
-       "player": "Jaden McDaniels",
-       "min": 31.7
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Joan Beringer and Rudy Gobert should play more than usual."
+   "key": "Anthony Edwards and Jaden McDaniels are out, so Nah'Shon Hyland and Ayo Dosunmu and Joan Beringer should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "5:33 PM"
+  },
   {
    "player": "Meleek Thomas",
    "team": "CLE",
@@ -319,17 +326,25 @@
    "was": "",
    "why": "Illness",
    "time": "12:41 PM"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "WAS",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "12:41 PM"
   }
  ],
  "chg": [
+  {
+   "key": "Jaden McDaniels",
+   "team": "MIN",
+   "head": "Jaden McDaniels OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 8100,
+     "much": "+11.5 DK projected vs. last 3"
+    }
+   ],
+   "time": "5:33 PM",
+   "size": 36.0
+  },
   {
    "key": "OG Anunoby",
    "team": "NYK",
@@ -404,27 +419,6 @@
    "size": 21.7
   },
   {
-   "key": "Jaden McDaniels",
-   "team": "MIN",
-   "head": "Jaden McDaniels QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ayo Dosunmu",
-     "salary": 8100,
-     "much": "about +11.0 DK if he sits (estimate)"
-    },
-    {
-     "player": "Trey Lyles",
-     "salary": 4000,
-     "much": "about +4.8 DK if he sits (estimate)"
-    }
-   ],
-   "time": "12:41 PM",
-   "size": 18.0
-  },
-  {
    "key": "Deandre Ayton",
    "team": "WAS",
    "head": "Deandre Ayton OUT",
@@ -442,6 +436,67 @@
   }
  ],
  "sits": [
+  {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "Anthony Edwards has missed Minnesota's last 18 games and has not played since 10/26. The show said Edwards is not expected back until January, which keeps extra minutes and usage available for Ayo Dosunmu until then.",
+     "new": false
+    },
+    {
+     "player": "Jaden McDaniels",
+     "min": 32.0,
+     "note": "Jaden McDaniels was moved from questionable to out for tonight (illness) on the NBA's 05:30 PM injury report. He had averaged 32 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "LaMelo Ball (ankle) is ruled out for Sunday, 12/6. He has not played since 11/25.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 96.3,
+   "benefits": [
+    {
+     "player": "Nah'Shon Hyland",
+     "salary": 5300,
+     "why": "25 minutes, up from 14",
+     "much": "+15.6 DK without them (4 games)",
+     "score": 15.6,
+     "min": 22.5,
+     "dk": 32.8,
+     "avg": null
+    },
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 8100,
+     "why": "starter, 29 to 38 minutes (12/02)",
+     "much": "+11.5 DK projected vs. last 3",
+     "score": 11.466666666666665,
+     "min": 39.0,
+     "dk": 40.8,
+     "avg": 32.5
+    },
+    {
+     "player": "Joan Beringer",
+     "salary": 4500,
+     "why": "23 minutes, up from 17",
+     "much": "+9.2 DK without them (4 games)",
+     "score": 9.2,
+     "min": 25.4,
+     "dk": 26.6,
+     "avg": 18.1
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball"
+   ]
+  },
   {
    "team": "CLE",
    "outs": [
@@ -663,61 +718,6 @@
    ]
   },
   {
-   "team": "MIN",
-   "outs": [
-    {
-     "player": "Anthony Edwards",
-     "min": 34.0,
-     "note": "Anthony Edwards has missed Minnesota's last 18 games and has not played since 10/26. The show said Edwards is not expected back until January, which keeps extra minutes and usage available for Ayo Dosunmu until then.",
-     "new": false
-    },
-    {
-     "player": "LaMelo Ball",
-     "min": 30.3,
-     "note": "LaMelo Ball (ankle) is ruled out for Sunday, 12/6. He has not played since 11/25.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 64.3,
-   "benefits": [
-    {
-     "player": "Nah'Shon Hyland",
-     "salary": 5300,
-     "why": "25 minutes, up from 14",
-     "much": "+15.6 DK without them (4 games)",
-     "score": 15.6,
-     "min": 19.0,
-     "dk": 27.7,
-     "avg": null
-    },
-    {
-     "player": "Joan Beringer",
-     "salary": 4500,
-     "why": "23 minutes, up from 17",
-     "much": "+9.2 DK without them (4 games)",
-     "score": 9.2,
-     "min": 23.0,
-     "dk": 24.0,
-     "avg": 18.1
-    },
-    {
-     "player": "Rudy Gobert",
-     "salary": 6200,
-     "why": "same minutes, more production",
-     "much": "+9.0 DK without them (3 games)",
-     "score": 9.0,
-     "min": 30.1,
-     "dk": 29.4,
-     "avg": 27.3
-    }
-   ],
-   "split_of": [
-    "Anthony Edwards",
-    "LaMelo Ball"
-   ]
-  },
-  {
    "team": "ORL",
    "outs": [
     {
@@ -823,15 +823,6 @@
    "why": "Dieng nearly posted triple-doubles off the bench on 11/28 and 11/30 in 28 and 31 minutes, then fell back to 23 minutes on 12/2."
   },
   {
-   "player": "Zyon Pullin",
-   "team": "MIN",
-   "kind": "up",
-   "last": 16.0,
-   "before": 3.6,
-   "n": 5,
-   "why": "Zyon Pullin has played 13 to 19 minutes off the bench in Minnesota's last three games with LaMelo Ball out."
-  },
-  {
    "player": "Goga Bitadze",
    "team": "ORL",
    "kind": "up",
@@ -857,27 +848,35 @@
    "before": 18.2,
    "n": 20,
    "why": "Brice Sensabaugh started on 12/3 and played 28 minutes after Josh Green played only 3 minutes on 12/1, and Green is now out with a right ankle sprain."
+  },
+  {
+   "player": "Will Riley",
+   "team": "WAS",
+   "kind": "up",
+   "last": 18.0,
+   "before": 7.0,
+   "n": 16
   }
  ],
  "chalk": [
   {
-   "player": "Miles Bridges",
-   "team": "PHX",
-   "own": 38.6,
-   "dk": 31.0,
-   "salary": 6800
-  },
-  {
    "player": "Dillon Brooks",
    "team": "PHX",
-   "own": 38.6,
+   "own": 40.0,
    "dk": 25.0,
    "salary": 5500
   },
   {
+   "player": "Miles Bridges",
+   "team": "PHX",
+   "own": 39.9,
+   "dk": 31.0,
+   "salary": 6800
+  },
+  {
    "player": "Ace Bailey",
    "team": "UTA",
-   "own": 38.4,
+   "own": 39.1,
    "dk": 28.3,
    "salary": 6400
   },
@@ -893,23 +892,23 @@
   {
    "player": "Alex Sarr",
    "team": "WAS",
-   "own": 6.2,
+   "own": 3.5,
    "dk": 32.3,
    "salary": 5100
   },
   {
    "player": "Joan Beringer",
    "team": "MIN",
-   "own": 1.1,
-   "dk": 24.0,
+   "own": 1.2,
+   "dk": 26.6,
    "salary": 4500
   },
   {
-   "player": "Landry Shamet",
-   "team": "NYK",
-   "own": 9.0,
-   "dk": 22.3,
-   "salary": 4600
+   "player": "Ayo Dosunmu",
+   "team": "MIN",
+   "own": 7.6,
+   "dk": 40.8,
+   "salary": 8100
   }
  ],
  "last": {
@@ -1002,8 +1001,8 @@
   ]
  },
  "injuries": {
-  "report": "05:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
+  "report": "05:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1214,12 +1213,12 @@
     "time": "2026-12-07T00:00Z",
     "team": "MIN",
     "player": "Jaden McDaniels",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Illness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "12:41 PM",
+    "changed_at": "5:33 PM",
     "salary": 8300,
     "min": 32.0,
     "benefits": [
@@ -1227,24 +1226,14 @@
       "player": "Ayo Dosunmu",
       "salary": 8100,
       "why": "subs in for him 22 of 67 times",
-      "much": "about +11.0 DK",
-      "score": 11.017825159914715,
-      "min": 35.0,
-      "dk": 36.7,
+      "much": "+11.5 DK projected vs. last 3",
+      "score": 11.466666666666665,
+      "min": 39.0,
+      "dk": 40.8,
       "avg": 32.5
-     },
-     {
-      "player": "Trey Lyles",
-      "salary": 4000,
-      "why": "subs in for him 12 of 67 times",
-      "much": "about +4.8 DK",
-      "score": 4.776119402985074,
-      "min": 21.6,
-      "dk": 18.0,
-      "avg": 15.6
      }
     ],
-    "estimate": true
+    "estimate": false
    },
    {
     "last": {
@@ -1663,8 +1652,8 @@
       "why": "18 minutes, up from 8",
       "much": "+15.8 DK without him (19 games)",
       "score": 15.8,
-      "min": 19.0,
-      "dk": 27.7,
+      "min": 22.5,
+      "dk": 32.8,
       "avg": null
      },
      {
@@ -1673,8 +1662,8 @@
       "why": "started 19 of 19",
       "much": "+9.3 DK without him (19 games)",
       "score": 9.3,
-      "min": 35.0,
-      "dk": 36.7,
+      "min": 39.0,
+      "dk": 40.8,
       "avg": 32.5
      },
      {
@@ -1683,8 +1672,8 @@
       "why": "21 minutes, up from 14",
       "much": "+5.6 DK without him (19 games)",
       "score": 5.6,
-      "min": 21.6,
-      "dk": 18.0,
+      "min": 24.8,
+      "dk": 20.7,
       "avg": 15.6
      }
     ],
@@ -1775,8 +1764,8 @@
       "why": "25 minutes, up from 14",
       "much": "+15.6 DK without him (4 games)",
       "score": 15.6,
-      "min": 19.0,
-      "dk": 27.7,
+      "min": 22.5,
+      "dk": 32.8,
       "avg": null
      },
      {
@@ -1785,8 +1774,8 @@
       "why": "23 minutes, up from 17",
       "much": "+9.2 DK without him (4 games)",
       "score": 9.2,
-      "min": 23.0,
-      "dk": 24.0,
+      "min": 25.4,
+      "dk": 26.6,
       "avg": 18.1
      },
      {
@@ -1795,8 +1784,8 @@
       "why": "same minutes, more production",
       "much": "+9.0 DK without him (3 games)",
       "score": 9.0,
-      "min": 30.1,
-      "dk": 29.4,
+      "min": 33.7,
+      "dk": 32.8,
       "avg": 27.3
      }
     ],
@@ -1999,8 +1988,8 @@
       "why": "27 minutes, up from 21",
       "much": "+7.1 DK without him (11 games)",
       "score": 7.1,
-      "min": 29.6,
-      "dk": 28.8,
+      "min": 25.9,
+      "dk": 25.2,
       "avg": 22.9
      },
      {
@@ -2009,8 +1998,8 @@
       "why": "10 minutes, up from 4",
       "much": "+5.5 DK without him (6 games)",
       "score": 5.5,
-      "min": 14.4,
-      "dk": 12.1,
+      "min": 9.3,
+      "dk": 7.8,
       "avg": 6.8
      }
     ],
