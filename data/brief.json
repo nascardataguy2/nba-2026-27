@@ -1,7 +1,7 @@
 {
  "date": "2026-12-06",
- "updated": "5:55 PM ET",
- "games": 6,
+ "updated": "6:03 PM ET",
+ "games": 7,
  "pending": [],
  "first_report": "2:19 AM",
  "cards": [
@@ -244,6 +244,42 @@
     }
    },
    "key": "Anthony Edwards and Jaden McDaniels are out, so Nah'Shon Hyland and Ayo Dosunmu and Joan Beringer should play more than usual."
+  },
+  {
+   "away": "SAC",
+   "home": "DEN",
+   "time": "2026-12-07T02:00Z",
+   "slate": "main",
+   "ou": 230.5,
+   "fav": "DEN",
+   "line": 14.5,
+   "away_pts": 108.0,
+   "home_pts": 122.5,
+   "tags": [
+    "Highest total",
+    "Blowout risk"
+   ],
+   "teams": {
+    "SAC": {
+     "out": [
+      {
+       "player": "Zach LaVine",
+       "min": 33.0
+      }
+     ],
+     "q": []
+    },
+    "DEN": {
+     "out": [
+      {
+       "player": "Spencer Jones",
+       "min": 16.7
+      }
+     ],
+     "q": []
+    }
+   },
+   "key": "Zach LaVine is out, so Emanuel Sharp and Malik Monk and Leaky Black should play more than usual."
   }
  ],
  "changed": [
@@ -892,23 +928,23 @@
   {
    "player": "Alex Sarr",
    "team": "WAS",
-   "own": 3.9,
+   "own": 1.0,
    "dk": 32.3,
    "salary": 5100
   },
   {
    "player": "Joan Beringer",
    "team": "MIN",
-   "own": 1.1,
+   "own": 1.0,
    "dk": 26.6,
    "salary": 4500
   },
   {
    "player": "Rui Hachimura",
    "team": "LAC",
-   "own": 9.3,
+   "own": 9.9,
    "dk": 27.5,
-   "salary": 5500
+   "salary": 5400
   }
  ],
  "last": {
@@ -1001,8 +1037,8 @@
   ]
  },
  "injuries": {
-  "report": "05:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_45PM.pdf",
+  "report": "06:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1050,7 +1086,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "4:41 PM",
-    "salary": 6400,
+    "salary": null,
     "min": 34.7,
     "benefits": [
      {
@@ -1106,7 +1142,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "5:18 PM",
-    "salary": 4400,
+    "salary": null,
     "min": 22.0,
     "benefits": [
      {
@@ -1162,7 +1198,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "12:41 PM",
-    "salary": 3300,
+    "salary": null,
     "min": 13.7,
     "benefits": [
      {
@@ -1515,7 +1551,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8400,
+    "salary": null,
     "min": 33.5,
     "benefits": [
      {
@@ -1571,7 +1607,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6900,
+    "salary": null,
     "min": 30.0,
     "benefits": [
      {
@@ -1607,7 +1643,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -2077,6 +2113,98 @@
     "min": 11.7,
     "benefits": [],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-23",
+     "dk": 31.0,
+     "min": 30,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "123-107"
+    },
+    "game": "SAC at DEN",
+    "time": "2026-12-07T02:00Z",
+    "team": "SAC",
+    "player": "Zach LaVine",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6500,
+    "min": 33.0,
+    "benefits": [
+     {
+      "player": "Emanuel Sharp",
+      "salary": 3300,
+      "why": "started 3 of 5",
+      "much": "+8.9 DK without him (5 games)",
+      "score": 8.9,
+      "min": 21.0,
+      "dk": 13.1,
+      "avg": 10.9
+     },
+     {
+      "player": "Malik Monk",
+      "salary": 4300,
+      "why": "23 minutes, up from 15",
+      "much": "+8.6 DK without him (3 games)",
+      "score": 8.6,
+      "min": 20.4,
+      "dk": 19.9,
+      "avg": 16.3
+     },
+     {
+      "player": "Leaky Black",
+      "salary": 3500,
+      "why": "same minutes, more production",
+      "much": "+6.3 DK without him (5 games)",
+      "score": 6.3,
+      "min": 17.8,
+      "dk": 14.3,
+      "avg": 15.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-29",
+     "dk": 1.2,
+     "min": 11,
+     "opp": "TOR",
+     "ha": "@",
+     "res": "L",
+     "score": "118-105"
+    },
+    "game": "SAC at DEN",
+    "time": "2026-12-07T02:00Z",
+    "team": "DEN",
+    "player": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3200,
+    "min": 16.7,
+    "benefits": [
+     {
+      "player": "Trevon Brazile",
+      "salary": 3400,
+      "why": "22 minutes, up from 13",
+      "much": "+10.3 DK without him (9 games)",
+      "score": 10.3,
+      "min": 19.1,
+      "dk": 15.4,
+      "avg": 13.7
+     }
+    ],
+    "estimate": false
    }
   ],
   "minor": [
@@ -2148,6 +2276,11 @@
    {
     "player": "Thomas Sorber",
     "team": "OKC",
+    "status": "Out"
+   },
+   {
+    "player": "Ben Simmons",
+    "team": "SAC",
     "status": "Out"
    }
   ]
