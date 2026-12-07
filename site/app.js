@@ -151,7 +151,7 @@
       // Storylines: tonight's players first, then the rest
       var st = q.storylines || {}, items = (st.items || []).slice().sort(function(a, b){ return (SLATE[b.team] ? 1 : 0) - (SLATE[a.team] ? 1 : 0); });
       var storyH = sec('story', 'Storylines', 'Tonight\u2019s players first, then the rest of the league.', items.slice(0, 5).map(function(it){
-        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(it.text) + '</p>' + storyUpd(it) + '</div>';
+        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(stText(it)) + '</p>' + storyUpd(it) + '</div>';
       }).join(''));
       // Trending
       var trWhy = function(h){ return h.why ? '<p class="tr-why">' + esc(h.why) + '</p>' : ''; };
@@ -172,7 +172,7 @@
     } else {
       var st2 = q.storylines || {};
       html += sec('story', 'Storylines', 'The biggest news around the league.', (st2.items || []).slice(0, 8).map(function(it){
-        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(it.text) + '</p>' + storyUpd(it) + '</div>';
+        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(stText(it)) + '</p>' + storyUpd(it) + '</div>';
       }).join(''));
     }
     if (!live) html += lastQ(B.last || {});
@@ -615,6 +615,12 @@
     LOG = {};
     (db.log || []).forEach(function(e){ var k = nkey(e[0]); (LOG[k] = LOG[k] || []).push({d: e[1], k: e[2], t: e[3]}); });
     Object.keys(LOG).forEach(function(k){ LOG[k].sort(function(a, b){ return a.d < b.d ? 1 : a.d > b.d ? -1 : 0; }); });
+  }
+  // 12/7: a one-line injury-report storyline gives way to the player's written Why when there is one.
+  function stText(it){
+    var hw = null;
+    if (PJ) PJ.players.forEach(function(p){ if (!hw && p.why && nkey(p.player) === nkey(it.player)) hw = p.why; });
+    return (hw && String(it.text || '').length < 100) ? hw : it.text;
   }
   function samey(a, b){
     var w = function(x){ return String(x).toLowerCase().match(/[a-z0-9]+/g) || []; }, A = w(a), B = w(b), set = {}, hit = 0;

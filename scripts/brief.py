@@ -106,7 +106,7 @@ def main():
                 elif b["wmin"] - b["recent"] >= 3:
                     why = "%s minutes, up from %s" % (int(round(b["wmin"])), int(round(b["recent"])))
                 else:
-                    why = "same minutes, more production"
+                    why = "about %d minutes either way, but more DK per minute without %s" % (int(round(b["wmin"])), "them" if them else "him")
             elif b.get("subs") is not None:
                 share = b["subs"] / max(b["of"], 1)
                 if share < 0.15:
@@ -137,7 +137,7 @@ def main():
             # concrete about his role (a start or minutes, with a number), not sim odds or praise.
             nt = b.get("note") or ""
             if nt and re.search(r"\d", nt.split(" (")[0]) and re.search(r"start|minute|usage|assist|point|rebound", nt, re.I) \
-                    and not re.search(r"sims?\b|%", nt) and (why is None or why == "same minutes, more production" or why.startswith("subs in")):
+                    and not re.search(r"sims?\b|%", nt) and (why is None or why.startswith("about ") or why.startswith("subs in")):
                 why = nt
             if why is None:
                 continue
