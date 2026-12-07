@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "5:53 PM ET",
+ "updated": "6:03 PM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -160,13 +160,42 @@
        "min": 23.0
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Josh Giddey",
+       "min": 30.0
+      }
+     ]
     }
    },
-   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Josh Giddey and Tre Jones should play more than usual."
+   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Tre Jones and Matas Buzelis should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Questionable",
+   "was": "",
+   "why": "",
+   "time": "6:03 PM"
+  },
+  {
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "",
+   "time": "6:03 PM"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Toe Soreness",
+   "time": "6:03 PM"
+  },
   {
    "player": "RJ Barrett",
    "team": "TOR",
@@ -222,38 +251,14 @@
    "was": "Questionable",
    "why": "Left Plantar Fasciitis",
    "time": "12:55 PM"
-  },
-  {
-   "player": "Norman Powell",
-   "team": "CHI",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Right Hamstring Strain",
-   "time": "12:55 PM"
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Right Ankle Sprain",
-   "time": "11:54 AM"
-  },
-  {
-   "player": "Chaney Johnson",
-   "team": "BKN",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "6:16 AM"
   }
  ],
  "chg": [
   {
    "key": "Giannis Antetokounmpo",
    "team": "MIA",
-   "head": "Giannis Antetokounmpo DOUBTFUL",
-   "st": "Doubtful",
+   "head": "Giannis Antetokounmpo OUT",
+   "st": "Out",
    "act": "Play",
    "names": [
     {
@@ -267,14 +272,14 @@
      "much": "+17.6 DK without him (1 game)"
     }
    ],
-   "time": "5:33 PM",
+   "time": "6:03 PM",
    "size": 56.2
   },
   {
    "key": "RJ Barrett",
    "team": "TOR",
-   "head": "RJ Barrett DOUBTFUL",
-   "st": "Doubtful",
+   "head": "RJ Barrett OUT",
+   "st": "Out",
    "act": "Play",
    "names": [
     {
@@ -288,7 +293,7 @@
      "much": "+11.3 DK without him (5 games)"
     }
    ],
-   "time": "5:33 PM",
+   "time": "6:03 PM",
    "size": 37.2
   },
   {
@@ -304,9 +309,9 @@
      "much": "+16.5 DK without him (6 games)"
     },
     {
-     "player": "Josh Giddey",
-     "salary": 7700,
-     "much": "+8.5 DK without him (7 games)"
+     "player": "Noa Essengue",
+     "salary": 3600,
+     "much": "+7.0 DK without him (8 games)"
     }
    ],
    "time": "12:55 PM",
@@ -332,6 +337,27 @@
    ],
    "time": "11:54 AM",
    "size": 21.6
+  },
+  {
+   "key": "Josh Giddey",
+   "team": "CHI",
+   "head": "Josh Giddey QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Buddy Hield",
+     "salary": 5700,
+     "much": "+25.3 DK without him (1 game)"
+    },
+    {
+     "player": "Tre Jones",
+     "salary": 5400,
+     "much": "+13.8 DK without him (1 game)"
+    }
+   ],
+   "time": "6:03 PM",
+   "size": 16.8
   },
   {
    "key": "Bennedict Mathurin",
@@ -362,7 +388,7 @@
     {
      "player": "RJ Barrett",
      "min": 37.7,
-     "note": "RJ Barrett was moved from questionable to doubtful for tonight on the NBA's 05:30 PM injury report. He had averaged 36 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "note": "RJ Barrett was moved from doubtful to out for tonight on the NBA's 06:00 PM injury report. He had averaged 36 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -441,16 +467,6 @@
      "avg": 20.6
     },
     {
-     "player": "Josh Giddey",
-     "salary": 7700,
-     "why": "31 minutes, up from 28",
-     "much": "+9.3 DK without them (5 games)",
-     "score": 9.3,
-     "min": 30.0,
-     "dk": 36.4,
-     "avg": 33.6
-    },
-    {
      "player": "Tre Jones",
      "salary": 5400,
      "why": "22 minutes, up from 19",
@@ -459,6 +475,16 @@
      "min": 22.6,
      "dk": 25.6,
      "avg": 23.3
+    },
+    {
+     "player": "Matas Buzelis",
+     "salary": 6500,
+     "why": "33 minutes, up from 27",
+     "much": "+6.9 DK without them (6 games)",
+     "score": 6.9,
+     "min": 31.6,
+     "dk": 31.1,
+     "avg": 27.8
     }
    ],
    "split_of": [
@@ -472,7 +498,7 @@
     {
      "player": "Giannis Antetokounmpo",
      "min": 32.7,
-     "note": "Giannis Antetokounmpo was moved from questionable to doubtful for tonight (left toe soreness) on the NBA's 05:30 PM injury report. He had averaged 33 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "note": "Giannis Antetokounmpo was moved from doubtful to out for tonight (left toe soreness) on the NBA's 06:00 PM injury report. He had averaged 33 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     }
    ],
@@ -744,18 +770,18 @@
    "salary": 6200
   },
   {
-   "player": "Stephen Curry",
-   "team": "GSW",
-   "own": 7.5,
-   "dk": 40.9,
-   "salary": 8200
-  },
-  {
    "player": "Allen Graves",
    "team": "TOR",
    "own": 1.0,
    "dk": 25.9,
    "salary": 5200
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "own": 7.5,
+   "dk": 39.5,
+   "salary": 8100
   }
  ],
  "last": {
@@ -847,10 +873,66 @@
   ]
  },
  "injuries": {
-  "report": "05:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_45PM.pdf",
+  "report": "06:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf",
   "pending": [],
   "rows": [
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 53.8,
+     "min": 34,
+     "opp": "WAS",
+     "ha": "vs",
+     "res": "W",
+     "score": "123-121"
+    },
+    "game": "MIA at IND",
+    "time": "2026-12-08T00:00Z",
+    "team": "MIA",
+    "player": "Giannis Antetokounmpo",
+    "status": "Out",
+    "reason": "Left Toe Soreness",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "6:03 PM",
+    "salary": 11200,
+    "min": 32.7,
+    "benefits": [
+     {
+      "player": "Bam Adebayo",
+      "salary": 8400,
+      "why": "37 minutes, up from 33",
+      "much": "+32.8 DK without him (1 game)",
+      "score": 32.8,
+      "min": 38.0,
+      "dk": 46.0,
+      "avg": 40.6
+     },
+     {
+      "player": "Pelle Larsson",
+      "salary": 4500,
+      "why": "started that game",
+      "much": "+17.6 DK without him (1 game)",
+      "score": 17.6,
+      "min": 30.8,
+      "dk": 23.5,
+      "avg": 21.6
+     },
+     {
+      "player": "Simone Fontecchio",
+      "salary": 3000,
+      "why": "15 minutes, up from 8",
+      "much": "+5.9 DK without him (1 game)",
+      "score": 5.9,
+      "min": 10.1,
+      "dk": 8.3,
+      "avg": 7.6
+     }
+    ],
+    "estimate": false
+   },
    {
     "last": {
      "date": "2026-12-02",
@@ -910,62 +992,6 @@
    {
     "last": {
      "date": "2026-12-03",
-     "dk": 53.8,
-     "min": 34,
-     "opp": "WAS",
-     "ha": "vs",
-     "res": "W",
-     "score": "123-121"
-    },
-    "game": "MIA at IND",
-    "time": "2026-12-08T00:00Z",
-    "team": "MIA",
-    "player": "Giannis Antetokounmpo",
-    "status": "Doubtful",
-    "reason": "Left Toe Soreness",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "5:33 PM",
-    "salary": 11200,
-    "min": 32.7,
-    "benefits": [
-     {
-      "player": "Bam Adebayo",
-      "salary": 8400,
-      "why": "37 minutes, up from 33",
-      "much": "+32.8 DK without him (1 game)",
-      "score": 32.8,
-      "min": 38.0,
-      "dk": 46.0,
-      "avg": 40.6
-     },
-     {
-      "player": "Pelle Larsson",
-      "salary": 4500,
-      "why": "started that game",
-      "much": "+17.6 DK without him (1 game)",
-      "score": 17.6,
-      "min": 30.8,
-      "dk": 23.5,
-      "avg": 21.6
-     },
-     {
-      "player": "Simone Fontecchio",
-      "salary": 3000,
-      "why": "15 minutes, up from 8",
-      "much": "+5.9 DK without him (1 game)",
-      "score": 5.9,
-      "min": 10.1,
-      "dk": 8.3,
-      "avg": 7.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-03",
      "dk": 5.8,
      "min": 17,
      "opp": "WAS",
@@ -990,31 +1016,6 @@
    },
    {
     "last": {
-     "date": "2026-12-02",
-     "dk": 5.8,
-     "min": 5,
-     "opp": "SAS",
-     "ha": "@",
-     "res": "L",
-     "score": "120-109"
-    },
-    "game": "CHA at TOR",
-    "time": "2026-12-08T00:30Z",
-    "team": "TOR",
-    "player": "Trayce Jackson-Davis",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 3200,
-    "min": 8.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-17",
      "dk": 38.8,
      "min": 39,
@@ -1027,12 +1028,12 @@
     "time": "2026-12-08T00:30Z",
     "team": "TOR",
     "player": "RJ Barrett",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "Questionable",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "5:33 PM",
+    "changed_at": "6:03 PM",
     "salary": 8000,
     "min": 37.7,
     "benefits": [
@@ -1067,6 +1068,31 @@
       "avg": 25.1
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-02",
+     "dk": 5.8,
+     "min": 5,
+     "opp": "SAS",
+     "ha": "@",
+     "res": "L",
+     "score": "120-109"
+    },
+    "game": "CHA at TOR",
+    "time": "2026-12-08T00:30Z",
+    "team": "TOR",
+    "player": "Trayce Jackson-Davis",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3200,
+    "min": 8.7,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1149,16 +1175,6 @@
       "avg": 20.6
      },
      {
-      "player": "Josh Giddey",
-      "salary": 7700,
-      "why": "about 30 minutes either way, but more DK per minute without him",
-      "much": "+8.5 DK without him (7 games)",
-      "score": 8.5,
-      "min": 30.0,
-      "dk": 36.4,
-      "avg": 33.6
-     },
-     {
       "player": "Noa Essengue",
       "salary": 3600,
       "why": "about 13 minutes either way, but more DK per minute without him",
@@ -1167,6 +1183,16 @@
       "min": 14.4,
       "dk": 13.3,
       "avg": 12.0
+     },
+     {
+      "player": "Jalen Smith",
+      "salary": 6100,
+      "why": "29 minutes, up from 24",
+      "much": "+5.0 DK without him (7 games)",
+      "score": 5.0,
+      "min": 28.7,
+      "dk": 35.3,
+      "avg": 31.6
      }
     ],
     "estimate": false
@@ -1306,6 +1332,52 @@
     "salary": 3000,
     "min": 9.0,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 31.2,
+     "min": 26,
+     "opp": "CLE",
+     "ha": "vs",
+     "res": "L",
+     "score": "116-104"
+    },
+    "game": "BKN at CHI",
+    "time": "2026-12-08T01:00Z",
+    "team": "CHI",
+    "player": "Josh Giddey",
+    "status": "Questionable",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "6:03 PM",
+    "salary": 7700,
+    "min": 30.3,
+    "benefits": [
+     {
+      "player": "Buddy Hield",
+      "salary": 5700,
+      "why": "started that game",
+      "much": "+25.3 DK without him (1 game)",
+      "score": 25.3,
+      "min": 27.4,
+      "dk": 27.7,
+      "avg": 20.6
+     },
+     {
+      "player": "Tre Jones",
+      "salary": 5400,
+      "why": "started that game",
+      "much": "+13.8 DK without him (1 game)",
+      "score": 13.8,
+      "min": 22.6,
+      "dk": 25.6,
+      "avg": 23.3
+     }
+    ],
     "estimate": false
    },
    {
