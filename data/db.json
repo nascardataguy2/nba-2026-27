@@ -2,7 +2,7 @@
  "updated": "2026-12-07",
  "brief": {
   "date": "2026-12-07",
-  "updated": "5:17 PM ET",
+  "updated": "5:32 PM ET",
   "games": 4,
   "pending": [],
   "first_report": "3:19 AM",
@@ -23,13 +23,13 @@
     ],
     "teams": {
      "MIA": {
-      "out": [],
-      "q": [
+      "out": [
        {
         "player": "Giannis Antetokounmpo",
-        "min": 32.4
+        "min": 32.7
        }
-      ]
+      ],
+      "q": []
      },
      "IND": {
       "out": [
@@ -45,18 +45,18 @@
       "q": []
      }
     },
-    "key": "Quenton Jackson is out, so Aaron Nesmith and Ivica Zubac and Kelly Oubre should play more than usual."
+    "key": "Giannis Antetokounmpo is out, so Bam Adebayo and Pelle Larsson and Simone Fontecchio should play more than usual."
    },
    {
     "away": "CHA",
     "home": "TOR",
     "time": "2026-12-08T00:30Z",
     "slate": "main",
-    "ou": 208.5,
+    "ou": 207.5,
     "fav": "TOR",
     "line": 6.5,
-    "away_pts": 101.0,
-    "home_pts": 107.5,
+    "away_pts": 100.5,
+    "home_pts": 107.0,
     "tags": [
      "Lowest total"
     ],
@@ -73,30 +73,29 @@
      "TOR": {
       "out": [
        {
+        "player": "RJ Barrett",
+        "min": 37.7
+       },
+       {
         "player": "Kawhi Leonard",
         "min": 26.0
        }
       ],
-      "q": [
-       {
-        "player": "RJ Barrett",
-        "min": 32.1
-       }
-      ]
+      "q": []
      }
     },
-    "key": "Kawhi Leonard is out, so Jamal Shead and Jakob Poeltl should play more than usual."
+    "key": "RJ Barrett and Kawhi Leonard are out, so Allen Graves and Scottie Barnes and Jakob Poeltl should play more than usual."
    },
    {
     "away": "GSW",
     "home": "NOP",
     "time": "2026-12-08T01:00Z",
     "slate": "main",
-    "ou": 233.5,
+    "ou": 234.5,
     "fav": "GSW",
     "line": 3.5,
-    "away_pts": 118.5,
-    "home_pts": 115.0,
+    "away_pts": 119.0,
+    "home_pts": 115.5,
     "tags": [],
     "teams": {
      "GSW": {
@@ -132,10 +131,12 @@
     "slate": "main",
     "ou": 228.5,
     "fav": "CHI",
-    "line": 3.5,
-    "away_pts": 112.5,
-    "home_pts": 116.0,
-    "tags": [],
+    "line": 2.5,
+    "away_pts": 113.0,
+    "home_pts": 115.5,
+    "tags": [
+     "Close game"
+    ],
     "teams": {
      "BKN": {
       "out": [
@@ -168,6 +169,30 @@
    }
   ],
   "changed": [
+   {
+    "player": "RJ Barrett",
+    "team": "TOR",
+    "status": "Doubtful",
+    "was": "Questionable",
+    "why": "",
+    "time": "5:33 PM"
+   },
+   {
+    "player": "Pelle Larsson",
+    "team": "MIA",
+    "status": "Available",
+    "was": "Probable",
+    "why": "Right Ankle Sprain",
+    "time": "5:33 PM"
+   },
+   {
+    "player": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "status": "Doubtful",
+    "was": "Questionable",
+    "why": "Left Toe Soreness",
+    "time": "5:33 PM"
+   },
    {
     "player": "Egor Demin",
     "team": "BKN",
@@ -226,6 +251,48 @@
    }
   ],
   "chg": [
+   {
+    "key": "Giannis Antetokounmpo",
+    "team": "MIA",
+    "head": "Giannis Antetokounmpo DOUBTFUL",
+    "st": "Doubtful",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Bam Adebayo",
+      "salary": 8400,
+      "much": "+32.8 DK without him (1 game)"
+     },
+     {
+      "player": "Pelle Larsson",
+      "salary": 4500,
+      "much": "+17.6 DK without him (1 game)"
+     }
+    ],
+    "time": "5:33 PM",
+    "size": 56.2
+   },
+   {
+    "key": "RJ Barrett",
+    "team": "TOR",
+    "head": "RJ Barrett DOUBTFUL",
+    "st": "Doubtful",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Allen Graves",
+      "salary": 5200,
+      "much": "+15.5 DK without him (7 games)"
+     },
+     {
+      "player": "Scottie Barnes",
+      "salary": 9700,
+      "much": "+11.3 DK without him (5 games)"
+     }
+    ],
+    "time": "5:33 PM",
+    "size": 37.2
+   },
    {
     "key": "Norman Powell",
     "team": "CHI",
@@ -292,6 +359,61 @@
   ],
   "sits": [
    {
+    "team": "TOR",
+    "outs": [
+     {
+      "player": "RJ Barrett",
+      "min": 37.7,
+      "note": "RJ Barrett was moved from questionable to doubtful for tonight on the NBA's 05:30 PM injury report. He had averaged 36 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+      "new": true
+     },
+     {
+      "player": "Kawhi Leonard",
+      "min": 26.0,
+      "note": "Kawhi Leonard has not played since 10/23 and remains out for Monday against Charlotte. Ja'Kobe Walter has been the starter in his place all season.",
+      "new": false
+     }
+    ],
+    "new": true,
+    "lost": 63.7,
+    "benefits": [
+     {
+      "player": "Allen Graves",
+      "salary": 5200,
+      "why": "started 6 of 7",
+      "much": "+15.5 DK without them (7 games)",
+      "score": 15.5,
+      "min": 31.9,
+      "dk": 25.9,
+      "avg": 16.0
+     },
+     {
+      "player": "Scottie Barnes",
+      "salary": 9700,
+      "why": "37 minutes, up from 34",
+      "much": "+11.3 DK without them (5 games)",
+      "score": 11.3,
+      "min": 37.4,
+      "dk": 50.7,
+      "avg": 48.6
+     },
+     {
+      "player": "Jakob Poeltl",
+      "salary": 6200,
+      "why": "30 minutes, up from 23",
+      "much": "+11.1 DK without them (7 games)",
+      "score": 11.1,
+      "min": 31.7,
+      "dk": 31.2,
+      "avg": 25.1
+     }
+    ],
+    "split_of": [
+     "RJ Barrett",
+     "Kawhi Leonard"
+    ]
+   },
+   {
     "team": "CHI",
     "outs": [
      {
@@ -347,6 +469,54 @@
     ]
    },
    {
+    "team": "MIA",
+    "outs": [
+     {
+      "player": "Giannis Antetokounmpo",
+      "min": 32.7,
+      "note": "Giannis Antetokounmpo was moved from questionable to doubtful for tonight (left toe soreness) on the NBA's 05:30 PM injury report. He had averaged 33 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+      "new": true
+     }
+    ],
+    "new": true,
+    "lost": 32.7,
+    "benefits": [
+     {
+      "player": "Bam Adebayo",
+      "salary": 8400,
+      "why": "37 minutes, up from 33",
+      "much": "+32.8 DK without him (1 game)",
+      "score": 32.8,
+      "min": 38.0,
+      "dk": 46.0,
+      "avg": 40.6
+     },
+     {
+      "player": "Pelle Larsson",
+      "salary": 4500,
+      "why": "started that game",
+      "much": "+17.6 DK without him (1 game)",
+      "score": 17.6,
+      "min": 30.8,
+      "dk": 23.5,
+      "avg": 21.6
+     },
+     {
+      "player": "Simone Fontecchio",
+      "salary": 3000,
+      "why": "15 minutes, up from 8",
+      "much": "+5.9 DK without him (1 game)",
+      "score": 5.9,
+      "min": 10.1,
+      "dk": 8.3,
+      "avg": 7.6
+     }
+    ],
+    "split_of": [
+     "Giannis Antetokounmpo"
+    ]
+   },
+   {
     "team": "IND",
     "outs": [
      {
@@ -392,44 +562,6 @@
     ],
     "split_of": [
      "Quenton Jackson"
-    ]
-   },
-   {
-    "team": "TOR",
-    "outs": [
-     {
-      "player": "Kawhi Leonard",
-      "min": 26.0,
-      "note": "Kawhi Leonard has not played since 10/23 and remains out for Monday against Charlotte. Ja'Kobe Walter has been the starter in his place all season.",
-      "new": false
-     }
-    ],
-    "new": false,
-    "lost": 26.0,
-    "benefits": [
-     {
-      "player": "Jamal Shead",
-      "salary": 4900,
-      "why": "24 minutes, up from 20",
-      "much": "+9.9 DK without him (19 games)",
-      "score": 9.9,
-      "min": 22.8,
-      "dk": 21.0,
-      "avg": 22.2
-     },
-     {
-      "player": "Jakob Poeltl",
-      "salary": 6200,
-      "why": "about 26 minutes either way, but more DK per minute without him",
-      "much": "+6.7 DK without him (17 games)",
-      "score": 6.7,
-      "min": 26.8,
-      "dk": 26.4,
-      "avg": 25.1
-     }
-    ],
-    "split_of": [
-     "Kawhi Leonard"
     ]
    },
    {
@@ -607,25 +739,25 @@
   ],
   "leverage": [
    {
+    "player": "Immanuel Quickley",
+    "team": "TOR",
+    "own": 7.5,
+    "dk": 38.0,
+    "salary": 7500
+   },
+   {
+    "player": "Jakob Poeltl",
+    "team": "TOR",
+    "own": 1.0,
+    "dk": 31.2,
+    "salary": 6200
+   },
+   {
     "player": "Stephen Curry",
     "team": "GSW",
     "own": 7.5,
     "dk": 40.9,
     "salary": 8200
-   },
-   {
-    "player": "Tyrese Haliburton",
-    "team": "IND",
-    "own": 7.5,
-    "dk": 39.5,
-    "salary": 8100
-   },
-   {
-    "player": "Zion Williamson",
-    "team": "NOP",
-    "own": 7.0,
-    "dk": 35.5,
-    "salary": 7900
    }
   ],
   "last": {
@@ -717,8 +849,8 @@
    ]
   },
   "injuries": {
-   "report": "05:15 PM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_15PM.pdf",
+   "report": "05:30 PM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf",
    "pending": [],
    "rows": [
     {
@@ -791,12 +923,12 @@
      "time": "2026-12-08T00:00Z",
      "team": "MIA",
      "player": "Giannis Antetokounmpo",
-     "status": "Questionable",
+     "status": "Doubtful",
      "reason": "Left Toe Soreness",
      "new": true,
-     "was": "Available",
+     "was": "Questionable",
      "known": true,
-     "changed_at": "",
+     "changed_at": "5:33 PM",
      "salary": 11200,
      "min": 32.7,
      "benefits": [
@@ -806,8 +938,8 @@
        "why": "37 minutes, up from 33",
        "much": "+32.8 DK without him (1 game)",
        "score": 32.8,
-       "min": 35.4,
-       "dk": 42.9,
+       "min": 38.0,
+       "dk": 46.0,
        "avg": 40.6
       },
       {
@@ -816,8 +948,8 @@
        "why": "started that game",
        "much": "+17.6 DK without him (1 game)",
        "score": 17.6,
-       "min": 25.5,
-       "dk": 19.5,
+       "min": 30.8,
+       "dk": 23.5,
        "avg": 21.6
       },
       {
@@ -826,8 +958,8 @@
        "why": "15 minutes, up from 8",
        "much": "+5.9 DK without him (1 game)",
        "score": 5.9,
-       "min": 13.0,
-       "dk": 10.7,
+       "min": 10.1,
+       "dk": 8.3,
        "avg": 7.6
       }
      ],
@@ -847,12 +979,12 @@
      "time": "2026-12-08T00:00Z",
      "team": "MIA",
      "player": "Pelle Larsson",
-     "status": "Probable",
+     "status": "Available",
      "reason": "Right Ankle Sprain",
      "new": true,
-     "was": "Questionable",
+     "was": "Probable",
      "known": true,
-     "changed_at": "11:54 AM",
+     "changed_at": "5:33 PM",
      "salary": 4500,
      "min": 25.3,
      "benefits": [],
@@ -897,12 +1029,12 @@
      "time": "2026-12-08T00:30Z",
      "team": "TOR",
      "player": "RJ Barrett",
-     "status": "Questionable",
+     "status": "Doubtful",
      "reason": "",
      "new": true,
-     "was": "Out",
+     "was": "Questionable",
      "known": true,
-     "changed_at": "",
+     "changed_at": "5:33 PM",
      "salary": 8000,
      "min": 37.7,
      "benefits": [
@@ -912,8 +1044,8 @@
        "why": "started 6 of 7",
        "much": "+15.5 DK without him (7 games)",
        "score": 15.5,
-       "min": 23.4,
-       "dk": 19.0,
+       "min": 31.9,
+       "dk": 25.9,
        "avg": 16.0
       },
       {
@@ -922,8 +1054,8 @@
        "why": "37 minutes, up from 34",
        "much": "+11.3 DK without him (5 games)",
        "score": 11.3,
-       "min": 32.4,
-       "dk": 43.9,
+       "min": 37.4,
+       "dk": 50.7,
        "avg": 48.6
       },
       {
@@ -932,8 +1064,8 @@
        "why": "30 minutes, up from 23",
        "much": "+11.1 DK without him (7 games)",
        "score": 11.1,
-       "min": 26.8,
-       "dk": 26.4,
+       "min": 31.7,
+       "dk": 31.2,
        "avg": 25.1
       }
      ],
@@ -1334,8 +1466,8 @@
        "why": "24 minutes, up from 20",
        "much": "+9.9 DK without him (19 games)",
        "score": 9.9,
-       "min": 22.8,
-       "dk": 21.0,
+       "min": 25.0,
+       "dk": 23.1,
        "avg": 22.2
       },
       {
@@ -1344,9 +1476,19 @@
        "why": "about 26 minutes either way, but more DK per minute without him",
        "much": "+6.7 DK without him (17 games)",
        "score": 6.7,
-       "min": 26.8,
-       "dk": 26.4,
+       "min": 31.7,
+       "dk": 31.2,
        "avg": 25.1
+      },
+      {
+       "player": "Ja'Kobe Walter",
+       "salary": 5100,
+       "why": "starting, 20 to 36 minutes (12/02)",
+       "much": "+4.0 DK projected vs. last 3",
+       "score": 3.9666666666666686,
+       "min": 31.3,
+       "dk": 22.8,
+       "avg": 23.0
       }
      ],
      "estimate": false
@@ -3550,7 +3692,7 @@
    "Giannis Antetokounmpo",
    "2026-12-07",
    "injury",
-   "Giannis is questionable for 12/7 at Indiana. The show said Indiana is good at taking away transition offense, so it preferred Bam Adebayo and Miami's shooters to Giannis in this matchup if he plays."
+   "Giannis Antetokounmpo was moved from questionable to doubtful for tonight (left toe soreness) on the NBA's 05:30 PM injury report. He had averaged 33 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
   ],
   [
    "Giannis Antetokounmpo",
@@ -6232,7 +6374,7 @@
    "RJ Barrett",
    "2026-12-07",
    "injury",
-   "RJ Barrett is questionable for Toronto on 12/7 and has not played since 11/17. The show said Scottie Barnes gains a good amount of usage when Barrett is out. The show also said Ja'Kobe Walter would look less appealing if Barrett plays."
+   "RJ Barrett was moved from questionable to doubtful for tonight on the NBA's 05:30 PM injury report. He had averaged 36 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
   ],
   [
    "RJ Barrett",
@@ -7530,7 +7672,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 3 games; before that 6 avg last 2; 9 on Friday 11/27",
    "usage": "21% (our estimate, last 2 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -7540,7 +7682,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 3 games; before that 9 avg last 5; 12 on Friday 11/27",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -7580,7 +7722,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 9 games; before that 7 avg last 5; 2 on Saturday 11/14",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -7590,7 +7732,7 @@
    "role": "Bench (G)",
    "minutes": "20 avg last 5; 18 on Wednesday 12/2",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Available: Back Stiffness (NBA injury report, 05:15 PM)",
+   "status": "Available: Back Stiffness (NBA injury report, 05:30 PM)",
    "note": "Egor Demin played only 18 minutes on 12/2 after 25-minute games earlier in the stretch. The show said coach Jordi Fernandez will not play him alongside Mikel Brown Jr. and is using the 2025 lottery pick as a bench guard. He is listed as probable for Monday.",
    "source": "LO-1206b"
   },
@@ -7670,7 +7812,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 4 games; before that 14 avg last 5; 4 on Wednesday 11/25",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Moritz Wagner has not played since 11/25 and is out again Monday. His absence is why Noah Clowney has been getting 21 to 27 minutes behind Day'Ron Sharpe.",
    "source": "LO-1206b"
   },
@@ -7690,7 +7832,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 6 games; before that 22 avg last 5; 18 on Friday 11/20",
    "usage": "25% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "Nolan Traore has not played since 11/20 because of a right hamstring strain, and he is listed as out for 12/2. The show said Brooklyn had been bringing Mikel Brown Jr. along slowly before Traore got hurt, and Brown has started every game since 11/23 in a bigger role. The show said Brown is not ready for that role yet.",
    "source": "OMS-1201"
   },
@@ -7890,7 +8032,7 @@
    "role": "Starter (G)",
    "minutes": "29 avg last 5; 30 on Wednesday 12/2",
    "usage": "32% (our estimate, last 5 games)",
-   "status": "Questionable: Low Back Soreness (NBA injury report, 05:15 PM)",
+   "status": "Questionable: Low Back Soreness (NBA injury report, 05:30 PM)",
    "note": "He is questionable tonight at TOR.",
    "source": "AUTO-1207"
   },
@@ -7930,7 +8072,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 2 games; before that 14 avg last 5; 17 on Saturday 11/28",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "Hannes Steinbach had 10 points and 10 rebounds in 17 minutes off the bench on 11/28. The show said Moussa Diabate's return would push him down the rotation, and Diabate started on 11/30 while Steinbach did not play.",
    "source": "SE-1201b"
   },
@@ -7940,7 +8082,7 @@
    "role": "Started 1 of last 1 (G)",
    "minutes": "Missed his team's last 11 games; before that 6 avg last 1; 6 on Wednesday 11/4",
    "usage": "31% (our estimate, last 1 games)",
-   "status": "Out: Left Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "He is ruled out tonight (left hamstring strain). Sion James started in the opener with Knueppel out, and Allen played 29 minutes off the bench and hit five threes.",
    "source": "AUTO-1207"
   },
@@ -7950,7 +8092,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 4 games; before that 11 avg last 5; 9 on Monday 11/23",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -7980,7 +8122,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 14 games; before that 6 avg last 2; 2 on Friday 10/30",
    "usage": "10% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -8040,7 +8182,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 11 games; before that 27 avg last 5; 15 on Wednesday 11/11",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Wilson, the No. 4 pick, missed Chicago's game on Thursday 12/3 with a hand fracture.",
    "source": "ESPN-1204"
   },
@@ -8080,7 +8222,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 4 games; before that 9 avg last 5; 22 on Monday 11/23",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -8150,7 +8292,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 6 games; before that 31 avg last 5; 33 on Friday 11/20",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "Norman Powell is doubtful with the right hamstring strain that has kept him out since 11/20, and Caleb Wilson is out with a hand fracture. That keeps Buddy Hield and Isaac Okoro starting, and Jalen Smith holds the starting frontcourt spot.",
    "source": "NBA-INJ"
   },
@@ -8170,7 +8312,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 14 games; before that 10 avg last 4; 2 on Monday 11/2",
    "usage": "8% (our estimate, last 4 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -8960,7 +9102,7 @@
    "role": "Bench (G)",
    "minutes": "15 avg last 5; 14 on Tuesday 12/1",
    "usage": "19% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -9000,7 +9142,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Jimmy Butler is still out while he recovers from right ACL surgery, and he is ruled out for Monday, November 16.",
    "source": "WEB-1116"
   },
@@ -9010,7 +9152,7 @@
    "role": "Starter when healthy",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Not With Team (NBA injury report, 05:15 PM)",
+   "status": "Out: Not With Team (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -9040,7 +9182,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Moses Moody is out Thursday against Miami as he recovers from his knee injury; a return around January is the expectation.",
    "source": "WEB-1105"
   },
@@ -9050,7 +9192,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 9 games; before that 25 avg last 5; 6 on Wednesday 11/11",
    "usage": "34% (our estimate, last 5 games)",
-   "status": "Questionable: Right Oblique Tear (NBA injury report, 05:15 PM)",
+   "status": "Questionable: Right Oblique Tear (NBA injury report, 05:30 PM)",
    "note": "Stephen Curry is expected to return tonight at New Orleans after missing nine straight games with a right oblique tear, though he is still listed as questionable. His return threatens Brandin Podziemski's minutes most, and De'Anthony Melton is the starter most likely to move to the bench.",
    "source": "WEB-1207"
   },
@@ -9250,7 +9392,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 21 games; before that 12 avg last 1; 12 on Wednesday 10/21",
    "usage": "10% (our estimate, last 1 games)",
-   "status": "Out: Left Meniscus Surgery (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Meniscus Surgery (NBA injury report, 05:30 PM)",
    "note": "Ben Sheppard is having surgery Wednesday to repair a torn meniscus in his left knee.",
    "source": "WEB-1028"
   },
@@ -9310,7 +9452,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -9370,7 +9512,7 @@
    "role": "Bench (G)",
    "minutes": "18 avg last 5; 14 on Wednesday 12/2",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "The show said Quenton Jackson will be out 10 to 12 weeks with a Jones fracture in his foot. He had been playing regular bench minutes for Indiana, so those minutes will go to other guards.",
    "source": "SE-1205d"
   },
@@ -10010,7 +10152,7 @@
    "role": "Starter (F)",
    "minutes": "33 avg last 5; 34 on Thursday 12/3",
    "usage": "34% (our estimate, last 5 games)",
-   "status": "Questionable: Left Toe Soreness (NBA injury report, 05:15 PM)",
+   "status": "Doubtful: Left Toe Soreness (NBA injury report, 05:30 PM)",
    "note": "Giannis Antetokounmpo is questionable at Indiana with left toe soreness. If he sits, Bobby Portis starts and Bam Adebayo, who has played 35 to 38 minutes in each of his last four games, takes on more of the offense.",
    "source": "NBA-INJ"
   },
@@ -10020,7 +10162,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 2 avg last 2; 3 on Monday 11/16",
    "usage": "0% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10070,7 +10212,7 @@
    "role": "Starter (G)",
    "minutes": "27 avg last 5; 17 on Thursday 12/3",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Probable: Right Ankle Sprain (NBA injury report, 05:15 PM)",
+   "status": "Available: Right Ankle Sprain (NBA injury report, 05:30 PM)",
    "note": "Larsson is questionable for 12/7 at Indiana after playing only 17 minutes with zero points on 12/3, down from about 30 minutes in his previous starts. The show said that if he sits, Klay Thompson becomes a firmer play and value opens up among Ryan Conwell, Andrew Wiggins, and Bobby Portis.",
    "source": "STK-1207"
   },
@@ -10110,7 +10252,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 6 games; before that 2 avg last 3; 1 on Wednesday 11/18",
    "usage": "66% (our estimate, last 3 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10460,7 +10602,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 5 games; before that 7 avg last 5; 8 on Saturday 11/21",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10470,7 +10612,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last game; before that 11 avg last 5; 6 on Monday 11/30",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out: Left Plantar Fasciitis (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Plantar Fasciitis (NBA injury report, 05:30 PM)",
    "note": "Bennedict Mathurin is questionable again for Monday and has played only six minutes in New Orleans' games since 11/13. The show said he, Jordan Poole and Bryce McGowens cannot all get minutes now that Jalen Green is in New Orleans.",
    "source": "LO-1206b"
   },
@@ -10540,7 +10682,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 5 games; before that 18 avg last 5; 25 on Saturday 11/21",
    "usage": "21% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10570,7 +10712,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 6 avg last 5; 5 on Monday 11/16",
    "usage": "8% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10580,7 +10722,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last game; before that 10 avg last 5; 10 on Monday 11/30",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: Left Achilles Soreness (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Achilles Soreness (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -10590,7 +10732,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 4 avg last 2; 5 on Monday 11/16",
    "usage": "27% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -12100,7 +12242,7 @@
    "role": "Started 2 of last 2 (F)",
    "minutes": "Missed his team's last 19 games; before that 26 avg last 2; 28 on Friday 10/23",
    "usage": "33% (our estimate, last 2 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "He is ruled out tonight. Walter started and scored 22 in 31 minutes Sunday.",
    "source": "AUTO-1207"
   },
@@ -12140,7 +12282,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 7 games; before that 36 avg last 5; 39 on Tuesday 11/17",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 05:15 PM)",
+   "status": "Doubtful (NBA injury report, 05:30 PM)",
    "note": "He is questionable tonight vs CHA.",
    "source": "AUTO-1207"
   },
@@ -12160,7 +12302,7 @@
    "role": "Bench (F)",
    "minutes": "9 avg last 5; 5 on Wednesday 12/2",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: Left Ankle Sprain (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Ankle Sprain (NBA injury report, 05:30 PM)",
    "note": "Jackson-Davis sprained his left ankle at the end of the first quarter on Wednesday 12/2 and did not return.",
    "source": "ESPN-1203"
   },
@@ -12662,7 +12804,7 @@
    "coach": "Darko Rajakovic",
    "notes": "Kawhi arrived by trade from the Clippers. Sandro Mamukelashvili is gone, which opens backup center minutes for Murray-Boyles.",
    "source": "LO-1015",
-   "out": "Kawhi Leonard, Trayce Jackson-Davis",
+   "out": "Kawhi Leonard, RJ Barrett, Trayce Jackson-Davis",
    "depth_through": "2026-12-02",
    "games": 21
   },
@@ -12776,13 +12918,13 @@
   },
   {
    "team": "MIA",
-   "starters": "Davion Mitchell (36), Bam Adebayo (33), Klay Thompson (25), Pelle Larsson (28), Giannis Antetokounmpo (32)",
-   "bench": "Ryan Conwell (19), Andrew Wiggins (25), Bobby Portis (19), Myron Gardner (10), Nikola Jovic (12)",
+   "starters": "Davion Mitchell (36), Bam Adebayo (33), Klay Thompson (25), Pelle Larsson (28), Bobby Portis (19)",
+   "bench": "Ryan Conwell (19), Andrew Wiggins (25), Myron Gardner (10), Nikola Jovic (12)",
    "backup_c": "Bobby Portis",
    "coach": "Erik Spoelstra",
    "notes": "Giannis arrived from Milwaukee and is expected to play 32+ minutes. Miami has no back-to-backs during the fantasy playoffs.",
    "source": "LO-1018",
-   "out": "Keshad Johnson, Tre Donaldson",
+   "out": "Giannis Antetokounmpo, Keshad Johnson, Tre Donaldson",
    "depth_through": "2026-12-03",
    "games": 21
   },
@@ -13074,7 +13216,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 3 games; before that 6 avg last 2; 9 on Friday 11/27",
    "usage": "21% (our estimate, last 2 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13084,7 +13226,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 3 games; before that 9 avg last 5; 12 on Friday 11/27",
    "usage": "14% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13124,7 +13266,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 9 games; before that 7 avg last 5; 2 on Saturday 11/14",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13134,7 +13276,7 @@
    "role": "Bench (G)",
    "minutes": "20 avg last 5; 18 on Wednesday 12/2",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Available: Back Stiffness (NBA injury report, 05:15 PM)",
+   "status": "Available: Back Stiffness (NBA injury report, 05:30 PM)",
    "note": "Egor Demin played only 18 minutes on 12/2 after 25-minute games earlier in the stretch. The show said coach Jordi Fernandez will not play him alongside Mikel Brown Jr. and is using the 2025 lottery pick as a bench guard. He is listed as probable for Monday.",
    "source": "LO-1206b"
   },
@@ -13214,7 +13356,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 4 games; before that 14 avg last 5; 4 on Wednesday 11/25",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Moritz Wagner has not played since 11/25 and is out again Monday. His absence is why Noah Clowney has been getting 21 to 27 minutes behind Day'Ron Sharpe.",
    "source": "LO-1206b"
   },
@@ -13234,7 +13376,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 6 games; before that 22 avg last 5; 18 on Friday 11/20",
    "usage": "25% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "Nolan Traore has not played since 11/20 because of a right hamstring strain, and he is listed as out for 12/2. The show said Brooklyn had been bringing Mikel Brown Jr. along slowly before Traore got hurt, and Brown has started every game since 11/23 in a bigger role. The show said Brown is not ready for that role yet.",
    "source": "OMS-1201"
   },
@@ -13434,7 +13576,7 @@
    "role": "Starter (G)",
    "minutes": "29 avg last 5; 30 on Wednesday 12/2",
    "usage": "32% (our estimate, last 5 games)",
-   "status": "Questionable: Low Back Soreness (NBA injury report, 05:15 PM)",
+   "status": "Questionable: Low Back Soreness (NBA injury report, 05:30 PM)",
    "note": "He is questionable tonight at TOR.",
    "source": "AUTO-1207"
   },
@@ -13474,7 +13616,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 2 games; before that 14 avg last 5; 17 on Saturday 11/28",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "Hannes Steinbach had 10 points and 10 rebounds in 17 minutes off the bench on 11/28. The show said Moussa Diabate's return would push him down the rotation, and Diabate started on 11/30 while Steinbach did not play.",
    "source": "SE-1201b"
   },
@@ -13484,7 +13626,7 @@
    "role": "Started 1 of last 1 (G)",
    "minutes": "Missed his team's last 11 games; before that 6 avg last 1; 6 on Wednesday 11/4",
    "usage": "31% (our estimate, last 1 games)",
-   "status": "Out: Left Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "He is ruled out tonight (left hamstring strain). Sion James started in the opener with Knueppel out, and Allen played 29 minutes off the bench and hit five threes.",
    "source": "AUTO-1207"
   },
@@ -13494,7 +13636,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 4 games; before that 11 avg last 5; 9 on Monday 11/23",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13524,7 +13666,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 14 games; before that 6 avg last 2; 2 on Friday 10/30",
    "usage": "10% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13584,7 +13726,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 11 games; before that 27 avg last 5; 15 on Wednesday 11/11",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Wilson, the No. 4 pick, missed Chicago's game on Thursday 12/3 with a hand fracture.",
    "source": "ESPN-1204"
   },
@@ -13624,7 +13766,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 4 games; before that 9 avg last 5; 22 on Monday 11/23",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -13694,7 +13836,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 6 games; before that 31 avg last 5; 33 on Friday 11/20",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 PM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:30 PM)",
    "note": "Norman Powell is doubtful with the right hamstring strain that has kept him out since 11/20, and Caleb Wilson is out with a hand fracture. That keeps Buddy Hield and Isaac Okoro starting, and Jalen Smith holds the starting frontcourt spot.",
    "source": "NBA-INJ"
   },
@@ -13714,7 +13856,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 14 games; before that 10 avg last 4; 2 on Monday 11/2",
    "usage": "8% (our estimate, last 4 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -14504,7 +14646,7 @@
    "role": "Bench (G)",
    "minutes": "15 avg last 5; 14 on Tuesday 12/1",
    "usage": "19% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -14544,7 +14686,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Jimmy Butler is still out while he recovers from right ACL surgery, and he is ruled out for Monday, November 16.",
    "source": "WEB-1116"
   },
@@ -14554,7 +14696,7 @@
    "role": "Starter when healthy",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Not With Team (NBA injury report, 05:15 PM)",
+   "status": "Out: Not With Team (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -14584,7 +14726,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "Moses Moody is out Thursday against Miami as he recovers from his knee injury; a return around January is the expectation.",
    "source": "WEB-1105"
   },
@@ -14594,7 +14736,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 9 games; before that 25 avg last 5; 6 on Wednesday 11/11",
    "usage": "34% (our estimate, last 5 games)",
-   "status": "Questionable: Right Oblique Tear (NBA injury report, 05:15 PM)",
+   "status": "Questionable: Right Oblique Tear (NBA injury report, 05:30 PM)",
    "note": "Stephen Curry is expected to return tonight at New Orleans after missing nine straight games with a right oblique tear, though he is still listed as questionable. His return threatens Brandin Podziemski's minutes most, and De'Anthony Melton is the starter most likely to move to the bench.",
    "source": "WEB-1207"
   },
@@ -14794,7 +14936,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 21 games; before that 12 avg last 1; 12 on Wednesday 10/21",
    "usage": "10% (our estimate, last 1 games)",
-   "status": "Out: Left Meniscus Surgery (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Meniscus Surgery (NBA injury report, 05:30 PM)",
    "note": "Ben Sheppard is having surgery Wednesday to repair a torn meniscus in his left knee.",
    "source": "WEB-1028"
   },
@@ -14854,7 +14996,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -14914,7 +15056,7 @@
    "role": "Bench (G)",
    "minutes": "18 avg last 5; 14 on Wednesday 12/2",
    "usage": "18% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "The show said Quenton Jackson will be out 10 to 12 weeks with a Jones fracture in his foot. He had been playing regular bench minutes for Indiana, so those minutes will go to other guards.",
    "source": "SE-1205d"
   },
@@ -15554,7 +15696,7 @@
    "role": "Starter (F)",
    "minutes": "33 avg last 5; 34 on Thursday 12/3",
    "usage": "34% (our estimate, last 5 games)",
-   "status": "Questionable: Left Toe Soreness (NBA injury report, 05:15 PM)",
+   "status": "Doubtful: Left Toe Soreness (NBA injury report, 05:30 PM)",
    "note": "Giannis Antetokounmpo is questionable at Indiana with left toe soreness. If he sits, Bobby Portis starts and Bam Adebayo, who has played 35 to 38 minutes in each of his last four games, takes on more of the offense.",
    "source": "NBA-INJ"
   },
@@ -15564,7 +15706,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 7 games; before that 2 avg last 2; 3 on Monday 11/16",
    "usage": "0% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -15614,7 +15756,7 @@
    "role": "Starter (G)",
    "minutes": "27 avg last 5; 17 on Thursday 12/3",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Probable: Right Ankle Sprain (NBA injury report, 05:15 PM)",
+   "status": "Available: Right Ankle Sprain (NBA injury report, 05:30 PM)",
    "note": "Larsson is questionable for 12/7 at Indiana after playing only 17 minutes with zero points on 12/3, down from about 30 minutes in his previous starts. The show said that if he sits, Klay Thompson becomes a firmer play and value opens up among Ryan Conwell, Andrew Wiggins, and Bobby Portis.",
    "source": "STK-1207"
   },
@@ -15654,7 +15796,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 6 games; before that 2 avg last 3; 1 on Wednesday 11/18",
    "usage": "66% (our estimate, last 3 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -16004,7 +16146,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 5 games; before that 7 avg last 5; 8 on Saturday 11/21",
    "usage": "12% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -16014,7 +16156,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last game; before that 11 avg last 5; 6 on Monday 11/30",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out: Left Plantar Fasciitis (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Plantar Fasciitis (NBA injury report, 05:30 PM)",
    "note": "Bennedict Mathurin is questionable again for Monday and has played only six minutes in New Orleans' games since 11/13. The show said he, Jordan Poole and Bryce McGowens cannot all get minutes now that Jalen Green is in New Orleans.",
    "source": "LO-1206b"
   },
@@ -16084,7 +16226,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 5 games; before that 18 avg last 5; 25 on Saturday 11/21",
    "usage": "21% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -16114,7 +16256,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 6 avg last 5; 5 on Monday 11/16",
    "usage": "8% (our estimate, last 5 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -16124,7 +16266,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last game; before that 10 avg last 5; 10 on Monday 11/30",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: Left Achilles Soreness (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Achilles Soreness (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -16134,7 +16276,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 4 avg last 2; 5 on Monday 11/16",
    "usage": "27% (our estimate, last 2 games)",
-   "status": "Out: G League - Two-Way (NBA injury report, 05:15 PM)",
+   "status": "Out: G League - Two-Way (NBA injury report, 05:30 PM)",
    "note": "",
    "source": ""
   },
@@ -17644,7 +17786,7 @@
    "role": "Started 2 of last 2 (F)",
    "minutes": "Missed his team's last 19 games; before that 26 avg last 2; 28 on Friday 10/23",
    "usage": "33% (our estimate, last 2 games)",
-   "status": "Out (NBA injury report, 05:15 PM)",
+   "status": "Out (NBA injury report, 05:30 PM)",
    "note": "He is ruled out tonight. Walter started and scored 22 in 31 minutes Sunday.",
    "source": "AUTO-1207"
   },
@@ -17684,7 +17826,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 7 games; before that 36 avg last 5; 39 on Tuesday 11/17",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 05:15 PM)",
+   "status": "Doubtful (NBA injury report, 05:30 PM)",
    "note": "He is questionable tonight vs CHA.",
    "source": "AUTO-1207"
   },
@@ -17704,7 +17846,7 @@
    "role": "Bench (F)",
    "minutes": "9 avg last 5; 5 on Wednesday 12/2",
    "usage": "13% (our estimate, last 5 games)",
-   "status": "Out: Left Ankle Sprain (NBA injury report, 05:15 PM)",
+   "status": "Out: Left Ankle Sprain (NBA injury report, 05:30 PM)",
    "note": "Jackson-Davis sprained his left ankle at the end of the first quarter on Wednesday 12/2 and did not return.",
    "source": "ESPN-1203"
   },
@@ -29728,7 +29870,7 @@
   {
    "rank": 360,
    "player": "Tim Hardaway Jr.",
-   "pos": "PG,SG",
+   "pos": "SG/SF",
    "team": "MIA",
    "flag": "",
    "change": "",
