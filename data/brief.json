@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "12:29 PM ET",
+ "updated": "12:54 PM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -112,7 +112,12 @@
      ]
     },
     "NOP": {
-     "out": [],
+     "out": [
+      {
+       "player": "Bennedict Mathurin",
+       "min": 13.3
+      }
+     ],
      "q": []
     }
    },
@@ -162,6 +167,30 @@
  ],
  "changed": [
   {
+   "player": "Karlo Matkovic",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Probable",
+   "why": "Left Achilles Soreness",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Plantar Fasciitis",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "Norman Powell",
+   "team": "CHI",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Right Hamstring Strain",
+   "time": "12:55 PM"
+  },
+  {
    "player": "Pelle Larsson",
    "team": "MIA",
    "status": "Probable",
@@ -179,6 +208,27 @@
   }
  ],
  "chg": [
+  {
+   "key": "Norman Powell",
+   "team": "CHI",
+   "head": "Norman Powell OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Buddy Hield",
+     "salary": 5700,
+     "much": "+16.5 DK without him (6 games)"
+    },
+    {
+     "player": "Josh Giddey",
+     "salary": 7700,
+     "much": "+8.5 DK without him (7 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 31.2
+  },
   {
    "key": "MIA",
    "team": "MIA",
@@ -199,6 +249,27 @@
    ],
    "time": "11:54 AM",
    "size": 21.6
+  },
+  {
+   "key": "Bennedict Mathurin",
+   "team": "NOP",
+   "head": "Bennedict Mathurin OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jordan Poole",
+     "salary": 4500,
+     "much": "+6.7 DK without him (10 games)"
+    },
+    {
+     "player": "Trey Murphy",
+     "salary": 7000,
+     "much": "+5.9 DK without him (5 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 9.1
   }
  ],
  "sits": [
@@ -208,7 +279,7 @@
     {
      "player": "Norman Powell",
      "min": 30.7,
-     "note": "Norman Powell has not played since 11/20 because of a right hamstring strain and is doubtful for Monday against Brooklyn. The show said his return looks likely later this week, and Buddy Hield's value would fade once he is back.",
+     "note": "Norman Powell was moved from doubtful to out for tonight (right hamstring strain) on the NBA's 12:45 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -490,28 +561,28 @@
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 36.6,
+   "own": 36.7,
    "dk": 35.0,
    "salary": 6100
   },
   {
    "player": "Mikel Brown Jr.",
    "team": "BKN",
-   "own": 34.0,
+   "own": 34.5,
    "dk": 26.5,
    "salary": 5000
   },
   {
    "player": "Michael Porter Jr.",
    "team": "BKN",
-   "own": 33.4,
+   "own": 33.6,
    "dk": 37.6,
    "salary": 7300
   },
   {
    "player": "Julius Randle",
    "team": "BKN",
-   "own": 30.6,
+   "own": 31.2,
    "dk": 38.7,
    "salary": 7400
   }
@@ -622,8 +693,8 @@
   "injuries": []
  },
  "injuries": {
-  "report": "12:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_15PM.pdf",
+  "report": "12:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -892,6 +963,62 @@
    },
    {
     "last": {
+     "date": "2026-11-20",
+     "dk": 24.8,
+     "min": 33,
+     "opp": "WAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "98-94"
+    },
+    "game": "BKN at CHI",
+    "time": "2026-12-08T01:00Z",
+    "team": "CHI",
+    "player": "Norman Powell",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 6300,
+    "min": 30.7,
+    "benefits": [
+     {
+      "player": "Buddy Hield",
+      "salary": 5700,
+      "why": "started 6 of 6",
+      "much": "+16.5 DK without him (6 games)",
+      "score": 16.5,
+      "min": 27.5,
+      "dk": 27.5,
+      "avg": 20.6
+     },
+     {
+      "player": "Josh Giddey",
+      "salary": 7700,
+      "why": "about 30 minutes either way, but more DK per minute without him",
+      "much": "+8.5 DK without him (7 games)",
+      "score": 8.5,
+      "min": 30.1,
+      "dk": 36.0,
+      "avg": 33.6
+     },
+     {
+      "player": "Noa Essengue",
+      "salary": 3600,
+      "why": "about 13 minutes either way, but more DK per minute without him",
+      "much": "+7.0 DK without him (8 games)",
+      "score": 7.0,
+      "min": 14.2,
+      "dk": 12.8,
+      "avg": 12.0
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-12-01",
      "dk": 9.5,
      "min": 14,
@@ -948,58 +1075,83 @@
    },
    {
     "last": {
-     "date": "2026-11-20",
-     "dk": 24.8,
-     "min": 33,
-     "opp": "WAS",
-     "ha": "vs",
-     "res": "L",
-     "score": "98-94"
+     "date": "2026-11-30",
+     "dk": 0,
+     "min": 6,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
     },
-    "game": "BKN at CHI",
+    "game": "GSW at NOP",
     "time": "2026-12-08T01:00Z",
-    "team": "CHI",
-    "player": "Norman Powell",
-    "status": "Doubtful",
-    "reason": "Right Hamstring Strain",
+    "team": "NOP",
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
-    "salary": 6300,
-    "min": 30.7,
+    "changed_at": "12:55 PM",
+    "salary": 3300,
+    "min": 13.3,
     "benefits": [
      {
-      "player": "Buddy Hield",
-      "salary": 5700,
-      "why": "started 6 of 6",
-      "much": "+16.5 DK without him (6 games)",
-      "score": 16.5,
-      "min": 27.5,
-      "dk": 27.5,
-      "avg": 20.6
+      "player": "Jordan Poole",
+      "salary": 4500,
+      "why": "24 minutes, up from 20",
+      "much": "+6.7 DK without him (10 games)",
+      "score": 6.7,
+      "min": 16.5,
+      "dk": 15.5,
+      "avg": 21.5
      },
      {
-      "player": "Josh Giddey",
-      "salary": 7700,
-      "why": "about 30 minutes either way, but more DK per minute without him",
-      "much": "+8.5 DK without him (7 games)",
-      "score": 8.5,
-      "min": 30.1,
-      "dk": 36.0,
-      "avg": 33.6
+      "player": "Trey Murphy",
+      "salary": 7000,
+      "why": "about 34 minutes either way, but more DK per minute without him",
+      "much": "+5.9 DK without him (5 games)",
+      "score": 5.9,
+      "min": 28.6,
+      "dk": 27.3,
+      "avg": 31.7
      },
      {
-      "player": "Noa Essengue",
-      "salary": 3600,
-      "why": "about 13 minutes either way, but more DK per minute without him",
-      "much": "+7.0 DK without him (8 games)",
-      "score": 7.0,
-      "min": 14.2,
-      "dk": 12.8,
-      "avg": 12.0
+      "player": "Herbert Jones",
+      "salary": 4100,
+      "why": "28 minutes, up from 24",
+      "much": "+5.2 DK without him (9 games)",
+      "score": 5.2,
+      "min": 22.8,
+      "dk": 14.2,
+      "avg": 15.7
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-30",
+     "dk": 4.8,
+     "min": 10,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
+    },
+    "game": "GSW at NOP",
+    "time": "2026-12-08T01:00Z",
+    "team": "NOP",
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "reason": "Left Achilles Soreness",
+    "new": true,
+    "was": "Probable",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 3000,
+    "min": 9.0,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1054,62 +1206,6 @@
       "min": 13.8,
       "dk": 15.9,
       "avg": 18.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-30",
-     "dk": 0,
-     "min": 6,
-     "opp": "SAC",
-     "ha": "@",
-     "res": "W",
-     "score": "113-105"
-    },
-    "game": "GSW at NOP",
-    "time": "2026-12-08T01:00Z",
-    "team": "NOP",
-    "player": "Bennedict Mathurin",
-    "status": "Questionable",
-    "reason": "Left Plantar Fasciitis",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3300,
-    "min": 13.3,
-    "benefits": [
-     {
-      "player": "Jordan Poole",
-      "salary": 4500,
-      "why": "24 minutes, up from 20",
-      "much": "+6.7 DK without him (10 games)",
-      "score": 6.7,
-      "min": 16.3,
-      "dk": 15.4,
-      "avg": 21.5
-     },
-     {
-      "player": "Trey Murphy",
-      "salary": 7000,
-      "why": "about 34 minutes either way, but more DK per minute without him",
-      "much": "+5.9 DK without him (5 games)",
-      "score": 5.9,
-      "min": 28.0,
-      "dk": 26.8,
-      "avg": 31.7
-     },
-     {
-      "player": "Herbert Jones",
-      "salary": 4100,
-      "why": "28 minutes, up from 24",
-      "much": "+5.2 DK without him (9 games)",
-      "score": 5.2,
-      "min": 22.1,
-      "dk": 13.8,
-      "avg": 15.7
      }
     ],
     "estimate": false
@@ -1381,11 +1477,6 @@
    }
   ],
   "minor": [
-   {
-    "player": "Karlo Matkovic",
-    "team": "NOP",
-    "status": "Probable"
-   },
    {
     "player": "Johnny Furphy",
     "team": "IND",
