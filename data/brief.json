@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "10:53 AM ET",
+ "updated": "11:53 AM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -26,10 +26,6 @@
       {
        "player": "Giannis Antetokounmpo",
        "min": 32.4
-      },
-      {
-       "player": "Pelle Larsson",
-       "min": 25.5
       }
      ]
     },
@@ -166,6 +162,14 @@
  ],
  "changed": [
   {
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "Right Ankle Sprain",
+   "time": "11:54 AM"
+  },
+  {
    "player": "Chaney Johnson",
    "team": "BKN",
    "status": "Out",
@@ -174,7 +178,29 @@
    "time": "6:16 AM"
   }
  ],
- "chg": [],
+ "chg": [
+  {
+   "key": "MIA",
+   "team": "MIA",
+   "head": "Larsson CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Davion Mitchell",
+     "salary": 6900,
+     "much": "+12.5 DK without Larsson"
+    },
+    {
+     "player": "Ryan Conwell",
+     "salary": 4200,
+     "much": "+11.4 DK without Larsson"
+    }
+   ],
+   "time": "11:54 AM",
+   "size": 21.6
+  }
+ ],
  "sits": [
   {
    "team": "CHI",
@@ -469,25 +495,25 @@
    "salary": 6100
   },
   {
+   "player": "Mikel Brown Jr.",
+   "team": "BKN",
+   "own": 34.2,
+   "dk": 26.5,
+   "salary": 5000
+  },
+  {
    "player": "Michael Porter Jr.",
    "team": "BKN",
-   "own": 36.1,
+   "own": 33.4,
    "dk": 37.5,
    "salary": 7300
   },
   {
-   "player": "Ivica Zubac",
-   "team": "IND",
-   "own": 31.7,
-   "dk": 22.5,
-   "salary": 5900
-  },
-  {
-   "player": "Matas Buzelis",
-   "team": "CHI",
-   "own": 28.9,
-   "dk": 30.7,
-   "salary": 6500
+   "player": "Julius Randle",
+   "team": "BKN",
+   "own": 30.7,
+   "dk": 38.7,
+   "salary": 7400
   }
  ],
  "leverage": [
@@ -602,8 +628,8 @@
   ]
  },
  "injuries": {
-  "report": "10:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_10_45AM.pdf",
+  "report": "11:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_11_45AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -696,6 +722,16 @@
       "avg": 40.6
      },
      {
+      "player": "Pelle Larsson",
+      "salary": 4500,
+      "why": "started that game",
+      "much": "+17.6 DK without him (1 game)",
+      "score": 17.6,
+      "min": 25.5,
+      "dk": 19.5,
+      "avg": 21.6
+     },
+     {
       "player": "Simone Fontecchio",
       "salary": 3000,
       "why": "15 minutes, up from 8",
@@ -722,46 +758,15 @@
     "time": "2026-12-08T00:00Z",
     "team": "MIA",
     "player": "Pelle Larsson",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Right Ankle Sprain",
     "new": true,
-    "was": "Available",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "11:54 AM",
     "salary": 4500,
     "min": 25.3,
-    "benefits": [
-     {
-      "player": "Davion Mitchell",
-      "salary": 6900,
-      "why": "about 35 minutes either way, but more DK per minute without him",
-      "much": "+12.5 DK without him (3 games)",
-      "score": 12.5,
-      "min": 36.2,
-      "dk": 35.9,
-      "avg": 37.3
-     },
-     {
-      "player": "Ryan Conwell",
-      "salary": 4200,
-      "why": "30 minutes, up from 17",
-      "much": "+11.4 DK without him (3 games)",
-      "score": 11.4,
-      "min": 22.0,
-      "dk": 16.2,
-      "avg": 14.7
-     },
-     {
-      "player": "Klay Thompson",
-      "salary": 5200,
-      "why": "about 21 minutes either way, but more DK per minute without him",
-      "much": "+7.9 DK without him (2 games)",
-      "score": 7.9,
-      "min": 27.5,
-      "dk": 25.9,
-      "avg": 24.0
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
