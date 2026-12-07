@@ -102,7 +102,29 @@ def calibrate(pool, raw, show=None):
             v[~hit] *= rest / v[~hit].sum()
     if (~hit).any():
         v[~hit] = limit(v[~hit])
+        v = star_floor(pool, v, hit)
     return {p["player"]: round(float(x), 1) for p, x in zip(pool, v)}
+
+
+def star_floor(pool, v, hit):
+    """12/7: the simulation can leave a top-projected player at ~1% when the public projection
+    values him less (Barnes $9.7K, 44 DK at 1.2%). Real ownership is never that low for a top
+    projection on a short slate. Our top-15 projected players get a floor that grows on smaller
+    slates (30% / games, between 3% and 10%); the extra comes off everyone above the floor in
+    proportion, so the slate still adds to 800%."""
+    games = len({tuple(sorted((p["team"], p.get("opp", "")))) for p in pool}) or 1
+    fl = max(3.0, min(10.0, 30.0 / games))
+    top = set(np.argsort([-(p.get("dk") or 0) for p in pool])[:15])
+    lift = np.array([(i in top) and not hit[i] and v[i] < fl for i in range(len(pool))])
+    if not lift.any():
+        return v
+    need = (fl - v[lift]).sum()
+    v = v.copy()
+    v[lift] = fl
+    donors = ~lift & ~hit & (v > fl)
+    if donors.any():
+        v[donors] -= need * v[donors] / v[donors].sum()
+    return v
 
 
 KNEE = 25.0   # below this, numbers are left alone

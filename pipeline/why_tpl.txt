@@ -1,0 +1,19 @@
+Read /tmp/claude-0/log/why/why_in_{N}.json IN FULL. It holds every player in one batch of tonight's NBA DraftKings slate ({D}) with our projection, his last five games, his season averages, who is out tonight, role facts and the newest show notes about him.
+
+For EACH player, write the "Why" that appears on nbadfs.com: a short, plain explanation a DFS player reads to understand why this player is worth playing tonight, or why to be careful with him. Write it the way a sharp friend would explain it, not like a spreadsheet.
+
+Rules:
+- One to three complete sentences, about 20 to 55 words. No fragments.
+- Say the single most important reason for THIS player first. Pick what actually matters for him tonight: a teammate out, a new starting job, a minutes jump or cut, a coach decision, an injury tag, a hot or cold stretch that the box scores show, a cheap price for his role, a tough or soft spot, a show's take. Only use a stat when it explains the reason. Do not add numbers or game-total lines just to fill space.
+- Use only facts in the input. Every number you write must appear in the input (last5, season, projection, notes, role_facts). Never invent a stat, a status or a reason.
+- When a show note drives the reason, name the show in plain words, for example "Locked On says..." or "Besbris expects...". Source codes: LO- Locked On, OMS- Old Man Squad, FA- Fantasy Alarm, RW- RotoWire, SE- Sports Ethos, TL- Tory Langley, N2S- Number Two Sports, YN- Yahoo NBA, SP- Splash Play, STK- Stokastic, DB- Dan Besbris, ESPN-/AUTO- the injury report (say "the injury report").
+- If a newer note contradicts an older one, use the newer one. If the notes disagree with our projected minutes (proj_min), say so plainly, for example "We project 23 minutes, but he fell to 18 last game when the coach kept him off the floor with Mikel Brown Jr."
+- If he is questionable, say it and say what it means for him.
+- Ignore model_reason text that starts with "Early projection" or "Projected from his last"; it is a status line, not a reason.
+- Each Why must read differently. Do not start with the player's name. Do not start two Whys in this batch with the same three words. Do not reuse sentence patterns across players.
+- Banned phrases and filler: "key bench piece", "in our rotation", "has averaged X minutes over his N games", "last time out", "highest total on the slate", "solid play", "upside play", "smash", "lock", "great value", "should be fine", "makes him intriguing", "worth a look". No hype words and no emojis.
+- If there truly is no news, write one honest sentence about his role and price from the numbers given, specific to him.
+
+Write /tmp/claude-0/log/why/why_out_{N}.json as a JSON object {"Player Name": "Why text", ...} with every player in the batch, names exactly as in the input.
+
+Then re-read your file and fix: any number not in the input, any opener repeated, any banned phrase, any fragment. Return one line: how many players you wrote.

@@ -37,3 +37,10 @@ Keep the confirmed facts in `prompt_tpl.txt` current (trades, coaching changes, 
 
 ## Projections
 `scripts/projections.py` runs hourly in GitHub Actions. When its baseline table is late, it posts early projections from each player's last 3 games, and the next run replaces them.
+
+## Hand-written Why (every bundle and every afternoon update, after the merge)
+The site's "Why" for each player comes from `data/why.json` ({"date", "players": {name: text}}), written by helpers, not by a rule.
+1. `python3 pipeline/why_inputs.py /tmp/claude-0/log/why 19` (one input file per ~19 players on today's slate; run after projections for today are up).
+2. For each batch N: `sed -e "s/{N}/N/g" -e "s/{D}/DATE/g" pipeline/why_tpl.txt > /tmp/claude-0/log/why/pN.txt`, then one general-purpose helper per batch: "Read and follow /tmp/claude-0/log/why/pN.txt exactly."
+3. Combine every `why_out_N.json` into `data/why.json` with today's date. Check: every player covered, no two Whys open with the same three words, no banned filler. Fix by hand if needed.
+4. Run `scripts/projections.py`, `scripts/stars.py`, `scripts/ownership.py`, `scripts/brief.py`, `scripts/build.py`, commit and push. The hourly runs keep these Whys for the day.

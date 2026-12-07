@@ -477,9 +477,8 @@ def main():
             d = c[0] if len(c) == 1 else None
         r = dict(s)
         r["base"] = s["min"]
-        r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") else []
-        if s.get("early"):
-            r["why"] = ["Early projection from his last %d games; the full model replaces it when its baseline posts." % s["early"]]
+        # 12/7: no status line for early projections (it read the same on every player).
+        r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") and not s.get("early") else []
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
         dk = dks.get((k, s["team"]))
@@ -923,6 +922,9 @@ def main():
         r["usg"] = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and not r.get("added")) else None
 
     pub = []
+    # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).
+    _hw = load_json(os.path.join(D, "why.json"), {})
+    hand_why = {norm(k): v for k, v in (_hw.get("players", {}) if _hw.get("date") == day else {}).items()}
     for r in rows:
         if r["min"] <= 0:
             continue
@@ -933,7 +935,7 @@ def main():
                     "pts": round(r["pts"], 1), "reb": round(r["reb"], 1), "ast": round(r["ast"], 1),
                     "stl": round(r["stl"], 1), "blk": round(r["blk"], 1), "to": round(r["to"], 1),
                     "dk": round(r["dk"], 1), "value": round(r["dk"] / (sal / 1000.0), 2) if sal else None,
-                    "note": " ".join(r["why"])})
+                    "note": " ".join(r["why"]), "why": hand_why.get(norm(r["player"]))})
     games_out = list(gm.values())
     outs_pub = [{"player": o["player"], "team": o["team"], "note": o["note"]} for o in out_list]
     hist = {norm(r["player"]): {"player": r["player"], "team": r["team"], "base_min": r["base"], "min": round(r["min"], 1),

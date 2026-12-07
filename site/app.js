@@ -82,7 +82,7 @@
       var lastH = '';
       if (L.date){
           var lt = (L.top || []).slice(0, 3).map(function(x){ return '<div class="hit">' + nm(x.player, x.team, 1) + ' <span class="bs-n">' + d1(x.dk) + ' DK in ' + Math.round(x.min) + ' min (' + x.pts + ' pts, ' + x.reb + ' reb, ' + x.ast + ' ast)</span>' + (x.why ? '<p class="tr-why">' + esc(x.why) + '</p>' : '') + '</div>'; }).join('');
-          var ls = (L.surprise || []).slice(0, 3).map(function(x){ return '<div class="hit">' + nm(x.player, x.team, 1) + '<p>He played ' + Math.round(x.min) + ' minutes; we projected ' + d1(x.proj) + '.</p>' + (x.why && !/^He played \d+ minutes/.test(x.why) ? '<p class="tr-why">' + esc(x.why) + '</p>' : '') + '</div>'; }).join('');
+          var ls = (L.surprise || []).slice(0, 3).map(function(x){ return '<div class="hit">' + nm(x.player, x.team, 1) + '<p>He played ' + Math.round(x.min) + (Math.round(x.min) === 1 ? ' minute' : ' minutes') + '; we projected ' + d1(x.proj) + '.</p>' + (x.why && !/^He played \d+ minutes/.test(x.why) ? '<p class="tr-why">' + esc(x.why) + '</p>' : '') + '</div>'; }).join('');
           var li = (L.injuries || []).slice(0, 3).map(function(x){ return '<div class="hit">' + nm(x.player, x.team, 1) + '<p>' + esc(x.text) + '</p></div>'; }).join('');
           lastH = sec('last', 'Last Night', esc(day(L.date)) + '. More on each player in his notes.',
             (lt ? '<h3 class="bf-h">Top DK games</h3>' + lt : '') + (li ? '<h3 class="bf-h">Injuries</h3>' + li : '') + (ls ? '<h3 class="bf-h">Minutes surprises</h3>' + ls : ''));
@@ -639,7 +639,7 @@
         if (same(p.player) && p.why && !(CTX[k] && p.why.indexOf(CTX[k]) === 0)) add('Why', p.why);
       });
     }
-    if (PJ) PJ.players.forEach(function(p){ if (same(p.player)) add('Projection', p.note); });
+    if (PJ) PJ.players.forEach(function(p){ if (same(p.player)){ add('Why', p.why); add('Projection', p.note); } });
     logFor(name).forEach(function(e){ add(logDay(e.d), e.t); });
     if (db){
       db.players.forEach(function(p){
@@ -1271,7 +1271,7 @@
   var OHEAT = {};
   // One short line of context for the optimizer row: our projection note first, else his newest news.
   function oCtx(p){
-    var t = p.note ? String(p.note) : '';
+    var t = p.why ? String(p.why) : (p.note ? String(p.note) : '');
     if (!t){
       var L = logFor(p.player);
       if (L.length){
@@ -1600,7 +1600,7 @@
         '<div class="ssc-nums">' + box('min', 'Min') + box('dk', 'DK') + box('value', 'Val') + box('usg', 'Usg') + '</div>' +
         '<div class="ssc-line">' + [['pts','pts'],['reb','reb'],['ast','ast'],['stl','stl'],['blk','blk'],['to','to']].map(function(x){ return '<b>' + n1(p[x[0]]) + '</b> ' + x[1]; }).join(' \u00b7 ') + '</div>' +
         (p.why ? '<p class="ssc-why"><b>Why:</b> ' + esc(p.why) + '</p>' : '') +
-        logFor(p.player).filter(function(e){ return !p.why || !samey(p.why, e.t); }).slice(0, 2).map(function(e){ return '<p class="ssc-why"><b>' + esc(logDay(e.d)) + ':</b> ' + esc(e.t) + '</p>'; }).join('') + '</div>';
+        (function(){ var kept = []; return logFor(p.player).filter(function(e){ if ((p.why && samey(p.why, e.t)) || kept.some(function(k){ return samey(k, e.t) || samey(e.t, k); })) return false; kept.push(e.t); return true; }); })().slice(0, 2).map(function(e){ return '<p class="ssc-why"><b>' + esc(logDay(e.d)) + ':</b> ' + esc(e.t) + '</p>'; }).join('') + '</div>';
     }
     $('r4p-starsbox').innerHTML =
       '<div class="panel ss-panel stars"><h2>Stars</h2><p class="hint">The high-salary locks for tonight, $8,000 and up.</p><div class="ssc-grid">' + (SS.stars || []).map(card).join('') + '</div></div>' +

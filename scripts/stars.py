@@ -75,31 +75,24 @@ def main():
         g = [x for x in res.get(norm(name), []) if x.get("team") == team and x.get("date", "") < day]
         return sorted(g, key=lambda x: x["date"])
 
+    hw = load_json(os.path.join(D, "why.json"), {})
+    hand = {norm(k): v for k, v in (hw.get("players", {}) if hw.get("date") == day else {}).items()}
+
     def context(p, kind):
+        """The card's Why. A hand-written Why (data/why.json) wins. Without one, only real news is
+        shown (a note, a teammate out, the model's minutes reason); no stock box-score sentences (12/7).
+        'real' still decides whether a scrub has a reason to be on the list."""
         k = norm(p["player"])
         why, real = [], False
         if k in notes:
             why.append(notes[k]); real = True
-            if p.get("ou") and p["ou"] >= 230 and "total" not in notes[k]:
-                why.append("His game has a %.1f-point total." % p["ou"])
-            return notes[k] if len(why) == 1 else " ".join(why), True
         if k in sits:
             why.append(sits[k]); real = True
-        if p.get("note") and p["note"].startswith("More minutes with"):
-            why.append(p["note"]); real = True
-        elif p.get("note") and not p["note"].startswith("Moved toward"):
+        if p.get("note") and not p["note"].startswith("Moved toward") and not p["note"].startswith("Projected from"):
             why.append(p["note"]); real = True
         g = box(p["player"], p["team"])
-        if g:
-            last = g[-1]
-            avg = sum(x["min"] for x in g) / len(g)
-            if len(g) == 1:
-                why.append("He played %d minutes%s in his first game and scored %.1f DraftKings points." % (
-                    last["min"], " as a starter" if last.get("start") else " off the bench", last["dk"]))
-            else:
-                why.append("He has averaged %.0f minutes over his %d games, with %d last time out." % (avg, len(g), last["min"]))
-            if kind == "scrub" and (last["min"] >= 24 or last.get("start")):
-                real = True
+        if g and kind == "scrub" and (g[-1]["min"] >= 24 or g[-1].get("start")):
+            real = True
         nout = [o for o in outs_by_team.get(p["team"], []) if norm(o) in notable]
         if nout and k not in sits:
             why.append("%s %s out tonight." % (" and ".join(nout[:2]), "is" if len(nout[:2]) == 1 else "are"))
@@ -107,25 +100,18 @@ def main():
                 real = True
         rtxt, inrot = rotation(p)
         if kind == "scrub" and p.get("start"):
-            why.append("He is expected to start tonight.")
             real = True
         elif rtxt:
-            why.append(rtxt)
             real = real or inrot
-        if top_ou and p.get("ou") == top_ou:
-            why.append("His game has the highest total on the slate (%.1f)." % p["ou"])
-        elif p.get("ou") and p["ou"] >= 230:
-            why.append("His game has a high %.1f-point total." % p["ou"])
-        if p.get("spread") is not None and abs(p["spread"]) >= 9:
-            why.append("The %.1f-point spread brings some blowout risk." % abs(p["spread"]))
         if kind == "star":
             real = True
-        # Keep it readable: first three sentences.
+        if k in hand:
+            return hand[k], real
         seen, out = set(), []
         for w in why:
             if w and w not in seen:
                 seen.add(w); out.append(w)
-        return " ".join(out[:4]), real
+        return " ".join(out[:3]), real
 
     # Who played in each team's games (to tell a new absence from an old one).
     played = {}
