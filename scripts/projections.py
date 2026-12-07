@@ -392,6 +392,19 @@ def main():
     # The NBA's official injury report (scripts/official_injuries.py) beats every other source.
     offr = load_json(os.path.join(D, "injury_report.json"), {})
     official = {norm(p["player"]): p for p in offr.get("players", [])} if offr.get("date") == day else {}
+    # 12/7: the official report sometimes misspells a name ("Bennedict Mathurin"). A report name that
+    # matches nobody maps to the one player on the same team with the same last name.
+    known, aliased = {}, set()
+    for x in list(dff) + list(sl):
+        known.setdefault(norm(x["player"]), fix_team(x.get("team") or ""))
+    for k, op in list(official.items()):
+        if k in known:
+            continue
+        t = fix_team(op.get("team") or "")
+        c = [n2 for n2, t2 in known.items() if t2 == t and n2.split()[-1:] == k.split()[-1:]]
+        if len(c) == 1:
+            official[c[0]] = op
+            aliased.add(k)
 
     def status_note(name):
         o = official.get(norm(name))
@@ -581,6 +594,8 @@ def main():
             seen.add(norm(d["player"]))
     # Official-report outs who were not in the baseline at all (skip G League assignments).
     for k2, o in official.items():
+        if k2 in aliased:
+            continue
         if o["status"] in ("Out", "Doubtful") and o["team"] in slate and k2 not in seen and not o.get("reason", "").startswith("G League"):
             out_list.append({"player": o["player"], "team": o["team"], "note": status_note(o["player"])})
             seen.add(k2)
