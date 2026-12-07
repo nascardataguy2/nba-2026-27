@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "6:39 PM ET",
+ "updated": "6:47 PM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -61,12 +61,7 @@
    "teams": {
     "CHA": {
      "out": [],
-     "q": [
-      {
-       "player": "Coby White",
-       "min": 23.4
-      }
-     ]
+     "q": []
     },
     "TOR": {
      "out": [
@@ -172,6 +167,30 @@
  ],
  "changed": [
   {
+   "player": "Jaylin Sellers",
+   "team": "CHI",
+   "status": "Available",
+   "was": "Out",
+   "why": "-",
+   "time": "6:48 PM"
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Doubtful",
+   "was": "Questionable",
+   "why": "",
+   "time": "6:48 PM"
+  },
+  {
+   "player": "Coby White",
+   "team": "CHA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Low Back Soreness",
+   "time": "6:48 PM"
+  },
+  {
    "player": "Josh Giddey",
    "team": "CHI",
    "status": "Questionable",
@@ -226,30 +245,6 @@
    "was": "Probable",
    "why": "Back Stiffness",
    "time": "1:54 PM"
-  },
-  {
-   "player": "Benedict Mathurin",
-   "team": "NOP",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "1:37 PM"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "NOP",
-   "status": "Out",
-   "was": "Probable",
-   "why": "Left Achilles Soreness",
-   "time": "12:55 PM"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "NOP",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Plantar Fasciitis",
-   "time": "12:55 PM"
   }
  ],
  "chg": [
@@ -296,6 +291,27 @@
    "size": 37.2
   },
   {
+   "key": "Josh Giddey",
+   "team": "CHI",
+   "head": "Josh Giddey DOUBTFUL",
+   "st": "Doubtful",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Buddy Hield",
+     "salary": 5700,
+     "much": "+25.3 DK without him (1 game)"
+    },
+    {
+     "player": "Tre Jones",
+     "salary": 5400,
+     "much": "+13.8 DK without him (1 game)"
+    }
+   ],
+   "time": "6:48 PM",
+   "size": 33.6
+  },
+  {
    "key": "Norman Powell",
    "team": "CHI",
    "head": "Norman Powell OUT",
@@ -317,6 +333,27 @@
    "size": 31.2
   },
   {
+   "key": "CHA",
+   "team": "CHA",
+   "head": "White CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Brandon Miller",
+     "salary": 7100,
+     "much": "+13.8 DK without White"
+    },
+    {
+     "player": "Dennis Schroder",
+     "salary": 5100,
+     "much": "+10.2 DK without White"
+    }
+   ],
+   "time": "6:48 PM",
+   "size": 28.5
+  },
+  {
    "key": "MIA",
    "team": "MIA",
    "head": "Larsson CLEARED",
@@ -336,27 +373,6 @@
    ],
    "time": "11:54 AM",
    "size": 21.6
-  },
-  {
-   "key": "Josh Giddey",
-   "team": "CHI",
-   "head": "Josh Giddey QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Buddy Hield",
-     "salary": 5700,
-     "much": "+25.3 DK without him (1 game)"
-    },
-    {
-     "player": "Tre Jones",
-     "salary": 5400,
-     "much": "+13.8 DK without him (1 game)"
-    }
-   ],
-   "time": "6:03 PM",
-   "size": 16.8
   },
   {
    "key": "Bennedict Mathurin",
@@ -393,7 +409,7 @@
     {
      "player": "Josh Giddey",
      "min": 30.3,
-     "note": "Josh Giddey is out against Brooklyn on 12/7 with hamstring tightness, per Bulls coach Tiago Splitter.",
+     "note": "Josh Giddey was moved from questionable to doubtful for tonight on the NBA's 06:45 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     },
     {
@@ -760,21 +776,21 @@
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 1.1,
+   "own": 1.3,
    "dk": 31.9,
    "salary": 6200
   },
   {
    "player": "Nicolas Claxton",
    "team": "CHI",
-   "own": 1.1,
+   "own": 1.3,
    "dk": 22.4,
    "salary": 4400
   },
   {
    "player": "Allen Graves",
    "team": "TOR",
-   "own": 1.1,
+   "own": 1.3,
    "dk": 26.1,
    "salary": 5200
   }
@@ -868,8 +884,8 @@
   ]
  },
  "injuries": {
-  "report": "06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_30PM.pdf",
+  "report": "06:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1104,36 +1120,15 @@
     "time": "2026-12-08T00:30Z",
     "team": "CHA",
     "player": "Coby White",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Low Back Soreness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:48 PM",
     "salary": 6600,
     "min": 30.7,
-    "benefits": [
-     {
-      "player": "Brandon Miller",
-      "salary": 7100,
-      "why": "34 minutes, up from 30",
-      "much": "+13.8 DK without him (7 games)",
-      "score": 13.8,
-      "min": 27.6,
-      "dk": 28.0,
-      "avg": 32.5
-     },
-     {
-      "player": "Dennis Schroder",
-      "salary": 5100,
-      "why": "started 7 of 7",
-      "much": "+10.2 DK without him (7 games)",
-      "score": 10.2,
-      "min": 22.1,
-      "dk": 16.7,
-      "avg": 22.6
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1343,12 +1338,12 @@
     "time": "2026-12-08T01:00Z",
     "team": "CHI",
     "player": "Josh Giddey",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "6:03 PM",
+    "changed_at": "6:48 PM",
     "salary": 7700,
     "min": 30.3,
     "benefits": [
@@ -1453,6 +1448,31 @@
     "changed_at": "1:54 PM",
     "salary": 4100,
     "min": 20.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-23",
+     "dk": 22.0,
+     "min": 22,
+     "opp": "CLE",
+     "ha": "vs",
+     "res": "W",
+     "score": "124-108"
+    },
+    "game": "BKN at CHI",
+    "time": "2026-12-08T01:00Z",
+    "team": "CHI",
+    "player": "Jaylin Sellers",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "6:48 PM",
+    "salary": 3000,
+    "min": 12.7,
     "benefits": [],
     "estimate": false
    },
