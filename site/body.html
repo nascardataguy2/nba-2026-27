@@ -37,7 +37,7 @@
     <div class='toolbar'>
       <input aria-label='Search projections' id='r4p-pq' placeholder='Search a player or team' type='search'/>
       <select aria-label='Game' id='r4p-pgame' hidden='hidden'><option value=''>All games</option></select>
-      <select aria-label='Position' id='r4p-ppos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option></select>
+      <select aria-label='Position' id='r4p-ppos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option><option value='G'>G (PG/SG)</option><option value='F'>F (SF/PF)</option></select>
       <select aria-label='Sort' id='r4p-psort'><option value='' hidden='hidden'>Sorted by column</option><option value='dk' selected='selected'>By DK points</option><option value='value'>By value</option><option value='min'>By minutes</option><option value='usg'>By usage</option><option value='salary'>By salary</option><option value='ou'>By over/under</option><option value='pts'>By points</option><option value='reb'>By rebounds</option><option value='ast'>By assists</option></select>
       <button class='plate' hidden='hidden' id='r4p-plate' type='button'>Show late games</button>
     </div>
@@ -53,7 +53,7 @@
       <select aria-label='Night' id='r4p-ndate'></select>
       <input aria-label='Search results' id='r4p-nq' placeholder='Search a player or team' type='search'/>
       <select aria-label='Game' id='r4p-ngame'><option value=''>All games</option></select>
-      <select aria-label='Position' id='r4p-npos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option></select>
+      <select aria-label='Position' id='r4p-npos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option><option value='G'>G (PG/SG)</option><option value='F'>F (SF/PF)</option></select>
     </div>
     <div class='count' id='r4p-ncount'></div>
     <div class='pj' id='r4p-nlist'></div>
@@ -126,7 +126,7 @@
     <div class='toolbar'>
       <span class='tonly-slot'></span>
       <input aria-label='Search rankings' id='r4p-rq' placeholder='Search a player or team' type='search'/>
-      <select aria-label='Position' id='r4p-rpos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option></select>
+      <select aria-label='Position' id='r4p-rpos'><option value=''>All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option><option value='G'>G (PG/SG)</option><option value='F'>F (SF/PF)</option></select>
       <select aria-label='Tag' hidden='hidden' id='r4p-rflag'><option value=''>All players</option></select>
     </div>
     <div class='count' id='r4p-rcount'></div>

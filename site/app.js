@@ -237,7 +237,7 @@
     var q = $('r4p-rq').value.trim().toLowerCase(), pos = $('r4p-rpos').value, fl = $('r4p-rflag').value;
     var all = db.rankings || [];
     var list = all.filter(function(r){
-      if (pos && (',' + r.pos.replace(/\s/g,'') + ',').indexOf(',' + pos + ',') < 0) return false;
+      if (pos && !posHas(r.pos, pos)) return false;
       if (fl && r.flag !== fl) return false;
       if (!keep(r.team)) return false;
       var bb = badgesOf(r.player);
@@ -517,6 +517,12 @@
   }
   // Back-to-back icon: purple 1 = first night (plays again tomorrow), navy 2 = second night (played yesterday).
   // Works for tonight (PJ.b2b) and any past night (from the season game index).
+  // Position filter: G matches PG or SG, F matches SF or PF (12/7)
+  function posHas(ps, want) {
+    var a = String(ps || '').replace(/\s/g,'').split(/[\/,]/);
+    var ok = want === 'G' ? ['PG','SG','G'] : want === 'F' ? ['SF','PF','F'] : [want];
+    return a.some(function(x){ return ok.indexOf(x) >= 0; });
+  }
   var B2BD = null;
   function dAdd(d, k){ var t = new Date(d + 'T12:00:00Z'); t.setUTCDate(t.getUTCDate() + k); return t.toISOString().slice(0, 10); }
   function b2bDays(){
@@ -812,7 +818,7 @@
     var list = shown.filter(function(p){
       if (Object.keys(PGSEL).length && !Object.keys(PGSEL).some(function(x){ var gg = x.split('|'); return p.team === gg[0] || p.team === gg[1]; })) return false;
       if (g){ var gg = g.split('|'); if (p.team !== gg[0] && p.team !== gg[1]) return false; }
-      if (pos && ('/' + p.pos + '/').indexOf('/' + pos + '/') < 0) return false;
+      if (pos && !posHas(p.pos, pos)) return false;
       if (!q) return true;
       return (p.player + ' ' + p.team + ' ' + (NAMES[p.team] || '')).toLowerCase().indexOf(q) > -1;
     }).sort(function(a, b){
@@ -924,7 +930,7 @@
     var list = all.filter(function(p){
       if (Object.keys(PGSEL).length && !Object.keys(PGSEL).some(function(x){ var gg = x.split('|'); return p.team === gg[0] || p.team === gg[1]; })) return false;
       if (g){ var gg = g.split('|'); if (p.team !== gg[0] && p.team !== gg[1]) return false; }
-      if (pos && ('/' + p.pos + '/').indexOf('/' + pos + '/') < 0) return false;
+      if (pos && !posHas(p.pos, pos)) return false;
       if (!q) return true;
       return (p.player + ' ' + p.team + ' ' + (NAMES[p.team] || '')).toLowerCase().indexOf(q) > -1;
     }).sort(function(a, b){
@@ -1626,7 +1632,7 @@
       '<div class="toolbar lv-tools"><input type="search" id="r4p-lvq" placeholder="Search a player or team" aria-label="Search live players"/>' +
       '<select id="r4p-lvgame" aria-label="Game filter"><option value="">All games</option></select>' +
       '<select id="r4p-lvslate" aria-label="Slate filter"><option value="">Both slates</option><option value="main">Main slate</option><option value="late">Late slate</option></select>' +
-      '<select id="r4p-lvpos" aria-label="Position filter"><option value="">All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option></select>' +
+      '<select id="r4p-lvpos" aria-label="Position filter"><option value="">All positions</option><option>PG</option><option>SG</option><option>SF</option><option>PF</option><option>C</option><option value="G">G (PG/SG)</option><option value="F">F (SF/PF)</option></select>' +
       '<select id="r4p-lvsort" aria-label="Sort"><option value="" hidden>Sort: by column</option><option value="dk">Sort: Most DK</option><option value="pace">Sort: Highest on track for</option><option value="vs">Sort: Most ahead of projection</option><option value="-vs">Sort: Most behind projection</option><option value="own">Sort: Highest Own%</option><option value="sal">Sort: Salary</option><option value="mins">Sort: Minutes</option></select></div>' +
       '<div class="lv-key"><span>Behind projection</span><span class="lv-bar"></span><span>Ahead of projection</span></div><div id="r4p-lvtbl"></div></div>';
     $('r4p-app').appendChild(sec);
@@ -1684,7 +1690,7 @@
     var rows = LV_ROWS.filter(function(r){
       if (gs.value && r.gid !== gs.value) return false;
       if (sl && r.slate !== sl) return false;
-      if (pos && (r.pos || '').split('/').indexOf(pos) < 0) return false;
+      if (pos && !posHas(r.pos, pos)) return false;
       if (q && (r.name + ' ' + r.team + ' ' + (NAMES[r.team] || '')).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
