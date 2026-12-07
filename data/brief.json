@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "6:32 PM ET",
+ "updated": "6:39 PM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -43,7 +43,7 @@
      "q": []
     }
    },
-   "key": "Giannis Antetokounmpo is out, so Bam Adebayo and Pelle Larsson and Simone Fontecchio should play more than usual."
+   "key": "Giannis Antetokounmpo is out, so Bam Adebayo and Nikola Jovic and Pelle Larsson should play more than usual."
   },
   {
    "away": "CHA",
@@ -120,7 +120,7 @@
      "q": []
     }
    },
-   "key": "Stephen Curry has the top projection in this game at 40.9 DK points."
+   "key": "Stephen Curry has the top projection in this game at 40.8 DK points."
   },
   {
    "away": "BKN",
@@ -156,19 +156,18 @@
        "min": 30.7
       },
       {
+       "player": "Josh Giddey",
+       "min": 30.3
+      },
+      {
        "player": "Caleb Wilson",
        "min": 23.0
       }
      ],
-     "q": [
-      {
-       "player": "Josh Giddey",
-       "min": 30.0
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Tre Jones and Matas Buzelis should play more than usual."
+   "key": "Norman Powell and Josh Giddey are out, so Buddy Hield and Tre Jones should play more than usual."
   }
  ],
  "changed": [
@@ -267,9 +266,9 @@
      "much": "+32.8 DK without him (1 game)"
     },
     {
-     "player": "Pelle Larsson",
-     "salary": 4500,
-     "much": "+17.6 DK without him (1 game)"
+     "player": "Nikola Jovic",
+     "salary": 3200,
+     "much": "+24.9 DK without him (1 game)"
     }
    ],
    "time": "6:03 PM",
@@ -383,6 +382,58 @@
  ],
  "sits": [
   {
+   "team": "CHI",
+   "outs": [
+    {
+     "player": "Norman Powell",
+     "min": 30.7,
+     "note": "Norman Powell was moved from doubtful to out for tonight (right hamstring strain) on the NBA's 12:45 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Josh Giddey",
+     "min": 30.3,
+     "note": "Josh Giddey is out against Brooklyn on 12/7 with hamstring tightness, per Bulls coach Tiago Splitter.",
+     "new": true
+    },
+    {
+     "player": "Caleb Wilson",
+     "min": 23.0,
+     "note": "Wilson, the No. 4 pick, missed Chicago's game on Thursday 12/3 with a hand fracture.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 84.0,
+   "benefits": [
+    {
+     "player": "Buddy Hield",
+     "salary": 5700,
+     "why": "started that game",
+     "much": "+25.3 DK without them (1 game)",
+     "score": 25.3,
+     "min": 29.5,
+     "dk": 29.8,
+     "avg": 20.6
+    },
+    {
+     "player": "Tre Jones",
+     "salary": 5400,
+     "why": "started that game",
+     "much": "+13.8 DK without them (1 game)",
+     "score": 13.8,
+     "min": 27.8,
+     "dk": 31.6,
+     "avg": 23.3
+    }
+   ],
+   "split_of": [
+    "Josh Giddey",
+    "Norman Powell",
+    "Caleb Wilson"
+   ]
+  },
+  {
    "team": "TOR",
    "outs": [
     {
@@ -407,8 +458,8 @@
      "why": "started 6 of 7",
      "much": "+15.5 DK without them (7 games)",
      "score": 15.5,
-     "min": 31.9,
-     "dk": 25.9,
+     "min": 31.4,
+     "dk": 26.1,
      "avg": 16.0
     },
     {
@@ -417,8 +468,8 @@
      "why": "37 minutes, up from 34",
      "much": "+11.3 DK without them (5 games)",
      "score": 11.3,
-     "min": 37.4,
-     "dk": 50.7,
+     "min": 36.9,
+     "dk": 51.5,
      "avg": 48.6
     },
     {
@@ -427,69 +478,14 @@
      "why": "30 minutes, up from 23",
      "much": "+11.1 DK without them (7 games)",
      "score": 11.1,
-     "min": 31.7,
-     "dk": 31.2,
+     "min": 31.3,
+     "dk": 31.9,
      "avg": 25.1
     }
    ],
    "split_of": [
     "RJ Barrett",
     "Kawhi Leonard"
-   ]
-  },
-  {
-   "team": "CHI",
-   "outs": [
-    {
-     "player": "Norman Powell",
-     "min": 30.7,
-     "note": "Norman Powell was moved from doubtful to out for tonight (right hamstring strain) on the NBA's 12:45 PM injury report. He had averaged 31 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
-     "new": true
-    },
-    {
-     "player": "Caleb Wilson",
-     "min": 23.0,
-     "note": "Wilson, the No. 4 pick, missed Chicago's game on Thursday 12/3 with a hand fracture.",
-     "new": false
-    }
-   ],
-   "new": true,
-   "lost": 53.7,
-   "benefits": [
-    {
-     "player": "Buddy Hield",
-     "salary": 5700,
-     "why": "started 6 of 6",
-     "much": "+16.5 DK without them (6 games)",
-     "score": 16.5,
-     "min": 27.4,
-     "dk": 27.7,
-     "avg": 20.6
-    },
-    {
-     "player": "Tre Jones",
-     "salary": 5400,
-     "why": "22 minutes, up from 19",
-     "much": "+7.3 DK without them (6 games)",
-     "score": 7.3,
-     "min": 22.6,
-     "dk": 25.6,
-     "avg": 23.3
-    },
-    {
-     "player": "Matas Buzelis",
-     "salary": 6500,
-     "why": "33 minutes, up from 27",
-     "much": "+6.9 DK without them (6 games)",
-     "score": 6.9,
-     "min": 31.6,
-     "dk": 31.1,
-     "avg": 27.8
-    }
-   ],
-   "split_of": [
-    "Norman Powell",
-    "Caleb Wilson"
    ]
   },
   {
@@ -511,9 +507,19 @@
      "why": "37 minutes, up from 33",
      "much": "+32.8 DK without him (1 game)",
      "score": 32.8,
-     "min": 38.0,
-     "dk": 46.0,
+     "min": 36.4,
+     "dk": 45.2,
      "avg": 40.6
+    },
+    {
+     "player": "Nikola Jovic",
+     "salary": 3200,
+     "why": "19 minutes, up from 12",
+     "much": "+24.9 DK without him (1 game)",
+     "score": 24.9,
+     "min": 2.7,
+     "dk": 3.3,
+     "avg": 10.6
     },
     {
      "player": "Pelle Larsson",
@@ -521,19 +527,9 @@
      "why": "started that game",
      "much": "+17.6 DK without him (1 game)",
      "score": 17.6,
-     "min": 30.8,
-     "dk": 23.5,
+     "min": 29.4,
+     "dk": 23.1,
      "avg": 21.6
-    },
-    {
-     "player": "Simone Fontecchio",
-     "salary": 3000,
-     "why": "15 minutes, up from 8",
-     "much": "+5.9 DK without him (1 game)",
-     "score": 5.9,
-     "min": 10.1,
-     "dk": 8.3,
-     "avg": 7.6
     }
    ],
    "split_of": [
@@ -560,7 +556,7 @@
      "much": "+16.9 DK without him (1 game)",
      "score": 16.9,
      "min": 25.7,
-     "dk": 19.3,
+     "dk": 19.7,
      "avg": 21.0
     },
     {
@@ -570,7 +566,7 @@
      "much": "+15.3 DK without him (1 game)",
      "score": 15.3,
      "min": 20.9,
-     "dk": 22.5,
+     "dk": 23.0,
      "avg": 26.6
     },
     {
@@ -580,7 +576,7 @@
      "much": "+9.0 DK without him (1 game)",
      "score": 9.0,
      "min": 26.1,
-     "dk": 22.9,
+     "dk": 23.2,
      "avg": 22.5
     }
    ],
@@ -695,6 +691,14 @@
    "why": "Allen Graves has been starting for Toronto and played 37 minutes on 12/2 when Scottie Barnes, Immanuel Quickley and Collin Murray-Boyles all sat."
   },
   {
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "kind": "down",
+   "last": 5.7,
+   "before": 16.0,
+   "n": 10
+  },
+  {
    "player": "Sion James",
    "team": "CHA",
    "kind": "down",
@@ -720,15 +724,6 @@
    "before": 28.9,
    "n": 7,
    "why": "Stephen Curry is expected to return tonight at New Orleans after missing nine straight games with a right oblique tear, though he is still listed as questionable."
-  },
-  {
-   "player": "Buddy Hield",
-   "team": "CHI",
-   "kind": "up",
-   "last": 26.3,
-   "before": 19.0,
-   "n": 16,
-   "why": "Buddy Hield has started every Chicago game since 11/22 while Norman Powell has been out with a hamstring strain."
   }
  ],
  "chalk": [
@@ -743,14 +738,14 @@
    "player": "Jalen Smith",
    "team": "CHI",
    "own": 46.0,
-   "dk": 35.3,
+   "dk": 38.6,
    "salary": 6100
   },
   {
    "player": "Michael Porter Jr.",
    "team": "BKN",
    "own": 44.0,
-   "dk": 37.6,
+   "dk": 37.5,
    "salary": 7300
   },
   {
@@ -765,23 +760,23 @@
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 1.0,
-   "dk": 31.2,
+   "own": 1.1,
+   "dk": 31.9,
    "salary": 6200
+  },
+  {
+   "player": "Nicolas Claxton",
+   "team": "CHI",
+   "own": 1.1,
+   "dk": 22.4,
+   "salary": 4400
   },
   {
    "player": "Allen Graves",
    "team": "TOR",
-   "own": 1.0,
-   "dk": 25.9,
+   "own": 1.1,
+   "dk": 26.1,
    "salary": 5200
-  },
-  {
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "own": 7.5,
-   "dk": 39.5,
-   "salary": 8100
   }
  ],
  "last": {
@@ -906,9 +901,19 @@
       "why": "37 minutes, up from 33",
       "much": "+32.8 DK without him (1 game)",
       "score": 32.8,
-      "min": 38.0,
-      "dk": 46.0,
+      "min": 36.4,
+      "dk": 45.2,
       "avg": 40.6
+     },
+     {
+      "player": "Nikola Jovic",
+      "salary": 3200,
+      "why": "19 minutes, up from 12",
+      "much": "+24.9 DK without him (1 game)",
+      "score": 24.9,
+      "min": 2.7,
+      "dk": 3.3,
+      "avg": 10.6
      },
      {
       "player": "Pelle Larsson",
@@ -916,19 +921,9 @@
       "why": "started that game",
       "much": "+17.6 DK without him (1 game)",
       "score": 17.6,
-      "min": 30.8,
-      "dk": 23.5,
+      "min": 29.4,
+      "dk": 23.1,
       "avg": 21.6
-     },
-     {
-      "player": "Simone Fontecchio",
-      "salary": 3000,
-      "why": "15 minutes, up from 8",
-      "much": "+5.9 DK without him (1 game)",
-      "score": 5.9,
-      "min": 10.1,
-      "dk": 8.3,
-      "avg": 7.6
      }
     ],
     "estimate": false
@@ -963,7 +958,7 @@
       "much": "+16.9 DK without him (1 game)",
       "score": 16.9,
       "min": 25.7,
-      "dk": 19.3,
+      "dk": 19.7,
       "avg": 21.0
      },
      {
@@ -973,7 +968,7 @@
       "much": "+15.3 DK without him (1 game)",
       "score": 15.3,
       "min": 20.9,
-      "dk": 22.5,
+      "dk": 23.0,
       "avg": 26.6
      },
      {
@@ -983,7 +978,7 @@
       "much": "+9.0 DK without him (1 game)",
       "score": 9.0,
       "min": 26.1,
-      "dk": 22.9,
+      "dk": 23.2,
       "avg": 22.5
      }
     ],
@@ -1043,8 +1038,8 @@
       "why": "started 6 of 7",
       "much": "+15.5 DK without him (7 games)",
       "score": 15.5,
-      "min": 31.9,
-      "dk": 25.9,
+      "min": 31.4,
+      "dk": 26.1,
       "avg": 16.0
      },
      {
@@ -1053,8 +1048,8 @@
       "why": "37 minutes, up from 34",
       "much": "+11.3 DK without him (5 games)",
       "score": 11.3,
-      "min": 37.4,
-      "dk": 50.7,
+      "min": 36.9,
+      "dk": 51.5,
       "avg": 48.6
      },
      {
@@ -1063,8 +1058,8 @@
       "why": "30 minutes, up from 23",
       "much": "+11.1 DK without him (7 games)",
       "score": 11.1,
-      "min": 31.7,
-      "dk": 31.2,
+      "min": 31.3,
+      "dk": 31.9,
       "avg": 25.1
      }
     ],
@@ -1125,7 +1120,7 @@
       "much": "+13.8 DK without him (7 games)",
       "score": 13.8,
       "min": 27.6,
-      "dk": 27.8,
+      "dk": 28.0,
       "avg": 32.5
      },
      {
@@ -1135,7 +1130,7 @@
       "much": "+10.2 DK without him (7 games)",
       "score": 10.2,
       "min": 22.1,
-      "dk": 16.6,
+      "dk": 16.7,
       "avg": 22.6
      }
     ],
@@ -1170,8 +1165,8 @@
       "why": "started 6 of 6",
       "much": "+16.5 DK without him (6 games)",
       "score": 16.5,
-      "min": 27.4,
-      "dk": 27.7,
+      "min": 29.5,
+      "dk": 29.8,
       "avg": 20.6
      },
      {
@@ -1180,8 +1175,8 @@
       "why": "about 13 minutes either way, but more DK per minute without him",
       "much": "+7.0 DK without him (8 games)",
       "score": 7.0,
-      "min": 14.4,
-      "dk": 13.3,
+      "min": 16.1,
+      "dk": 14.9,
       "avg": 12.0
      },
      {
@@ -1190,8 +1185,8 @@
       "why": "29 minutes, up from 24",
       "much": "+5.0 DK without him (7 games)",
       "score": 5.0,
-      "min": 28.7,
-      "dk": 35.3,
+      "min": 31.4,
+      "dk": 38.6,
       "avg": 31.6
      }
     ],
@@ -1227,7 +1222,7 @@
       "much": "+10.5 DK without him (2 games)",
       "score": 10.5,
       "min": 30.5,
-      "dk": 28.7,
+      "dk": 28.5,
       "avg": 31.1
      },
      {
@@ -1247,7 +1242,7 @@
       "much": "+5.0 DK without him (2 games)",
       "score": 5.0,
       "min": 32.6,
-      "dk": 37.7,
+      "dk": 37.6,
       "avg": 37.4
      }
     ],
@@ -1283,7 +1278,7 @@
       "much": "+6.7 DK without him (10 games)",
       "score": 6.7,
       "min": 17.6,
-      "dk": 16.7,
+      "dk": 16.6,
       "avg": 21.5
      },
      {
@@ -1363,8 +1358,8 @@
       "why": "started that game",
       "much": "+25.3 DK without him (1 game)",
       "score": 25.3,
-      "min": 27.4,
-      "dk": 27.7,
+      "min": 29.5,
+      "dk": 29.8,
       "avg": 20.6
      },
      {
@@ -1373,8 +1368,8 @@
       "why": "started that game",
       "much": "+13.8 DK without him (1 game)",
       "score": 13.8,
-      "min": 22.6,
-      "dk": 25.6,
+      "min": 27.8,
+      "dk": 31.6,
       "avg": 23.3
      }
     ],
@@ -1420,7 +1415,7 @@
       "much": "+8.5 DK without him (11 games)",
       "score": 8.5,
       "min": 19.2,
-      "dk": 23.2,
+      "dk": 23.1,
       "avg": 20.8
      },
      {
@@ -1430,7 +1425,7 @@
       "much": "+7.8 DK without him (6 games)",
       "score": 7.8,
       "min": 13.8,
-      "dk": 15.9,
+      "dk": 15.8,
       "avg": 18.8
      }
     ],
@@ -1489,9 +1484,9 @@
       "salary": 3300,
       "why": "projected 15 minutes tonight, up from 12",
       "much": "more minutes",
-      "score": 0.34999999999999964,
+      "score": 0.4499999999999993,
       "min": 14.8,
-      "dk": 13.1,
+      "dk": 13.2,
       "avg": 13.4
      },
      {
@@ -1499,9 +1494,9 @@
       "salary": 3200,
       "why": "projected 15 minutes tonight, up from 10",
       "much": "more minutes",
-      "score": -0.6166666666666654,
+      "score": -0.5166666666666657,
       "min": 15.4,
-      "dk": 13.3,
+      "dk": 13.4,
       "avg": 15.3
      }
     ],
@@ -1536,9 +1531,19 @@
       "why": "24 minutes, up from 20",
       "much": "+9.9 DK without him (19 games)",
       "score": 9.9,
-      "min": 25.0,
-      "dk": 23.0,
+      "min": 24.4,
+      "dk": 23.2,
       "avg": 22.2
+     },
+     {
+      "player": "Alijah Martin",
+      "salary": 3500,
+      "why": "14 minutes, up from 3",
+      "much": "+9.2 DK without him (17 games)",
+      "score": 9.2,
+      "min": 3.8,
+      "dk": 2.3,
+      "avg": 9.2
      },
      {
       "player": "Jakob Poeltl",
@@ -1546,19 +1551,9 @@
       "why": "about 26 minutes either way, but more DK per minute without him",
       "much": "+6.7 DK without him (17 games)",
       "score": 6.7,
-      "min": 31.7,
-      "dk": 31.2,
-      "avg": 25.1
-     },
-     {
-      "player": "Ja'Kobe Walter",
-      "salary": 5100,
-      "why": "starting, 20 to 36 minutes (12/02)",
-      "much": "+4.0 DK projected vs. last 3",
-      "score": 3.9666666666666686,
       "min": 31.3,
-      "dk": 22.8,
-      "avg": 23.0
+      "dk": 31.9,
+      "avg": 25.1
      }
     ],
     "estimate": false
@@ -1648,8 +1643,8 @@
       "why": "started 6 of 11",
       "much": "+15.7 DK without him (11 games)",
       "score": 15.7,
-      "min": 27.4,
-      "dk": 27.7,
+      "min": 29.5,
+      "dk": 29.8,
       "avg": 20.6
      },
      {
@@ -1658,8 +1653,8 @@
       "why": "started 11 of 11",
       "much": "+10.2 DK without him (11 games)",
       "score": 10.2,
-      "min": 27.0,
-      "dk": 17.2,
+      "min": 32.4,
+      "dk": 20.6,
       "avg": 15.6
      },
      {
@@ -1668,8 +1663,8 @@
       "why": "31 minutes, up from 26",
       "much": "+8.7 DK without him (11 games)",
       "score": 8.7,
-      "min": 31.6,
-      "dk": 31.1,
+      "min": 33.7,
+      "dk": 33.2,
       "avg": 27.8
      }
     ],
