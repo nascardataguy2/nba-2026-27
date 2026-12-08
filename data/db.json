@@ -2,7 +2,7 @@
  "updated": "2026-12-08",
  "brief": {
   "date": "2026-12-08",
-  "updated": "12:53 PM ET",
+  "updated": "1:53 PM ET",
   "games": 2,
   "pending": [],
   "first_report": "12:07 AM",
@@ -12,11 +12,11 @@
     "home": "ATL",
     "time": "2026-12-09T00:00Z",
     "slate": "main",
-    "ou": 218.5,
+    "ou": 217.5,
     "fav": "BOS",
     "line": 5.5,
-    "away_pts": 112.0,
-    "home_pts": 106.5,
+    "away_pts": 111.5,
+    "home_pts": 106.0,
     "tags": [],
     "teams": {
      "BOS": {
@@ -48,17 +48,23 @@
     "home": "MEM",
     "time": "2026-12-09T02:30Z",
     "slate": "main",
-    "ou": 219.5,
+    "ou": 218.5,
     "fav": "SAS",
-    "line": 8.5,
+    "line": 9.5,
     "away_pts": 114.0,
-    "home_pts": 105.5,
+    "home_pts": 104.5,
     "tags": [
-     "Highest total"
+     "Highest total",
+     "Blowout risk"
     ],
     "teams": {
      "SAS": {
-      "out": [],
+      "out": [
+       {
+        "player": "Luke Kornet",
+        "min": 16.0
+       }
+      ],
       "q": []
      },
      "MEM": {
@@ -68,6 +74,10 @@
         "min": 28.0
        },
        {
+        "player": "Ty Jerome",
+        "min": 27.3
+       },
+       {
         "player": "Gregory Jackson",
         "min": 12.7
        }
@@ -75,28 +85,79 @@
       "q": [
        {
         "player": "Cedric Coward",
-        "min": 27.2
-       },
-       {
-        "player": "Ty Jerome",
-        "min": 25.3
+        "min": 30.4
        },
        {
         "player": "Jerami Grant",
-        "min": 18.9
+        "min": 17.0
        },
        {
         "player": "Scotty Pippen Jr.",
-        "min": 15.3
+        "min": 12.8
        }
       ]
      }
     },
-    "key": "Cameron Boozer is out, so Kris Murray should play more than usual."
+    "key": "Cameron Boozer and Ty Jerome are out, so Kris Murray should play more than usual."
    }
   ],
-  "changed": [],
-  "chg": [],
+  "changed": [
+   {
+    "player": "Ty Jerome",
+    "team": "MEM",
+    "status": "Out",
+    "was": "Questionable",
+    "why": "Right Hamstring Strain",
+    "time": "1:53 PM"
+   },
+   {
+    "player": "Luke Kornet",
+    "team": "SAS",
+    "status": "Out",
+    "was": "",
+    "why": "Personal Reasons",
+    "time": "1:53 PM"
+   }
+  ],
+  "chg": [
+   {
+    "key": "Ty Jerome",
+    "team": "MEM",
+    "head": "Ty Jerome OUT",
+    "st": "Out",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Cam Spencer",
+      "salary": 5600,
+      "much": "+10.7 DK without him (5 games)"
+     },
+     {
+      "player": "Taylor Hendricks",
+      "salary": 3800,
+      "much": "+7.2 DK without him (5 games)"
+     }
+    ],
+    "time": "1:53 PM",
+    "size": 35.9
+   },
+   {
+    "key": "Luke Kornet",
+    "team": "SAS",
+    "head": "Luke Kornet OUT",
+    "st": "Out",
+    "act": "Play",
+    "names": [
+     {
+      "player": "Harrison Barnes",
+      "salary": 3000,
+      "much": "+1.7 DK projected vs. last 3"
+     }
+    ],
+    "time": "1:53 PM",
+    "size": 11.7
+   }
+  ],
   "sits": [
    {
     "team": "ATL",
@@ -130,7 +191,7 @@
       "much": "+5.0 DK without them (8 games)",
       "score": 5.0,
       "min": 18.1,
-      "dk": 18.8,
+      "dk": 18.7,
       "avg": 14.8
      }
     ],
@@ -147,19 +208,25 @@
       "min": 28.0,
       "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
       "new": false
+     },
+     {
+      "player": "Ty Jerome",
+      "min": 27.3,
+      "note": "Ty Jerome was moved from questionable to out for tonight (right hamstring strain) on the NBA's 01:45 PM injury report. He had averaged 27 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+      "new": true
      }
     ],
-    "new": false,
-    "lost": 28.0,
+    "new": true,
+    "lost": 55.3,
     "benefits": [
      {
       "player": "Kris Murray",
       "salary": 4200,
       "why": "started 7 of 8",
-      "much": "+15.4 DK without him (8 games)",
+      "much": "+15.4 DK without them (8 games)",
       "score": 15.4,
-      "min": 25.8,
-      "dk": 18.6,
+      "min": 27.9,
+      "dk": 20.1,
       "avg": 12.4
      }
     ],
@@ -205,13 +272,13 @@
     "why": "Jordan Walsh has started Boston's last three games, playing 17 to 19 minutes, after missing games in late November."
    },
    {
-    "player": "Ty Jerome",
-    "team": "MEM",
-    "kind": "cold",
-    "last": 27.6,
-    "before": 37.4,
-    "n": 16,
-    "why": "Ty Jerome missed four games in mid-November with a hip issue, and he has not reached 30 minutes in any game since he returned on 11/21, playing between 25 and 29 minutes every night while keeping his starting spot."
+    "player": "Stephon Castle",
+    "team": "SAS",
+    "kind": "hot",
+    "last": 45.8,
+    "before": 36.2,
+    "n": 20,
+    "why": "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter."
    }
   ],
   "minutes": [
@@ -262,35 +329,43 @@
   ],
   "chalk": [
    {
+    "player": "Cam Spencer",
+    "team": "MEM",
+    "own": 38.0,
+    "dk": 32.2,
+    "salary": 5600
+   },
+   {
+    "player": "Zach Edey",
+    "team": "MEM",
+    "own": 36.7,
+    "dk": 23.1,
+    "salary": 4600
+   },
+   {
     "player": "Dylan Harper",
     "team": "SAS",
-    "own": 38.1,
-    "dk": 31.8,
+    "own": 36.5,
+    "dk": 32.7,
     "salary": 7000
    },
    {
-    "player": "Payton Pritchard",
-    "team": "BOS",
-    "own": 37.7,
-    "dk": 26.6,
-    "salary": 5000
-   },
-   {
-    "player": "Paul George",
-    "team": "BOS",
-    "own": 36.7,
-    "dk": 35.9,
-    "salary": 7500
-   },
-   {
-    "player": "Aaron Wiggins",
-    "team": "ATL",
-    "own": 36.5,
-    "dk": 25.8,
-    "salary": 4500
+    "player": "Taylor Hendricks",
+    "team": "MEM",
+    "own": 35.2,
+    "dk": 23.4,
+    "salary": 3800
    }
   ],
-  "leverage": [],
+  "leverage": [
+   {
+    "player": "Julian Champagnie",
+    "team": "SAS",
+    "own": 9.8,
+    "dk": 24.2,
+    "salary": 4700
+   }
+  ],
   "last": {
    "date": "2026-12-07",
    "top": [
@@ -381,8 +456,8 @@
    ]
   },
   "injuries": {
-   "report": "12:45 PM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_12_45PM.pdf",
+   "report": "01:45 PM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_45PM.pdf",
    "pending": [],
    "rows": [
     {
@@ -422,11 +497,103 @@
        "player": "Jalen Johnson",
        "salary": 8700,
        "why": "subs in for him 17 of 52 times",
-       "much": "+6.7 DK projected vs. last 3",
-       "score": 6.700000000000003,
+       "much": "+6.6 DK projected vs. last 3",
+       "score": 6.600000000000001,
        "min": 38.3,
-       "dk": 50.7,
+       "dk": 50.6,
        "avg": 44.8
+      }
+     ],
+     "estimate": false
+    },
+    {
+     "last": {
+      "date": "2026-12-05",
+      "dk": 23.8,
+      "min": 27,
+      "opp": "POR",
+      "ha": "@",
+      "res": "W",
+      "score": "102-88"
+     },
+     "game": "SAS at MEM",
+     "time": "2026-12-09T02:30Z",
+     "team": "MEM",
+     "player": "Ty Jerome",
+     "status": "Out",
+     "reason": "Right Hamstring Strain",
+     "new": true,
+     "was": "Questionable",
+     "known": true,
+     "changed_at": "1:53 PM",
+     "salary": 7700,
+     "min": 27.3,
+     "benefits": [
+      {
+       "player": "Cam Spencer",
+       "salary": 5600,
+       "why": "started 5 of 5",
+       "much": "+10.7 DK without him (5 games)",
+       "score": 10.7,
+       "min": 27.9,
+       "dk": 32.2,
+       "avg": 27.3
+      },
+      {
+       "player": "Taylor Hendricks",
+       "salary": 3800,
+       "why": "about 19 minutes either way, but more DK per minute without him",
+       "much": "+7.2 DK without him (5 games)",
+       "score": 7.2,
+       "min": 25.2,
+       "dk": 23.4,
+       "avg": 16.2
+      },
+      {
+       "player": "Olivier-Maxence Prosper",
+       "salary": 3500,
+       "why": "16 minutes, up from 11",
+       "much": "+6.6 DK without him (5 games)",
+       "score": 6.6,
+       "min": 14.7,
+       "dk": 11.7,
+       "avg": 9.3
+      }
+     ],
+     "estimate": false
+    },
+    {
+     "last": {
+      "date": "2026-12-04",
+      "dk": 6.5,
+      "min": 12,
+      "opp": "DAL",
+      "ha": "@",
+      "res": "W",
+      "score": "129-124"
+     },
+     "game": "SAS at MEM",
+     "time": "2026-12-09T02:30Z",
+     "team": "SAS",
+     "player": "Luke Kornet",
+     "status": "Out",
+     "reason": "Personal Reasons",
+     "new": true,
+     "was": "",
+     "known": true,
+     "changed_at": "1:53 PM",
+     "salary": 3500,
+     "min": 16.0,
+     "benefits": [
+      {
+       "player": "Harrison Barnes",
+       "salary": 3000,
+       "why": "projected 16 minutes tonight, up from 10",
+       "much": "+1.7 DK projected vs. last 3",
+       "score": 1.6833333333333327,
+       "min": 15.7,
+       "dk": 9.6,
+       "avg": 8.3
       }
      ],
      "estimate": false
@@ -460,8 +627,8 @@
        "why": "about 22 minutes either way, but more DK per minute without him",
        "much": "+10.9 DK without him (1 game)",
        "score": 10.9,
-       "min": 17.6,
-       "dk": 18.5,
+       "min": 22.1,
+       "dk": 23.1,
        "avg": 20.7
       },
       {
@@ -470,65 +637,9 @@
        "why": "about 25 minutes either way, but more DK per minute without him",
        "much": "+8.7 DK without him (1 game)",
        "score": 8.7,
-       "min": 23.5,
-       "dk": 18.3,
+       "min": 27.0,
+       "dk": 20.9,
        "avg": 19.6
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-12-05",
-      "dk": 23.8,
-      "min": 27,
-      "opp": "POR",
-      "ha": "@",
-      "res": "W",
-      "score": "102-88"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Ty Jerome",
-     "status": "Questionable",
-     "reason": "",
-     "new": true,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": 7700,
-     "min": 27.3,
-     "benefits": [
-      {
-       "player": "Cam Spencer",
-       "salary": 5600,
-       "why": "started 5 of 5",
-       "much": "+10.7 DK without him (5 games)",
-       "score": 10.7,
-       "min": 25.2,
-       "dk": 29.1,
-       "avg": 27.3
-      },
-      {
-       "player": "Taylor Hendricks",
-       "salary": 3800,
-       "why": "about 19 minutes either way, but more DK per minute without him",
-       "much": "+7.2 DK without him (5 games)",
-       "score": 7.2,
-       "min": 21.0,
-       "dk": 19.5,
-       "avg": 16.2
-      },
-      {
-       "player": "Olivier-Maxence Prosper",
-       "salary": 3500,
-       "why": "16 minutes, up from 11",
-       "much": "+6.6 DK without him (5 games)",
-       "score": 6.6,
-       "min": 12.2,
-       "dk": 9.7,
-       "avg": 9.3
       }
      ],
      "estimate": false
@@ -562,8 +673,8 @@
        "why": "started 7 of 9",
        "much": "+16.1 DK without him (9 games)",
        "score": 16.1,
-       "min": 25.8,
-       "dk": 18.6,
+       "min": 27.9,
+       "dk": 20.1,
        "avg": 12.4
       },
       {
@@ -572,8 +683,8 @@
        "why": "28 minutes, up from 22",
        "much": "+5.5 DK without him (9 games)",
        "score": 5.5,
-       "min": 25.2,
-       "dk": 29.1,
+       "min": 27.9,
+       "dk": 32.2,
        "avg": 27.3
       }
      ],
@@ -594,7 +705,7 @@
      "team": "MEM",
      "player": "Scotty Pippen Jr.",
      "status": "Questionable",
-     "reason": "",
+     "reason": "Lumbar Disc",
      "new": true,
      "was": "Out",
      "known": true,
@@ -608,8 +719,8 @@
        "why": "19 minutes, up from 5",
        "much": "+16.7 DK without him (17 games)",
        "score": 16.7,
-       "min": 21.0,
-       "dk": 19.5,
+       "min": 25.2,
+       "dk": 23.4,
        "avg": 16.2
       },
       {
@@ -618,8 +729,8 @@
        "why": "18 minutes, up from 8",
        "much": "+9.1 DK without him (18 games)",
        "score": 9.1,
-       "min": 25.8,
-       "dk": 18.6,
+       "min": 27.9,
+       "dk": 20.1,
        "avg": 12.4
       },
       {
@@ -628,8 +739,8 @@
        "why": "26 minutes, up from 18",
        "much": "+9.0 DK without him (19 games)",
        "score": 9.0,
-       "min": 25.2,
-       "dk": 29.1,
+       "min": 27.9,
+       "dk": 32.2,
        "avg": 27.3
       }
      ],
@@ -665,7 +776,7 @@
        "much": "+5.0 DK without him (8 games)",
        "score": 5.0,
        "min": 18.1,
-       "dk": 18.8,
+       "dk": 18.7,
        "avg": 14.8
       }
      ],
@@ -701,7 +812,7 @@
        "much": "+7.3 DK without him (16 games)",
        "score": 7.3,
        "min": 38.3,
-       "dk": 50.7,
+       "dk": 50.6,
        "avg": 44.8
       },
       {
@@ -711,7 +822,7 @@
        "much": "+6.8 DK without him (10 games)",
        "score": 6.8,
        "min": 18.1,
-       "dk": 18.8,
+       "dk": 18.7,
        "avg": 14.8
       },
       {
@@ -756,8 +867,8 @@
        "why": "started 7 of 8",
        "much": "+15.4 DK without him (8 games)",
        "score": 15.4,
-       "min": 25.8,
-       "dk": 18.6,
+       "min": 27.9,
+       "dk": 20.1,
        "avg": 12.4
       }
      ],
@@ -792,8 +903,8 @@
        "why": "started 7 of 12",
        "much": "+8.4 DK without him (12 games)",
        "score": 8.4,
-       "min": 25.8,
-       "dk": 18.6,
+       "min": 27.9,
+       "dk": 20.1,
        "avg": 12.4
       },
       {
@@ -802,8 +913,8 @@
        "why": "27 minutes, up from 21",
        "much": "+5.0 DK without him (12 games)",
        "score": 5.0,
-       "min": 25.2,
-       "dk": 29.1,
+       "min": 27.9,
+       "dk": 32.2,
        "avg": 27.3
       }
      ],
@@ -6250,13 +6361,13 @@
    "Ty Jerome",
    "2026-12-08",
    "injury",
-   "Ty Jerome is questionable for Tuesday's semifinal against San Antonio with right hamstring soreness, a new issue since he was not on the injury report for the 12/5 quarterfinal."
+   "Ty Jerome was moved from questionable to out for tonight (right hamstring strain) on the NBA's 01:45 PM injury report. He had averaged 27 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
   ],
   [
    "Ty Jerome",
    "2026-12-08",
    "news",
-   "He is questionable tonight vs SAS."
+   "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits."
   ],
   [
    "Tyler Herro",
@@ -6636,7 +6747,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 13 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Great Toe Surgery (NBA injury report, 01:45 PM)",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -6646,7 +6757,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "Missed his team's last 8 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "McCollum has not played since 11/15. Dan Besbris said McCollum is probably about two weeks away from returning.",
    "source": "DB-1207"
   },
@@ -6686,7 +6797,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -6726,7 +6837,7 @@
    "role": "Bench (G)",
    "minutes": "23 avg last 5; 4 on Friday 12/4",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1208"
   },
@@ -6736,7 +6847,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Foot Fracture (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Foot Fracture (NBA injury report, 01:45 PM)",
    "note": "Mouhamed Gueye is ruled out for Atlanta's 12/8 semifinal with a left foot fracture. The show listed him among the players out for the semifinals.",
    "source": "LO-1207b"
   },
@@ -9036,7 +9147,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 8 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
    "source": "LO-1207b"
   },
@@ -9046,7 +9157,7 @@
    "role": "Starter (F)",
    "minutes": "30 avg last 5; 28 on Saturday 12/5",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Questionable: Right Calf Soreness (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Right Calf Soreness (NBA injury report, 01:45 PM)",
    "note": "Cedric Coward is questionable with right calf soreness. He has started every recent game at 28 to 32 minutes, so his status shapes the whole Memphis wing rotation.",
    "source": "WEB-1208"
   },
@@ -9056,7 +9167,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 11 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -9106,7 +9217,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Questionable: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities. A return would eat into the minutes Kris Murray and Taylor Hendricks have been getting.",
    "source": "WEB-1208"
   },
@@ -9116,7 +9227,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 5 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 12:45 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -9166,7 +9277,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -9176,7 +9287,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 19 games; before that 16 avg last 5; 14 on Thursday 10/29",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Lumbar Disc (NBA injury report, 01:45 PM)",
    "note": "Scotty Pippen Jr. is listed as questionable for 12/8 and has not appeared in a box score since 10/29. The show said his return would mostly affect Jahmai Mashack and Javon Small rather than Ty Jerome or Cam Spencer.",
    "source": "LO-1208"
   },
@@ -9196,9 +9307,9 @@
    "role": "Starter (G)",
    "minutes": "27 avg last 5; 27 on Saturday 12/5",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 12:45 PM)",
-   "note": "He is questionable tonight vs SAS.",
-   "source": "AUTO-1208"
+   "status": "Out: Right Hamstring Strain (NBA injury report, 01:45 PM)",
+   "note": "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits.",
+   "source": "WEB-1208"
   },
   {
    "player": "Zach Edey",
@@ -11166,7 +11277,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -11206,7 +11317,7 @@
    "role": "Started 1 of last 5 (C)",
    "minutes": "14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
-   "status": "Not on today's injury report",
+   "status": "Out: Personal Reasons (NBA injury report, 01:45 PM)",
    "note": "Luke Kornet is back in a backup center role for San Antonio, playing 12 to 13 minutes in his last two games. The show said he offers little in that role beyond field goal percentage and a possible block or two.",
    "source": "LO-1207b"
   },
@@ -11246,7 +11357,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "Tobias Harris is ruled out for San Antonio's 12/8 semifinal with a left calf strain. The show said he may return later this week.",
    "source": "LO-1207b"
   },
@@ -12114,25 +12225,25 @@
   },
   {
    "team": "MEM",
-   "starters": "Cedric Coward (29), Kris Murray (17), Ty Jerome (29), Jaylen Wells (26), Zach Edey (20)",
-   "bench": "Cam Spencer (24), Taylor Hendricks (18), Isaiah Stewart (19), Jahmai Mashack (12), Javon Small (19), Olivier-Maxence Prosper (12)",
+   "starters": "Cedric Coward (29), Kris Murray (17), Jaylen Wells (26), Zach Edey (20), Isaiah Stewart (19)",
+   "bench": "Cam Spencer (24), Taylor Hendricks (18), Jahmai Mashack (12), Javon Small (19), Olivier-Maxence Prosper (12)",
    "backup_c": "Isaiah Stewart",
    "coach": "Tuomas Iisalo",
    "notes": "Boozer is expected to start and could lead the team in assists.",
    "source": "LO-1019b",
-   "out": "Cameron Boozer, GG Jackson, Karim Lopez",
+   "out": "Cameron Boozer, GG Jackson, Karim Lopez, Ty Jerome",
    "depth_through": "2026-12-05",
    "games": 24
   },
   {
    "team": "SAS",
    "starters": "De'Aaron Fox (30), Devin Vassell (31), Victor Wembanyama (31), Stephon Castle (31), Dylan Harper (31)",
-   "bench": "Julian Champagnie (28), Carter Bryant (13), Keldon Johnson (24), Luke Kornet (15), Harrison Barnes (14), Jordan McLaughlin (10), Tarris Reed Jr. (7)",
-   "backup_c": "Luke Kornet",
+   "bench": "Julian Champagnie (28), Carter Bryant (13), Keldon Johnson (24), Harrison Barnes (14), Jordan McLaughlin (10), Tarris Reed Jr. (7)",
+   "backup_c": "Tarris Reed Jr.",
    "coach": "Mitch Johnson",
    "notes": "Jayden Quaintance is out most of the season after knee surgery.",
    "source": "LO-1019b",
-   "out": "",
+   "out": "Luke Kornet",
    "depth_through": "2026-12-04",
    "games": 24
   },
@@ -12190,7 +12301,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 13 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Great Toe Surgery (NBA injury report, 01:45 PM)",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -12200,7 +12311,7 @@
    "role": "Started 1 of last 5 (G)",
    "minutes": "Missed his team's last 8 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "McCollum has not played since 11/15. Dan Besbris said McCollum is probably about two weeks away from returning.",
    "source": "DB-1207"
   },
@@ -12240,7 +12351,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -12280,7 +12391,7 @@
    "role": "Bench (G)",
    "minutes": "23 avg last 5; 4 on Friday 12/4",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1208"
   },
@@ -12290,7 +12401,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Foot Fracture (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Foot Fracture (NBA injury report, 01:45 PM)",
    "note": "Mouhamed Gueye is ruled out for Atlanta's 12/8 semifinal with a left foot fracture. The show listed him among the players out for the semifinals.",
    "source": "LO-1207b"
   },
@@ -14590,7 +14701,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last 8 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
    "source": "LO-1207b"
   },
@@ -14600,7 +14711,7 @@
    "role": "Starter (F)",
    "minutes": "30 avg last 5; 28 on Saturday 12/5",
    "usage": "27% (our estimate, last 5 games)",
-   "status": "Questionable: Right Calf Soreness (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Right Calf Soreness (NBA injury report, 01:45 PM)",
    "note": "Cedric Coward is questionable with right calf soreness. He has started every recent game at 28 to 32 minutes, so his status shapes the whole Memphis wing rotation.",
    "source": "WEB-1208"
   },
@@ -14610,7 +14721,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 11 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 12:45 PM)",
+   "status": "Out (NBA injury report, 01:45 PM)",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -14660,7 +14771,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 8 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Questionable: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities. A return would eat into the minutes Kris Murray and Taylor Hendricks have been getting.",
    "source": "WEB-1208"
   },
@@ -14670,7 +14781,7 @@
    "role": "Bench (F)",
    "minutes": "Missed his team's last 5 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 12:45 PM)",
+   "status": "Out: G League - On Assignment (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -14720,7 +14831,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -14730,7 +14841,7 @@
    "role": "Bench (G)",
    "minutes": "Missed his team's last 19 games; before that 16 avg last 5; 14 on Thursday 10/29",
    "usage": "20% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 12:45 PM)",
+   "status": "Questionable: Lumbar Disc (NBA injury report, 01:45 PM)",
    "note": "Scotty Pippen Jr. is listed as questionable for 12/8 and has not appeared in a box score since 10/29. The show said his return would mostly affect Jahmai Mashack and Javon Small rather than Ty Jerome or Cam Spencer.",
    "source": "LO-1208"
   },
@@ -14750,9 +14861,9 @@
    "role": "Starter (G)",
    "minutes": "27 avg last 5; 27 on Saturday 12/5",
    "usage": "30% (our estimate, last 5 games)",
-   "status": "Questionable (NBA injury report, 12:45 PM)",
-   "note": "He is questionable tonight vs SAS.",
-   "source": "AUTO-1208"
+   "status": "Out: Right Hamstring Strain (NBA injury report, 01:45 PM)",
+   "note": "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits.",
+   "source": "WEB-1208"
   },
   {
    "player": "Zach Edey",
@@ -16720,7 +16831,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 12:45 PM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 01:45 PM)",
    "note": "",
    "source": ""
   },
@@ -16760,7 +16871,7 @@
    "role": "Started 1 of last 5 (C)",
    "minutes": "14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
-   "status": "Not on today's injury report",
+   "status": "Out: Personal Reasons (NBA injury report, 01:45 PM)",
    "note": "Luke Kornet is back in a backup center role for San Antonio, playing 12 to 13 minutes in his last two games. The show said he offers little in that role beyond field goal percentage and a possible block or two.",
    "source": "LO-1207b"
   },
@@ -16800,7 +16911,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 12:45 PM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 01:45 PM)",
    "note": "Tobias Harris is ruled out for San Antonio's 12/8 semifinal with a left calf strain. The show said he may return later this week.",
    "source": "LO-1207b"
   },
