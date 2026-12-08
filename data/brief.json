@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "updated": "6:56 PM ET",
+ "updated": "7:03 PM ET",
  "games": 4,
  "pending": [],
  "first_report": "3:19 AM",
@@ -98,12 +98,7 @@
        "min": 14.3
       }
      ],
-     "q": [
-      {
-       "player": "Stephen Curry",
-       "min": 27.4
-      }
-     ]
+     "q": []
     },
     "NOP": {
      "out": [
@@ -166,6 +161,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Oblique Tear",
+   "time": "7:03 PM"
+  },
   {
    "player": "Jaylin Sellers",
    "team": "CHI",
@@ -237,14 +240,6 @@
    "was": "Questionable",
    "why": "Left Toe Soreness",
    "time": "5:33 PM"
-  },
-  {
-   "player": "Egor Demin",
-   "team": "BKN",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Back Stiffness",
-   "time": "1:54 PM"
   }
  ],
  "chg": [
@@ -268,6 +263,27 @@
    ],
    "time": "6:03 PM",
    "size": 56.2
+  },
+  {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Curry CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "De'Anthony Melton",
+     "salary": 5600,
+     "much": "+9.1 DK without Curry"
+    },
+    {
+     "player": "Charles Bassey",
+     "salary": 5300,
+     "much": "+8.5 DK without Curry"
+    }
+   ],
+   "time": "7:03 PM",
+   "size": 41.6
   },
   {
    "key": "RJ Barrett",
@@ -776,21 +792,21 @@
   {
    "player": "Jakob Poeltl",
    "team": "TOR",
-   "own": 1.3,
+   "own": 1.2,
    "dk": 31.9,
    "salary": 6200
   },
   {
    "player": "Nicolas Claxton",
    "team": "CHI",
-   "own": 1.3,
+   "own": 1.2,
    "dk": 22.4,
    "salary": 4400
   },
   {
    "player": "Allen Graves",
    "team": "TOR",
-   "own": 1.3,
+   "own": 1.2,
    "dk": 26.1,
    "salary": 5200
   }
@@ -884,8 +900,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -908,7 +924,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "6:03 PM",
-    "salary": 11200,
+    "salary": null,
     "min": 32.7,
     "benefits": [
      {
@@ -964,7 +980,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 18.0,
     "benefits": [
      {
@@ -1045,7 +1061,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "6:03 PM",
-    "salary": 8000,
+    "salary": null,
     "min": 37.7,
     "benefits": [
      {
@@ -1101,7 +1117,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3200,
+    "salary": null,
     "min": 8.7,
     "benefits": [],
     "estimate": false
@@ -1384,46 +1400,15 @@
     "time": "2026-12-08T01:00Z",
     "team": "GSW",
     "player": "Stephen Curry",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Right Oblique Tear",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:03 PM",
     "salary": 8200,
     "min": 21.0,
-    "benefits": [
-     {
-      "player": "De'Anthony Melton",
-      "salary": 5600,
-      "why": "started 8 of 11",
-      "much": "+9.1 DK without him (11 games)",
-      "score": 9.1,
-      "min": 23.6,
-      "dk": 23.8,
-      "avg": 23.6
-     },
-     {
-      "player": "Charles Bassey",
-      "salary": 5300,
-      "why": "started 8 of 11",
-      "much": "+8.5 DK without him (11 games)",
-      "score": 8.5,
-      "min": 19.2,
-      "dk": 23.1,
-      "avg": 20.8
-     },
-     {
-      "player": "Brandon Williams",
-      "salary": 4000,
-      "why": "18 minutes, up from 14",
-      "much": "+7.8 DK without him (6 games)",
-      "score": 7.8,
-      "min": 13.8,
-      "dk": 15.8,
-      "avg": 18.8
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1496,7 +1481,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 12.0,
     "benefits": [
      {
@@ -1542,7 +1527,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 7800,
+    "salary": null,
     "min": 26.0,
     "benefits": [
      {
