@@ -2,7 +2,12 @@
  "date": "2026-12-08",
  "updated": "9:25 PM ET",
  "games": 2,
- "pending": [],
+ "pending": [
+  "ATL",
+  "BOS",
+  "MEM",
+  "SAS"
+ ],
  "first_report": "12:07 AM",
  "cards": [
   {
@@ -136,27 +141,6 @@
  ],
  "chg": [
   {
-   "key": "Ty Jerome",
-   "team": "MEM",
-   "head": "Ty Jerome OUT",
-   "st": "Out",
-   "act": "Play",
-   "names": [
-    {
-     "player": "Cam Spencer",
-     "salary": 5600,
-     "much": "+10.7 DK without him (5 games)"
-    },
-    {
-     "player": "Javon Small",
-     "salary": 3800,
-     "much": "+10.4 DK without him (5 games)"
-    }
-   ],
-   "time": "1:53 PM",
-   "size": 35.9
-  },
-  {
    "key": "MEM",
    "team": "MEM",
    "head": "Coward CLEARED",
@@ -176,43 +160,6 @@
    ],
    "time": "8:48 PM",
    "size": 34.6
-  },
-  {
-   "key": "Jerami Grant",
-   "team": "MEM",
-   "head": "Jerami Grant OUT",
-   "st": "Out",
-   "act": "Play",
-   "names": [
-    {
-     "player": "Kris Murray",
-     "salary": 4200,
-     "much": "+16.1 DK without him (9 games)"
-    },
-    {
-     "player": "Cam Spencer",
-     "salary": 5600,
-     "much": "+5.5 DK without him (9 games)"
-    }
-   ],
-   "time": "8:48 PM",
-   "size": 18.4
-  },
-  {
-   "key": "Luke Kornet",
-   "team": "SAS",
-   "head": "Luke Kornet OUT",
-   "st": "Out",
-   "act": "Play",
-   "names": [
-    {
-     "player": "Harrison Barnes",
-     "salary": 3000,
-     "much": "+3.7 DK projected vs. last 3"
-    }
-   ],
-   "time": "1:53 PM",
-   "size": 11.7
   }
  ],
  "sits": [
@@ -222,19 +169,19 @@
     {
      "player": "Cameron Boozer",
      "min": 28.0,
-     "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
+     "note": "Ruled out tonight.",
      "new": false
     },
     {
      "player": "Ty Jerome",
      "min": 27.3,
-     "note": "Ty Jerome was questionable for the 12/8 Cup semifinal during the show and is now listed out with a right hamstring strain in the site's injury data. He has not scored 20 points since 11/23, and the show said Cam Spencer and Cedric Coward become better plays if he sits.",
+     "note": "Ruled out tonight (right hamstring strain).",
      "new": true
     },
     {
      "player": "Jerami Grant",
      "min": 16.0,
-     "note": "Jerami Grant was moved from questionable to out for tonight (left calf strain) on the NBA's 08:45 PM injury report. He had averaged 19 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "note": "Ruled out tonight (left calf strain).",
      "new": true
     }
    ],
@@ -249,7 +196,7 @@
      "score": 15.4,
      "min": 26.9,
      "dk": 20.3,
-     "avg": 12.4
+     "avg": 12.2
     }
    ],
    "split_of": [
@@ -268,8 +215,8 @@
     {
      "player": "Luguentz Dort",
      "min": 20.0,
-     "note": "Luguentz Dort left Atlanta's 12/4 game after only 4 minutes and is ruled out for the 12/8 NBA Cup semifinal against Boston. The show said his absence really changes up the Atlanta rotation and helps the Payton Pritchard side of the Boston matchup a little.",
-     "new": true
+     "note": "Ruled out tonight.",
+     "new": false
     },
     {
      "player": "Asa Newell",
@@ -278,7 +225,7 @@
      "new": false
     }
    ],
-   "new": true,
+   "new": false,
    "lost": 64.0,
    "benefits": [
     {
@@ -289,7 +236,7 @@
      "score": 5.0,
      "min": 18.1,
      "dk": 18.8,
-     "avg": 14.8
+     "avg": 15.3
     }
    ],
    "split_of": [
@@ -323,7 +270,7 @@
    "last": 23.1,
    "before": 10.5,
    "n": 17,
-   "why": "Murray has started and played 27 to 33 minutes in each of his last seven games."
+   "why": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games."
   },
   {
    "player": "Jordan Walsh",
@@ -341,7 +288,7 @@
    "last": 45.8,
    "before": 36.2,
    "n": 20,
-   "why": "Castle has played 31 to 36 minutes in each of his last five games, and the show expects more than his 33-minute projection in the NBA Cup semifinal."
+   "why": "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter."
   }
  ],
  "minutes": [
@@ -352,7 +299,7 @@
    "last": 29.0,
    "before": 15.2,
    "n": 17,
-   "why": "Murray has started and played 27 to 33 minutes in each of his last seven games."
+   "why": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games."
   },
   {
    "player": "Carter Bryant",
@@ -378,7 +325,7 @@
    "last": 29.0,
    "before": 23.3,
    "n": 21,
-   "why": "Ty Jerome (right hamstring strain) and Cameron Boozer are both ruled out for 12/8, and the show called Spencer the top play on the slate at $5,600."
+   "why": "Cam Spencer has come off the bench but outplayed starter Ty Jerome again on 12/5, and he played 32 minutes to Jerome's 27."
   },
   {
    "player": "Sam Hauser",
@@ -510,470 +457,15 @@
   ]
  },
  "injuries": {
-  "report": "09:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_15PM.pdf",
-  "pending": [],
-  "rows": [
-   {
-    "last": {
-     "date": "2026-12-04",
-     "dk": 3.5,
-     "min": 4,
-     "opp": "PHI",
-     "ha": "vs",
-     "res": "W",
-     "score": "107-98"
-    },
-    "game": "BOS at ATL",
-    "time": "2026-12-09T00:00Z",
-    "team": "ATL",
-    "player": "Luguentz Dort",
-    "status": "Out",
-    "reason": "",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 20.0,
-    "benefits": [
-     {
-      "player": "Dyson Daniels",
-      "salary": 7100,
-      "why": "subs in for him 9 of 52 times",
-      "much": "+7.0 DK projected vs. last 3",
-      "score": 6.983333333333334,
-      "min": 37.7,
-      "dk": 39.9,
-      "avg": 34.6
-     },
-     {
-      "player": "Jalen Johnson",
-      "salary": 8700,
-      "why": "subs in for him 17 of 52 times",
-      "much": "+6.6 DK projected vs. last 3",
-      "score": 6.600000000000001,
-      "min": 38.3,
-      "dk": 50.6,
-      "avg": 44.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-05",
-     "dk": 23.8,
-     "min": 27,
-     "opp": "POR",
-     "ha": "@",
-     "res": "W",
-     "score": "102-88"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Ty Jerome",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "1:53 PM",
-    "salary": null,
-    "min": 27.3,
-    "benefits": [
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "why": "started 5 of 5",
-      "much": "+10.7 DK without him (5 games)",
-      "score": 10.7,
-      "min": 26.9,
-      "dk": 33.3,
-      "avg": 27.3
-     },
-     {
-      "player": "Javon Small",
-      "salary": 3800,
-      "why": "25 minutes, up from 16",
-      "much": "+10.4 DK without him (5 games)",
-      "score": 10.4,
-      "min": 8.0,
-      "dk": 8.9,
-      "avg": 19.5
-     },
-     {
-      "player": "Taylor Hendricks",
-      "salary": 3800,
-      "why": "about 19 minutes either way, but more DK per minute without him",
-      "much": "+7.2 DK without him (5 games)",
-      "score": 7.2,
-      "min": 24.0,
-      "dk": 23.5,
-      "avg": 16.2
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-04",
-     "dk": 6.5,
-     "min": 12,
-     "opp": "DAL",
-     "ha": "@",
-     "res": "W",
-     "score": "129-124"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "SAS",
-    "player": "Luke Kornet",
-    "status": "Out",
-    "reason": "Personal Reasons",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "1:53 PM",
-    "salary": null,
-    "min": 16.0,
-    "benefits": [
-     {
-      "player": "Harrison Barnes",
-      "salary": 3000,
-      "why": "projected 19 minutes tonight, up from 10",
-      "much": "+3.7 DK projected vs. last 3",
-      "score": 3.6833333333333327,
-      "min": 18.8,
-      "dk": 11.6,
-      "avg": 8.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-19",
-     "dk": 3.0,
-     "min": 5,
-     "opp": "GSW",
-     "ha": "vs",
-     "res": "W",
-     "score": "126-98"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Jerami Grant",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "8:48 PM",
-    "salary": null,
-    "min": 16.0,
-    "benefits": [
-     {
-      "player": "Kris Murray",
-      "salary": 4200,
-      "why": "started 7 of 9",
-      "much": "+16.1 DK without him (9 games)",
-      "score": 16.1,
-      "min": 26.9,
-      "dk": 20.3,
-      "avg": 12.4
-     },
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "why": "28 minutes, up from 22",
-      "much": "+5.5 DK without him (9 games)",
-      "score": 5.5,
-      "min": 26.9,
-      "dk": 33.3,
-      "avg": 27.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-05",
-     "dk": 22.5,
-     "min": 28,
-     "opp": "POR",
-     "ha": "@",
-     "res": "W",
-     "score": "102-88"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Cedric Coward",
-    "status": "Available",
-    "reason": "Right Calf Soreness",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "8:48 PM",
-    "salary": 6900,
-    "min": 29.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-10-29",
-     "dk": 2.0,
-     "min": 14,
-     "opp": "POR",
-     "ha": "@",
-     "res": "W",
-     "score": "124-103"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Scotty Pippen Jr.",
-    "status": "Available",
-    "reason": "",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "8:48 PM",
-    "salary": 4300,
-    "min": 14.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-15",
-     "dk": 36.5,
-     "min": 30,
-     "opp": "MIL",
-     "ha": "@",
-     "res": "W",
-     "score": "113-106"
-    },
-    "game": "BOS at ATL",
-    "time": "2026-12-09T00:00Z",
-    "team": "ATL",
-    "player": "CJ McCollum",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 28.7,
-    "benefits": [
-     {
-      "player": "Corey Kispert",
-      "salary": 3600,
-      "why": "16 minutes, up from 11",
-      "much": "+5.0 DK without him (8 games)",
-      "score": 5.0,
-      "min": 18.1,
-      "dk": 18.8,
-      "avg": 14.8
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-04",
-     "dk": 9.8,
-     "min": 10,
-     "opp": "WAS",
-     "ha": "@",
-     "res": "W",
-     "score": "120-105"
-    },
-    "game": "BOS at ATL",
-    "time": "2026-12-09T00:00Z",
-    "team": "ATL",
-    "player": "Asa Newell",
-    "status": "Out",
-    "reason": "Left Great Toe Surgery",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 15.3,
-    "benefits": [
-     {
-      "player": "Jalen Johnson",
-      "salary": 8700,
-      "why": "35 minutes, up from 31",
-      "much": "+7.3 DK without him (16 games)",
-      "score": 7.3,
-      "min": 38.3,
-      "dk": 50.6,
-      "avg": 44.8
-     },
-     {
-      "player": "Corey Kispert",
-      "salary": 3600,
-      "why": "16 minutes, up from 8",
-      "much": "+6.8 DK without him (10 games)",
-      "score": 6.8,
-      "min": 18.1,
-      "dk": 18.8,
-      "avg": 14.8
-     },
-     {
-      "player": "Dyson Daniels",
-      "salary": 7100,
-      "why": "34 minutes, up from 29",
-      "much": "+6.0 DK without him (17 games)",
-      "score": 6.0,
-      "min": 37.7,
-      "dk": 39.9,
-      "avg": 34.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-19",
-     "dk": 31.5,
-     "min": 27,
-     "opp": "GSW",
-     "ha": "vs",
-     "res": "W",
-     "score": "126-98"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Cameron Boozer",
-    "status": "Out",
-    "reason": "",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 28.0,
-    "benefits": [
-     {
-      "player": "Kris Murray",
-      "salary": 4200,
-      "why": "started 7 of 8",
-      "much": "+15.4 DK without him (8 games)",
-      "score": 15.4,
-      "min": 26.9,
-      "dk": 20.3,
-      "avg": 12.4
-     },
-     {
-      "player": "Cedric Coward",
-      "salary": 6900,
-      "why": "scoring up to about 18 points a game (12/02)",
-      "much": "+7.6 DK projected vs. last 3",
-      "score": 7.583333333333332,
-      "min": 29.1,
-      "dk": 37.5,
-      "avg": 34.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-14",
-     "dk": 3.5,
-     "min": 3,
-     "opp": "BKN",
-     "ha": "vs",
-     "res": "W",
-     "score": "129-110"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "GG Jackson",
-    "status": "Out",
-    "reason": "",
-    "new": false,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": null,
-    "min": 12.7,
-    "benefits": [
-     {
-      "player": "Kris Murray",
-      "salary": 4200,
-      "why": "started 7 of 12",
-      "much": "+8.4 DK without him (12 games)",
-      "score": 8.4,
-      "min": 26.9,
-      "dk": 20.3,
-      "avg": 12.4
-     },
-     {
-      "player": "Jahmai Mashack",
-      "salary": 3700,
-      "why": "14 minutes, up from 3",
-      "much": "+6.6 DK without him (10 games)",
-      "score": 6.6,
-      "min": 17.0,
-      "dk": 10.9,
-      "avg": 7.2
-     },
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "why": "27 minutes, up from 21",
-      "much": "+5.0 DK without him (12 games)",
-      "score": 5.0,
-      "min": 26.9,
-      "dk": 33.3,
-      "avg": 27.3
-     }
-    ],
-    "estimate": false
-   }
+  "report": "02:00 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_00AM.pdf",
+  "pending": [
+   "ATL",
+   "BOS",
+   "MEM",
+   "SAS"
   ],
-  "minor": [
-   {
-    "player": "Rafael Castro",
-    "team": "ATL",
-    "status": "Out"
-   },
-   {
-    "player": "Mouhamed Gueye",
-    "team": "ATL",
-    "status": "Out"
-   },
-   {
-    "player": "Henri Veesaar",
-    "team": "ATL",
-    "status": "Out"
-   },
-   {
-    "player": "Tobias Harris",
-    "team": "SAS",
-    "status": "Out"
-   },
-   {
-    "player": "Jayden Quaintance",
-    "team": "SAS",
-    "status": "Out"
-   },
-   {
-    "player": "Richie Saunders",
-    "team": "MEM",
-    "status": "Out"
-   }
-  ]
+  "rows": [],
+  "minor": []
  }
 }

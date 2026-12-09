@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "brief": {
   "date": "2026-12-08",
   "updated": "9:25 PM ET",
   "games": 2,
-  "pending": [],
+  "pending": [
+   "ATL",
+   "BOS",
+   "MEM",
+   "SAS"
+  ],
   "first_report": "12:07 AM",
   "cards": [
    {
@@ -138,27 +143,6 @@
   ],
   "chg": [
    {
-    "key": "Ty Jerome",
-    "team": "MEM",
-    "head": "Ty Jerome OUT",
-    "st": "Out",
-    "act": "Play",
-    "names": [
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "much": "+10.7 DK without him (5 games)"
-     },
-     {
-      "player": "Javon Small",
-      "salary": 3800,
-      "much": "+10.4 DK without him (5 games)"
-     }
-    ],
-    "time": "1:53 PM",
-    "size": 35.9
-   },
-   {
     "key": "MEM",
     "team": "MEM",
     "head": "Coward CLEARED",
@@ -178,43 +162,6 @@
     ],
     "time": "8:48 PM",
     "size": 34.6
-   },
-   {
-    "key": "Jerami Grant",
-    "team": "MEM",
-    "head": "Jerami Grant OUT",
-    "st": "Out",
-    "act": "Play",
-    "names": [
-     {
-      "player": "Kris Murray",
-      "salary": 4200,
-      "much": "+16.1 DK without him (9 games)"
-     },
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "much": "+5.5 DK without him (9 games)"
-     }
-    ],
-    "time": "8:48 PM",
-    "size": 18.4
-   },
-   {
-    "key": "Luke Kornet",
-    "team": "SAS",
-    "head": "Luke Kornet OUT",
-    "st": "Out",
-    "act": "Play",
-    "names": [
-     {
-      "player": "Harrison Barnes",
-      "salary": 3000,
-      "much": "+3.7 DK projected vs. last 3"
-     }
-    ],
-    "time": "1:53 PM",
-    "size": 11.7
    }
   ],
   "sits": [
@@ -224,19 +171,19 @@
      {
       "player": "Cameron Boozer",
       "min": 28.0,
-      "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
+      "note": "Ruled out tonight.",
       "new": false
      },
      {
       "player": "Ty Jerome",
       "min": 27.3,
-      "note": "Ty Jerome was questionable for the 12/8 Cup semifinal during the show and is now listed out with a right hamstring strain in the site's injury data. He has not scored 20 points since 11/23, and the show said Cam Spencer and Cedric Coward become better plays if he sits.",
+      "note": "Ruled out tonight (right hamstring strain).",
       "new": true
      },
      {
       "player": "Jerami Grant",
       "min": 16.0,
-      "note": "Jerami Grant was moved from questionable to out for tonight (left calf strain) on the NBA's 08:45 PM injury report. He had averaged 19 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+      "note": "Ruled out tonight (left calf strain).",
       "new": true
      }
     ],
@@ -251,7 +198,7 @@
       "score": 15.4,
       "min": 26.9,
       "dk": 20.3,
-      "avg": 12.4
+      "avg": 12.2
      }
     ],
     "split_of": [
@@ -270,8 +217,8 @@
      {
       "player": "Luguentz Dort",
       "min": 20.0,
-      "note": "Luguentz Dort left Atlanta's 12/4 game after only 4 minutes and is ruled out for the 12/8 NBA Cup semifinal against Boston. The show said his absence really changes up the Atlanta rotation and helps the Payton Pritchard side of the Boston matchup a little.",
-      "new": true
+      "note": "Ruled out tonight.",
+      "new": false
      },
      {
       "player": "Asa Newell",
@@ -280,7 +227,7 @@
       "new": false
      }
     ],
-    "new": true,
+    "new": false,
     "lost": 64.0,
     "benefits": [
      {
@@ -291,7 +238,7 @@
       "score": 5.0,
       "min": 18.1,
       "dk": 18.8,
-      "avg": 14.8
+      "avg": 15.3
      }
     ],
     "split_of": [
@@ -325,7 +272,7 @@
     "last": 23.1,
     "before": 10.5,
     "n": 17,
-    "why": "Murray has started and played 27 to 33 minutes in each of his last seven games."
+    "why": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games."
    },
    {
     "player": "Jordan Walsh",
@@ -343,7 +290,7 @@
     "last": 45.8,
     "before": 36.2,
     "n": 20,
-    "why": "Castle has played 31 to 36 minutes in each of his last five games, and the show expects more than his 33-minute projection in the NBA Cup semifinal."
+    "why": "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter."
    }
   ],
   "minutes": [
@@ -354,7 +301,7 @@
     "last": 29.0,
     "before": 15.2,
     "n": 17,
-    "why": "Murray has started and played 27 to 33 minutes in each of his last seven games."
+    "why": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games."
    },
    {
     "player": "Carter Bryant",
@@ -380,7 +327,7 @@
     "last": 29.0,
     "before": 23.3,
     "n": 21,
-    "why": "Ty Jerome (right hamstring strain) and Cameron Boozer are both ruled out for 12/8, and the show called Spencer the top play on the slate at $5,600."
+    "why": "Cam Spencer has come off the bench but outplayed starter Ty Jerome again on 12/5, and he played 32 minutes to Jerome's 27."
    },
    {
     "player": "Sam Hauser",
@@ -512,471 +459,16 @@
    ]
   },
   "injuries": {
-   "report": "09:15 PM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_09_15PM.pdf",
-   "pending": [],
-   "rows": [
-    {
-     "last": {
-      "date": "2026-12-04",
-      "dk": 3.5,
-      "min": 4,
-      "opp": "PHI",
-      "ha": "vs",
-      "res": "W",
-      "score": "107-98"
-     },
-     "game": "BOS at ATL",
-     "time": "2026-12-09T00:00Z",
-     "team": "ATL",
-     "player": "Luguentz Dort",
-     "status": "Out",
-     "reason": "",
-     "new": true,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 20.0,
-     "benefits": [
-      {
-       "player": "Dyson Daniels",
-       "salary": 7100,
-       "why": "subs in for him 9 of 52 times",
-       "much": "+7.0 DK projected vs. last 3",
-       "score": 6.983333333333334,
-       "min": 37.7,
-       "dk": 39.9,
-       "avg": 34.6
-      },
-      {
-       "player": "Jalen Johnson",
-       "salary": 8700,
-       "why": "subs in for him 17 of 52 times",
-       "much": "+6.6 DK projected vs. last 3",
-       "score": 6.600000000000001,
-       "min": 38.3,
-       "dk": 50.6,
-       "avg": 44.8
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-12-05",
-      "dk": 23.8,
-      "min": 27,
-      "opp": "POR",
-      "ha": "@",
-      "res": "W",
-      "score": "102-88"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Ty Jerome",
-     "status": "Out",
-     "reason": "Right Hamstring Strain",
-     "new": true,
-     "was": "Questionable",
-     "known": true,
-     "changed_at": "1:53 PM",
-     "salary": null,
-     "min": 27.3,
-     "benefits": [
-      {
-       "player": "Cam Spencer",
-       "salary": 5600,
-       "why": "started 5 of 5",
-       "much": "+10.7 DK without him (5 games)",
-       "score": 10.7,
-       "min": 26.9,
-       "dk": 33.3,
-       "avg": 27.3
-      },
-      {
-       "player": "Javon Small",
-       "salary": 3800,
-       "why": "25 minutes, up from 16",
-       "much": "+10.4 DK without him (5 games)",
-       "score": 10.4,
-       "min": 8.0,
-       "dk": 8.9,
-       "avg": 19.5
-      },
-      {
-       "player": "Taylor Hendricks",
-       "salary": 3800,
-       "why": "about 19 minutes either way, but more DK per minute without him",
-       "much": "+7.2 DK without him (5 games)",
-       "score": 7.2,
-       "min": 24.0,
-       "dk": 23.5,
-       "avg": 16.2
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-12-04",
-      "dk": 6.5,
-      "min": 12,
-      "opp": "DAL",
-      "ha": "@",
-      "res": "W",
-      "score": "129-124"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "SAS",
-     "player": "Luke Kornet",
-     "status": "Out",
-     "reason": "Personal Reasons",
-     "new": true,
-     "was": "",
-     "known": true,
-     "changed_at": "1:53 PM",
-     "salary": null,
-     "min": 16.0,
-     "benefits": [
-      {
-       "player": "Harrison Barnes",
-       "salary": 3000,
-       "why": "projected 19 minutes tonight, up from 10",
-       "much": "+3.7 DK projected vs. last 3",
-       "score": 3.6833333333333327,
-       "min": 18.8,
-       "dk": 11.6,
-       "avg": 8.3
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-19",
-      "dk": 3.0,
-      "min": 5,
-      "opp": "GSW",
-      "ha": "vs",
-      "res": "W",
-      "score": "126-98"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Jerami Grant",
-     "status": "Out",
-     "reason": "Left Calf Strain",
-     "new": true,
-     "was": "Questionable",
-     "known": true,
-     "changed_at": "8:48 PM",
-     "salary": null,
-     "min": 16.0,
-     "benefits": [
-      {
-       "player": "Kris Murray",
-       "salary": 4200,
-       "why": "started 7 of 9",
-       "much": "+16.1 DK without him (9 games)",
-       "score": 16.1,
-       "min": 26.9,
-       "dk": 20.3,
-       "avg": 12.4
-      },
-      {
-       "player": "Cam Spencer",
-       "salary": 5600,
-       "why": "28 minutes, up from 22",
-       "much": "+5.5 DK without him (9 games)",
-       "score": 5.5,
-       "min": 26.9,
-       "dk": 33.3,
-       "avg": 27.3
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-12-05",
-      "dk": 22.5,
-      "min": 28,
-      "opp": "POR",
-      "ha": "@",
-      "res": "W",
-      "score": "102-88"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Cedric Coward",
-     "status": "Available",
-     "reason": "Right Calf Soreness",
-     "new": true,
-     "was": "Questionable",
-     "known": true,
-     "changed_at": "8:48 PM",
-     "salary": 6900,
-     "min": 29.7,
-     "benefits": [],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-10-29",
-      "dk": 2.0,
-      "min": 14,
-      "opp": "POR",
-      "ha": "@",
-      "res": "W",
-      "score": "124-103"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Scotty Pippen Jr.",
-     "status": "Available",
-     "reason": "",
-     "new": true,
-     "was": "Questionable",
-     "known": true,
-     "changed_at": "8:48 PM",
-     "salary": 4300,
-     "min": 14.7,
-     "benefits": [],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-15",
-      "dk": 36.5,
-      "min": 30,
-      "opp": "MIL",
-      "ha": "@",
-      "res": "W",
-      "score": "113-106"
-     },
-     "game": "BOS at ATL",
-     "time": "2026-12-09T00:00Z",
-     "team": "ATL",
-     "player": "CJ McCollum",
-     "status": "Out",
-     "reason": "Left Calf Strain",
-     "new": false,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 28.7,
-     "benefits": [
-      {
-       "player": "Corey Kispert",
-       "salary": 3600,
-       "why": "16 minutes, up from 11",
-       "much": "+5.0 DK without him (8 games)",
-       "score": 5.0,
-       "min": 18.1,
-       "dk": 18.8,
-       "avg": 14.8
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-04",
-      "dk": 9.8,
-      "min": 10,
-      "opp": "WAS",
-      "ha": "@",
-      "res": "W",
-      "score": "120-105"
-     },
-     "game": "BOS at ATL",
-     "time": "2026-12-09T00:00Z",
-     "team": "ATL",
-     "player": "Asa Newell",
-     "status": "Out",
-     "reason": "Left Great Toe Surgery",
-     "new": false,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 15.3,
-     "benefits": [
-      {
-       "player": "Jalen Johnson",
-       "salary": 8700,
-       "why": "35 minutes, up from 31",
-       "much": "+7.3 DK without him (16 games)",
-       "score": 7.3,
-       "min": 38.3,
-       "dk": 50.6,
-       "avg": 44.8
-      },
-      {
-       "player": "Corey Kispert",
-       "salary": 3600,
-       "why": "16 minutes, up from 8",
-       "much": "+6.8 DK without him (10 games)",
-       "score": 6.8,
-       "min": 18.1,
-       "dk": 18.8,
-       "avg": 14.8
-      },
-      {
-       "player": "Dyson Daniels",
-       "salary": 7100,
-       "why": "34 minutes, up from 29",
-       "much": "+6.0 DK without him (17 games)",
-       "score": 6.0,
-       "min": 37.7,
-       "dk": 39.9,
-       "avg": 34.6
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-19",
-      "dk": 31.5,
-      "min": 27,
-      "opp": "GSW",
-      "ha": "vs",
-      "res": "W",
-      "score": "126-98"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "Cameron Boozer",
-     "status": "Out",
-     "reason": "",
-     "new": false,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 28.0,
-     "benefits": [
-      {
-       "player": "Kris Murray",
-       "salary": 4200,
-       "why": "started 7 of 8",
-       "much": "+15.4 DK without him (8 games)",
-       "score": 15.4,
-       "min": 26.9,
-       "dk": 20.3,
-       "avg": 12.4
-      },
-      {
-       "player": "Cedric Coward",
-       "salary": 6900,
-       "why": "scoring up to about 18 points a game (12/02)",
-       "much": "+7.6 DK projected vs. last 3",
-       "score": 7.583333333333332,
-       "min": 29.1,
-       "dk": 37.5,
-       "avg": 34.6
-      }
-     ],
-     "estimate": false
-    },
-    {
-     "last": {
-      "date": "2026-11-14",
-      "dk": 3.5,
-      "min": 3,
-      "opp": "BKN",
-      "ha": "vs",
-      "res": "W",
-      "score": "129-110"
-     },
-     "game": "SAS at MEM",
-     "time": "2026-12-09T02:30Z",
-     "team": "MEM",
-     "player": "GG Jackson",
-     "status": "Out",
-     "reason": "",
-     "new": false,
-     "was": "",
-     "known": true,
-     "changed_at": "",
-     "salary": null,
-     "min": 12.7,
-     "benefits": [
-      {
-       "player": "Kris Murray",
-       "salary": 4200,
-       "why": "started 7 of 12",
-       "much": "+8.4 DK without him (12 games)",
-       "score": 8.4,
-       "min": 26.9,
-       "dk": 20.3,
-       "avg": 12.4
-      },
-      {
-       "player": "Jahmai Mashack",
-       "salary": 3700,
-       "why": "14 minutes, up from 3",
-       "much": "+6.6 DK without him (10 games)",
-       "score": 6.6,
-       "min": 17.0,
-       "dk": 10.9,
-       "avg": 7.2
-      },
-      {
-       "player": "Cam Spencer",
-       "salary": 5600,
-       "why": "27 minutes, up from 21",
-       "much": "+5.0 DK without him (12 games)",
-       "score": 5.0,
-       "min": 26.9,
-       "dk": 33.3,
-       "avg": 27.3
-      }
-     ],
-     "estimate": false
-    }
+   "report": "02:00 AM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_00AM.pdf",
+   "pending": [
+    "ATL",
+    "BOS",
+    "MEM",
+    "SAS"
    ],
-   "minor": [
-    {
-     "player": "Rafael Castro",
-     "team": "ATL",
-     "status": "Out"
-    },
-    {
-     "player": "Mouhamed Gueye",
-     "team": "ATL",
-     "status": "Out"
-    },
-    {
-     "player": "Henri Veesaar",
-     "team": "ATL",
-     "status": "Out"
-    },
-    {
-     "player": "Tobias Harris",
-     "team": "SAS",
-     "status": "Out"
-    },
-    {
-     "player": "Jayden Quaintance",
-     "team": "SAS",
-     "status": "Out"
-    },
-    {
-     "player": "Richie Saunders",
-     "team": "MEM",
-     "status": "Out"
-    }
-   ]
+   "rows": [],
+   "minor": []
   }
  },
  "log": [
@@ -1018,12 +510,6 @@
   ],
   [
    "Aaron Wiggins",
-   "2026-12-04",
-   "minutes",
-   "The show listed Aaron Wiggins as a beneficiary of the absences of CJ McCollum and Luguentz Dort. McCollum has been out since 11/15 with a left calf strain, and Dort played only 4 minutes on 12/4 and is listed out on the 12/8 injury report. Wiggins played 31 minutes off the bench on 12/4."
-  ],
-  [
-   "Aaron Wiggins",
    "2026-12-07",
    "role",
    "The show called Aaron Wiggins a must pickup now that Luguentz Dort is out 7 to 10 days with an AC joint sprain. Wiggins has been coming off the bench, and he played 31 minutes on 12/4, when Dort played only 4 minutes."
@@ -1031,14 +517,8 @@
   [
    "Aaron Wiggins",
    "2026-12-08",
-   "minutes",
-   "Wiggins came off the bench on 12/4 and played 31 minutes, his most since 11/20, but the show said almost all of his fantasy production came in the fourth quarter. His minutes in the prior four games were 21 to 26, so the show sees a floor in the low 20s and called a 30-minute projection aggressive. The show said there is extra usage available with CJ McCollum still out, but it thinks the field will chase his last game too much."
-  ],
-  [
-   "Ace Bailey",
-   "2026-12-01",
-   "stat",
-   "Bailey set a career high with 26 points on 12/1 and has topped 30 DraftKings points in four of his last five games. The show said he is benefiting from easy baskets created by Jusuf Nurkic's passing."
+   "news",
+   "Luguentz Dort is out for the Boston semifinal with a left shoulder AC joint sprain and will be re-evaluated in 7 to 10 days. Aaron Wiggins played 31 minutes and closed the 12/4 quarterfinal after Dort went down, and CJ McCollum is still out with a calf strain."
   ],
   [
    "Ace Bailey",
@@ -1078,12 +558,6 @@
   ],
   [
    "AJ Dybantsa",
-   "2026-11-28",
-   "role",
-   "Dybantsa has played 33 to 41 minutes as a starter in Washington's last three games and has taken a larger ball-handling role, according to the show. The show said Orlando packs the paint and allows spot-up looks, so it liked him at $6,800 on 11/28 over Kyshawn George."
-  ],
-  [
-   "AJ Dybantsa",
    "2026-11-30",
    "role",
    "The show said Washington's new coaching staff plans to stagger AJ Dybantsa and Kyshawn George so one of them is always on the floor. Both played 33 minutes on 11/30. The show does not expect the change to cut Anthony Davis's minutes or touches."
@@ -1111,12 +585,6 @@
    "2026-12-06",
    "usage",
    "The show said Washington has made a clear effort to get AJ Dybantsa the ball and let him drive downhill since its coaching change. He played 35 minutes in each of his last two games and scored 25 points with 14 rebounds on 12/3 and 22 points on 12/6. The show said a few more games like this would confirm a real usage increase."
-  ],
-  [
-   "Ajay Mitchell",
-   "2026-11-28",
-   "role",
-   "Mitchell has started every recent Oklahoma City game and played 31 minutes on 11/25 with Chet Holmgren out. The show called him one of its favorite plays on the 11/28 slate at $6,600."
   ],
   [
    "Ajay Mitchell",
@@ -1432,12 +900,6 @@
   ],
   [
    "Austin Reaves",
-   "2026-11-17",
-   "news",
-   "He is ruled out tonight. Grimes is the main beneficiary and could post top-70 numbers in those games."
-  ],
-  [
-   "Austin Reaves",
    "2026-11-18",
    "news",
    "He is questionable tonight vs UTA."
@@ -1492,12 +954,6 @@
   ],
   [
    "Bam Adebayo",
-   "2026-11-17",
-   "news",
-   "Bam Adebayo sat the second half Monday with right hip tightness; Miami called it proactive and does not think it is long-term. Giannis Antetokounmpo moved to center and Andrew Wiggins started the second half. Miami next plays Wednesday."
-  ],
-  [
-   "Bam Adebayo",
    "2026-12-01",
    "minutes",
    "Bam Adebayo has played 35 to 38 minutes in each of his last four games. The show said Giannis Antetokounmpo and Adebayo take almost all of Miami's production, with Davion Mitchell the only other regular near one DK point per minute. The show said its 35-minute projection for Adebayo may be a little light."
@@ -1549,12 +1005,6 @@
    "2026-12-06",
    "role",
    "Bennett Stirtz went to the bench on 12/6 after starting Oklahoma City's previous four games, and his minutes fell to 10. Kenrich Williams also moved to the bench but still played 27 minutes."
-  ],
-  [
-   "Bilal Coulibaly",
-   "2026-11-28",
-   "role",
-   "Bilal Coulibaly started on 11/28 with Anthony Davis out after coming off the bench in his previous games. He played 27 minutes and scored 15 points. Deandre Ayton also got 21 minutes off the bench after playing 5 minutes in each of his previous two games."
   ],
   [
    "Bilal Coulibaly",
@@ -1851,12 +1301,6 @@
    "Memphis beat Portland 102-88 in the Cup quarterfinals on Saturday behind 24 points from Cam Spencer in 32 minutes off the bench, and Boston beat Detroit 117-103. The semifinals are Tuesday, with Boston at Atlanta and San Antonio at Memphis."
   ],
   [
-   "Cam Spencer",
-   "2026-12-08",
-   "usage",
-   "Ty Jerome (right hamstring strain) and Cameron Boozer are both ruled out for 12/8, and the show called Spencer the top play on the slate at $5,600. The show said Spencer has averaged about 1.1 DK points per minute over roughly 1,050 possessions without Jerome on the court this season, with a 34% assist rate, and about 1.14 per minute when Boozer is also off. He came off the bench but played 32 minutes and scored 42.25 DK points in his last game on 12/5."
-  ],
-  [
    "Cam Thomas",
    "2026-11-29",
    "news",
@@ -1903,12 +1347,6 @@
    "2026-11-24",
    "news",
    "Boozer is expected to miss at least a month with a sprained right ankle. Ty Jerome took 21 shots in 29 minutes in the first game without him."
-  ],
-  [
-   "Cameron Boozer",
-   "2026-12-08",
-   "injury",
-   "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19."
   ],
   [
    "Cameron Johnson",
@@ -1991,12 +1429,6 @@
   [
    "Cedric Coward",
    "2026-12-08",
-   "usage",
-   "The show said Coward's per-minute rates jump with Ty Jerome off the court, and Jerome is ruled out on 12/8 with a right hamstring strain. The show also said Coward has been rebounding a lot this season, and he has started and played 26 to 32 minutes in each of his last seven games. The show said it likes Coward on this slate."
-  ],
-  [
-   "Cedric Coward",
-   "2026-12-08",
    "news",
    "Cedric Coward is questionable with right calf soreness. He has started every recent game at 28 to 32 minutes, so his status shapes the whole Memphis wing rotation."
   ],
@@ -2005,12 +1437,6 @@
    "2026-12-03",
    "role",
    "Bassey has started at center for Golden State and played 22 to 26 minutes in each of his last seven games, averaging about 12 points, 8.6 rebounds and two combined steals and blocks. The show said the minutes are not always there and noted Golden State does not play again this week."
-  ],
-  [
-   "Charles Bassey",
-   "2026-12-05",
-   "role",
-   "Charles Bassey has started seven straight games since 11/18 with Stephen Curry out, playing 22 to 26 minutes in each. The show said Golden State turned to him to protect the paint without Curry, and it is unsure whether he keeps the starting job when Curry returns on Monday. The show thinks the more likely change is De'Anthony Melton going to the bench, although Draymond Green could also slide to center and push Bassey back to a bench role."
   ],
   [
    "Charles Bassey",
@@ -2163,12 +1589,6 @@
    "Kispert has been a bench shooter for Atlanta, playing 12 to 19 minutes in his last eight games. In his two 19-minute games he scored 31.5 DraftKings points with four threes against Detroit on 11/22 and 30.5 against New York on 11/29. The show said he needs about 19 minutes and a hot shooting night to matter, and it named him as a cheap pivot."
   ],
   [
-   "Corey Kispert",
-   "2026-12-08",
-   "minutes",
-   "Corey Kispert has come off the bench for 12 to 19 minutes in each of Atlanta's last seven games. The show said Luguentz Dort being out could push him to around 21 or 22 minutes on 12/8, partly at Kingston Flemings' expense, and called it a nice Kispert spot because of his guard/forward eligibility at a low salary."
-  ],
-  [
    "Dailyn Swain",
    "2026-12-07",
    "minutes",
@@ -2296,12 +1716,6 @@
   ],
   [
    "Darius Garland",
-   "2026-11-17",
-   "news",
-   "The show said Utah does not help off, which is good for high-usage guards and bad for shooters, and called the Nov. 17 game one of the best Darius Garland spots he will get. Garland has played 35 and 37 minutes as a starter in his last two games. The show also liked Keaton Wagler as a sneaky value after he played 28 minutes off the bench on Nov. 15."
-  ],
-  [
-   "Darius Garland",
    "2026-11-27",
    "news",
    "The show said it worries the Clippers will give Darius Garland extra days off as their season slips away. He has not missed a game so far and played 32 minutes with 19 points and 9 assists on November 27. This is the show's speculation, not a team announcement."
@@ -2389,12 +1803,6 @@
    "2026-12-07",
    "minutes",
    "Day'Ron Sharpe started and played 28 minutes, which fits his steady 28 to 29 minute run as a starter. The show said he ranks top 65 for the season because he adds rebounds, assists, steals and blocks even on low-scoring nights."
-  ],
-  [
-   "De'Aaron Fox",
-   "2026-11-17",
-   "news",
-   "De'Aaron Fox missed Sunday's game but is not on San Antonio's injury report tonight. Tobias Harris (calf) is likely out until early December."
   ],
   [
    "De'Aaron Fox",
@@ -2655,12 +2063,6 @@
    "Derrick White played 34 minutes on 12/5, his most since at least 11/22, after a stretch of 27 to 31 minutes. The show had called him a buy-low because his minutes, shooting and blocks could all improve, and it said all three were better in this game."
   ],
   [
-   "Derrick White",
-   "2026-12-08",
-   "minutes",
-   "White has started and played 27 to 34 minutes in each of his last seven games, including 34 minutes on 12/5. The show said he is producing only about 0.94 DK points per minute with 53% true shooting, but it expects his minutes to reach the upper end of that range in a competitive NBA Cup game. The show compared him to Pritchard with more guaranteed minutes at a higher price."
-  ],
-  [
    "Devin Booker",
    "2026-12-06",
    "usage",
@@ -2818,12 +2220,6 @@
   ],
   [
    "Duncan Robinson",
-   "2026-11-17",
-   "news",
-   "Duncan Robinson (left quadriceps strain) joins Jalen Duren, Taurean Prince and Ronald Holland II on Detroit's out list in San Antonio, and Isaiah Joe is doubtful. Kevin Huerter played 38 minutes Saturday after Robinson got hurt and could start."
-  ],
-  [
-   "Duncan Robinson",
    "2026-11-24",
    "news",
    "He is ruled out tonight (left quadriceps strain)."
@@ -2889,12 +2285,6 @@
    "Harper started and closed Friday's Cup win at Dallas even with Stephon Castle back, playing 36 minutes and scoring 31 points for the second straight game. Julian Champagnie moved to the bench and played 21 minutes."
   ],
   [
-   "Dylan Harper",
-   "2026-12-08",
-   "role",
-   "Harper has started the last two Spurs games and played 30 and 36 minutes, scoring 31 points in each. The show said he has a 61% true shooting rate despite 32% from three, and it noted he appeared in all five of Stokastic's top lineups for this slate. The show said he shares guard usage with Castle and Fox, and Fox has been the weakest per-minute producer of the three."
-  ],
-  [
    "Dyson Daniels",
    "2026-12-01",
    "usage",
@@ -2905,12 +2295,6 @@
    "2026-12-04",
    "stat",
    "Daniels has been a steady rebounder, posting 7, 10, 9, 6, 14, 8, 10, 10 and 9 rebounds over his last nine games while playing 27 to 39 minutes. The show said his rebounding and his outlier steal-and-block games give him a high floor, and it preferred him to Jalen Johnson for the 12/4 game against Philadelphia."
-  ],
-  [
-   "Dyson Daniels",
-   "2026-12-08",
-   "minutes",
-   "Dyson Daniels has played 35 to 38 minutes in each of Atlanta's last three games and has grabbed at least 7 rebounds in each. The show said he might play 40 minutes in the 12/8 Cup semifinal with Luguentz Dort out and named him its favorite Atlanta play because of his rebounding floor."
   ],
   [
    "Egor Demin",
@@ -2947,12 +2331,6 @@
    "2026-11-22",
    "news",
    "The show said Paolo Banchero is expected to return soon, which should cut into the role of Franz Wagner and Anthony Black. Wagner has been producing like a top-20 fantasy player while Banchero has been out."
-  ],
-  [
-   "Franz Wagner",
-   "2026-11-28",
-   "usage",
-   "Franz Wagner continues to carry Orlando's offense with Paolo Banchero out. He took 19 shots and scored 23 points in 30 minutes on 11/28. The show said he has been playing very well recently without Banchero."
   ],
   [
    "Franz Wagner",
@@ -3058,12 +2436,6 @@
   ],
   [
    "Grant Williams",
-   "2026-11-28",
-   "role",
-   "Grant Williams played 30 minutes and started in his third game back, then missed two games for hamstring management and played only 15 minutes off the bench on Wednesday. The show said it likes him much more if he starts and much less if he comes off the bench."
-  ],
-  [
-   "Grant Williams",
    "2026-12-07",
    "minutes",
    "Grant Williams played 22 to 23 minutes off the bench in three straight games from 11/28 to 12/2, including 13 points and three threes against his former team Boston. The show said Charlotte may be leaning on him because Naz Reid and Brandon Miller are shooting so poorly. He played 19 minutes and scored 0 points on 12/7."
@@ -3124,12 +2496,6 @@
   ],
   [
    "Isaiah Hartenstein",
-   "2026-11-28",
-   "role",
-   "Isaiah Hartenstein was Oklahoma City's only real big on 11/28 with Chet Holmgren out. He played 32 minutes but scored only 2 points on 1-of-7 shooting, though he had 12 rebounds. The show said he should have produced more as the lone big."
-  ],
-  [
-   "Isaiah Hartenstein",
    "2026-11-30",
    "minutes",
    "Isaiah Hartenstein has played 30, 31 and 32 minutes in his last three starts with Aday Mara out. Mara was ruled out again for Monday, and the show said that leaves more big-man minutes for Hartenstein, around 30 minutes unless the game gets out of hand."
@@ -3181,12 +2547,6 @@
    "2026-12-05",
    "minutes",
    "Isaiah Stewart played 21 minutes off the bench on 12/5 with 3 blocks, and he has played 14 to 23 minutes in each game since 11/23. The show said Memphis will not play him more than about 21 or 22 minutes with or without Zach Edey, so his value is mostly as a blocks play."
-  ],
-  [
-   "Isaiah Stewart",
-   "2026-12-08",
-   "role",
-   "The show said that when Zach Edey is active, Stewart and Taylor Hendricks are left competing for whatever center minutes Edey does not take. In the show's hand build, pairing Stewart with Edey simulated very poorly, so it said not to play them together."
   ],
   [
    "Isaiah Stewart",
@@ -3327,12 +2687,6 @@
    "Chris Persechini of Daily Knicks told Yahoo NBA that Mike Brown openly said he does not want to win at the cost of exhausting his starters, which points to more rest and lighter loads for New York's regulars this season. Kevin O'Connor added that Jalen Brunson is shooting 49% on layups, down from 58% last season."
   ],
   [
-   "Jalen Brunson",
-   "2026-12-01",
-   "stat",
-   "Brunson has not reached 50 DraftKings points since 56.25 on 11/13, though he has played 31 to 41 minutes every game. The show singled him out for 12/2 because Milwaukee has a bottom-five defense and plays fast, which makes it a big pace-up spot for the Knicks."
-  ],
-  [
    "Jalen Duren",
    "2026-11-24",
    "news",
@@ -3412,12 +2766,6 @@
   ],
   [
    "Jalen Johnson",
-   "2026-12-01",
-   "stat",
-   "Johnson has scored 50 or more DraftKings points in five of his last six games and six of his last eight, playing 29 to 40 minutes in each as Atlanta's starter. The show still planned to be light on him at 30% ownership on 12/2 because of how many similar forwards are on the slate."
-  ],
-  [
-   "Jalen Johnson",
    "2026-12-02",
    "usage",
    "The show said Jalen Johnson's results have lagged because he is shooting about 24% from three after hitting nearly 36% last season, and it expects that to improve. The show also said Atlanta has many players producing around one fantasy point per minute, which limits his ceiling, but his price drop to $8,800 makes him a core play."
@@ -3433,12 +2781,6 @@
    "2026-12-04",
    "news",
    "CJ McCollum is ruled out again with a left calf strain, so Kingston Flemings keeps starting and Jalen Johnson keeps the higher usage he has had since McCollum went down on 11/15. Mouhamed Gueye (foot fracture) and Asa Newell (toe surgery) are also out."
-  ],
-  [
-   "Jalen Johnson",
-   "2026-12-08",
-   "usage",
-   "Johnson has played 34 to 37 minutes in four of his last five games, and the show said his minutes have been solid. The show said he is only at 24% from three and about 1.32 DK points per minute after shooting about ten points better from three last season, so it expects his shooting to level out. It also called Boston a top defensive matchup that makes this a tougher spot."
   ],
   [
    "Jalen Smith",
@@ -3463,12 +2805,6 @@
    "2026-12-07",
    "minutes",
    "Jalen Smith played 18 minutes in a 27-point loss against BKN on Monday, 11 under his average over his previous 5 games, and sat most of the 12 minutes of garbage time. His 10.2 DraftKings points likely undersell his normal role."
-  ],
-  [
-   "Jalen Suggs",
-   "2026-11-28",
-   "usage",
-   "Jalen Suggs ran the offense with Anthony Black out on 11/28 and posted 11 points, 11 assists and 8 rebounds in 28 minutes. The show said that when Black is out Suggs plays great, and when Suggs is out Black plays great."
   ],
   [
    "Jalen Suggs",
@@ -3663,12 +2999,6 @@
    "Wells has started and played 23 to 27 minutes in each of Memphis's last four games. The show said he averages about 25 minutes over the last two weeks but produces very few assists, steals and blocks, which keeps his fantasy output low."
   ],
   [
-   "Jaylen Wells",
-   "2026-12-08",
-   "role",
-   "Wells has started and played 23 to 27 minutes in six of his last seven games. The show said his per-minute production is low at about 0.7 DK points per minute but that he is shooting well. It said it would take Wells over Kris Murray as a cheap Memphis option for that reason."
-  ],
-  [
    "Jaylin Sellers",
    "2026-12-07",
    "minutes",
@@ -3679,12 +3009,6 @@
    "2026-11-25",
    "injury",
    "Jaylin Williams missed his third straight game on Wednesday with low back spasms."
-  ],
-  [
-   "Jaylon Tyson",
-   "2026-11-17",
-   "news",
-   "The show expects Jaylon Tyson to be available soon and would add him now over Tyrese Proctor. The show said Tyson and Sam Merrill returning would take about 50 minutes away from Proctor and others."
   ],
   [
    "Jaylon Tyson",
@@ -3729,12 +3053,6 @@
    "Jayson Tatum played 37 minutes on 12/5 and has played 31 to 38 minutes in every game since 11/22. The show said he appears fully back from injury and Boston is not limiting his minutes."
   ],
   [
-   "Jayson Tatum",
-   "2026-12-08",
-   "usage",
-   "The show said Tatum is shooting about 42% from the field and 32% from three this season and has not shot well for roughly nine months since returning from his major injury. It believes his efficiency should improve because his usage and assist load are higher, and it said he would project near 60 DK points if he shot even league average. He has played 31 to 38 minutes in every game since 11/22, but the show called Atlanta a tougher-than-average defense."
-  ],
-  [
    "Jerami Grant",
    "2026-11-20",
    "news",
@@ -3755,12 +3073,6 @@
   [
    "Jerami Grant",
    "2026-12-08",
-   "injury",
-   "Jerami Grant was moved from questionable to out for tonight (left calf strain) on the NBA's 08:45 PM injury report. He had averaged 19 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains."
-  ],
-  [
-   "Jerami Grant",
-   "2026-12-08",
    "news",
    "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities. A return would eat into the minutes Kris Murray and Taylor Hendricks have been getting."
   ],
@@ -3775,12 +3087,6 @@
    "2026-11-30",
    "role",
    "Jericho Sims did not play even with Myles Turner out, as Milwaukee used Ousmane Dieng and Pete Nance as its backup bigs behind Kel'el Ware."
-  ],
-  [
-   "Jevon Carter",
-   "2026-11-28",
-   "minutes",
-   "Jevon Carter played 26 minutes off the bench on 11/28 with Anthony Black out, up from 19 minutes on 11/24. He scored 17 points. The show said he is having a nice bench role for Orlando."
   ],
   [
    "Jevon Carter",
@@ -3853,12 +3159,6 @@
    "2026-12-05",
    "role",
    "John Collins has started every Detroit game with Jalen Duren out since 10/23, playing about 26 minutes per game. The show listed him as a beneficiary of the absences of Duren and Paul Reed, and Reed played only 12 minutes on 12/5."
-  ],
-  [
-   "Jonathan Kuminga",
-   "2026-11-17",
-   "news",
-   "Jonathan Kuminga left Monday's win over Portland with a right shoulder injury, and Minnesota had not posted its injury report Tuesday morning. Terrence Shannon Jr. played 35 minutes off the bench Monday with Anthony Edwards and Jaylen Clark out and scored a career-high 34."
   ],
   [
    "Jonathan Kuminga",
@@ -4300,12 +3600,6 @@
   ],
   [
    "Kenrich Williams",
-   "2026-11-28",
-   "role",
-   "Kenrich Williams has played 21 to 26 minutes off the bench while Oklahoma City is without Aday Mara, Jaylin Williams and others. The show said he has become one of the Thunder's go-to players, with 12, 20 and 13 points from 11/22 to 11/25 before an eight-point game on 11/28."
-  ],
-  [
-   "Kenrich Williams",
    "2026-11-30",
    "role",
    "Kenrich Williams played 21 minutes off the bench and had no steals or blocks. The show said his steals have dried up since many managers added him, so he does not need to be held."
@@ -4333,12 +3627,6 @@
    "2026-12-07",
    "minutes",
    "Keon Ellis has played 21 to 24 minutes off the bench in three of Brooklyn's last four games. The show said Brooklyn is giving Ellis minutes again, partly at the expense of Egor Demin."
-  ],
-  [
-   "Kevin Durant",
-   "2026-11-28",
-   "role",
-   "The show said Philadelphia plays a lot of one-on-one coverage, which Durant feasts against. It liked his price on 11/28 and also called it a good tournament spot for Alperen Sengun."
   ],
   [
    "Kevin Durant",
@@ -4443,24 +3731,6 @@
    "Khaman Maluach started at center for the second straight game on 12/6, and he played 25 minutes after 26 in the 12/2 start. He had come off the bench for 13 to 25 minutes before the switch. The show said that if he keeps getting about 25 minutes he should give 10 to 11 points and 7 to 10 rebounds, but it warned that Phoenix could still trade for another big man."
   ],
   [
-   "Khris Middleton",
-   "2026-11-28",
-   "minutes",
-   "Middleton's bench minutes have dropped from 28 on 11/20 to 20 and then 18 in Washington's next two games. The show said he and Bilal Coulibaly are only fallback values on 11/28 if nothing else opens up."
-  ],
-  [
-   "Kingston Flemings",
-   "2026-12-04",
-   "role",
-   "Kingston Flemings has started every Atlanta game since CJ McCollum last played on 11/15, and he played 31 minutes with 9 assists on 12/4. Luguentz Dort is also listed out for 12/8, and the show said it is still assessing Flemings as a replacement for both players."
-  ],
-  [
-   "Kingston Flemings",
-   "2026-12-08",
-   "role",
-   "Flemings has started every recent Atlanta game and played 21 to 31 minutes, including 31 minutes with 9 assists on 12/4. The show said he has not shot well but Atlanta keeps giving him minutes, which keeps him in play as a value at $4,400."
-  ],
-  [
    "Klay Thompson",
    "2026-12-01",
    "role",
@@ -4513,18 +3783,6 @@
    "2026-12-04",
    "role",
    "Murray has started and played 29 to 33 minutes in each of Memphis's last four games. The show said he gets around 30 minutes every night, mostly helps with steals and rebounds, and could reach 35 minutes if Memphis tightens its rotation for the cup game."
-  ],
-  [
-   "Kris Murray",
-   "2026-12-05",
-   "role",
-   "Kris Murray has started seven of eight Memphis games since Jerami Grant and Cameron Boozer last played on 11/19, averaging about 28 minutes after about 10 minutes with them active. Boozer is listed out and Grant is questionable with a left calf strain on the 12/8 injury report. The show listed him as a streamer because of those absences."
-  ],
-  [
-   "Kris Murray",
-   "2026-12-08",
-   "role",
-   "Murray has started and played 27 to 33 minutes in each of his last seven games. The show said he is shooting terribly at about 49% true shooting and is not creating usage, rebounds, or assists, although he was a 55% true shooter last season. The show said it prefers Jaylen Wells at a similar price because Wells is shooting better."
   ],
   [
    "Kyle Filipowski",
@@ -4591,12 +3849,6 @@
    "2026-12-03",
    "usage",
    "The show said it has seen bad body language and arguing between Kyshawn George and Trae Young on the floor, and it blamed Young's ball-dominant style for Washington's offensive problems. George scored 28 points in 30 minutes on 12/3 anyway. The show said George would gain the most if Washington moves Young or Anthony Davis."
-  ],
-  [
-   "LaMelo Ball",
-   "2026-11-17",
-   "news",
-   "The show said Portland plays one-on-one coverage and gives up a lot to the pick-and-roll, which it said sets up LaMelo Ball well on Nov. 17. Ball played only 24 minutes on Nov. 16 after logging 30 minutes on Nov. 14. The show said it is a bad spot for Jonathan Kuminga."
   ],
   [
    "LaMelo Ball",
@@ -4669,12 +3921,6 @@
    "2026-12-05",
    "news",
    "Dort left Friday's Cup win over Philadelphia in the first quarter with a left shoulder contusion. Aaron Wiggins took his minutes, scored all 18 of his points in the fourth quarter and closed the game."
-  ],
-  [
-   "Luguentz Dort",
-   "2026-12-08",
-   "injury",
-   "Luguentz Dort left Atlanta's 12/4 game after only 4 minutes and is ruled out for the 12/8 NBA Cup semifinal against Boston. The show said his absence really changes up the Atlanta rotation and helps the Payton Pritchard side of the Boston matchup a little."
   ],
   [
    "Luguentz Dort",
@@ -4881,12 +4127,6 @@
    "Meleek Thomas missed Sunday's game against Orlando with an illness."
   ],
   [
-   "Micah Peavy",
-   "2026-11-28",
-   "role",
-   "Micah Peavy has started four straight games for Oklahoma City and played 24 minutes on 11/28. He had 6 points and 9 rebounds. The show said Nique Clifford, who played 16 minutes off the bench, should start instead unless Peavy is there for defense."
-  ],
-  [
    "Micah Potter",
    "2026-12-05",
    "minutes",
@@ -4983,18 +4223,6 @@
    "Mitchell Robinson played 22 minutes off the bench on 12/5, more than starter Neemias Queta, because Queta fouled out. Robinson has now played 18 to 22 minutes in each of his three games for Boston. The show said he was out there mainly for his defense and length and did little else."
   ],
   [
-   "Mitchell Robinson",
-   "2026-12-08",
-   "role",
-   "Robinson has come off the bench for 18 to 22 minutes in all four Boston games since returning on 11/30, splitting center minutes with Neemias Queta. The show said that if Luka Garza takes even five minutes, Queta and Robinson are left to split about 43 minutes. It suggested around 10% Robinson exposure as a cheap pivot off Queta at $3,800."
-  ],
-  [
-   "Mo Bamba",
-   "2026-11-17",
-   "news",
-   "With Jusuf Nurkic and Jaxson Hayes out again, Mo Bamba should keep the starting center job after playing 36 minutes Sunday. Keyonte George sprained his right ankle Sunday but is not on Utah's injury report."
-  ],
-  [
    "Mo Bamba",
    "2026-11-29",
    "role",
@@ -5047,12 +4275,6 @@
    "2026-11-05",
    "injury",
    "Moses Moody is out Thursday against Miami as he recovers from his knee injury; a return around January is the expectation."
-  ],
-  [
-   "Mouhamed Gueye",
-   "2026-12-08",
-   "injury",
-   "Mouhamed Gueye is ruled out for Atlanta's 12/8 semifinal with a left foot fracture. The show listed him among the players out for the semifinals."
   ],
   [
    "Moussa Diabate",
@@ -5122,18 +4344,6 @@
   ],
   [
    "Nate Ament",
-   "2026-11-28",
-   "role",
-   "Nate Ament started on 11/28 with Kyle Kuzma out and played 20 minutes, up from 13 minutes off the bench on 11/27. He went 0 for 8 and scored 2 points. The show said he needs to keep getting minutes even through bad games."
-  ],
-  [
-   "Nate Ament",
-   "2026-11-28",
-   "minutes",
-   "The show likes Nate Ament as a deep-league play but said it cannot count on 24 minutes because Taylor Jenkins keeps changing the rotation. His minutes have swung from 35 down to 13 over his last five games."
-  ],
-  [
-   "Nate Ament",
    "2026-11-30",
    "minutes",
    "Nate Ament started but played only 16 minutes and did not score. The show expects his minutes to rise in future games."
@@ -5149,12 +4359,6 @@
    "2026-11-25",
    "news",
    "Reid has played 38 minutes or more in three straight games with Ryan Kalkbrenner doubtful and Kon Knueppel and Dennis Schroder out again. Grant Williams is off the injury report after two missed games."
-  ],
-  [
-   "Naz Reid",
-   "2026-11-28",
-   "minutes",
-   "Naz Reid has played 35 to 39 minutes as a starter in each of Charlotte's last four games and has taken at least 16 shots in each one. Dan Besbris called Reid his favorite buy-low player right now."
   ],
   [
    "Naz Reid",
@@ -5179,12 +4383,6 @@
    "2026-12-05",
    "minutes",
    "Neemias Queta fouled out of the 12/5 game in 19 minutes and committed 3 turnovers. His minutes have slipped from 25 to 33 in late November to 19 to 24 over his last four games. The show said his defensive stats are down, his free throw shooting is way down and his turnovers are way up this season."
-  ],
-  [
-   "Neemias Queta",
-   "2026-12-08",
-   "minutes",
-   "The show said Joe Mazzulla praised his three-man center rotation this week, using Queta, Mitchell Robinson, and Luka Garza in different situations. Queta has started every game but played only 19 to 24 minutes in the four games since Robinson returned on 11/30, after playing 33 minutes on 11/27 when Robinson was out. On 12/5 he picked up early fouls, was benched after his fourth and fifth fouls, and played 19 minutes while Robinson played 22, so the show advised capping him at about a third of lineups."
   ],
   [
    "Nic Claxton",
@@ -5271,12 +4469,6 @@
    "Topic left Wednesday's loss to Atlanta with left hip soreness after five minutes and did not return. He made his season debut Nov. 13 after offseason back surgery."
   ],
   [
-   "Nikola Vucevic",
-   "2026-11-28",
-   "minutes",
-   "Nikola Vucevic played 26 minutes off the bench on 11/28 with Anthony Black out and scored 15 points with 9 rebounds. The show said he had been buried as Orlando's third center after being benched, but he keeps having occasional good games. He dropped back to 19 minutes on 11/29."
-  ],
-  [
    "Noa Essengue",
    "2026-12-01",
    "minutes",
@@ -5343,12 +4535,6 @@
    "Norman Powell is doubtful with the right hamstring strain that has kept him out since 11/20, and Caleb Wilson is out with a hand fracture. That keeps Buddy Hield and Isaac Okoro starting, and Jalen Smith holds the starting frontcourt spot."
   ],
   [
-   "Obi Toppin",
-   "2026-11-28",
-   "minutes",
-   "The show said Obi Toppin's production from earlier in the season has disappeared, but he should still get about 17 minutes off the bench."
-  ],
-  [
    "OG Anunoby",
    "2026-11-21",
    "news",
@@ -5407,12 +4593,6 @@
    "2026-12-06",
    "role",
    "Oso Ighodaro started every game through 12/1 but has come off the bench in the last two games, playing 20 and 19 minutes. Khaman Maluach took his starting spot. The show said Ighodaro did very little and can be dropped."
-  ],
-  [
-   "Ousmane Dieng",
-   "2026-11-28",
-   "minutes",
-   "Ousmane Dieng played 28 minutes off the bench on 11/28 against Oklahoma City after not appearing since 11/13, when Milwaukee was missing several regulars. The show warned not to expect that kind of line every night and said to watch his next game. He played 31 minutes off the bench again on 11/30 with Tyler Herro and Kyle Kuzma back in the lineup."
   ],
   [
    "Ousmane Dieng",
@@ -5506,12 +4686,6 @@
   ],
   [
    "Pascal Siakam",
-   "2026-11-28",
-   "role",
-   "Tyrese Haliburton is still out and T.J. McConnell sat on 11/27, which leaves Siakam as Indiana's lead option. The show said it likes him again on 11/28 against Chicago, a team it said plays mostly one-on-one coverage."
-  ],
-  [
-   "Pascal Siakam",
    "2026-12-01",
    "usage",
    "The show said Tyrese Haliburton's return would affect Pascal Siakam's production, and it noted Siakam has ranked about 113th over the last two weeks. Haliburton came back on 12/1 and played 16 minutes, and Siakam still scored 38 points in 33 minutes that night."
@@ -5539,12 +4713,6 @@
    "2026-11-30",
    "news",
    "Paul George has played five of Boston's last seven games, sitting out the second night of both back-to-backs on 11/22 and 11/30. Yahoo NBA's Nekias Duncan said Boston is doing maintenance with George and that he has struggled from three during this stretch. When George sat on 11/30 against Dallas, Jordan Walsh and Baylor Scheierman both started."
-  ],
-  [
-   "Paul George",
-   "2026-12-08",
-   "usage",
-   "The show said George carries about a 27% usage rate and a 22% assist rate with 40% three-point shooting, which it called a good but not great role. He has played 33 and 34 minutes in Boston's last two games. The show said to use at most one of Tatum and George in most lineups unless the game total rises above Boston's implied 111.5 points."
   ],
   [
    "Paul Reed",
@@ -5577,12 +4745,6 @@
    "Payton Pritchard has scored 17, 16 and 23 points off the bench in Boston's last three games and played 33 minutes on 12/5 as Boston went small for long stretches. The show called him a really interesting play at $5,000 for the 12/8 slate."
   ],
   [
-   "Payton Pritchard",
-   "2026-12-08",
-   "minutes",
-   "Pritchard has come off the bench for 26 to 35 minutes in each of his last seven games. The show said he is only at about 0.9 DK points per minute with a 21% usage rate, so it called a 30-minute projection slightly aggressive. The show suggested that a strong Atlanta defense focused on Tatum and George could leave more room for Pritchard and Derrick White."
-  ],
-  [
    "Pelle Larsson",
    "2026-12-04",
    "news",
@@ -5599,12 +4761,6 @@
    "2026-12-07",
    "news",
    "Pelle Larsson is questionable with the right ankle he sprained on 12/3. If he sits, Ryan Conwell, who played 27 minutes after Larsson got hurt, should get 23 to 27 minutes, and Myron Gardner could start."
-  ],
-  [
-   "Pete Nance",
-   "2026-11-28",
-   "minutes",
-   "Nance played 28 minutes off the bench Saturday and closed the win over Oklahoma City, with Myles Turner hurt and Kyle Kuzma, Tyler Herro and Jaime Jaquez Jr. out. Milwaukee was playing its third game in four days."
   ],
   [
    "Peyton Watson",
@@ -5659,12 +4815,6 @@
    "2026-12-07",
    "injury",
    "The show said Quenton Jackson fractured his foot and will be out for about 10 weeks. He last played on 12/2 and did not play on 12/7."
-  ],
-  [
-   "Reed Sheppard",
-   "2026-11-28",
-   "role",
-   "Sheppard played 19 minutes Saturday and has played 14 to 26 minutes in recent games behind Fred VanVleet and Marcus Smart. The show said he cannot get 24 minutes while Houston is healthy, but he becomes much more interesting if VanVleet or Smart misses time."
   ],
   [
    "Reed Sheppard",
@@ -5925,12 +5075,6 @@
    "He is ruled out tonight."
   ],
   [
-   "Scotty Pippen Jr.",
-   "2026-12-08",
-   "injury",
-   "Scotty Pippen Jr. has not played since 10/29 because of a back injury and was questionable for 12/8. The show said he is unplayable no matter what the news is because he will not play enough minutes in his first game back."
-  ],
-  [
    "Sergio de Larrea",
    "2026-11-01",
    "injury",
@@ -6004,12 +5148,6 @@
   ],
   [
    "Sion James",
-   "2026-11-28",
-   "role",
-   "Sion James started again on 11/28 but scored only 2 points in 23 minutes. The show said Charlotte should move him to the bench and start Grayson Allen, who scored 16 points in 26 minutes off the bench."
-  ],
-  [
-   "Sion James",
    "2026-11-30",
    "role",
    "Grayson Allen returned on 11/28 and Grant Williams has played the last two games, and James played 23 minutes with 2 points on 11/28. The show said those returns will hurt James."
@@ -6077,12 +5215,6 @@
   [
    "Stephon Castle",
    "2026-12-08",
-   "role",
-   "Castle has played 31 to 36 minutes in each of his last five games, and the show expects more than his 33-minute projection in the NBA Cup semifinal. The show said he is the best of the Spurs guards at about 1.2 DK points per minute with 40% three-point shooting and a 31% assist rate. It added that Castle, Dylan Harper, and De'Aaron Fox all compete for the same share of the offense, so one of them sitting makes the other two much better plays."
-  ],
-  [
-   "Stephon Castle",
-   "2026-12-08",
    "news",
    "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter. The show said he has a very high ceiling at $8,000 but will likely be lower owned than Dylan Harper and De'Aaron Fox, which makes him a way to be different."
   ],
@@ -6094,21 +5226,9 @@
   ],
   [
    "Svi Mykhailiuk",
-   "2026-11-28",
-   "minutes",
-   "Mykhailiuk has been a steady bench piece for Utah, playing 25 to 34 minutes off the bench in each of his last six games. The show named him as a possible add this week."
-  ],
-  [
-   "Svi Mykhailiuk",
    "2026-12-01",
    "injury",
    "Svi Mykhailiuk was ruled out on 12/1 with a left calf strain and has not played since 11/27. The show said he will probably miss some time."
-  ],
-  [
-   "T.J. McConnell",
-   "2026-11-28",
-   "minutes",
-   "McConnell returned Saturday at Chicago from a three-game absence with a left hamstring issue and played 12 minutes off the bench. Rick Carlisle confirmed the return before the game."
   ],
   [
    "T.J. McConnell",
@@ -6121,12 +5241,6 @@
    "2026-12-02",
    "role",
    "Joel Embiid and LeBron James both sat on 12/2 against Denver, the second night of a back-to-back, and Fall got 14 minutes off the bench behind starting center Adem Bona. He scored 8 points, which the show called a career high, in the 119-103 win over the Nuggets. Fall also played 14 minutes on 11/28 when Embiid sat, so he has a backup-center role only on nights Embiid is out."
-  ],
-  [
-   "Tari Eason",
-   "2026-11-28",
-   "role",
-   "Eason has played 15 to 25 minutes off the bench in his last five games with Houston fully healthy, and he has played in all 20 of the Rockets' games. The show said he is a low-impact player while the Rockets are healthy, but he would play much more if Jabari Smith Jr., Amen Thompson or Kevin Durant went down."
   ],
   [
    "Tari Eason",
@@ -6145,12 +5259,6 @@
    "2026-12-06",
    "minutes",
    "Tari Eason played 19 minutes off the bench on 12/6 as Reed Sheppard took more of the backcourt bench minutes. His minutes have swung between 14 and 26 over his last six games. The show said Eason does not play enough when Houston is healthy and is mostly waiting for an injury."
-  ],
-  [
-   "Taylor Hendricks",
-   "2026-11-28",
-   "minutes",
-   "The show expects Taylor Hendricks to play about 22 to 23 minutes a night while Cameron Boozer is out. Memphis plays three games in five nights starting Saturday."
   ],
   [
    "Taylor Hendricks",
@@ -6207,12 +5315,6 @@
    "He is ruled out tonight (left calf strain)."
   ],
   [
-   "Tobias Harris",
-   "2026-12-08",
-   "injury",
-   "Tobias Harris is ruled out for San Antonio's 12/8 semifinal with a left calf strain. The show said he may return later this week."
-  ],
-  [
    "Tolu Smith",
    "2026-11-30",
    "minutes",
@@ -6235,12 +5337,6 @@
    "2026-12-05",
    "stat",
    "Toumani Camara played 37 minutes on 12/5 with Damian Lillard still out but scored only 5 points after scoring 26 and 18 in his previous two games. The show said this is his usual cooldown after big games and that he tends to swing between about the 100th and 140th ranked player."
-  ],
-  [
-   "Trae Young",
-   "2026-11-28",
-   "usage",
-   "The show said Young has been less ball-dominant than expected this season and wondered whether a new coach after Brian Keefe's firing would put the ball in his hands more. The show doubted that would happen, because Anthony Davis is the player Washington wants getting high-percentage looks."
   ],
   [
    "Trae Young",
@@ -6401,12 +5497,6 @@
   [
    "Ty Jerome",
    "2026-12-08",
-   "injury",
-   "Ty Jerome was questionable for the 12/8 Cup semifinal during the show and is now listed out with a right hamstring strain in the site's injury data. He has not scored 20 points since 11/23, and the show said Cam Spencer and Cedric Coward become better plays if he sits."
-  ],
-  [
-   "Ty Jerome",
-   "2026-12-08",
    "news",
    "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits."
   ],
@@ -6451,12 +5541,6 @@
    "2026-11-21",
    "news",
    "Tyrese Maxey is questionable with a right foot sprain and Jaylen Brown is out again with a left hamstring strain for the early game against Milwaukee. Anfernee Simons and Kentavious Caldwell-Pope started Wednesday when both sat."
-  ],
-  [
-   "Tyrese Maxey",
-   "2026-11-28",
-   "usage",
-   "The show said that if LeBron James and Joel Embiid rest on 11/28 with Jaylen Brown out, Maxey would have a great role at $8,900. It noted he would draw Amen Thompson as a defender."
   ],
   [
    "Tyrese Maxey",
@@ -6527,12 +5611,6 @@
   [
    "Victor Wembanyama",
    "2026-12-08",
-   "minutes",
-   "Wembanyama has played 35 or 36 minutes in four of his last five games, and the show expects minutes to run a little higher than usual in the NBA Cup semifinal against Memphis. The show said he is still holding at about two DK points per minute this deep into the season, which it called unmatched, and it suggested about half to two-thirds exposure because the field will be around 55%."
-  ],
-  [
-   "Victor Wembanyama",
-   "2026-12-08",
    "stat",
    "Victor Wembanyama scored 40 points with only 6 rebounds in 36 minutes on 12/4. The show called the low rebound total an anomaly and said he is the clear top spend-up on 12/8 at $11,800 because Memphis's centers, Zach Edey and Isaiah Stewart, are a big mismatch for him."
   ],
@@ -6547,18 +5625,6 @@
    "2026-12-02",
    "usage",
    "VJ Edgecombe scored 26 points in 32 minutes on 12/2 with Joel Embiid, LeBron James, Dominick Barlow and Dean Wade all out. The show said his usage is only about 17.6% on the season and that he keeps producing when teammates sit."
-  ],
-  [
-   "Walker Kessler",
-   "2026-11-17",
-   "news",
-   "Walker Kessler is out tonight with right lower-leg soreness, his first absence of the season, and Austin Reaves sits again with a left heel bruise. Sandro Mamukelashvili, Jarred Vanderbilt and Kevon Looney split the center minutes, and Quentin Grimes starts for Reaves again."
-  ],
-  [
-   "Wendell Carter Jr.",
-   "2026-11-28",
-   "role",
-   "Carter slid to power forward Saturday when Goga Bitadze started at center, and he stayed at power forward alongside Bitadze on Sunday, playing 27 and 38 minutes. The show said his value has held up in the bigger lineup and that Paolo Banchero is still not back."
   ],
   [
    "Wendell Carter Jr.",
@@ -6687,12 +5753,6 @@
    "Zach Edey has stayed in a limited role, playing 22 to 23 minutes as a starter in his full games and missing Memphis games on 11/29 and 12/1. The show said his minutes are not improving and he is missing too many games, so his low usage looks like it will stick."
   ],
   [
-   "Zach Edey",
-   "2026-12-08",
-   "minutes",
-   "Zach Edey has started and played 22 minutes in each of Memphis' last two games, but he has not scored in double figures since 11/18. The show said his body usually keeps him from bigger minutes, but it expects Memphis to give him an extra rotation in a competitive Cup semifinal and called him its favorite play of 12/8."
-  ],
-  [
    "Zach LaVine",
    "2026-11-18",
    "news",
@@ -6782,19 +5842,19 @@
    "player": "Aaron Wiggins",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "24 avg last 5; 31 on Friday 12/4",
-   "usage": "24% (our estimate, last 5 games)",
+   "minutes": "27 avg last 5; 34 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Wiggins came off the bench on 12/4 and played 31 minutes, his most since 11/20, but the show said almost all of his fantasy production came in the fourth quarter. His minutes in the prior four games were 21 to 26, so the show sees a floor in the low 20s and called a 30-minute projection aggressive. The show said there is extra usage available with CJ McCollum still out, but it thinks the field will chase his last game too much.",
-   "source": "SP-1208"
+   "note": "Luguentz Dort is out for the Boston semifinal with a left shoulder AC joint sprain and will be re-evaluated in 7 to 10 days. Aaron Wiggins played 31 minutes and closed the 12/4 quarterfinal after Dort went down, and CJ McCollum is still out with a calf strain.",
+   "source": "WEB-1208"
   },
   {
    "player": "Asa Newell",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 13 games; before that 11 avg last 5; 10 on Wednesday 11/4",
+   "minutes": "Missed his team's last 14 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -6802,7 +5862,7 @@
    "player": "CJ McCollum",
    "team": "ATL",
    "role": "Started 1 of last 5 (G)",
-   "minutes": "Missed his team's last 8 games; before that 26 avg last 5; 30 on Sunday 11/15",
+   "minutes": "Missed his team's last 9 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
    "note": "McCollum has not played since 11/15. Dan Besbris said McCollum is probably about two weeks away from returning.",
@@ -6812,17 +5872,17 @@
    "player": "Corey Kispert",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "16 avg last 5; 19 on Friday 12/4",
-   "usage": "24% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 24 on Tuesday 12/8",
+   "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Corey Kispert has come off the bench for 12 to 19 minutes in each of Atlanta's last seven games. The show said Luguentz Dort being out could push him to around 21 or 22 minutes on 12/8, partly at Kingston Flemings' expense, and called it a nice Kispert spot because of his guard/forward eligibility at a low salary.",
-   "source": "STK-1208"
+   "note": "Kispert has been a bench shooter for Atlanta, playing 12 to 19 minutes in his last eight games. In his two 19-minute games he scored 31.5 DraftKings points with four threes against Detroit on 11/22 and 30.5 against New York on 11/29. The show said he needs about 19 minutes and a hot shooting night to matter, and it named him as a cheap pivot.",
+   "source": "STK-1204"
   },
   {
    "player": "Dorian Finney-Smith",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 3 games; before that 3 avg last 5; 4 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 3 avg last 5; 4 on Sunday 11/29",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -6832,11 +5892,11 @@
    "player": "Dyson Daniels",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "35 avg last 5; 38 on Friday 12/4",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "35 avg last 5; 36 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Dyson Daniels has played 35 to 38 minutes in each of Atlanta's last three games and has grabbed at least 7 rebounds in each. The show said he might play 40 minutes in the 12/8 Cup semifinal with Luguentz Dort out and named him its favorite Atlanta play because of his rebounding floor.",
-   "source": "STK-1208"
+   "note": "Daniels has been a steady rebounder, posting 7, 10, 9, 6, 14, 8, 10, 10 and 9 rebounds over his last nine games while playing 27 to 39 minutes. The show said his rebounding and his outlier steal-and-block games give him a high floor, and it preferred him to Jalen Johnson for the 12/4 game against Philadelphia.",
+   "source": "STK-1204"
   },
   {
    "player": "Henri Veesaar",
@@ -6844,7 +5904,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -6852,17 +5912,17 @@
    "player": "Jalen Johnson",
    "team": "ATL",
    "role": "Starter (F)",
-   "minutes": "34 avg last 5; 34 on Friday 12/4",
-   "usage": "30% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 37 on Tuesday 12/8",
+   "usage": "29% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Johnson has played 34 to 37 minutes in four of his last five games, and the show said his minutes have been solid. The show said he is only at 24% from three and about 1.32 DK points per minute after shooting about ten points better from three last season, so it expects his shooting to level out. It also called Boston a top defensive matchup that makes this a tougher spot.",
-   "source": "SP-1208"
+   "note": "CJ McCollum is ruled out again with a left calf strain, so Kingston Flemings keeps starting and Jalen Johnson keeps the higher usage he has had since McCollum went down on 11/15. Mouhamed Gueye (foot fracture) and Asa Newell (toe surgery) are also out.",
+   "source": "AUTO-1204"
   },
   {
    "player": "Jock Landale",
    "team": "ATL",
    "role": "Bench (C)",
-   "minutes": "10 avg last 5; 4 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 10 avg last 5; 4 on Friday 12/4",
    "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Landale has not played since 11/13, and the show said he was healthy for the 12/2 game but still did not play. Zuby Ejiofor has passed him as Atlanta's backup center.",
@@ -6872,8 +5932,8 @@
    "player": "Kingston Flemings",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "26 avg last 5; 31 on Friday 12/4",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "26 avg last 5; 25 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Flemings has started every recent Atlanta game and played 21 to 31 minutes, including 31 minutes with 9 assists on 12/4. The show said he has not shot well but Atlanta keeps giving him minutes, which keeps him in play as a value at $4,400.",
    "source": "SP-1208"
@@ -6882,7 +5942,7 @@
    "player": "Luguentz Dort",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "23 avg last 5; 4 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 23 avg last 5; 4 on Friday 12/4",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Out (NBA injury report, 09:15 PM)",
    "note": "He is ruled out tonight.",
@@ -6902,8 +5962,8 @@
    "player": "Nickeil Alexander-Walker",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "31 avg last 5; 31 on Friday 12/4",
-   "usage": "25% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 36 on Tuesday 12/8",
+   "usage": "24% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Nickeil Alexander-Walker scored 21 points on 12/4 after a 9-point game on 14 shots on 12/2. The show said he had been sick and shot poorly before bouncing back, and it expects his minutes to trend up with Luguentz Dort out.",
    "source": "FA-1208"
@@ -6912,8 +5972,8 @@
    "player": "Onyeka Okongwu",
    "team": "ATL",
    "role": "Starter (F)",
-   "minutes": "31 avg last 5; 28 on Friday 12/4",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 37 on Tuesday 12/8",
+   "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Onyeka Okongwu has scored 10 to 15 points in each of his last four games, down from earlier in the season, but he is still starting and averaging about 30 minutes in that stretch. The show said the cold stretch is normal and called him a buy-low target.",
    "source": "OMS-1207b"
@@ -6922,7 +5982,7 @@
    "player": "RayJ Dennis",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 3 games; before that 9 avg last 5; 4 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 9 avg last 5; 4 on Sunday 11/29",
    "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -6932,7 +5992,7 @@
    "player": "Zuby Ejiofor",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "17 avg last 5; 20 on Friday 12/4",
+   "minutes": "17 avg last 5; 11 on Tuesday 12/8",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Zuby Ejiofor has been Atlanta's backup center, playing 14 to 21 minutes in each of the last seven games, while Jock Landale has played only once since 11/13. The show said Atlanta seems to like Ejiofor quite a bit more than Landale and wondered if he can fall into a few extra minutes on 12/8.",
@@ -7084,7 +6144,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 5 games; before that 14 avg last 5; 4 on Wednesday 11/25",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Moritz Wagner has not played since 11/25 and is out again Monday. His absence is why Noah Clowney has been getting 21 to 27 minutes behind Day'Ron Sharpe.",
    "source": "LO-1206b"
   },
@@ -7132,8 +6192,8 @@
    "player": "Baylor Scheierman",
    "team": "BOS",
    "role": "Started 1 of last 5 (G)",
-   "minutes": "17 avg last 5; 16 on Saturday 12/5",
-   "usage": "21% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 19 on Tuesday 12/8",
+   "usage": "18% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Baylor Scheierman started Monday at Dallas with Paul George resting and scored a season-high 19 points, keeping the lead safe while Jayson Tatum and Derrick White sat late in the third quarter.",
    "source": "ESPN-1201"
@@ -7142,7 +6202,7 @@
    "player": "Chris Cenac Jr.",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 3 games; before that 10 avg last 5; 12 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 10 avg last 5; 12 on Sunday 11/29",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7152,17 +6212,17 @@
    "player": "Derrick White",
    "team": "BOS",
    "role": "Starter (G)",
-   "minutes": "30 avg last 5; 34 on Saturday 12/5",
-   "usage": "18% (our estimate, last 5 games)",
+   "minutes": "30 avg last 5; 32 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "White has started and played 27 to 34 minutes in each of his last seven games, including 34 minutes on 12/5. The show said he is producing only about 0.94 DK points per minute with 53% true shooting, but it expects his minutes to reach the upper end of that range in a competitive NBA Cup game. The show compared him to Pritchard with more guaranteed minutes at a higher price.",
-   "source": "SP-1208"
+   "note": "Derrick White played 34 minutes on 12/5, his most since at least 11/22, after a stretch of 27 to 31 minutes. The show had called him a buy-low because his minutes, shooting and blocks could all improve, and it said all three were better in this game.",
+   "source": "OMS-1206b"
   },
   {
    "player": "Devin Carter",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 7 games; before that 8 avg last 2; 4 on Saturday 11/21",
+   "minutes": "Missed his team's last 8 games; before that 8 avg last 2; 4 on Saturday 11/21",
    "usage": "15% (our estimate, last 2 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7172,7 +6232,7 @@
    "player": "Dillon Mitchell",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 16 games; before that 2 avg last 1; 2 on Monday 11/2",
+   "minutes": "Missed his team's last 17 games; before that 2 avg last 1; 2 on Monday 11/2",
    "usage": "0% (our estimate, last 1 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7181,8 +6241,8 @@
   {
    "player": "Hugo Gonzalez",
    "team": "BOS",
-   "role": "Started 2 of last 5 (G)",
-   "minutes": "16 avg last 5; 7 on Saturday 12/5",
+   "role": "Started 1 of last 5 (G)",
+   "minutes": "15 avg last 5; 12 on Tuesday 12/8",
    "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Hugo Gonzalez came off the bench but played 30 minutes after starting the previous two games. The show said it does not care about his line because his usage was very low.",
@@ -7192,18 +6252,18 @@
    "player": "Jayson Tatum",
    "team": "BOS",
    "role": "Starter (F)",
-   "minutes": "35 avg last 5; 37 on Saturday 12/5",
+   "minutes": "35 avg last 5; 37 on Tuesday 12/8",
    "usage": "32% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Tatum is shooting about 42% from the field and 32% from three this season and has not shot well for roughly nine months since returning from his major injury. It believes his efficiency should improve because his usage and assist load are higher, and it said he would project near 60 DK points if he shot even league average. He has played 31 to 38 minutes in every game since 11/22, but the show called Atlanta a tougher-than-average defense.",
-   "source": "SP-1208"
+   "note": "Jayson Tatum played 37 minutes on 12/5 and has played 31 to 38 minutes in every game since 11/22. The show said he appears fully back from injury and Boston is not limiting his minutes.",
+   "source": "SE-1206"
   },
   {
    "player": "Jordan Walsh",
    "team": "BOS",
-   "role": "Started 3 of last 5 (G)",
-   "minutes": "14 avg last 5; 19 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "role": "Starter (G)",
+   "minutes": "14 avg last 5; 13 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Jordan Walsh has started Boston's last three games, playing 17 to 19 minutes, after missing games in late November. The show said he has shot 75% from the field over the last two weeks by taking only easy shots and that Boston seems to trust him right now. The show expects 18 to 19 minutes.",
    "source": "LO-1207b"
@@ -7212,7 +6272,7 @@
    "player": "Luka Garza",
    "team": "BOS",
    "role": "Bench (C)",
-   "minutes": "9 avg last 5; 4 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 9 avg last 5; 4 on Saturday 12/5",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7222,7 +6282,7 @@
    "player": "Mike Conley",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last game; before that 11 avg last 5; 5 on Wednesday 12/2",
+   "minutes": "Missed his team's last 2 games; before that 11 avg last 5; 5 on Wednesday 12/2",
    "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7232,28 +6292,28 @@
    "player": "Mitchell Robinson",
    "team": "BOS",
    "role": "Bench (C)",
-   "minutes": "19 avg last 5; 22 on Saturday 12/5",
+   "minutes": "19 avg last 5; 21 on Tuesday 12/8",
    "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Robinson has come off the bench for 18 to 22 minutes in all four Boston games since returning on 11/30, splitting center minutes with Neemias Queta. The show said that if Luka Garza takes even five minutes, Queta and Robinson are left to split about 43 minutes. It suggested around 10% Robinson exposure as a cheap pivot off Queta at $3,800.",
-   "source": "SP-1208"
+   "note": "Mitchell Robinson played 22 minutes off the bench on 12/5, more than starter Neemias Queta, because Queta fouled out. Robinson has now played 18 to 22 minutes in each of his three games for Boston. The show said he was out there mainly for his defense and length and did little else.",
+   "source": "SE-1206"
   },
   {
    "player": "Neemias Queta",
    "team": "BOS",
    "role": "Starter (C)",
-   "minutes": "24 avg last 5; 19 on Saturday 12/5",
-   "usage": "23% (our estimate, last 5 games)",
+   "minutes": "22 avg last 5; 27 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Joe Mazzulla praised his three-man center rotation this week, using Queta, Mitchell Robinson, and Luka Garza in different situations. Queta has started every game but played only 19 to 24 minutes in the four games since Robinson returned on 11/30, after playing 33 minutes on 11/27 when Robinson was out. On 12/5 he picked up early fouls, was benched after his fourth and fifth fouls, and played 19 minutes while Robinson played 22, so the show advised capping him at about a third of lineups.",
-   "source": "SP-1208"
+   "note": "Neemias Queta fouled out of the 12/5 game in 19 minutes and committed 3 turnovers. His minutes have slipped from 25 to 33 in late November to 19 to 24 over his last four games. The show said his defensive stats are down, his free throw shooting is way down and his turnovers are way up this season.",
+   "source": "OMS-1206b"
   },
   {
    "player": "Paul George",
    "team": "BOS",
    "role": "Starter (F)",
-   "minutes": "31 avg last 5; 34 on Saturday 12/5",
-   "usage": "26% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 34 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "The show said George carries about a 27% usage rate and a 22% assist rate with 40% three-point shooting, which it called a good but not great role. He has played 33 and 34 minutes in Boston's last two games. The show said to use at most one of Tatum and George in most lineups unless the game total rises above Boston's implied 111.5 points.",
    "source": "SP-1208"
@@ -7262,17 +6322,17 @@
    "player": "Payton Pritchard",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "30 avg last 5; 33 on Saturday 12/5",
-   "usage": "20% (our estimate, last 5 games)",
+   "minutes": "29 avg last 5; 33 on Tuesday 12/8",
+   "usage": "23% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Pritchard has come off the bench for 26 to 35 minutes in each of his last seven games. The show said he is only at about 0.9 DK points per minute with a 21% usage rate, so it called a 30-minute projection slightly aggressive. The show suggested that a strong Atlanta defense focused on Tatum and George could leave more room for Pritchard and Derrick White.",
-   "source": "SP-1208"
+   "note": "Payton Pritchard has scored 17, 16 and 23 points off the bench in Boston's last three games and played 33 minutes on 12/5 as Boston went small for long stretches. The show called him a really interesting play at $5,000 for the 12/8 slate.",
+   "source": "FA-1208"
   },
   {
    "player": "Ron Harper Jr.",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "8 avg last 5; 1 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 8 avg last 5; 1 on Saturday 12/5",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -7282,8 +6342,8 @@
    "player": "Sam Hauser",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 15 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 13 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -7674,7 +6734,7 @@
    "role": "Starter (C)",
    "minutes": "32 avg last 5; 32 on Sunday 12/6",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Available: Right Oblique Strain (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Allen is questionable with a right oblique strain, and Evan Mobley is already out with a toe sprain. If Allen sits, Thomas Bryant is Cleveland's only other true center against Orlando and would move from 12 to 16 minutes into a starting role.",
    "source": "WEB-1206"
   },
@@ -8775,8 +7835,8 @@
    "minutes": "19 avg last 5; 24 on Monday 12/7",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Obi Toppin's production from earlier in the season has disappeared, but he should still get about 17 minutes off the bench.",
-   "source": "LO-1128"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Pascal Siakam",
@@ -9181,18 +8241,18 @@
   {
    "player": "Cam Spencer",
    "team": "MEM",
-   "role": "Bench (G)",
-   "minutes": "28 avg last 5; 32 on Saturday 12/5",
-   "usage": "25% (our estimate, last 5 games)",
+   "role": "Started 1 of last 5 (G)",
+   "minutes": "30 avg last 5; 37 on Tuesday 12/8",
+   "usage": "23% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Ty Jerome (right hamstring strain) and Cameron Boozer are both ruled out for 12/8, and the show called Spencer the top play on the slate at $5,600. The show said Spencer has averaged about 1.1 DK points per minute over roughly 1,050 possessions without Jerome on the court this season, with a 34% assist rate, and about 1.14 per minute when Boozer is also off. He came off the bench but played 32 minutes and scored 42.25 DK points in his last game on 12/5.",
-   "source": "SP-1208"
+   "note": "Memphis beat Portland 102-88 in the Cup quarterfinals on Saturday behind 24 points from Cam Spencer in 32 minutes off the bench, and Boston beat Detroit 117-103. The semifinals are Tuesday, with Boston at Atlanta and San Antonio at Memphis.",
+   "source": "ESPN-1206"
   },
   {
    "player": "Cameron Boozer",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "Missed his team's last 8 games; before that 28 avg last 5; 27 on Thursday 11/19",
+   "minutes": "Missed his team's last 9 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
    "status": "Out (NBA injury report, 09:15 PM)",
    "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
@@ -9202,8 +8262,8 @@
    "player": "Cedric Coward",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "30 avg last 5; 28 on Saturday 12/5",
-   "usage": "27% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 34 on Tuesday 12/8",
+   "usage": "26% (our estimate, last 5 games)",
    "status": "Available: Right Calf Soreness (NBA injury report, 09:15 PM)",
    "note": "Cedric Coward is questionable with right calf soreness. He has started every recent game at 28 to 32 minutes, so his status shapes the whole Memphis wing rotation.",
    "source": "WEB-1208"
@@ -9212,9 +8272,9 @@
    "player": "GG Jackson",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 11 games; before that 12 avg last 5; 3 on Saturday 11/14",
+   "minutes": "Missed his team's last 12 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -9222,7 +8282,7 @@
    "player": "Isaiah Stewart",
    "team": "MEM",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "19 avg last 5; 21 on Saturday 12/5",
+   "minutes": "20 avg last 5; 20 on Tuesday 12/8",
    "usage": "26% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Isaiah Stewart played 21 minutes off the bench on 12/5 and had 13 points and 3 blocks, while starter Zach Edey played 22 minutes. The show said it would lean Stewart over Edey at a cheaper price, partly because teams often go small against Victor Wembanyama.",
@@ -9232,8 +8292,8 @@
    "player": "Jahmai Mashack",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "15 avg last 5; 23 on Saturday 12/5",
-   "usage": "7% (our estimate, last 5 games)",
+   "minutes": "16 avg last 5; 11 on Tuesday 12/8",
+   "usage": "6% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -9242,8 +8302,8 @@
    "player": "Javon Small",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "14 avg last 5; 8 on Saturday 12/5",
-   "usage": "22% (our estimate, last 5 games)",
+   "minutes": "13 avg last 5; 11 on Tuesday 12/8",
+   "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Javon Small played only 8 minutes on 12/5 after playing 15 to 19 minutes in each of his previous six games, as Cam Spencer took a bigger bench role. The show said Small is talented but needs minutes, and Memphis has three capable point guards ahead of or around him.",
    "source": "SE-1206"
@@ -9252,17 +8312,17 @@
    "player": "Jaylen Wells",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "26 avg last 5; 26 on Saturday 12/5",
-   "usage": "13% (our estimate, last 5 games)",
+   "minutes": "26 avg last 5; 26 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Wells has started and played 23 to 27 minutes in six of his last seven games. The show said his per-minute production is low at about 0.7 DK points per minute but that he is shooting well. It said it would take Wells over Kris Murray as a cheap Memphis option for that reason.",
-   "source": "SP-1208"
+   "note": "Wells has started and played 23 to 27 minutes in each of Memphis's last four games. The show said he averages about 25 minutes over the last two weeks but produces very few assists, steals and blocks, which keeps his fantasy output low.",
+   "source": "LO-1204b"
   },
   {
    "player": "Jerami Grant",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 8 games; before that 19 avg last 5; 5 on Thursday 11/19",
+   "minutes": "Missed his team's last 9 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
    "note": "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities. A return would eat into the minutes Kris Murray and Taylor Hendricks have been getting.",
@@ -9272,9 +8332,9 @@
    "player": "Karim Lopez",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 5 games; before that 3 avg last 5; 4 on Wednesday 11/25",
+   "minutes": "Missed his team's last 6 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -9282,17 +8342,17 @@
    "player": "Kris Murray",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "30 avg last 5; 27 on Saturday 12/5",
+   "minutes": "29 avg last 5; 23 on Tuesday 12/8",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Murray has started and played 27 to 33 minutes in each of his last seven games. The show said he is shooting terribly at about 49% true shooting and is not creating usage, rebounds, or assists, although he was a 55% true shooter last season. The show said it prefers Jaylen Wells at a similar price because Wells is shooting better.",
-   "source": "SP-1208"
+   "note": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games. The show said he gets around 30 minutes every night, mostly helps with steals and rebounds, and could reach 35 minutes if Memphis tightens its rotation for the cup game.",
+   "source": "LO-1204b"
   },
   {
    "player": "Lawson Lovering",
    "team": "MEM",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "10 avg last 5; 2 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 10 avg last 5; 2 on Saturday 12/5",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Lawson Lovering started at center on 11/29 with Zach Edey sidelined but played only 13 minutes, while Isaiah Stewart came off the bench for 19 minutes and Taylor Hendricks played 23. The show said Lovering being available squeezes Stewart's minutes at center while Edey is out.",
@@ -9302,8 +8362,8 @@
    "player": "Olivier-Maxence Prosper",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "12 avg last 5; 6 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "11 avg last 5; 12 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -9312,8 +8372,8 @@
    "player": "Quinten Post",
    "team": "MEM",
    "role": "Bench (C)",
-   "minutes": "9 avg last 5; 2 on Saturday 12/5",
-   "usage": "20% (our estimate, last 5 games)",
+   "minutes": "7 avg last 5; 1 on Tuesday 12/8",
+   "usage": "18% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -9324,7 +8384,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -9332,17 +8392,17 @@
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 19 games; before that 16 avg last 5; 14 on Thursday 10/29",
+   "minutes": "16 avg last 5; 19 on Tuesday 12/8",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Available (NBA injury report, 09:15 PM)",
-   "note": "Scotty Pippen Jr. has not played since 10/29 because of a back injury and was questionable for 12/8. The show said he is unplayable no matter what the news is because he will not play enough minutes in his first game back.",
-   "source": "STK-1208"
+   "note": "He is ruled out tonight.",
+   "source": "AUTO-1205"
   },
   {
    "player": "Taylor Hendricks",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "21 avg last 5; 18 on Saturday 12/5",
+   "minutes": "23 avg last 5; 28 on Tuesday 12/8",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Taylor Hendricks has a steady bench role of about 18 to 23 minutes for Memphis. The show said the opportunity is consistent but not large, and he can add threes, blocks and steals.",
@@ -9352,7 +8412,7 @@
    "player": "Ty Jerome",
    "team": "MEM",
    "role": "Starter (G)",
-   "minutes": "27 avg last 5; 27 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 27 avg last 5; 27 on Saturday 12/5",
    "usage": "30% (our estimate, last 5 games)",
    "status": "Out: Right Hamstring Strain (NBA injury report, 09:15 PM)",
    "note": "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits.",
@@ -9362,11 +8422,11 @@
    "player": "Zach Edey",
    "team": "MEM",
    "role": "Starter (C)",
-   "minutes": "18 avg last 5; 22 on Saturday 12/5",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "17 avg last 5; 19 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Zach Edey has started and played 22 minutes in each of Memphis' last two games, but he has not scored in double figures since 11/18. The show said his body usually keeps him from bigger minutes, but it expects Memphis to give him an extra rotation in a competitive Cup semifinal and called him its favorite play of 12/8.",
-   "source": "STK-1208"
+   "note": "Zach Edey has stayed in a limited role, playing 22 to 23 minutes as a starter in his full games and missing Memphis games on 11/29 and 12/1. The show said his minutes are not improving and he is missing too many games, so his low usage looks like it will stick.",
+   "source": "LO-1207c"
   },
   {
    "player": "Andrew Wiggins",
@@ -9685,8 +8745,8 @@
    "minutes": "17 avg last 5; 13 on Sunday 12/6",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Nance played 28 minutes off the bench Saturday and closed the win over Oklahoma City, with Myles Turner hurt and Kyle Kuzma, Tyler Herro and Jaime Jaquez Jr. out. Milwaukee was playing its third game in four days.",
-   "source": "ESPN-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Ryan Rollins",
@@ -10204,7 +9264,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last game; before that 35 avg last 5; 37 on Wednesday 12/2",
    "usage": "19% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Anunoby is questionable against Washington, while Karl-Anthony Towns is off the injury report after missing 12/2 with an Achilles issue. Towns's return sends James Wiseman back to the bench, and Landry Shamet is the first wing in line if Anunoby sits.",
    "source": "WEB-1206"
   },
@@ -10304,7 +9364,7 @@
    "role": "Started 3 of last 3 (C)",
    "minutes": "Missed his team's last 20 games; before that 30 avg last 3; 31 on Sunday 10/25",
    "usage": "17% (our estimate, last 3 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight. Mara had 11 points, 10 rebounds and two blocks in 20 minutes Monday with Holmgren out.",
    "source": "AUTO-1206"
   },
@@ -10334,7 +9394,7 @@
    "role": "Started 3 of last 3 (G)",
    "minutes": "Missed his team's last 20 games; before that 32 avg last 3; 32 on Sunday 10/25",
    "usage": "21% (our estimate, last 3 games)",
-   "status": "Out: Left Ankle Surgery (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight (left ankle surgery). Mitchell had 18 points, six rebounds, four assists and three steals in 28 minutes when Williams and Cason Wallace got hurt Sunday.",
    "source": "AUTO-1206"
   },
@@ -10385,8 +9445,8 @@
    "minutes": "18 avg last 5; 10 on Sunday 12/6",
    "usage": "9% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Micah Peavy has started four straight games for Oklahoma City and played 24 minutes on 11/28. He had 6 points and 9 rebounds. The show said Nique Clifford, who played 16 minutes off the bench, should start instead unless Peavy is there for defense.",
-   "source": "SE-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Nikola Topic",
@@ -10555,8 +9615,8 @@
    "minutes": "17 avg last 5; 8 on Sunday 12/6",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Nikola Vucevic played 26 minutes off the bench on 11/28 with Anthony Black out and scored 15 points with 9 rebounds. The show said he had been buried as Orlando's third center after being benched, but he keeps having occasional good games. He dropped back to 19 minutes on 11/29.",
-   "source": "SE-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Paolo Banchero",
@@ -10944,7 +10004,7 @@
    "role": "Starter (F)",
    "minutes": "32 avg last 5; 39 on Saturday 12/5",
    "usage": "29% (our estimate, last 5 games)",
-   "status": "Available (NBA injury report, 10:45 PM)",
+   "status": "Not on today's injury report",
    "note": "Deni Avdija played 39 minutes on Saturday 12/5 with Jrue Holiday (shoulder) and Damian Lillard (calf) both out, his most in Portland's recent games. He led the team's offense with Ja Morant against Memphis in the Cup quarterfinal loss.",
    "source": "ESPN-1206"
   },
@@ -11252,8 +10312,8 @@
    "player": "Carter Bryant",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 14 on Friday 12/4",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "21 avg last 5; 17 on Tuesday 12/8",
+   "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Bryant has moved ahead of Harrison Barnes in the rotation, playing 25, 23 and 26 minutes over his last three games while Barnes played between 5 and 13. The show said it does not expect 20-plus minutes every night but called it a regular enough role.",
    "source": "LO-1203b"
@@ -11262,8 +10322,8 @@
    "player": "David Jones Garcia",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 6 games; before that 4 avg last 5; 2 on Monday 11/23",
-   "usage": "23% (our estimate, last 5 games)",
+   "minutes": "3 avg last 5; 1 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -11272,8 +10332,8 @@
    "player": "De'Aaron Fox",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "31 avg last 5; 34 on Friday 12/4",
-   "usage": "21% (our estimate, last 5 games)",
+   "minutes": "32 avg last 5; 32 on Tuesday 12/8",
+   "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "De'Aaron Fox has played 33 or 34 minutes in each of San Antonio's last three games, up from 26 to 30 minutes in late November, and he posted a triple-double (19 points, 10 rebounds, 13 assists) on 12/4. The show said it does not know what Fox is anymore and that the 12/4 game was his best in ages.",
    "source": "STK-1208"
@@ -11282,8 +10342,8 @@
    "player": "Devin Vassell",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "32 avg last 5; 32 on Friday 12/4",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "32 avg last 5; 35 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Devin Vassell played 32 minutes on 12/4 but scored only 7 points because Victor Wembanyama, Dylan Harper and De'Aaron Fox dominated the offense. The show said he is still a solid option at $5,500.",
    "source": "FA-1208"
@@ -11292,18 +10352,18 @@
    "player": "Dylan Harper",
    "team": "SAS",
    "role": "Started 3 of last 5 (G)",
-   "minutes": "30 avg last 5; 36 on Friday 12/4",
-   "usage": "30% (our estimate, last 5 games)",
+   "minutes": "25 avg last 5; 8 on Tuesday 12/8",
+   "usage": "31% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Harper has started the last two Spurs games and played 30 and 36 minutes, scoring 31 points in each. The show said he has a 61% true shooting rate despite 32% from three, and it noted he appeared in all five of Stokastic's top lineups for this slate. The show said he shares guard usage with Castle and Fox, and Fox has been the weakest per-minute producer of the three.",
-   "source": "SP-1208"
+   "note": "Harper started and closed Friday's Cup win at Dallas even with Stephon Castle back, playing 36 minutes and scoring 31 points for the second straight game. Julian Champagnie moved to the bench and played 21 minutes.",
+   "source": "ESPN-1205"
   },
   {
    "player": "Harrison Barnes",
    "team": "SAS",
-   "role": "Started 1 of last 5 (F)",
-   "minutes": "Missed his team's last game; before that 10 avg last 5; 13 on Wednesday 12/2",
-   "usage": "11% (our estimate, last 5 games)",
+   "role": "Bench (F)",
+   "minutes": "9 avg last 5; 11 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -11312,7 +10372,7 @@
    "player": "Ja'Kobi Gillespie",
    "team": "SAS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 2 games; before that 6 avg last 5; 3 on Monday 11/30",
+   "minutes": "Missed his team's last 3 games; before that 6 avg last 5; 3 on Monday 11/30",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -11324,7 +10384,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -11332,8 +10392,8 @@
    "player": "Jordan McLaughlin",
    "team": "SAS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last game; before that 11 avg last 5; 12 on Wednesday 12/2",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "10 avg last 5; 11 on Tuesday 12/8",
+   "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -11341,9 +10401,9 @@
   {
    "player": "Julian Champagnie",
    "team": "SAS",
-   "role": "Starter (F)",
-   "minutes": "29 avg last 5; 21 on Friday 12/4",
-   "usage": "15% (our estimate, last 5 games)",
+   "role": "Started 3 of last 5 (F)",
+   "minutes": "29 avg last 5; 32 on Tuesday 12/8",
+   "usage": "16% (our estimate, last 5 games)",
    "status": "Available: - (NBA injury report, 10:15 PM)",
    "note": "Julian Champagnie went back to the bench on 12/4 when Stephon Castle returned and played 21 minutes after starting and playing 28 to 35 minutes in his previous four games. He made up for the lower minutes with 3 steals and 3 blocks. The show said it would rather play Keldon Johnson for cheaper if the two play similar minutes.",
    "source": "FA-1208"
@@ -11352,8 +10412,8 @@
    "player": "Keldon Johnson",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 21 on Friday 12/4",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "19 avg last 5; 16 on Tuesday 12/8",
+   "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Keldon Johnson played 21 minutes off the bench on 12/4, the same as Julian Champagnie. The show said it would rather play Keldon at $4,100 than Champagnie at $4,700 if their minutes stay equal.",
    "source": "FA-1208"
@@ -11362,7 +10422,7 @@
    "player": "Luke Kornet",
    "team": "SAS",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "14 avg last 5; 12 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
    "status": "Out: Personal Reasons (NBA injury report, 09:15 PM)",
    "note": "Luke Kornet has backed up Victor Wembanyama for 11 to 13 minutes in most games and started on 11/23 and 11/30 when Wembanyama sat. The show said the two typically split the full 48 minutes at center, so Kornet would get nearly all of Wembanyama's minutes if anything happened to him; Kornet is listed out for personal reasons on 12/8.",
@@ -11372,7 +10432,7 @@
    "player": "Maliq Brown",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 6 games; before that 1 avg last 2; 1 on Monday 11/23",
+   "minutes": "Missed his team's last 7 games; before that 1 avg last 2; 1 on Monday 11/23",
    "usage": "0% (our estimate, last 2 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -11382,8 +10442,8 @@
    "player": "Stephon Castle",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "34 avg last 5; 34 on Friday 12/4",
-   "usage": "25% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 32 on Tuesday 12/8",
+   "usage": "24% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter. The show said he has a very high ceiling at $8,000 but will likely be lower owned than Dylan Harper and De'Aaron Fox, which makes him a way to be different.",
    "source": "FA-1208"
@@ -11392,8 +10452,8 @@
    "player": "Tarris Reed Jr.",
    "team": "SAS",
    "role": "Bench (C)",
-   "minutes": "Missed his team's last 2 games; before that 9 avg last 5; 9 on Monday 11/30",
-   "usage": "9% (our estimate, last 5 games)",
+   "minutes": "9 avg last 5; 11 on Tuesday 12/8",
+   "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -11405,15 +10465,15 @@
    "minutes": "No games this season in our box scores",
    "usage": "",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
-   "note": "Tobias Harris is ruled out for San Antonio's 12/8 semifinal with a left calf strain. The show said he may return later this week.",
-   "source": "LO-1207b"
+   "note": "He is ruled out tonight (left calf strain).",
+   "source": "AUTO-1204"
   },
   {
    "player": "Victor Wembanyama",
    "team": "SAS",
    "role": "Starter (F)",
-   "minutes": "34 avg last 5; 36 on Friday 12/4",
-   "usage": "39% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 35 on Tuesday 12/8",
+   "usage": "38% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Victor Wembanyama scored 40 points with only 6 rebounds in 36 minutes on 12/4. The show called the low rebound total an anomaly and said he is the clear top spend-up on 12/8 at $11,800 because Memphis's centers, Zach Edey and Isaiah Stewart, are a big mismatch for him.",
    "source": "FA-1208"
@@ -11694,7 +10754,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 2 games; before that 20 avg last 5; 3 on Tuesday 12/1",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Out: Right Ankle Sprain (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Josh Green will be re-evaluated in about 10 days for his right ankle sprain, so Brice Sensabaugh should keep starting on the wing for Utah.",
    "source": "WEB-1206"
   },
@@ -11905,8 +10965,8 @@
    "minutes": "12 avg last 5; 12 on Sunday 12/6",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Middleton's bench minutes have dropped from 28 on 11/20 to 20 and then 18 in Washington's next two games. The show said he and Bilal Coulibaly are only fallback values on 11/28 if nothing else opens up.",
-   "source": "TL-1128"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Kyshawn George",
@@ -11972,15 +11032,15 @@
  "teams": [
   {
    "team": "ATL",
-   "starters": "Dyson Daniels (32), Jalen Johnson (34), Nickeil Alexander-Walker (31), Onyeka Okongwu (31), Kingston Flemings (23)",
-   "bench": "Aaron Wiggins (26), Zuby Ejiofor (14), Corey Kispert (14)",
+   "starters": "Dyson Daniels (33), Jalen Johnson (34), Nickeil Alexander-Walker (32), Onyeka Okongwu (31), Kingston Flemings (23)",
+   "bench": "Aaron Wiggins (26), Corey Kispert (14), Zuby Ejiofor (14), Luguentz Dort (24)",
    "backup_c": "Jock Landale",
    "coach": "Quin Snyder",
    "notes": "All five starters are expected to play 30+ minutes. If Jalen Johnson sits, his usage scatters to McCollum, Alexander-Walker and possibly Flemings. If Okongwu sits, Landale starts and plays 30+ minutes. The team has 14 back-to-backs.",
    "source": "LO-1018",
-   "out": "Asa Newell, CJ McCollum, Luguentz Dort",
-   "depth_through": "2026-12-04",
-   "games": 22
+   "out": "Asa Newell",
+   "depth_through": "2026-12-08",
+   "games": 23
   },
   {
    "team": "HOU",
@@ -12044,15 +11104,15 @@
   },
   {
    "team": "BOS",
-   "starters": "Jayson Tatum (35), Derrick White (30), Neemias Queta (23), Jordan Walsh (15), Paul George (30)",
-   "bench": "Payton Pritchard (28), Mitchell Robinson (18), Baylor Scheierman (18), Sam Hauser (21), Hugo Gonzalez (14), Mike Conley (10)",
+   "starters": "Jayson Tatum (35), Paul George (31), Derrick White (30), Neemias Queta (24), Jordan Walsh (15)",
+   "bench": "Payton Pritchard (28), Mitchell Robinson (18), Baylor Scheierman (18), Sam Hauser (21), Hugo Gonzalez (14)",
    "backup_c": "Mitchell Robinson",
    "coach": "Joe Mazzulla",
    "notes": "Jaylen Brown is gone, and Paul George is the No. 2 option behind Tatum. Derrick White's team is unconfirmed. Boston has the most back-to-backs (16), including 3 in the fantasy playoffs.",
    "source": "LO-1018",
    "out": "",
-   "depth_through": "2026-12-05",
-   "games": 23
+   "depth_through": "2026-12-08",
+   "games": 24
   },
   {
    "team": "POR",
@@ -12272,27 +11332,27 @@
   },
   {
    "team": "MEM",
-   "starters": "Cedric Coward (29), Kris Murray (17), Jaylen Wells (26), Zach Edey (20), Isaiah Stewart (19)",
-   "bench": "Cam Spencer (24), Taylor Hendricks (18), Jahmai Mashack (12), Javon Small (19), Olivier-Maxence Prosper (12)",
+   "starters": "Cedric Coward (29), Kris Murray (18), Jaylen Wells (26), Zach Edey (20), Ty Jerome (29)",
+   "bench": "Cam Spencer (25), Taylor Hendricks (18), Isaiah Stewart (19), Scotty Pippen Jr. (17), Jahmai Mashack (12), Javon Small (19), Olivier-Maxence Prosper (12)",
    "backup_c": "Isaiah Stewart",
    "coach": "Tuomas Iisalo",
    "notes": "Boozer is expected to start and could lead the team in assists.",
    "source": "LO-1019b",
-   "out": "Cameron Boozer, GG Jackson, Jerami Grant, Karim Lopez, Ty Jerome",
-   "depth_through": "2026-12-05",
-   "games": 24
+   "out": "",
+   "depth_through": "2026-12-08",
+   "games": 25
   },
   {
    "team": "SAS",
-   "starters": "De'Aaron Fox (30), Devin Vassell (31), Victor Wembanyama (31), Stephon Castle (31), Dylan Harper (31)",
-   "bench": "Julian Champagnie (28), Carter Bryant (13), Keldon Johnson (24), Harrison Barnes (14), Jordan McLaughlin (10), Tarris Reed Jr. (7)",
-   "backup_c": "Tarris Reed Jr.",
+   "starters": "Victor Wembanyama (31), De'Aaron Fox (30), Devin Vassell (31), Dylan Harper (30), Stephon Castle (31)",
+   "bench": "Julian Champagnie (28), Carter Bryant (13), Keldon Johnson (23), Luke Kornet (15), Harrison Barnes (14), Jordan McLaughlin (10), Tarris Reed Jr. (7)",
+   "backup_c": "Luke Kornet",
    "coach": "Mitch Johnson",
    "notes": "Jayden Quaintance is out most of the season after knee surgery.",
    "source": "LO-1019b",
-   "out": "Luke Kornet",
-   "depth_through": "2026-12-04",
-   "games": 24
+   "out": "",
+   "depth_through": "2026-12-08",
+   "games": 25
   },
   {
    "team": "GSW",
@@ -12336,19 +11396,19 @@
    "player": "Aaron Wiggins",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "24 avg last 5; 31 on Friday 12/4",
-   "usage": "24% (our estimate, last 5 games)",
+   "minutes": "27 avg last 5; 34 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Wiggins came off the bench on 12/4 and played 31 minutes, his most since 11/20, but the show said almost all of his fantasy production came in the fourth quarter. His minutes in the prior four games were 21 to 26, so the show sees a floor in the low 20s and called a 30-minute projection aggressive. The show said there is extra usage available with CJ McCollum still out, but it thinks the field will chase his last game too much.",
-   "source": "SP-1208"
+   "note": "Luguentz Dort is out for the Boston semifinal with a left shoulder AC joint sprain and will be re-evaluated in 7 to 10 days. Aaron Wiggins played 31 minutes and closed the 12/4 quarterfinal after Dort went down, and CJ McCollum is still out with a calf strain.",
+   "source": "WEB-1208"
   },
   {
    "player": "Asa Newell",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 13 games; before that 11 avg last 5; 10 on Wednesday 11/4",
+   "minutes": "Missed his team's last 14 games; before that 11 avg last 5; 10 on Wednesday 11/4",
    "usage": "15% (our estimate, last 5 games)",
-   "status": "Out: Left Great Toe Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
    "source": "WEB-1118"
   },
@@ -12356,7 +11416,7 @@
    "player": "CJ McCollum",
    "team": "ATL",
    "role": "Started 1 of last 5 (G)",
-   "minutes": "Missed his team's last 8 games; before that 26 avg last 5; 30 on Sunday 11/15",
+   "minutes": "Missed his team's last 9 games; before that 26 avg last 5; 30 on Sunday 11/15",
    "usage": "24% (our estimate, last 5 games)",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
    "note": "McCollum has not played since 11/15. Dan Besbris said McCollum is probably about two weeks away from returning.",
@@ -12366,17 +11426,17 @@
    "player": "Corey Kispert",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "16 avg last 5; 19 on Friday 12/4",
-   "usage": "24% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 24 on Tuesday 12/8",
+   "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Corey Kispert has come off the bench for 12 to 19 minutes in each of Atlanta's last seven games. The show said Luguentz Dort being out could push him to around 21 or 22 minutes on 12/8, partly at Kingston Flemings' expense, and called it a nice Kispert spot because of his guard/forward eligibility at a low salary.",
-   "source": "STK-1208"
+   "note": "Kispert has been a bench shooter for Atlanta, playing 12 to 19 minutes in his last eight games. In his two 19-minute games he scored 31.5 DraftKings points with four threes against Detroit on 11/22 and 30.5 against New York on 11/29. The show said he needs about 19 minutes and a hot shooting night to matter, and it named him as a cheap pivot.",
+   "source": "STK-1204"
   },
   {
    "player": "Dorian Finney-Smith",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 3 games; before that 3 avg last 5; 4 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 3 avg last 5; 4 on Sunday 11/29",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12386,11 +11446,11 @@
    "player": "Dyson Daniels",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "35 avg last 5; 38 on Friday 12/4",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "35 avg last 5; 36 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Dyson Daniels has played 35 to 38 minutes in each of Atlanta's last three games and has grabbed at least 7 rebounds in each. The show said he might play 40 minutes in the 12/8 Cup semifinal with Luguentz Dort out and named him its favorite Atlanta play because of his rebounding floor.",
-   "source": "STK-1208"
+   "note": "Daniels has been a steady rebounder, posting 7, 10, 9, 6, 14, 8, 10, 10 and 9 rebounds over his last nine games while playing 27 to 39 minutes. The show said his rebounding and his outlier steal-and-block games give him a high floor, and it preferred him to Jalen Johnson for the 12/4 game against Philadelphia.",
+   "source": "STK-1204"
   },
   {
    "player": "Henri Veesaar",
@@ -12398,7 +11458,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -12406,17 +11466,17 @@
    "player": "Jalen Johnson",
    "team": "ATL",
    "role": "Starter (F)",
-   "minutes": "34 avg last 5; 34 on Friday 12/4",
-   "usage": "30% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 37 on Tuesday 12/8",
+   "usage": "29% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Johnson has played 34 to 37 minutes in four of his last five games, and the show said his minutes have been solid. The show said he is only at 24% from three and about 1.32 DK points per minute after shooting about ten points better from three last season, so it expects his shooting to level out. It also called Boston a top defensive matchup that makes this a tougher spot.",
-   "source": "SP-1208"
+   "note": "CJ McCollum is ruled out again with a left calf strain, so Kingston Flemings keeps starting and Jalen Johnson keeps the higher usage he has had since McCollum went down on 11/15. Mouhamed Gueye (foot fracture) and Asa Newell (toe surgery) are also out.",
+   "source": "AUTO-1204"
   },
   {
    "player": "Jock Landale",
    "team": "ATL",
    "role": "Bench (C)",
-   "minutes": "10 avg last 5; 4 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 10 avg last 5; 4 on Friday 12/4",
    "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Landale has not played since 11/13, and the show said he was healthy for the 12/2 game but still did not play. Zuby Ejiofor has passed him as Atlanta's backup center.",
@@ -12426,8 +11486,8 @@
    "player": "Kingston Flemings",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "26 avg last 5; 31 on Friday 12/4",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "26 avg last 5; 25 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Flemings has started every recent Atlanta game and played 21 to 31 minutes, including 31 minutes with 9 assists on 12/4. The show said he has not shot well but Atlanta keeps giving him minutes, which keeps him in play as a value at $4,400.",
    "source": "SP-1208"
@@ -12436,7 +11496,7 @@
    "player": "Luguentz Dort",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "23 avg last 5; 4 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 23 avg last 5; 4 on Friday 12/4",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Out (NBA injury report, 09:15 PM)",
    "note": "He is ruled out tonight.",
@@ -12456,8 +11516,8 @@
    "player": "Nickeil Alexander-Walker",
    "team": "ATL",
    "role": "Starter (G)",
-   "minutes": "31 avg last 5; 31 on Friday 12/4",
-   "usage": "25% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 36 on Tuesday 12/8",
+   "usage": "24% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Nickeil Alexander-Walker scored 21 points on 12/4 after a 9-point game on 14 shots on 12/2. The show said he had been sick and shot poorly before bouncing back, and it expects his minutes to trend up with Luguentz Dort out.",
    "source": "FA-1208"
@@ -12466,8 +11526,8 @@
    "player": "Onyeka Okongwu",
    "team": "ATL",
    "role": "Starter (F)",
-   "minutes": "31 avg last 5; 28 on Friday 12/4",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 37 on Tuesday 12/8",
+   "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Onyeka Okongwu has scored 10 to 15 points in each of his last four games, down from earlier in the season, but he is still starting and averaging about 30 minutes in that stretch. The show said the cold stretch is normal and called him a buy-low target.",
    "source": "OMS-1207b"
@@ -12476,7 +11536,7 @@
    "player": "RayJ Dennis",
    "team": "ATL",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 3 games; before that 9 avg last 5; 4 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 9 avg last 5; 4 on Sunday 11/29",
    "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12486,7 +11546,7 @@
    "player": "Zuby Ejiofor",
    "team": "ATL",
    "role": "Bench (F)",
-   "minutes": "17 avg last 5; 20 on Friday 12/4",
+   "minutes": "17 avg last 5; 11 on Tuesday 12/8",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Zuby Ejiofor has been Atlanta's backup center, playing 14 to 21 minutes in each of the last seven games, while Jock Landale has played only once since 11/13. The show said Atlanta seems to like Ejiofor quite a bit more than Landale and wondered if he can fall into a few extra minutes on 12/8.",
@@ -12638,7 +11698,7 @@
    "role": "Bench (C)",
    "minutes": "Missed his team's last 5 games; before that 14 avg last 5; 4 on Wednesday 11/25",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Moritz Wagner has not played since 11/25 and is out again Monday. His absence is why Noah Clowney has been getting 21 to 27 minutes behind Day'Ron Sharpe.",
    "source": "LO-1206b"
   },
@@ -12686,8 +11746,8 @@
    "player": "Baylor Scheierman",
    "team": "BOS",
    "role": "Started 1 of last 5 (G)",
-   "minutes": "17 avg last 5; 16 on Saturday 12/5",
-   "usage": "21% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 19 on Tuesday 12/8",
+   "usage": "18% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Baylor Scheierman started Monday at Dallas with Paul George resting and scored a season-high 19 points, keeping the lead safe while Jayson Tatum and Derrick White sat late in the third quarter.",
    "source": "ESPN-1201"
@@ -12696,7 +11756,7 @@
    "player": "Chris Cenac Jr.",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 3 games; before that 10 avg last 5; 12 on Sunday 11/29",
+   "minutes": "Missed his team's last 4 games; before that 10 avg last 5; 12 on Sunday 11/29",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12706,17 +11766,17 @@
    "player": "Derrick White",
    "team": "BOS",
    "role": "Starter (G)",
-   "minutes": "30 avg last 5; 34 on Saturday 12/5",
-   "usage": "18% (our estimate, last 5 games)",
+   "minutes": "30 avg last 5; 32 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "White has started and played 27 to 34 minutes in each of his last seven games, including 34 minutes on 12/5. The show said he is producing only about 0.94 DK points per minute with 53% true shooting, but it expects his minutes to reach the upper end of that range in a competitive NBA Cup game. The show compared him to Pritchard with more guaranteed minutes at a higher price.",
-   "source": "SP-1208"
+   "note": "Derrick White played 34 minutes on 12/5, his most since at least 11/22, after a stretch of 27 to 31 minutes. The show had called him a buy-low because his minutes, shooting and blocks could all improve, and it said all three were better in this game.",
+   "source": "OMS-1206b"
   },
   {
    "player": "Devin Carter",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 7 games; before that 8 avg last 2; 4 on Saturday 11/21",
+   "minutes": "Missed his team's last 8 games; before that 8 avg last 2; 4 on Saturday 11/21",
    "usage": "15% (our estimate, last 2 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12726,7 +11786,7 @@
    "player": "Dillon Mitchell",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 16 games; before that 2 avg last 1; 2 on Monday 11/2",
+   "minutes": "Missed his team's last 17 games; before that 2 avg last 1; 2 on Monday 11/2",
    "usage": "0% (our estimate, last 1 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12735,8 +11795,8 @@
   {
    "player": "Hugo Gonzalez",
    "team": "BOS",
-   "role": "Started 2 of last 5 (G)",
-   "minutes": "16 avg last 5; 7 on Saturday 12/5",
+   "role": "Started 1 of last 5 (G)",
+   "minutes": "15 avg last 5; 12 on Tuesday 12/8",
    "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Hugo Gonzalez came off the bench but played 30 minutes after starting the previous two games. The show said it does not care about his line because his usage was very low.",
@@ -12746,18 +11806,18 @@
    "player": "Jayson Tatum",
    "team": "BOS",
    "role": "Starter (F)",
-   "minutes": "35 avg last 5; 37 on Saturday 12/5",
+   "minutes": "35 avg last 5; 37 on Tuesday 12/8",
    "usage": "32% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Tatum is shooting about 42% from the field and 32% from three this season and has not shot well for roughly nine months since returning from his major injury. It believes his efficiency should improve because his usage and assist load are higher, and it said he would project near 60 DK points if he shot even league average. He has played 31 to 38 minutes in every game since 11/22, but the show called Atlanta a tougher-than-average defense.",
-   "source": "SP-1208"
+   "note": "Jayson Tatum played 37 minutes on 12/5 and has played 31 to 38 minutes in every game since 11/22. The show said he appears fully back from injury and Boston is not limiting his minutes.",
+   "source": "SE-1206"
   },
   {
    "player": "Jordan Walsh",
    "team": "BOS",
-   "role": "Started 3 of last 5 (G)",
-   "minutes": "14 avg last 5; 19 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "role": "Starter (G)",
+   "minutes": "14 avg last 5; 13 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Jordan Walsh has started Boston's last three games, playing 17 to 19 minutes, after missing games in late November. The show said he has shot 75% from the field over the last two weeks by taking only easy shots and that Boston seems to trust him right now. The show expects 18 to 19 minutes.",
    "source": "LO-1207b"
@@ -12766,7 +11826,7 @@
    "player": "Luka Garza",
    "team": "BOS",
    "role": "Bench (C)",
-   "minutes": "9 avg last 5; 4 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 9 avg last 5; 4 on Saturday 12/5",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12776,7 +11836,7 @@
    "player": "Mike Conley",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last game; before that 11 avg last 5; 5 on Wednesday 12/2",
+   "minutes": "Missed his team's last 2 games; before that 11 avg last 5; 5 on Wednesday 12/2",
    "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12786,28 +11846,28 @@
    "player": "Mitchell Robinson",
    "team": "BOS",
    "role": "Bench (C)",
-   "minutes": "19 avg last 5; 22 on Saturday 12/5",
+   "minutes": "19 avg last 5; 21 on Tuesday 12/8",
    "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Robinson has come off the bench for 18 to 22 minutes in all four Boston games since returning on 11/30, splitting center minutes with Neemias Queta. The show said that if Luka Garza takes even five minutes, Queta and Robinson are left to split about 43 minutes. It suggested around 10% Robinson exposure as a cheap pivot off Queta at $3,800.",
-   "source": "SP-1208"
+   "note": "Mitchell Robinson played 22 minutes off the bench on 12/5, more than starter Neemias Queta, because Queta fouled out. Robinson has now played 18 to 22 minutes in each of his three games for Boston. The show said he was out there mainly for his defense and length and did little else.",
+   "source": "SE-1206"
   },
   {
    "player": "Neemias Queta",
    "team": "BOS",
    "role": "Starter (C)",
-   "minutes": "24 avg last 5; 19 on Saturday 12/5",
-   "usage": "23% (our estimate, last 5 games)",
+   "minutes": "22 avg last 5; 27 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Joe Mazzulla praised his three-man center rotation this week, using Queta, Mitchell Robinson, and Luka Garza in different situations. Queta has started every game but played only 19 to 24 minutes in the four games since Robinson returned on 11/30, after playing 33 minutes on 11/27 when Robinson was out. On 12/5 he picked up early fouls, was benched after his fourth and fifth fouls, and played 19 minutes while Robinson played 22, so the show advised capping him at about a third of lineups.",
-   "source": "SP-1208"
+   "note": "Neemias Queta fouled out of the 12/5 game in 19 minutes and committed 3 turnovers. His minutes have slipped from 25 to 33 in late November to 19 to 24 over his last four games. The show said his defensive stats are down, his free throw shooting is way down and his turnovers are way up this season.",
+   "source": "OMS-1206b"
   },
   {
    "player": "Paul George",
    "team": "BOS",
    "role": "Starter (F)",
-   "minutes": "31 avg last 5; 34 on Saturday 12/5",
-   "usage": "26% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 34 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "The show said George carries about a 27% usage rate and a 22% assist rate with 40% three-point shooting, which it called a good but not great role. He has played 33 and 34 minutes in Boston's last two games. The show said to use at most one of Tatum and George in most lineups unless the game total rises above Boston's implied 111.5 points.",
    "source": "SP-1208"
@@ -12816,17 +11876,17 @@
    "player": "Payton Pritchard",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "30 avg last 5; 33 on Saturday 12/5",
-   "usage": "20% (our estimate, last 5 games)",
+   "minutes": "29 avg last 5; 33 on Tuesday 12/8",
+   "usage": "23% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Pritchard has come off the bench for 26 to 35 minutes in each of his last seven games. The show said he is only at about 0.9 DK points per minute with a 21% usage rate, so it called a 30-minute projection slightly aggressive. The show suggested that a strong Atlanta defense focused on Tatum and George could leave more room for Pritchard and Derrick White.",
-   "source": "SP-1208"
+   "note": "Payton Pritchard has scored 17, 16 and 23 points off the bench in Boston's last three games and played 33 minutes on 12/5 as Boston went small for long stretches. The show called him a really interesting play at $5,000 for the 12/8 slate.",
+   "source": "FA-1208"
   },
   {
    "player": "Ron Harper Jr.",
    "team": "BOS",
    "role": "Bench (G)",
-   "minutes": "8 avg last 5; 1 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 8 avg last 5; 1 on Saturday 12/5",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -12836,8 +11896,8 @@
    "player": "Sam Hauser",
    "team": "BOS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 15 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "18 avg last 5; 13 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -13228,7 +12288,7 @@
    "role": "Starter (C)",
    "minutes": "32 avg last 5; 32 on Sunday 12/6",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Available: Right Oblique Strain (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Allen is questionable with a right oblique strain, and Evan Mobley is already out with a toe sprain. If Allen sits, Thomas Bryant is Cleveland's only other true center against Orlando and would move from 12 to 16 minutes into a starting role.",
    "source": "WEB-1206"
   },
@@ -14329,8 +13389,8 @@
    "minutes": "19 avg last 5; 24 on Monday 12/7",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "The show said Obi Toppin's production from earlier in the season has disappeared, but he should still get about 17 minutes off the bench.",
-   "source": "LO-1128"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Pascal Siakam",
@@ -14735,18 +13795,18 @@
   {
    "player": "Cam Spencer",
    "team": "MEM",
-   "role": "Bench (G)",
-   "minutes": "28 avg last 5; 32 on Saturday 12/5",
-   "usage": "25% (our estimate, last 5 games)",
+   "role": "Started 1 of last 5 (G)",
+   "minutes": "30 avg last 5; 37 on Tuesday 12/8",
+   "usage": "23% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Ty Jerome (right hamstring strain) and Cameron Boozer are both ruled out for 12/8, and the show called Spencer the top play on the slate at $5,600. The show said Spencer has averaged about 1.1 DK points per minute over roughly 1,050 possessions without Jerome on the court this season, with a 34% assist rate, and about 1.14 per minute when Boozer is also off. He came off the bench but played 32 minutes and scored 42.25 DK points in his last game on 12/5.",
-   "source": "SP-1208"
+   "note": "Memphis beat Portland 102-88 in the Cup quarterfinals on Saturday behind 24 points from Cam Spencer in 32 minutes off the bench, and Boston beat Detroit 117-103. The semifinals are Tuesday, with Boston at Atlanta and San Antonio at Memphis.",
+   "source": "ESPN-1206"
   },
   {
    "player": "Cameron Boozer",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "Missed his team's last 8 games; before that 28 avg last 5; 27 on Thursday 11/19",
+   "minutes": "Missed his team's last 9 games; before that 28 avg last 5; 27 on Thursday 11/19",
    "usage": "24% (our estimate, last 5 games)",
    "status": "Out (NBA injury report, 09:15 PM)",
    "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
@@ -14756,8 +13816,8 @@
    "player": "Cedric Coward",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "30 avg last 5; 28 on Saturday 12/5",
-   "usage": "27% (our estimate, last 5 games)",
+   "minutes": "31 avg last 5; 34 on Tuesday 12/8",
+   "usage": "26% (our estimate, last 5 games)",
    "status": "Available: Right Calf Soreness (NBA injury report, 09:15 PM)",
    "note": "Cedric Coward is questionable with right calf soreness. He has started every recent game at 28 to 32 minutes, so his status shapes the whole Memphis wing rotation.",
    "source": "WEB-1208"
@@ -14766,9 +13826,9 @@
    "player": "GG Jackson",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 11 games; before that 12 avg last 5; 3 on Saturday 11/14",
+   "minutes": "Missed his team's last 12 games; before that 12 avg last 5; 3 on Saturday 11/14",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight.",
    "source": "AUTO-1205"
   },
@@ -14776,7 +13836,7 @@
    "player": "Isaiah Stewart",
    "team": "MEM",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "19 avg last 5; 21 on Saturday 12/5",
+   "minutes": "20 avg last 5; 20 on Tuesday 12/8",
    "usage": "26% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Isaiah Stewart played 21 minutes off the bench on 12/5 and had 13 points and 3 blocks, while starter Zach Edey played 22 minutes. The show said it would lean Stewart over Edey at a cheaper price, partly because teams often go small against Victor Wembanyama.",
@@ -14786,8 +13846,8 @@
    "player": "Jahmai Mashack",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "15 avg last 5; 23 on Saturday 12/5",
-   "usage": "7% (our estimate, last 5 games)",
+   "minutes": "16 avg last 5; 11 on Tuesday 12/8",
+   "usage": "6% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -14796,8 +13856,8 @@
    "player": "Javon Small",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "14 avg last 5; 8 on Saturday 12/5",
-   "usage": "22% (our estimate, last 5 games)",
+   "minutes": "13 avg last 5; 11 on Tuesday 12/8",
+   "usage": "21% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Javon Small played only 8 minutes on 12/5 after playing 15 to 19 minutes in each of his previous six games, as Cam Spencer took a bigger bench role. The show said Small is talented but needs minutes, and Memphis has three capable point guards ahead of or around him.",
    "source": "SE-1206"
@@ -14806,17 +13866,17 @@
    "player": "Jaylen Wells",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "26 avg last 5; 26 on Saturday 12/5",
-   "usage": "13% (our estimate, last 5 games)",
+   "minutes": "26 avg last 5; 26 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Wells has started and played 23 to 27 minutes in six of his last seven games. The show said his per-minute production is low at about 0.7 DK points per minute but that he is shooting well. It said it would take Wells over Kris Murray as a cheap Memphis option for that reason.",
-   "source": "SP-1208"
+   "note": "Wells has started and played 23 to 27 minutes in each of Memphis's last four games. The show said he averages about 25 minutes over the last two weeks but produces very few assists, steals and blocks, which keeps his fantasy output low.",
+   "source": "LO-1204b"
   },
   {
    "player": "Jerami Grant",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 8 games; before that 19 avg last 5; 5 on Thursday 11/19",
+   "minutes": "Missed his team's last 9 games; before that 19 avg last 5; 5 on Thursday 11/19",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
    "note": "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities. A return would eat into the minutes Kris Murray and Taylor Hendricks have been getting.",
@@ -14826,9 +13886,9 @@
    "player": "Karim Lopez",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 5 games; before that 3 avg last 5; 4 on Wednesday 11/25",
+   "minutes": "Missed his team's last 6 games; before that 3 avg last 5; 4 on Wednesday 11/25",
    "usage": "16% (our estimate, last 5 games)",
-   "status": "Out: G League - On Assignment (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -14836,17 +13896,17 @@
    "player": "Kris Murray",
    "team": "MEM",
    "role": "Starter (F)",
-   "minutes": "30 avg last 5; 27 on Saturday 12/5",
+   "minutes": "29 avg last 5; 23 on Tuesday 12/8",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Murray has started and played 27 to 33 minutes in each of his last seven games. The show said he is shooting terribly at about 49% true shooting and is not creating usage, rebounds, or assists, although he was a 55% true shooter last season. The show said it prefers Jaylen Wells at a similar price because Wells is shooting better.",
-   "source": "SP-1208"
+   "note": "Murray has started and played 29 to 33 minutes in each of Memphis's last four games. The show said he gets around 30 minutes every night, mostly helps with steals and rebounds, and could reach 35 minutes if Memphis tightens its rotation for the cup game.",
+   "source": "LO-1204b"
   },
   {
    "player": "Lawson Lovering",
    "team": "MEM",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "10 avg last 5; 2 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 10 avg last 5; 2 on Saturday 12/5",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Lawson Lovering started at center on 11/29 with Zach Edey sidelined but played only 13 minutes, while Isaiah Stewart came off the bench for 19 minutes and Taylor Hendricks played 23. The show said Lovering being available squeezes Stewart's minutes at center while Edey is out.",
@@ -14856,8 +13916,8 @@
    "player": "Olivier-Maxence Prosper",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "12 avg last 5; 6 on Saturday 12/5",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "11 avg last 5; 12 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -14866,8 +13926,8 @@
    "player": "Quinten Post",
    "team": "MEM",
    "role": "Bench (C)",
-   "minutes": "9 avg last 5; 2 on Saturday 12/5",
-   "usage": "20% (our estimate, last 5 games)",
+   "minutes": "7 avg last 5; 1 on Tuesday 12/8",
+   "usage": "18% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -14878,7 +13938,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -14886,17 +13946,17 @@
    "player": "Scotty Pippen Jr.",
    "team": "MEM",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 19 games; before that 16 avg last 5; 14 on Thursday 10/29",
+   "minutes": "16 avg last 5; 19 on Tuesday 12/8",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Available (NBA injury report, 09:15 PM)",
-   "note": "Scotty Pippen Jr. has not played since 10/29 because of a back injury and was questionable for 12/8. The show said he is unplayable no matter what the news is because he will not play enough minutes in his first game back.",
-   "source": "STK-1208"
+   "note": "He is ruled out tonight.",
+   "source": "AUTO-1205"
   },
   {
    "player": "Taylor Hendricks",
    "team": "MEM",
    "role": "Bench (F)",
-   "minutes": "21 avg last 5; 18 on Saturday 12/5",
+   "minutes": "23 avg last 5; 28 on Tuesday 12/8",
    "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Taylor Hendricks has a steady bench role of about 18 to 23 minutes for Memphis. The show said the opportunity is consistent but not large, and he can add threes, blocks and steals.",
@@ -14906,7 +13966,7 @@
    "player": "Ty Jerome",
    "team": "MEM",
    "role": "Starter (G)",
-   "minutes": "27 avg last 5; 27 on Saturday 12/5",
+   "minutes": "Missed his team's last game; before that 27 avg last 5; 27 on Saturday 12/5",
    "usage": "30% (our estimate, last 5 games)",
    "status": "Out: Right Hamstring Strain (NBA injury report, 09:15 PM)",
    "note": "Ty Jerome is questionable for tonight's Cup semifinal against San Antonio with right hamstring soreness, a new issue since the 12/5 quarterfinal. Cam Spencer, who played a team-high 32 minutes off the bench in that game, is the guard who gains if Jerome sits.",
@@ -14916,11 +13976,11 @@
    "player": "Zach Edey",
    "team": "MEM",
    "role": "Starter (C)",
-   "minutes": "18 avg last 5; 22 on Saturday 12/5",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "17 avg last 5; 19 on Tuesday 12/8",
+   "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Zach Edey has started and played 22 minutes in each of Memphis' last two games, but he has not scored in double figures since 11/18. The show said his body usually keeps him from bigger minutes, but it expects Memphis to give him an extra rotation in a competitive Cup semifinal and called him its favorite play of 12/8.",
-   "source": "STK-1208"
+   "note": "Zach Edey has stayed in a limited role, playing 22 to 23 minutes as a starter in his full games and missing Memphis games on 11/29 and 12/1. The show said his minutes are not improving and he is missing too many games, so his low usage looks like it will stick.",
+   "source": "LO-1207c"
   },
   {
    "player": "Andrew Wiggins",
@@ -15239,8 +14299,8 @@
    "minutes": "17 avg last 5; 13 on Sunday 12/6",
    "usage": "13% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Nance played 28 minutes off the bench Saturday and closed the win over Oklahoma City, with Myles Turner hurt and Kyle Kuzma, Tyler Herro and Jaime Jaquez Jr. out. Milwaukee was playing its third game in four days.",
-   "source": "ESPN-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Ryan Rollins",
@@ -15758,7 +14818,7 @@
    "role": "Starter (F)",
    "minutes": "Missed his team's last game; before that 35 avg last 5; 37 on Wednesday 12/2",
    "usage": "19% (our estimate, last 5 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Anunoby is questionable against Washington, while Karl-Anthony Towns is off the injury report after missing 12/2 with an Achilles issue. Towns's return sends James Wiseman back to the bench, and Landry Shamet is the first wing in line if Anunoby sits.",
    "source": "WEB-1206"
   },
@@ -15858,7 +14918,7 @@
    "role": "Started 3 of last 3 (C)",
    "minutes": "Missed his team's last 20 games; before that 30 avg last 3; 31 on Sunday 10/25",
    "usage": "17% (our estimate, last 3 games)",
-   "status": "Out (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight. Mara had 11 points, 10 rebounds and two blocks in 20 minutes Monday with Holmgren out.",
    "source": "AUTO-1206"
   },
@@ -15888,7 +14948,7 @@
    "role": "Started 3 of last 3 (G)",
    "minutes": "Missed his team's last 20 games; before that 32 avg last 3; 32 on Sunday 10/25",
    "usage": "21% (our estimate, last 3 games)",
-   "status": "Out: Left Ankle Surgery (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "He is ruled out tonight (left ankle surgery). Mitchell had 18 points, six rebounds, four assists and three steals in 28 minutes when Williams and Cason Wallace got hurt Sunday.",
    "source": "AUTO-1206"
   },
@@ -15939,8 +14999,8 @@
    "minutes": "18 avg last 5; 10 on Sunday 12/6",
    "usage": "9% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Micah Peavy has started four straight games for Oklahoma City and played 24 minutes on 11/28. He had 6 points and 9 rebounds. The show said Nique Clifford, who played 16 minutes off the bench, should start instead unless Peavy is there for defense.",
-   "source": "SE-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Nikola Topic",
@@ -16109,8 +15169,8 @@
    "minutes": "17 avg last 5; 8 on Sunday 12/6",
    "usage": "19% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Nikola Vucevic played 26 minutes off the bench on 11/28 with Anthony Black out and scored 15 points with 9 rebounds. The show said he had been buried as Orlando's third center after being benched, but he keeps having occasional good games. He dropped back to 19 minutes on 11/29.",
-   "source": "SE-1129"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Paolo Banchero",
@@ -16498,7 +15558,7 @@
    "role": "Starter (F)",
    "minutes": "32 avg last 5; 39 on Saturday 12/5",
    "usage": "29% (our estimate, last 5 games)",
-   "status": "Available (NBA injury report, 10:45 PM)",
+   "status": "Not on today's injury report",
    "note": "Deni Avdija played 39 minutes on Saturday 12/5 with Jrue Holiday (shoulder) and Damian Lillard (calf) both out, his most in Portland's recent games. He led the team's offense with Ja Morant against Memphis in the Cup quarterfinal loss.",
    "source": "ESPN-1206"
   },
@@ -16806,8 +15866,8 @@
    "player": "Carter Bryant",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 14 on Friday 12/4",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "21 avg last 5; 17 on Tuesday 12/8",
+   "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Bryant has moved ahead of Harrison Barnes in the rotation, playing 25, 23 and 26 minutes over his last three games while Barnes played between 5 and 13. The show said it does not expect 20-plus minutes every night but called it a regular enough role.",
    "source": "LO-1203b"
@@ -16816,8 +15876,8 @@
    "player": "David Jones Garcia",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 6 games; before that 4 avg last 5; 2 on Monday 11/23",
-   "usage": "23% (our estimate, last 5 games)",
+   "minutes": "3 avg last 5; 1 on Tuesday 12/8",
+   "usage": "25% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -16826,8 +15886,8 @@
    "player": "De'Aaron Fox",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "31 avg last 5; 34 on Friday 12/4",
-   "usage": "21% (our estimate, last 5 games)",
+   "minutes": "32 avg last 5; 32 on Tuesday 12/8",
+   "usage": "20% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "De'Aaron Fox has played 33 or 34 minutes in each of San Antonio's last three games, up from 26 to 30 minutes in late November, and he posted a triple-double (19 points, 10 rebounds, 13 assists) on 12/4. The show said it does not know what Fox is anymore and that the 12/4 game was his best in ages.",
    "source": "STK-1208"
@@ -16836,8 +15896,8 @@
    "player": "Devin Vassell",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "32 avg last 5; 32 on Friday 12/4",
-   "usage": "14% (our estimate, last 5 games)",
+   "minutes": "32 avg last 5; 35 on Tuesday 12/8",
+   "usage": "15% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Devin Vassell played 32 minutes on 12/4 but scored only 7 points because Victor Wembanyama, Dylan Harper and De'Aaron Fox dominated the offense. The show said he is still a solid option at $5,500.",
    "source": "FA-1208"
@@ -16846,18 +15906,18 @@
    "player": "Dylan Harper",
    "team": "SAS",
    "role": "Started 3 of last 5 (G)",
-   "minutes": "30 avg last 5; 36 on Friday 12/4",
-   "usage": "30% (our estimate, last 5 games)",
+   "minutes": "25 avg last 5; 8 on Tuesday 12/8",
+   "usage": "31% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Harper has started the last two Spurs games and played 30 and 36 minutes, scoring 31 points in each. The show said he has a 61% true shooting rate despite 32% from three, and it noted he appeared in all five of Stokastic's top lineups for this slate. The show said he shares guard usage with Castle and Fox, and Fox has been the weakest per-minute producer of the three.",
-   "source": "SP-1208"
+   "note": "Harper started and closed Friday's Cup win at Dallas even with Stephon Castle back, playing 36 minutes and scoring 31 points for the second straight game. Julian Champagnie moved to the bench and played 21 minutes.",
+   "source": "ESPN-1205"
   },
   {
    "player": "Harrison Barnes",
    "team": "SAS",
-   "role": "Started 1 of last 5 (F)",
-   "minutes": "Missed his team's last game; before that 10 avg last 5; 13 on Wednesday 12/2",
-   "usage": "11% (our estimate, last 5 games)",
+   "role": "Bench (F)",
+   "minutes": "9 avg last 5; 11 on Tuesday 12/8",
+   "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -16866,7 +15926,7 @@
    "player": "Ja'Kobi Gillespie",
    "team": "SAS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last 2 games; before that 6 avg last 5; 3 on Monday 11/30",
+   "minutes": "Missed his team's last 3 games; before that 6 avg last 5; 3 on Monday 11/30",
    "usage": "14% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -16878,7 +15938,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 09:15 PM)",
+   "status": "Not on today's injury report",
    "note": "",
    "source": ""
   },
@@ -16886,8 +15946,8 @@
    "player": "Jordan McLaughlin",
    "team": "SAS",
    "role": "Bench (G)",
-   "minutes": "Missed his team's last game; before that 11 avg last 5; 12 on Wednesday 12/2",
-   "usage": "12% (our estimate, last 5 games)",
+   "minutes": "10 avg last 5; 11 on Tuesday 12/8",
+   "usage": "10% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -16895,9 +15955,9 @@
   {
    "player": "Julian Champagnie",
    "team": "SAS",
-   "role": "Starter (F)",
-   "minutes": "29 avg last 5; 21 on Friday 12/4",
-   "usage": "15% (our estimate, last 5 games)",
+   "role": "Started 3 of last 5 (F)",
+   "minutes": "29 avg last 5; 32 on Tuesday 12/8",
+   "usage": "16% (our estimate, last 5 games)",
    "status": "Available: - (NBA injury report, 10:15 PM)",
    "note": "Julian Champagnie went back to the bench on 12/4 when Stephon Castle returned and played 21 minutes after starting and playing 28 to 35 minutes in his previous four games. He made up for the lower minutes with 3 steals and 3 blocks. The show said it would rather play Keldon Johnson for cheaper if the two play similar minutes.",
    "source": "FA-1208"
@@ -16906,8 +15966,8 @@
    "player": "Keldon Johnson",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "20 avg last 5; 21 on Friday 12/4",
-   "usage": "16% (our estimate, last 5 games)",
+   "minutes": "19 avg last 5; 16 on Tuesday 12/8",
+   "usage": "17% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Keldon Johnson played 21 minutes off the bench on 12/4, the same as Julian Champagnie. The show said it would rather play Keldon at $4,100 than Champagnie at $4,700 if their minutes stay equal.",
    "source": "FA-1208"
@@ -16916,7 +15976,7 @@
    "player": "Luke Kornet",
    "team": "SAS",
    "role": "Started 1 of last 5 (C)",
-   "minutes": "14 avg last 5; 12 on Friday 12/4",
+   "minutes": "Missed his team's last game; before that 14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
    "status": "Out: Personal Reasons (NBA injury report, 09:15 PM)",
    "note": "Luke Kornet has backed up Victor Wembanyama for 11 to 13 minutes in most games and started on 11/23 and 11/30 when Wembanyama sat. The show said the two typically split the full 48 minutes at center, so Kornet would get nearly all of Wembanyama's minutes if anything happened to him; Kornet is listed out for personal reasons on 12/8.",
@@ -16926,7 +15986,7 @@
    "player": "Maliq Brown",
    "team": "SAS",
    "role": "Bench (F)",
-   "minutes": "Missed his team's last 6 games; before that 1 avg last 2; 1 on Monday 11/23",
+   "minutes": "Missed his team's last 7 games; before that 1 avg last 2; 1 on Monday 11/23",
    "usage": "0% (our estimate, last 2 games)",
    "status": "Not on today's injury report",
    "note": "",
@@ -16936,8 +15996,8 @@
    "player": "Stephon Castle",
    "team": "SAS",
    "role": "Starter (G)",
-   "minutes": "34 avg last 5; 34 on Friday 12/4",
-   "usage": "25% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 32 on Tuesday 12/8",
+   "usage": "24% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Stephon Castle returned on 12/4 after missing 12/2 and played 34 minutes as a starter. The show said he has a very high ceiling at $8,000 but will likely be lower owned than Dylan Harper and De'Aaron Fox, which makes him a way to be different.",
    "source": "FA-1208"
@@ -16946,8 +16006,8 @@
    "player": "Tarris Reed Jr.",
    "team": "SAS",
    "role": "Bench (C)",
-   "minutes": "Missed his team's last 2 games; before that 9 avg last 5; 9 on Monday 11/30",
-   "usage": "9% (our estimate, last 5 games)",
+   "minutes": "9 avg last 5; 11 on Tuesday 12/8",
+   "usage": "11% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "",
    "source": ""
@@ -16959,15 +16019,15 @@
    "minutes": "No games this season in our box scores",
    "usage": "",
    "status": "Out: Left Calf Strain (NBA injury report, 09:15 PM)",
-   "note": "Tobias Harris is ruled out for San Antonio's 12/8 semifinal with a left calf strain. The show said he may return later this week.",
-   "source": "LO-1207b"
+   "note": "He is ruled out tonight (left calf strain).",
+   "source": "AUTO-1204"
   },
   {
    "player": "Victor Wembanyama",
    "team": "SAS",
    "role": "Starter (F)",
-   "minutes": "34 avg last 5; 36 on Friday 12/4",
-   "usage": "39% (our estimate, last 5 games)",
+   "minutes": "34 avg last 5; 35 on Tuesday 12/8",
+   "usage": "38% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
    "note": "Victor Wembanyama scored 40 points with only 6 rebounds in 36 minutes on 12/4. The show called the low rebound total an anomaly and said he is the clear top spend-up on 12/8 at $11,800 because Memphis's centers, Zach Edey and Isaiah Stewart, are a big mismatch for him.",
    "source": "FA-1208"
@@ -17248,7 +16308,7 @@
    "role": "Starter (G)",
    "minutes": "Missed his team's last 2 games; before that 20 avg last 5; 3 on Tuesday 12/1",
    "usage": "10% (our estimate, last 5 games)",
-   "status": "Out: Right Ankle Sprain (NBA injury report, 11:15 PM)",
+   "status": "Not on today's injury report",
    "note": "Josh Green will be re-evaluated in about 10 days for his right ankle sprain, so Brice Sensabaugh should keep starting on the wing for Utah.",
    "source": "WEB-1206"
   },
@@ -17459,8 +16519,8 @@
    "minutes": "12 avg last 5; 12 on Sunday 12/6",
    "usage": "12% (our estimate, last 5 games)",
    "status": "Not on today's injury report",
-   "note": "Middleton's bench minutes have dropped from 28 on 11/20 to 20 and then 18 in Washington's next two games. The show said he and Bilal Coulibaly are only fallback values on 11/28 if nothing else opens up.",
-   "source": "TL-1128"
+   "note": "",
+   "source": ""
   },
   {
    "player": "Kyshawn George",
@@ -30841,7 +29901,7 @@
    "player": "Julian Champagnie",
    "team": "SAS",
    "pos": "F",
-   "role": "Starter",
+   "role": "Bench",
    "min": 27.5,
    "usg": 14.9,
    "threes": 2.8,
