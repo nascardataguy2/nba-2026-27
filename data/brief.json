@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "updated": "8:32 PM ET",
+ "updated": "8:48 PM ET",
  "games": 2,
  "pending": [],
  "first_report": "12:07 AM",
@@ -78,30 +78,45 @@
        "min": 27.3
       },
       {
+       "player": "Jerami Grant",
+       "min": 16.0
+      },
+      {
        "player": "Gregory Jackson",
        "min": 12.7
       }
      ],
-     "q": [
-      {
-       "player": "Cedric Coward",
-       "min": 29.1
-      },
-      {
-       "player": "Jerami Grant",
-       "min": 16.9
-      },
-      {
-       "player": "Scotty Pippen Jr.",
-       "min": 13.2
-      }
-     ]
+     "q": []
     }
    },
    "key": "Cameron Boozer and Ty Jerome are out, so Kris Murray should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "8:48 PM"
+  },
+  {
+   "player": "Jerami Grant",
+   "team": "MEM",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Calf Strain",
+   "time": "8:48 PM"
+  },
+  {
+   "player": "Cedric Coward",
+   "team": "MEM",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Calf Soreness",
+   "time": "8:48 PM"
+  },
   {
    "player": "Ty Jerome",
    "team": "MEM",
@@ -142,6 +157,48 @@
    "size": 35.9
   },
   {
+   "key": "MEM",
+   "team": "MEM",
+   "head": "Coward CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Zach Edey",
+     "salary": 4600,
+     "much": "+10.9 DK without Coward"
+    },
+    {
+     "player": "Jaylen Wells",
+     "salary": 4100,
+     "much": "+8.7 DK without Coward"
+    }
+   ],
+   "time": "8:48 PM",
+   "size": 34.6
+  },
+  {
+   "key": "Jerami Grant",
+   "team": "MEM",
+   "head": "Jerami Grant OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Kris Murray",
+     "salary": 4200,
+     "much": "+16.1 DK without him (9 games)"
+    },
+    {
+     "player": "Cam Spencer",
+     "salary": 5600,
+     "much": "+5.5 DK without him (9 games)"
+    }
+   ],
+   "time": "8:48 PM",
+   "size": 18.4
+  },
+  {
    "key": "Luke Kornet",
    "team": "SAS",
    "head": "Luke Kornet OUT",
@@ -159,6 +216,46 @@
   }
  ],
  "sits": [
+  {
+   "team": "MEM",
+   "outs": [
+    {
+     "player": "Cameron Boozer",
+     "min": 28.0,
+     "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
+     "new": false
+    },
+    {
+     "player": "Ty Jerome",
+     "min": 27.3,
+     "note": "Ty Jerome was questionable for the 12/8 Cup semifinal during the show and is now listed out with a right hamstring strain in the site's injury data. He has not scored 20 points since 11/23, and the show said Cam Spencer and Cedric Coward become better plays if he sits.",
+     "new": true
+    },
+    {
+     "player": "Jerami Grant",
+     "min": 16.0,
+     "note": "Jerami Grant was moved from questionable to out for tonight (left calf strain) on the NBA's 08:45 PM injury report. He had averaged 19 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 71.3,
+   "benefits": [
+    {
+     "player": "Kris Murray",
+     "salary": 4200,
+     "why": "started 7 of 8",
+     "much": "+15.4 DK without them (8 games)",
+     "score": 15.4,
+     "min": 28.1,
+     "dk": 20.9,
+     "avg": 12.4
+    }
+   ],
+   "split_of": [
+    "Cameron Boozer"
+   ]
+  },
   {
    "team": "ATL",
    "outs": [
@@ -198,40 +295,6 @@
    "split_of": [
     "CJ McCollum",
     "Asa Newell"
-   ]
-  },
-  {
-   "team": "MEM",
-   "outs": [
-    {
-     "player": "Cameron Boozer",
-     "min": 28.0,
-     "note": "Cameron Boozer remains out for Memphis and is ruled out for the 12/8 semifinal. He has not played since 11/19.",
-     "new": false
-    },
-    {
-     "player": "Ty Jerome",
-     "min": 27.3,
-     "note": "Ty Jerome was questionable for the 12/8 Cup semifinal during the show and is now listed out with a right hamstring strain in the site's injury data. He has not scored 20 points since 11/23, and the show said Cam Spencer and Cedric Coward become better plays if he sits.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 55.3,
-   "benefits": [
-    {
-     "player": "Kris Murray",
-     "salary": 4200,
-     "why": "started 7 of 8",
-     "much": "+15.4 DK without them (8 games)",
-     "score": 15.4,
-     "min": 26.9,
-     "dk": 20.0,
-     "avg": 12.4
-    }
-   ],
-   "split_of": [
-    "Cameron Boozer"
    ]
   }
  ],
@@ -301,13 +364,12 @@
    "why": "Bryant has moved ahead of Harrison Barnes in the rotation, playing 25, 23 and 26 minutes over his last three games while Barnes played between 5 and 13."
   },
   {
-   "player": "Jerami Grant",
+   "player": "Jahmai Mashack",
    "team": "MEM",
-   "kind": "down",
-   "last": 16.0,
-   "before": 23.7,
-   "n": 12,
-   "why": "Jerami Grant is questionable after missing eight straight games with a left calf strain and has resumed some team activities."
+   "kind": "up",
+   "last": 17.0,
+   "before": 10.7,
+   "n": 9
   },
   {
    "player": "Cam Spencer",
@@ -332,7 +394,7 @@
    "player": "Cam Spencer",
    "team": "MEM",
    "own": 54.0,
-   "dk": 32.6,
+   "dk": 34.1,
    "salary": 5600
   },
   {
@@ -361,8 +423,8 @@
   {
    "player": "Kris Murray",
    "team": "MEM",
-   "own": 2.0,
-   "dk": 20.0,
+   "own": 4.8,
+   "dk": 20.9,
    "salary": 4200
   }
  ],
@@ -456,8 +518,8 @@
   ]
  },
  "injuries": {
-  "report": "08:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_08_30PM.pdf",
+  "report": "08:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_08_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -535,8 +597,8 @@
       "why": "started 5 of 5",
       "much": "+10.7 DK without him (5 games)",
       "score": 10.7,
-      "min": 26.9,
-      "dk": 32.6,
+      "min": 28.1,
+      "dk": 34.1,
       "avg": 27.3
      },
      {
@@ -545,8 +607,8 @@
       "why": "about 19 minutes either way, but more DK per minute without him",
       "much": "+7.2 DK without him (5 games)",
       "score": 7.2,
-      "min": 24.0,
-      "dk": 23.1,
+      "min": 25.3,
+      "dk": 24.3,
       "avg": 16.2
      },
      {
@@ -555,8 +617,8 @@
       "why": "16 minutes, up from 11",
       "much": "+6.6 DK without him (5 games)",
       "score": 6.6,
-      "min": 14.0,
-      "dk": 11.5,
+      "min": 14.7,
+      "dk": 12.1,
       "avg": 9.3
      }
     ],
@@ -600,52 +662,6 @@
    },
    {
     "last": {
-     "date": "2026-12-05",
-     "dk": 22.5,
-     "min": 28,
-     "opp": "POR",
-     "ha": "@",
-     "res": "W",
-     "score": "102-88"
-    },
-    "game": "SAS at MEM",
-    "time": "2026-12-09T02:30Z",
-    "team": "MEM",
-    "player": "Cedric Coward",
-    "status": "Questionable",
-    "reason": "Right Calf Soreness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 6900,
-    "min": 29.7,
-    "benefits": [
-     {
-      "player": "Zach Edey",
-      "salary": 4600,
-      "why": "about 22 minutes either way, but more DK per minute without him",
-      "much": "+10.9 DK without him (1 game)",
-      "score": 10.9,
-      "min": 21.0,
-      "dk": 22.6,
-      "avg": 20.7
-     },
-     {
-      "player": "Jaylen Wells",
-      "salary": 4100,
-      "why": "about 25 minutes either way, but more DK per minute without him",
-      "much": "+8.7 DK without him (1 game)",
-      "score": 8.7,
-      "min": 26.0,
-      "dk": 21.0,
-      "avg": 19.6
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-19",
      "dk": 3.0,
      "min": 5,
@@ -658,13 +674,13 @@
     "time": "2026-12-09T02:30Z",
     "team": "MEM",
     "player": "Jerami Grant",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Calf Strain",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
-    "salary": 3900,
+    "changed_at": "8:48 PM",
+    "salary": null,
     "min": 16.0,
     "benefits": [
      {
@@ -673,8 +689,8 @@
       "why": "started 7 of 9",
       "much": "+16.1 DK without him (9 games)",
       "score": 16.1,
-      "min": 26.9,
-      "dk": 20.0,
+      "min": 28.1,
+      "dk": 20.9,
       "avg": 12.4
      },
      {
@@ -683,11 +699,36 @@
       "why": "28 minutes, up from 22",
       "much": "+5.5 DK without him (9 games)",
       "score": 5.5,
-      "min": 26.9,
-      "dk": 32.6,
+      "min": 28.1,
+      "dk": 34.1,
       "avg": 27.3
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-05",
+     "dk": 22.5,
+     "min": 28,
+     "opp": "POR",
+     "ha": "@",
+     "res": "W",
+     "score": "102-88"
+    },
+    "game": "SAS at MEM",
+    "time": "2026-12-09T02:30Z",
+    "team": "MEM",
+    "player": "Cedric Coward",
+    "status": "Available",
+    "reason": "Right Calf Soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "8:48 PM",
+    "salary": 6900,
+    "min": 29.7,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -704,46 +745,15 @@
     "time": "2026-12-09T02:30Z",
     "team": "MEM",
     "player": "Scotty Pippen Jr.",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:48 PM",
     "salary": 4300,
     "min": 14.7,
-    "benefits": [
-     {
-      "player": "Taylor Hendricks",
-      "salary": 3800,
-      "why": "19 minutes, up from 5",
-      "much": "+16.7 DK without him (17 games)",
-      "score": 16.7,
-      "min": 24.0,
-      "dk": 23.1,
-      "avg": 16.2
-     },
-     {
-      "player": "Kris Murray",
-      "salary": 4200,
-      "why": "18 minutes, up from 8",
-      "much": "+9.1 DK without him (18 games)",
-      "score": 9.1,
-      "min": 26.9,
-      "dk": 20.0,
-      "avg": 12.4
-     },
-     {
-      "player": "Cam Spencer",
-      "salary": 5600,
-      "why": "26 minutes, up from 18",
-      "much": "+9.0 DK without him (19 games)",
-      "score": 9.0,
-      "min": 26.9,
-      "dk": 32.6,
-      "avg": 27.3
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -867,9 +877,29 @@
       "why": "started 7 of 8",
       "much": "+15.4 DK without him (8 games)",
       "score": 15.4,
-      "min": 26.9,
-      "dk": 20.0,
+      "min": 28.1,
+      "dk": 20.9,
       "avg": 12.4
+     },
+     {
+      "player": "Cedric Coward",
+      "salary": 6900,
+      "why": "scoring up to about 18 points a game (12/02)",
+      "much": "+8.8 DK projected vs. last 3",
+      "score": 8.783333333333335,
+      "min": 30.6,
+      "dk": 38.7,
+      "avg": 34.6
+     },
+     {
+      "player": "Taylor Hendricks",
+      "salary": 3800,
+      "why": "Show: about 24 minutes a night (12/04)",
+      "much": "+3.2 DK projected vs. last 3",
+      "score": 3.2166666666666686,
+      "min": 25.3,
+      "dk": 24.3,
+      "avg": 16.2
      }
     ],
     "estimate": false
@@ -903,8 +933,8 @@
       "why": "started 7 of 12",
       "much": "+8.4 DK without him (12 games)",
       "score": 8.4,
-      "min": 26.9,
-      "dk": 20.0,
+      "min": 28.1,
+      "dk": 20.9,
       "avg": 12.4
      },
      {
@@ -913,8 +943,8 @@
       "why": "14 minutes, up from 3",
       "much": "+6.6 DK without him (10 games)",
       "score": 6.6,
-      "min": 8.0,
-      "dk": 5.2,
+      "min": 15.1,
+      "dk": 9.7,
       "avg": 7.2
      },
      {
@@ -923,8 +953,8 @@
       "why": "27 minutes, up from 21",
       "much": "+5.0 DK without him (12 games)",
       "score": 5.0,
-      "min": 26.9,
-      "dk": 32.6,
+      "min": 28.1,
+      "dk": 34.1,
       "avg": 27.3
      }
     ],
