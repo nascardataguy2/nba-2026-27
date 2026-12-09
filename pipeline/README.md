@@ -26,7 +26,7 @@ How the daily show bundles from Grok get into the site. Read this first in a new
 10. Commit as nascardataguy2 (`git -c user.name="nascardataguy2" -c user.email="nascardataguy2@users.noreply.github.com" commit`), then `git pull -q --rebase -X theirs && git push -q`. Confirm live on nascardataguy2.github.io/nba-2026-27.
 
 ## Show prefixes
-LO- Locked On, OMS- Old Man Squad, FA- Fantasy Alarm, RW- RotoWire, SE- Sports Ethos, TL- Tory Langley, N2S- Number Two Sports, YN- Yahoo NBA, SP- Splash Play, STK- Stokastic, DB- Dan Besbris (X posts and recaps).
+LO- Locked On, OMS- Old Man Squad, FA- Fantasy Alarm, RW- RotoWire, SE- Sports Ethos, TL- Tory Langley, N2S- Number Two Sports, YN- Yahoo NBA, SP- Splash Play, STK- Stokastic, DB- Dan Besbris (X posts and recaps), KOC- The Kevin O'Connor Show.
 
 ## Midday updates
 - Besbris X posts (`updates_*.txt`): save as the next transcript, write short notes by hand in an L file only when the post names a player fact, then merge as above.
