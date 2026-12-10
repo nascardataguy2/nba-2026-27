@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "11:54 AM ET",
+ "updated": "12:40 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -37,7 +37,12 @@
        "min": 17.7
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "AJ Dybantsa",
+       "min": 32.8
+      }
+     ]
     }
    },
    "key": "Quenton Jackson is out, so Ivica Zubac and Aaron Nesmith and Tyrese Haliburton should play more than usual."
@@ -489,6 +494,22 @@
  ],
  "changed": [
   {
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "12:42 PM"
+  },
+  {
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "status": "Available",
+   "was": "Probable",
+   "why": "-",
+   "time": "12:42 PM"
+  },
+  {
    "player": "Karlo Matkovic",
    "team": "NOP",
    "status": "Questionable",
@@ -514,6 +535,27 @@
   }
  ],
  "chg": [
+  {
+   "key": "AJ Dybantsa",
+   "team": "WAS",
+   "head": "AJ Dybantsa QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Trae Young",
+     "salary": 7100,
+     "much": "+9.4 DK without him (4 games)"
+    },
+    {
+     "player": "Tre Johnson",
+     "salary": 3500,
+     "much": "+5.8 DK without him (4 games)"
+    }
+   ],
+   "time": "12:42 PM",
+   "size": 17.1
+  },
   {
    "key": "DeAndre Jordan",
    "team": "NOP",
@@ -960,16 +1002,16 @@
   {
    "player": "Collin Sexton",
    "team": "LAL",
-   "own": 37.0,
+   "own": 36.9,
    "dk": 23.5,
    "salary": 3400
   },
   {
-   "player": "Nikola Jokic",
-   "team": "DEN",
-   "own": 30.1,
-   "dk": 54.4,
-   "salary": 11500
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "own": 30.2,
+   "dk": 33.2,
+   "salary": 6700
   }
  ],
  "leverage": [
@@ -983,7 +1025,7 @@
   {
    "player": "Tristan da Silva",
    "team": "ORL",
-   "own": 9.6,
+   "own": 9.7,
    "dk": 24.1,
    "salary": 4400
   },
@@ -1079,8 +1121,8 @@
   ]
  },
  "injuries": {
-  "report": "11:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_11_45AM.pdf",
+  "report": "12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1222,27 +1264,48 @@
    },
    {
     "last": {
-     "date": "2026-12-03",
-     "dk": 31.2,
-     "min": 26,
-     "opp": "CLE",
-     "ha": "vs",
-     "res": "L",
-     "score": "116-104"
+     "date": "2026-12-06",
+     "dk": 40.0,
+     "min": 35,
+     "opp": "NYK",
+     "ha": "@",
+     "res": "W",
+     "score": "115-112"
     },
-    "game": "CHI at ORL",
+    "game": "IND at WAS",
     "time": "2026-12-11T00:00Z",
-    "team": "CHI",
-    "player": "Josh Giddey",
-    "status": "Probable",
-    "reason": "",
+    "team": "WAS",
+    "player": "AJ Dybantsa",
+    "status": "Questionable",
+    "reason": "Illness",
     "new": true,
-    "was": "Out",
+    "was": "",
     "known": true,
-    "changed_at": "",
-    "salary": 7700,
-    "min": 30.3,
-    "benefits": [],
+    "changed_at": "12:42 PM",
+    "salary": 7200,
+    "min": 34.3,
+    "benefits": [
+     {
+      "player": "Trae Young",
+      "salary": 7100,
+      "why": "37 minutes, up from 34",
+      "much": "+9.4 DK without him (4 games)",
+      "score": 9.4,
+      "min": 30.4,
+      "dk": 32.7,
+      "avg": 37.0
+     },
+     {
+      "player": "Tre Johnson",
+      "salary": 3500,
+      "why": "23 minutes, up from 19",
+      "much": "+5.8 DK without him (4 games)",
+      "score": 5.8,
+      "min": 17.4,
+      "dk": 11.7,
+      "avg": 13.2
+     }
+    ],
     "estimate": false
    },
    {
@@ -1267,6 +1330,31 @@
     "changed_at": "",
     "salary": 4300,
     "min": 16.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 31.2,
+     "min": 26,
+     "opp": "CLE",
+     "ha": "vs",
+     "res": "L",
+     "score": "116-104"
+    },
+    "game": "CHI at ORL",
+    "time": "2026-12-11T00:00Z",
+    "team": "CHI",
+    "player": "Josh Giddey",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Probable",
+    "known": true,
+    "changed_at": "12:42 PM",
+    "salary": 7700,
+    "min": 30.3,
     "benefits": [],
     "estimate": false
    },
@@ -2409,7 +2497,7 @@
     "team": "DET",
     "player": "Jalen Duren",
     "status": "Out",
-    "reason": "Right Hamstring",
+    "reason": "",
     "new": false,
     "was": "",
     "known": true,
