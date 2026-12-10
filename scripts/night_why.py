@@ -121,6 +121,9 @@ def main():
     for e in log:
         by_player.setdefault(norm(e["player"]), []).append(e)
 
+    # 12/10: hand-written Last Night lines (pipeline/night_tpl.txt), written from the recaps and the season's
+    # notes, come first; the automatic lines below are only a fallback.
+    hand = load_json(os.path.join(D, "night_hand.json"), {}).get("nights", {})
     n_lines = 0
     for day in nights["dates"]:
         night = nights["nights"][day]
@@ -134,6 +137,11 @@ def main():
         own = show_own.get(day, {})
         for p in night["players"]:
             p.pop("why", None)
+            hw = hand.get(day, {}).get(p["player"])
+            if hw:
+                p["why"] = hw
+                n_lines += 1
+                continue
             if p.get("diff") is None or abs(p["diff"]) < MIN_DIFF:
                 continue
             k, up = norm(p["player"]), p["diff"] > 0

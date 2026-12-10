@@ -13,6 +13,10 @@ def load(name):
         return json.load(f)
 
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import scrub  # noqa: E402
+scrub.run()  # 12/10: never name Tory Langley on the site
 players, teams, moves, sources = load("players"), load("teams"), load("moves"), load("sources")
 quickhits = load("quickhits")
 src = {s["id"]: s for s in sources}

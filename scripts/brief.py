@@ -207,7 +207,7 @@ def main():
             k = norm(f["gains"])
             if k not in act:
                 continue
-            txt = ("Show: " if f["kind"] == "show_says" else "") + f["what"] + " (" + f["date"][5:].replace("-", "/").lstrip("0") + ")"
+            txt = ("shows expect " if f["kind"] == "show_says" else "") + f["what"] + " (" + f["date"][5:].replace("-", "/").lstrip("0") + ")"
             if k in have:
                 for b in ben:
                     if norm(b["player"]) == k:
@@ -642,8 +642,11 @@ def main():
             return "He has come off the bench in his last 3 games after starting %d of his %d before that." % (sb, len(before))
         return ""
 
+    # 12/10: hand-written trend reasons (pipeline/trend_tpl.txt) come first; the automatic line is only a fallback.
+    tw = load_json(os.path.join(D, "trend_why.json"), {})
+    tw = {norm(k): v for k, v in (tw.get("players") or {}).items()} if tw.get("date") == day else {}
     for t in hot + mins:
-        w = trend_why(t)
+        w = tw.get(norm(t["player"])) or trend_why(t)
         if w:
             t["why"] = w
 

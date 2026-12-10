@@ -43,7 +43,7 @@ def fix_team(t):
     return TEAM.get(t, t)
 
 
-ALIAS = {"ronald holland": "ron holland", "nicolas claxton": "nic claxton", "moe wagner": "mo wagner"}
+ALIAS = {"ronald holland": "ron holland", "nicolas claxton": "nic claxton", "moe wagner": "mo wagner", "nahshon hyland": "bones hyland"}
 
 
 def norm(s):
@@ -278,9 +278,23 @@ def auto_storylines(day, doc):
     opp = {}
     for g in doc.get("games", []):
         opp[g["away"]], opp[g["home"]] = (g["home"], "at"), (g["away"], "vs")
+    # 12/10: a player who has missed 3+ straight team games is old news, not a storyline ("how is Edwards out
+    # a storyline, he's been out forever"). This automatic list is only a fallback; the real Storylines are
+    # written by hand from the notes (pipeline/story_tpl.txt).
+    gl = load_json(os.path.join(D, "gamelogs.json"), {})
+    tdates = {}
+    for rows in gl.values():
+        for r in rows:
+            tdates.setdefault(r[1], set()).add(r[0])
+
+    def missed(name, team):
+        last = max((r[0] for r in gl.get(norm(name), []) if r[5]), default="")
+        return sum(1 for d_ in tdates.get(team, ()) if d_ > last)
     cands = []
     for o in doc.get("out", []):
         k = norm(o["player"])
+        if missed(o["player"], o["team"]) >= 3:
+            continue
         role = (ours.get(k) or {}).get("role", "").lower()
         if k not in rank and not role.startswith("starter") and "6th" not in role:
             continue

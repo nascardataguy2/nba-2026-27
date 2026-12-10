@@ -44,3 +44,10 @@ The site's "Why" for each player comes from `data/why.json` ({"date", "players":
 2. For each batch N: `sed -e "s/{N}/N/g" -e "s/{D}/DATE/g" pipeline/why_tpl.txt > /tmp/claude-0/log/why/pN.txt`, then one general-purpose helper per batch: "Read and follow /tmp/claude-0/log/why/pN.txt exactly."
 3. Combine every `why_out_N.json` into `data/why.json` with today's date. Check: every player covered, no two Whys open with the same three words, no banned filler. Fix by hand if needed.
 4. Run `scripts/projections.py`, `scripts/stars.py`, `scripts/ownership.py`, `scripts/brief.py`, `scripts/build.py`, commit and push. The hourly runs keep these Whys for the day.
+
+## Storylines, Trending and Last Night lines (12/10, written by hand every bundle)
+The site's words are written from the season's notes, never from box-score reads ("we watch ball, we know ball").
+Never name Tory Langley on the site (scripts/scrub.py runs in build.py as a safety net; credit as "one DFS show").
+1. Storylines: `python3 pipeline/story_inputs.py /tmp/claude-0/log/story_in.json`, then `sed "s/{D}/DATE/g" pipeline/story_tpl.txt > /tmp/claude-0/log/story_p.txt`, helper: "Read and follow /tmp/claude-0/log/story_p.txt exactly", then `python3 pipeline/story_merge.py /tmp/claude-0/log/story_out.json`. Long-term outs (3+ straight games) are never a storyline.
+2. Trending: run brief.py, `python3 pipeline/trend_inputs.py /tmp/claude-0/log/trend_in.json`, template pipeline/trend_tpl.txt, then save the output as data/trend_why.json {"date","players"} and run brief.py again.
+3. Last Night: `python3 pipeline/night_inputs.py LASTNIGHT /tmp/claude-0/log/night_in.json`, template pipeline/night_tpl.txt, then add the output to data/night_hand.json {"nights": {LASTNIGHT: {...}}} and run night_why.py and brief.py.

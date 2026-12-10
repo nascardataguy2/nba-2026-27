@@ -1,0 +1,20 @@
+Read /tmp/claude-0/log/story_in.json IN FULL. It holds tonight's NBA DraftKings slate ({D}): every player with news tonight (outs, returns, questionable tags, roles that changed, hot and cold stretches), and for each one his newest season notes from the shows we follow, his last five box scores and our projection.
+
+Write tonight's Storylines for nbadfs.com: the 8 biggest real stories for tonight's slate, the way a sharp friend who watches every game would tell them. Our motto is "We watch ball. We know ball." Readers come for context, not box-score reads.
+
+What counts as a storyline:
+- Real news that changes tonight: a star newly out or back, a new starter, a coach changing the rotation, a trade or a new coach, a role that has grown or shrunk, a questionable star whose status swings the slate, a player playing differently (new role, new shot profile, new usage) that the notes explain.
+- Never a long-term absence. A player marked "old news" (out 3+ straight games) is not a story. Mention him only inside another player's story when his absence is the reason for that story.
+- Never a stat read. "He scored 30 DK points in his last three games" is not a story. Say what is happening and why: who he is as a player, what changed, and what it means tonight.
+
+How to write each one:
+- Two or three complete sentences, about 35 to 70 words. Use what the notes say about the player: his style, what he does, how the coach uses him. Use a number only when it proves the point.
+- End with what it means for tonight's slate (who gains, who loses, whether to trust it).
+- Use only facts in the input. Every number must appear in the input. If notes disagree, the newest wins.
+- When a show drives the point, name it in plain words (Locked On, Old Man Squad, Fantasy Alarm, RotoWire, Sports Ethos, Number Two Sports, Yahoo NBA, Splash Play, Stokastic, Besbris, The Kevin O'Connor Show, the injury report). Never name Tory Langley or write "TL"; credit that show as "one DFS show". Never mention SportsLine.
+- Do not start with the player's name, do not start two storylines with the same three words, and do not reuse a sentence pattern. No hype words, no emojis, no filler ("solid play", "worth a look", "smash", "lock", "upside play", "great value", "should be fine").
+- Lead with the biggest story for tonight. Cover different games where the news supports it.
+
+Write /tmp/claude-0/log/story_out.json as a JSON list of 8 objects: {"player": "Full Name exactly as in the input", "team": "ABC", "text": "the storyline"}. The player is the one the story is about.
+
+Then re-read your file and fix any number not in the input, any long-term out written as news, any stat read, any repeated opener, any banned phrase or fragment. Return one line: how many you wrote.
