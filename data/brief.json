@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "5:53 PM ET",
+ "updated": "6:02 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -37,12 +37,7 @@
        "min": 17.7
       }
      ],
-     "q": [
-      {
-       "player": "AJ Dybantsa",
-       "min": 32.8
-      }
-     ]
+     "q": []
     }
    },
    "key": "Quenton Jackson is out, so Ivica Zubac and Aaron Nesmith and Tyrese Haliburton should play more than usual."
@@ -490,6 +485,14 @@
  ],
  "changed": [
   {
+   "player": "AJ Dybantsa",
+   "team": "WAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "6:04 PM"
+  },
+  {
    "player": "Adem Bona",
    "team": "PHI",
    "status": "Available",
@@ -560,17 +563,30 @@
    "was": "",
    "why": "Illness",
    "time": "12:42 PM"
-  },
-  {
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "status": "Available",
-   "was": "Probable",
-   "why": "-",
-   "time": "12:42 PM"
   }
  ],
  "chg": [
+  {
+   "key": "WAS",
+   "team": "WAS",
+   "head": "Dybantsa CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Trae Young",
+     "salary": 7100,
+     "much": "+9.4 DK without Dybantsa"
+    },
+    {
+     "player": "Tre Johnson",
+     "salary": 3500,
+     "much": "+5.8 DK without Dybantsa"
+    }
+   ],
+   "time": "6:04 PM",
+   "size": 34.1
+  },
   {
    "key": "OG Anunoby",
    "team": "NYK",
@@ -670,27 +686,6 @@
    ],
    "time": "2:55 PM",
    "size": 18.2
-  },
-  {
-   "key": "AJ Dybantsa",
-   "team": "WAS",
-   "head": "AJ Dybantsa QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Trae Young",
-     "salary": 7100,
-     "much": "+9.4 DK without him (4 games)"
-    },
-    {
-     "player": "Tre Johnson",
-     "salary": 3500,
-     "much": "+5.8 DK without him (4 games)"
-    }
-   ],
-   "time": "12:42 PM",
-   "size": 17.1
   },
   {
    "key": "DeAndre Jordan",
@@ -1263,8 +1258,8 @@
   ]
  },
  "injuries": {
-  "report": "05:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45PM.pdf",
+  "report": "06:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1418,36 +1413,15 @@
     "time": "2026-12-11T00:00Z",
     "team": "WAS",
     "player": "AJ Dybantsa",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Illness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "12:42 PM",
+    "changed_at": "6:04 PM",
     "salary": 7200,
     "min": 34.3,
-    "benefits": [
-     {
-      "player": "Trae Young",
-      "salary": 7100,
-      "why": "37 minutes, up from 34",
-      "much": "+9.4 DK without him (4 games)",
-      "score": 9.4,
-      "min": 30.4,
-      "dk": 32.7,
-      "avg": 37.0
-     },
-     {
-      "player": "Tre Johnson",
-      "salary": 3500,
-      "why": "23 minutes, up from 19",
-      "much": "+5.8 DK without him (4 games)",
-      "score": 5.8,
-      "min": 17.4,
-      "dk": 11.7,
-      "avg": 13.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
