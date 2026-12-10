@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "6:17 PM ET",
+ "updated": "6:32 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -178,12 +178,7 @@
     },
     "MIA": {
      "out": [],
-     "q": [
-      {
-       "player": "Giannis Antetokounmpo",
-       "min": 32.0
-      }
-     ]
+     "q": []
     }
    },
    "key": "Giannis Antetokounmpo has the top projection in this game at 56.1 DK points."
@@ -203,21 +198,13 @@
    ],
    "teams": {
     "NOP": {
-     "out": [],
-     "q": [
-      {
-       "player": "DeAndre Jordan",
-       "min": 12.9
-      },
+     "out": [
       {
        "player": "Benedict Mathurin",
-       "min": 12.9
-      },
-      {
-       "player": "Karlo Matkovic",
-       "min": 8.7
+       "min": 13.3
       }
-     ]
+     ],
+     "q": []
     },
     "BKN": {
      "out": [
@@ -485,6 +472,38 @@
  ],
  "changed": [
   {
+   "player": "Karlo Matkovic",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Achilles Soreness",
+   "time": "6:34 PM"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Plantar Fasciitis",
+   "time": "6:34 PM"
+  },
+  {
+   "player": "DeAndre Jordan",
+   "team": "NOP",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "6:34 PM"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "Left Toe Soreness",
+   "time": "6:34 PM"
+  },
+  {
    "player": "AJ Dybantsa",
    "team": "WAS",
    "status": "Available",
@@ -531,41 +550,30 @@
    "was": "Questionable",
    "why": "",
    "time": "2:55 PM"
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Knee Soreness",
-   "time": "2:55 PM"
-  },
-  {
-   "player": "Klay Thompson",
-   "team": "MIA",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Ankle Sprain",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "Meleek Thomas",
-   "team": "CLE",
-   "status": "Doubtful",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "AJ Dybantsa",
-   "team": "WAS",
-   "status": "Questionable",
-   "was": "",
-   "why": "Illness",
-   "time": "12:42 PM"
   }
  ],
  "chg": [
+  {
+   "key": "MIA",
+   "team": "MIA",
+   "head": "Antetokounmpo, Thompson CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Nikola Jovic",
+     "salary": 3500,
+     "much": "+24.6 DK without Antetokounmpo"
+    },
+    {
+     "player": "Davion Mitchell",
+     "salary": 7000,
+     "much": "+22.6 DK without Thompson"
+    }
+   ],
+   "time": "6:34 PM",
+   "size": 79.7
+  },
   {
    "key": "WAS",
    "team": "WAS",
@@ -607,27 +615,6 @@
    ],
    "time": "4:55 PM",
    "size": 31.3
-  },
-  {
-   "key": "MIA",
-   "team": "MIA",
-   "head": "Thompson CLEARED",
-   "st": "Probable",
-   "act": "Less value",
-   "names": [
-    {
-     "player": "Davion Mitchell",
-     "salary": 7000,
-     "much": "+22.6 DK without Thompson"
-    },
-    {
-     "player": "Bam Adebayo",
-     "salary": 8500,
-     "much": "+22.5 DK without Thompson"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 23.5
   },
   {
    "key": "MIN",
@@ -688,25 +675,41 @@
    "size": 18.2
   },
   {
-   "key": "DeAndre Jordan",
+   "key": "NOP",
    "team": "NOP",
-   "head": "DeAndre Jordan QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
+   "head": "Jordan CLEARED",
+   "st": "Probable",
+   "act": "Less value",
    "names": [
     {
      "player": "Jeremiah Fears",
      "salary": 7000,
-     "much": "+6.6 DK without him (18 games)"
+     "much": "+6.6 DK without Jordan"
     },
     {
      "player": "Derik Queen",
      "salary": 5100,
-     "much": "+6.5 DK without him (18 games)"
+     "much": "+6.5 DK without Jordan"
     }
    ],
-   "time": "10:55 AM",
-   "size": 7.8
+   "time": "6:34 PM",
+   "size": 15.5
+  },
+  {
+   "key": "Bennedict Mathurin",
+   "team": "NOP",
+   "head": "Bennedict Mathurin OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Jordan Poole",
+     "salary": 4300,
+     "much": "+6.4 DK without him (11 games)"
+    }
+   ],
+   "time": "6:34 PM",
+   "size": 9.1
   }
  ],
  "sits": [
@@ -1258,8 +1261,8 @@
   ]
  },
  "injuries": {
-  "report": "06:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_15PM.pdf",
+  "report": "06:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1501,6 +1504,67 @@
    },
    {
     "last": {
+     "date": "2026-11-30",
+     "dk": 0,
+     "min": 6,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
+    },
+    "game": "NOP at BKN",
+    "time": "2026-12-11T00:30Z",
+    "team": "NOP",
+    "player": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:34 PM",
+    "salary": 3300,
+    "min": 13.3,
+    "benefits": [
+     {
+      "player": "Jordan Poole",
+      "salary": 4300,
+      "why": "24 minutes, up from 20",
+      "much": "+6.4 DK without him (11 games)",
+      "score": 6.4,
+      "min": 17.4,
+      "dk": 16.7,
+      "avg": 21.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-30",
+     "dk": 4.8,
+     "min": 10,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
+    },
+    "game": "NOP at BKN",
+    "time": "2026-12-11T00:30Z",
+    "team": "NOP",
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "reason": "Left Achilles Soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:34 PM",
+    "salary": 3000,
+    "min": 9.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-12-06",
      "dk": 0,
      "min": 1,
@@ -1584,152 +1648,14 @@
     "time": "2026-12-11T00:30Z",
     "team": "MIA",
     "player": "Giannis Antetokounmpo",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Left Toe Soreness",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:34 PM",
     "salary": 11200,
     "min": 32.7,
-    "benefits": [
-     {
-      "player": "Nikola Jovic",
-      "salary": 3500,
-      "why": "23 minutes, up from 12",
-      "much": "+24.6 DK without him (2 games)",
-      "score": 24.6,
-      "min": 14.4,
-      "dk": 13.1,
-      "avg": 12.3
-     },
-     {
-      "player": "Pelle Larsson",
-      "salary": 4700,
-      "why": "started 2 of 2",
-      "much": "+12.5 DK without him (2 games)",
-      "score": 12.5,
-      "min": 25.0,
-      "dk": 19.6,
-      "avg": 22.0
-     },
-     {
-      "player": "Bam Adebayo",
-      "salary": 8500,
-      "why": "about 36 minutes either way, but more DK per minute without him",
-      "much": "+11.0 DK without him (2 games)",
-      "score": 11.0,
-      "min": 34.2,
-      "dk": 41.1,
-      "avg": 40.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-30",
-     "dk": 20.2,
-     "min": 26,
-     "opp": "SAC",
-     "ha": "@",
-     "res": "W",
-     "score": "113-105"
-    },
-    "game": "NOP at BKN",
-    "time": "2026-12-11T00:30Z",
-    "team": "NOP",
-    "player": "DeAndre Jordan",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "10:55 AM",
-    "salary": 3000,
-    "min": 17.7,
-    "benefits": [
-     {
-      "player": "Jeremiah Fears",
-      "salary": 7000,
-      "why": "about 32 minutes either way, but more DK per minute without him",
-      "much": "+6.6 DK without him (18 games)",
-      "score": 6.6,
-      "min": 27.6,
-      "dk": 30.1,
-      "avg": 33.5
-     },
-     {
-      "player": "Derik Queen",
-      "salary": 5100,
-      "why": "about 22 minutes either way, but more DK per minute without him",
-      "much": "+6.5 DK without him (18 games)",
-      "score": 6.5,
-      "min": 17.0,
-      "dk": 21.0,
-      "avg": 27.1
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-30",
-     "dk": 0,
-     "min": 6,
-     "opp": "SAC",
-     "ha": "@",
-     "res": "W",
-     "score": "113-105"
-    },
-    "game": "NOP at BKN",
-    "time": "2026-12-11T00:30Z",
-    "team": "NOP",
-    "player": "Bennedict Mathurin",
-    "status": "Questionable",
-    "reason": "Left Plantar Fasciitis",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3300,
-    "min": 13.3,
-    "benefits": [
-     {
-      "player": "Jordan Poole",
-      "salary": 4300,
-      "why": "24 minutes, up from 20",
-      "much": "+6.4 DK without him (11 games)",
-      "score": 6.4,
-      "min": 16.8,
-      "dk": 16.1,
-      "avg": 21.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-30",
-     "dk": 4.8,
-     "min": 10,
-     "opp": "SAC",
-     "ha": "@",
-     "res": "W",
-     "score": "113-105"
-    },
-    "game": "NOP at BKN",
-    "time": "2026-12-11T00:30Z",
-    "team": "NOP",
-    "player": "Karlo Matkovic",
-    "status": "Questionable",
-    "reason": "Left Achilles Soreness",
-    "new": true,
-    "was": "Probable",
-    "known": true,
-    "changed_at": "10:55 AM",
-    "salary": 3000,
-    "min": 9.0,
     "benefits": [],
     "estimate": false
    },
@@ -1780,6 +1706,31 @@
     "changed_at": "1:55 PM",
     "salary": 5200,
     "min": 25.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-30",
+     "dk": 20.2,
+     "min": 26,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
+    },
+    "game": "NOP at BKN",
+    "time": "2026-12-11T00:30Z",
+    "team": "NOP",
+    "player": "DeAndre Jordan",
+    "status": "Available",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:34 PM",
+    "salary": 3000,
+    "min": 17.7,
     "benefits": [],
     "estimate": false
    },
