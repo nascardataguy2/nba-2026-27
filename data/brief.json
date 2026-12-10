@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "5:17 PM ET",
+ "updated": "5:32 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -198,11 +198,11 @@
    "home": "BKN",
    "time": "2026-12-11T00:30Z",
    "slate": "main",
-   "ou": 229.5,
-   "fav": "BKN",
+   "ou": 228.5,
+   "fav": "NOP",
    "line": 1.5,
-   "away_pts": 114.0,
-   "home_pts": 115.5,
+   "away_pts": 115.0,
+   "home_pts": 113.5,
    "tags": [
     "Close game"
    ],
@@ -335,12 +335,13 @@
    "home": "GSW",
    "time": "2026-12-11T03:00Z",
    "slate": "late",
-   "ou": 231.5,
+   "ou": 233.5,
    "fav": "DEN",
-   "line": 2.5,
-   "away_pts": 117.0,
-   "home_pts": 114.5,
+   "line": 1.5,
+   "away_pts": 117.5,
+   "home_pts": 116.0,
    "tags": [
+    "Highest total",
     "Close game"
    ],
    "teams": {
@@ -372,9 +373,9 @@
    "slate": "late",
    "ou": 222.5,
    "fav": "LAL",
-   "line": 5.5,
-   "away_pts": 108.5,
-   "home_pts": 114.0,
+   "line": 6.5,
+   "away_pts": 108.0,
+   "home_pts": 114.5,
    "tags": [],
    "teams": {
     "UTA": {
@@ -416,11 +417,11 @@
    "home": "SAC",
    "time": "2026-12-11T03:00Z",
    "slate": "late",
-   "ou": 215.5,
+   "ou": 217.5,
    "fav": "MIN",
-   "line": 9.5,
-   "away_pts": 112.5,
-   "home_pts": 103.0,
+   "line": 10.5,
+   "away_pts": 114.0,
+   "home_pts": 103.5,
    "tags": [
     "Blowout risk"
    ],
@@ -488,6 +489,14 @@
   }
  ],
  "changed": [
+  {
+   "player": "Adem Bona",
+   "team": "PHI",
+   "status": "Available",
+   "was": "Probable",
+   "why": "",
+   "time": "5:34 PM"
+  },
   {
    "player": "OG Anunoby",
    "team": "NYK",
@@ -559,14 +568,6 @@
    "was": "Probable",
    "why": "-",
    "time": "12:42 PM"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "NOP",
-   "status": "Questionable",
-   "was": "Probable",
-   "why": "Left Achilles Soreness",
-   "time": "10:55 AM"
   }
  ],
  "chg": [
@@ -1150,7 +1151,7 @@
   {
    "player": "Collin Sexton",
    "team": "LAL",
-   "own": 36.9,
+   "own": 37.0,
    "dk": 23.5,
    "salary": 3400
   }
@@ -1262,8 +1263,8 @@
   ]
  },
  "injuries": {
-  "report": "05:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_15PM.pdf",
+  "report": "05:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1451,31 +1452,6 @@
    },
    {
     "last": {
-     "date": "2026-12-04",
-     "dk": 8.5,
-     "min": 13,
-     "opp": "ATL",
-     "ha": "@",
-     "res": "L",
-     "score": "107-98"
-    },
-    "game": "DET at PHI",
-    "time": "2026-12-11T00:00Z",
-    "team": "PHI",
-    "player": "Adem Bona",
-    "status": "Probable",
-    "reason": "",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 4300,
-    "min": 16.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-12-03",
      "dk": 31.2,
      "min": 26,
@@ -1521,6 +1497,31 @@
     "changed_at": "",
     "salary": 4000,
     "min": 24.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-04",
+     "dk": 8.5,
+     "min": 13,
+     "opp": "ATL",
+     "ha": "@",
+     "res": "L",
+     "score": "107-98"
+    },
+    "game": "DET at PHI",
+    "time": "2026-12-11T00:00Z",
+    "team": "PHI",
+    "player": "Adem Bona",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Probable",
+    "known": true,
+    "changed_at": "5:34 PM",
+    "salary": 4300,
+    "min": 16.7,
     "benefits": [],
     "estimate": false
    },
