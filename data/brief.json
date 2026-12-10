@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "6:46 PM ET",
+ "updated": "6:49 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -241,12 +241,7 @@
        "min": 26.0
       }
      ],
-     "q": [
-      {
-       "player": "RJ Barrett",
-       "min": 32.3
-      }
-     ]
+     "q": []
     },
     "MIL": {
      "out": [
@@ -472,6 +467,30 @@
  ],
  "changed": [
   {
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "6:50 PM"
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Illness",
+   "time": "6:50 PM"
+  },
+  {
+   "player": "Evan Mobley",
+   "team": "CLE",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Left Great Toe Sprain",
+   "time": "6:50 PM"
+  },
+  {
    "player": "Karlo Matkovic",
    "team": "NOP",
    "status": "Out",
@@ -526,30 +545,6 @@
    "was": "Doubtful",
    "why": "",
    "time": "4:55 PM"
-  },
-  {
-   "player": "Adou Thiero",
-   "team": "LAL",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "3:55 PM"
-  },
-  {
-   "player": "Gary Trent Jr.",
-   "team": "MIL",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "3:55 PM"
-  },
-  {
-   "player": "Terrence Shannon Jr",
-   "team": "MIN",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "",
-   "time": "2:55 PM"
   }
  ],
  "chg": [
@@ -573,6 +568,27 @@
    ],
    "time": "6:34 PM",
    "size": 79.7
+  },
+  {
+   "key": "TOR",
+   "team": "TOR",
+   "head": "Barrett CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Scottie Barnes",
+     "salary": 9900,
+     "much": "+14.3 DK without Barrett"
+    },
+    {
+     "player": "Allen Graves",
+     "salary": 4800,
+     "much": "+13.2 DK without Barrett"
+    }
+   ],
+   "time": "6:50 PM",
+   "size": 37.2
   },
   {
    "key": "WAS",
@@ -640,8 +656,8 @@
   {
    "key": "Meleek Thomas",
    "team": "CLE",
-   "head": "Meleek Thomas DOUBTFUL",
-   "st": "Doubtful",
+   "head": "Meleek Thomas OUT",
+   "st": "Out",
    "act": "Play",
    "names": [
     {
@@ -655,7 +671,7 @@
      "much": "+9.9 DK projected vs. last 3"
     }
    ],
-   "time": "1:55 PM",
+   "time": "6:50 PM",
    "size": 21.7
   },
   {
@@ -1261,8 +1277,8 @@
   ]
  },
  "injuries": {
-  "report": "06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+  "report": "06:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1504,6 +1520,52 @@
    },
    {
     "last": {
+     "date": "2026-12-03",
+     "dk": 11.5,
+     "min": 16,
+     "opp": "CHI",
+     "ha": "@",
+     "res": "W",
+     "score": "116-104"
+    },
+    "game": "CLE at MIA",
+    "time": "2026-12-11T00:30Z",
+    "team": "CLE",
+    "player": "Meleek Thomas",
+    "status": "Out",
+    "reason": "Illness",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "6:50 PM",
+    "salary": 4400,
+    "min": 22.0,
+    "benefits": [
+     {
+      "player": "Tyrese Proctor",
+      "salary": 3600,
+      "why": "projected 18 minutes tonight",
+      "much": "+6.2 DK projected vs. last 3",
+      "score": 6.166666666666666,
+      "min": 18.4,
+      "dk": 15.0,
+      "avg": 16.5
+     },
+     {
+      "player": "Evan Mobley",
+      "salary": 6900,
+      "why": "projected 31 minutes tonight",
+      "much": "+9.9 DK projected vs. last 3",
+      "score": 9.899999999999999,
+      "min": 31.0,
+      "dk": 34.4,
+      "avg": 35.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-30",
      "dk": 0,
      "min": 6,
@@ -1591,52 +1653,6 @@
    {
     "last": {
      "date": "2026-12-03",
-     "dk": 11.5,
-     "min": 16,
-     "opp": "CHI",
-     "ha": "@",
-     "res": "W",
-     "score": "116-104"
-    },
-    "game": "CLE at MIA",
-    "time": "2026-12-11T00:30Z",
-    "team": "CLE",
-    "player": "Meleek Thomas",
-    "status": "Doubtful",
-    "reason": "Illness",
-    "new": true,
-    "was": "Questionable",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 4400,
-    "min": 22.0,
-    "benefits": [
-     {
-      "player": "Tyrese Proctor",
-      "salary": 3600,
-      "why": "projected 18 minutes tonight",
-      "much": "+6.2 DK projected vs. last 3",
-      "score": 6.166666666666666,
-      "min": 18.4,
-      "dk": 15.0,
-      "avg": 16.5
-     },
-     {
-      "player": "Evan Mobley",
-      "salary": 6900,
-      "why": "projected 31 minutes tonight",
-      "much": "+9.9 DK projected vs. last 3",
-      "score": 9.899999999999999,
-      "min": 31.0,
-      "dk": 34.4,
-      "avg": 35.5
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-03",
      "dk": 53.8,
      "min": 34,
      "opp": "WAS",
@@ -1673,12 +1689,12 @@
     "time": "2026-12-11T00:30Z",
     "team": "CLE",
     "player": "Evan Mobley",
-    "status": "Probable",
+    "status": "Available",
     "reason": "Left Great Toe Sprain",
     "new": true,
-    "was": "Out",
+    "was": "Probable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:50 PM",
     "salary": 6900,
     "min": 30.0,
     "benefits": [],
@@ -1757,62 +1773,6 @@
     "salary": 3000,
     "min": 10.7,
     "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-17",
-     "dk": 38.8,
-     "min": 39,
-     "opp": "NYK",
-     "ha": "vs",
-     "res": "L",
-     "score": "111-102"
-    },
-    "game": "TOR at MIL",
-    "time": "2026-12-11T01:00Z",
-    "team": "TOR",
-    "player": "RJ Barrett",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 8000,
-    "min": 37.7,
-    "benefits": [
-     {
-      "player": "Scottie Barnes",
-      "salary": 9900,
-      "why": "38 minutes, up from 34",
-      "much": "+14.3 DK without him (6 games)",
-      "score": 14.3,
-      "min": 33.0,
-      "dk": 46.6,
-      "avg": 50.2
-     },
-     {
-      "player": "Allen Graves",
-      "salary": 4800,
-      "why": "started 7 of 8",
-      "much": "+13.2 DK without him (8 games)",
-      "score": 13.2,
-      "min": 24.0,
-      "dk": 19.2,
-      "avg": 15.7
-     },
-     {
-      "player": "Jakob Poeltl",
-      "salary": 6100,
-      "why": "30 minutes, up from 23",
-      "much": "+12.2 DK without him (8 games)",
-      "score": 12.2,
-      "min": 27.6,
-      "dk": 28.1,
-      "avg": 25.9
-     }
-    ],
     "estimate": false
    },
    {
@@ -1915,6 +1875,31 @@
       "avg": 21.2
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-17",
+     "dk": 38.8,
+     "min": 39,
+     "opp": "NYK",
+     "ha": "vs",
+     "res": "L",
+     "score": "111-102"
+    },
+    "game": "TOR at MIL",
+    "time": "2026-12-11T01:00Z",
+    "team": "TOR",
+    "player": "RJ Barrett",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:50 PM",
+    "salary": 8000,
+    "min": 37.7,
+    "benefits": [],
     "estimate": false
    },
    {
