@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "1:36 PM ET",
+ "updated": "1:53 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -173,13 +173,13 @@
    ],
    "teams": {
     "CLE": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Meleek Thomas",
-       "min": 17.8
+       "min": 22.0
       }
-     ]
+     ],
+     "q": []
     },
     "MIA": {
      "out": [],
@@ -187,10 +187,6 @@
       {
        "player": "Giannis Antetokounmpo",
        "min": 32.0
-      },
-      {
-       "player": "Klay Thompson",
-       "min": 24.9
       }
      ]
     }
@@ -498,6 +494,22 @@
  ],
  "changed": [
   {
+   "player": "Klay Thompson",
+   "team": "MIA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Ankle Sprain",
+   "time": "1:55 PM"
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "status": "Doubtful",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "1:55 PM"
+  },
+  {
    "player": "AJ Dybantsa",
    "team": "WAS",
    "status": "Questionable",
@@ -539,6 +551,48 @@
   }
  ],
  "chg": [
+  {
+   "key": "MIA",
+   "team": "MIA",
+   "head": "Thompson CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Davion Mitchell",
+     "salary": 7000,
+     "much": "+22.6 DK without Thompson"
+    },
+    {
+     "player": "Bam Adebayo",
+     "salary": 8500,
+     "much": "+22.5 DK without Thompson"
+    }
+   ],
+   "time": "1:55 PM",
+   "size": 23.5
+  },
+  {
+   "key": "Meleek Thomas",
+   "team": "CLE",
+   "head": "Meleek Thomas DOUBTFUL",
+   "st": "Doubtful",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Tyrese Proctor",
+     "salary": 3600,
+     "much": "+6.2 DK projected vs. last 3"
+    },
+    {
+     "player": "Evan Mobley",
+     "salary": 6900,
+     "much": "+9.9 DK projected vs. last 3"
+    }
+   ],
+   "time": "1:55 PM",
+   "size": 21.7
+  },
   {
    "key": "AJ Dybantsa",
    "team": "WAS",
@@ -1020,13 +1074,6 @@
  ],
  "leverage": [
   {
-   "player": "Deni Avdija",
-   "team": "POR",
-   "own": 9.8,
-   "dk": 51.6,
-   "salary": 9400
-  },
-  {
    "player": "Tristan da Silva",
    "team": "ORL",
    "own": 8.0,
@@ -1039,6 +1086,13 @@
    "own": 6.0,
    "dk": 48.8,
    "salary": 9200
+  },
+  {
+   "player": "Kelly Oubre",
+   "team": "IND",
+   "own": 8.6,
+   "dk": 25.1,
+   "salary": 4800
   }
  ],
  "last": {
@@ -1125,8 +1179,8 @@
   ]
  },
  "injuries": {
-  "report": "12:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_45PM.pdf",
+  "report": "01:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1415,6 +1469,52 @@
    {
     "last": {
      "date": "2026-12-03",
+     "dk": 11.5,
+     "min": 16,
+     "opp": "CHI",
+     "ha": "@",
+     "res": "W",
+     "score": "116-104"
+    },
+    "game": "CLE at MIA",
+    "time": "2026-12-11T00:30Z",
+    "team": "CLE",
+    "player": "Meleek Thomas",
+    "status": "Doubtful",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "1:55 PM",
+    "salary": 4400,
+    "min": 22.0,
+    "benefits": [
+     {
+      "player": "Tyrese Proctor",
+      "salary": 3600,
+      "why": "projected 18 minutes tonight",
+      "much": "+6.2 DK projected vs. last 3",
+      "score": 6.166666666666666,
+      "min": 18.4,
+      "dk": 15.0,
+      "avg": 16.5
+     },
+     {
+      "player": "Evan Mobley",
+      "salary": 6900,
+      "why": "projected 31 minutes tonight",
+      "much": "+9.9 DK projected vs. last 3",
+      "score": 9.899999999999999,
+      "min": 31.0,
+      "dk": 34.4,
+      "avg": 35.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
      "dk": 53.8,
      "min": 34,
      "opp": "WAS",
@@ -1467,118 +1567,6 @@
      }
     ],
     "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-07",
-     "dk": 14.8,
-     "min": 19,
-     "opp": "IND",
-     "ha": "@",
-     "res": "L",
-     "score": "138-110"
-    },
-    "game": "CLE at MIA",
-    "time": "2026-12-11T00:30Z",
-    "team": "MIA",
-    "player": "Klay Thompson",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 5200,
-    "min": 25.3,
-    "benefits": [
-     {
-      "player": "Davion Mitchell",
-      "salary": 7000,
-      "why": "39 minutes, up from 36",
-      "much": "+22.6 DK without him (1 game)",
-      "score": 22.6,
-      "min": 35.2,
-      "dk": 34.9,
-      "avg": 36.7
-     },
-     {
-      "player": "Bam Adebayo",
-      "salary": 8500,
-      "why": "38 minutes, up from 33",
-      "much": "+22.5 DK without him (1 game)",
-      "score": 22.5,
-      "min": 34.2,
-      "dk": 41.1,
-      "avg": 40.0
-     },
-     {
-      "player": "Ryan Conwell",
-      "salary": 4000,
-      "why": "33 minutes, up from 19",
-      "much": "+16.4 DK without him (1 game)",
-      "score": 16.4,
-      "min": 21.2,
-      "dk": 15.7,
-      "avg": 14.7
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-03",
-     "dk": 11.5,
-     "min": 16,
-     "opp": "CHI",
-     "ha": "@",
-     "res": "W",
-     "score": "116-104"
-    },
-    "game": "CLE at MIA",
-    "time": "2026-12-11T00:30Z",
-    "team": "CLE",
-    "player": "Meleek Thomas",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4400,
-    "min": 22.0,
-    "benefits": [
-     {
-      "player": "Donovan Mitchell",
-      "salary": 8900,
-      "why": "plays his position (G), 31 minutes tonight",
-      "much": "about +6.0 DK",
-      "score": 5.995839112343967,
-      "min": 31.0,
-      "dk": 39.3,
-      "avg": 42.8
-     },
-     {
-      "player": "James Harden",
-      "salary": 7400,
-      "why": "plays his position (G), 30 minutes tonight",
-      "much": "about +4.9 DK",
-      "score": 4.866851595006935,
-      "min": 29.5,
-      "dk": 31.9,
-      "avg": 36.4
-     },
-     {
-      "player": "Peyton Watson",
-      "salary": 5500,
-      "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +3.5 DK",
-      "score": 3.4937586685159503,
-      "min": 25.4,
-      "dk": 22.9,
-      "avg": 25.6
-     }
-    ],
-    "estimate": true
    },
    {
     "last": {
@@ -1709,6 +1697,31 @@
     "changed_at": "",
     "salary": 6900,
     "min": 30.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-07",
+     "dk": 14.8,
+     "min": 19,
+     "opp": "IND",
+     "ha": "@",
+     "res": "L",
+     "score": "138-110"
+    },
+    "game": "CLE at MIA",
+    "time": "2026-12-11T00:30Z",
+    "team": "MIA",
+    "player": "Klay Thompson",
+    "status": "Available",
+    "reason": "Left Ankle Sprain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "1:55 PM",
+    "salary": 5200,
+    "min": 25.3,
     "benefits": [],
     "estimate": false
    },
