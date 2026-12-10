@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "5:30 AM ET",
+ "updated": "5:52 AM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -359,10 +359,6 @@
     "UTA": {
      "out": [
       {
-       "player": "Lauri Markkanen",
-       "min": 34.7
-      },
-      {
        "player": "Svi Mykhailiuk",
        "min": 28.3
       },
@@ -392,7 +388,7 @@
      "q": []
     }
    },
-   "key": "Lauri Markkanen and Svi Mykhailiuk are out, so Jaxson Hayes and Ace Bailey and Darryn Peterson should play more than usual."
+   "key": "Svi Mykhailiuk and Jaren Jackson Jr. are out, so Jaxson Hayes and Ace Bailey and Darryn Peterson should play more than usual."
   },
   {
    "away": "MIN",
@@ -487,75 +483,6 @@
  ],
  "chg": [],
  "sits": [
-  {
-   "team": "UTA",
-   "outs": [
-    {
-     "player": "Lauri Markkanen",
-     "min": 34.7,
-     "note": "The Jazz said Lauri Markkanen is progressing and now takes part in portions of practice, with a reevaluation set for next week. He has not played since 11/6, and the show expects him back before the end of December.",
-     "new": true
-    },
-    {
-     "player": "Svi Mykhailiuk",
-     "min": 28.3,
-     "note": "Svi Mykhailiuk was ruled out on 12/1 with a left calf strain and has not played since 11/27. The show said he will probably miss some time.",
-     "new": false
-    },
-    {
-     "player": "Jaren Jackson Jr.",
-     "min": 25.3,
-     "note": "The Jazz said Jaren Jackson Jr. is progressing and now takes part in portions of practice, with a reevaluation set for next week. He has not played since 10/26, and the show expects him back before the end of December, possibly ahead of Lauri Markkanen.",
-     "new": false
-    },
-    {
-     "player": "Josh Green",
-     "min": 18.7,
-     "note": "Josh Green will be re-evaluated in about 10 days for his right ankle sprain, so Brice Sensabaugh should keep starting on the wing for Utah.",
-     "new": false
-    }
-   ],
-   "new": true,
-   "lost": 107.0,
-   "benefits": [
-    {
-     "player": "Jaxson Hayes",
-     "salary": 4800,
-     "why": "about 26 minutes either way, but more DK per minute without them",
-     "much": "+16.9 DK without them (2 games)",
-     "score": 16.9,
-     "min": 20.5,
-     "dk": 20.1,
-     "avg": 23.9
-    },
-    {
-     "player": "Ace Bailey",
-     "salary": 6700,
-     "why": "35 minutes, up from 30",
-     "much": "+9.7 DK without them (2 games)",
-     "score": 9.7,
-     "min": 27.2,
-     "dk": 25.0,
-     "avg": 29.0
-    },
-    {
-     "player": "Darryn Peterson",
-     "salary": 7700,
-     "why": "Show: 37 minutes, value boost (12/03)",
-     "much": "+8.7 DK without them (2 games)",
-     "score": 8.7,
-     "min": 27.4,
-     "dk": 28.0,
-     "avg": 32.2
-    }
-   ],
-   "split_of": [
-    "Svi Mykhailiuk",
-    "Lauri Markkanen",
-    "Jaren Jackson Jr.",
-    "Josh Green"
-   ]
-  },
   {
    "team": "DET",
    "outs": [
@@ -712,6 +639,68 @@
    ],
    "split_of": [
     "OG Anunoby"
+   ]
+  },
+  {
+   "team": "UTA",
+   "outs": [
+    {
+     "player": "Svi Mykhailiuk",
+     "min": 28.3,
+     "note": "Svi Mykhailiuk was ruled out on 12/1 with a left calf strain and has not played since 11/27. The show said he will probably miss some time.",
+     "new": false
+    },
+    {
+     "player": "Jaren Jackson Jr.",
+     "min": 25.3,
+     "note": "The Jazz said Jaren Jackson Jr. is progressing and now takes part in portions of practice, with a reevaluation set for next week. He has not played since 10/26, and the show expects him back before the end of December, possibly ahead of Lauri Markkanen.",
+     "new": false
+    },
+    {
+     "player": "Josh Green",
+     "min": 18.7,
+     "note": "Josh Green will be re-evaluated in about 10 days for his right ankle sprain, so Brice Sensabaugh should keep starting on the wing for Utah.",
+     "new": false
+    }
+   ],
+   "new": false,
+   "lost": 72.3,
+   "benefits": [
+    {
+     "player": "Jaxson Hayes",
+     "salary": 4800,
+     "why": "about 26 minutes either way, but more DK per minute without them",
+     "much": "+16.9 DK without them (2 games)",
+     "score": 16.9,
+     "min": 20.5,
+     "dk": 20.1,
+     "avg": 23.9
+    },
+    {
+     "player": "Ace Bailey",
+     "salary": 6700,
+     "why": "35 minutes, up from 30",
+     "much": "+9.7 DK without them (2 games)",
+     "score": 9.7,
+     "min": 27.2,
+     "dk": 25.0,
+     "avg": 29.0
+    },
+    {
+     "player": "Darryn Peterson",
+     "salary": 7700,
+     "why": "Show: 37 minutes, value boost (12/03)",
+     "much": "+8.7 DK without them (2 games)",
+     "score": 8.7,
+     "min": 27.4,
+     "dk": 28.0,
+     "avg": 32.2
+    }
+   ],
+   "split_of": [
+    "Svi Mykhailiuk",
+    "Jaren Jackson Jr.",
+    "Josh Green"
    ]
   },
   {
@@ -1032,8 +1021,8 @@
   ]
  },
  "injuries": {
-  "report": "05:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30AM.pdf",
+  "report": "05:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_45AM.pdf",
   "pending": [],
   "rows": [
    {
