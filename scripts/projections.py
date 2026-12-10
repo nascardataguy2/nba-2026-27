@@ -43,7 +43,7 @@ def fix_team(t):
     return TEAM.get(t, t)
 
 
-ALIAS = {"ronald holland": "ron holland", "nicolas claxton": "nic claxton", "moe wagner": "mo wagner", "nahshon hyland": "bones hyland"}
+ALIAS = {"ronald holland": "ron holland", "nicolas claxton": "nic claxton", "moe wagner": "mo wagner", "nahshon hyland": "bones hyland", "benedict mathurin": "bennedict mathurin", "carlton carrington": "bub carrington"}
 
 
 def norm(s):

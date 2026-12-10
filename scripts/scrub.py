@@ -1,6 +1,6 @@
 """12/10: names that must never appear on nbadfs.com (Pearce: "dont mention tory langley on the site").
 Runs at the start of build.py over every data file the site reads, so a helper slip never reaches the page.
-The show's point stays; only the credit changes to "one DFS show". sources.json keeps real names (it is never shown)."""
+The show's point stays; only the credit changes to "a show". sources.json keeps real names (it is never shown)."""
 import glob
 import json
 import os
@@ -14,11 +14,11 @@ SKIP = {"sources.json", "db.json"}
 def scrub(t):
     if not isinstance(t, str) or "Langley" not in t:
         return t
-    t = t.replace("in Tory Langley's view", "in one DFS show's view").replace("Tory Langley's", "one DFS show's")
-    t = re.sub(r"(^|[.!?]\s+)Tory Langley", lambda m: m.group(1) + "One DFS show", t)
-    t = t.replace("Tory Langley", "one DFS show")
-    t = re.sub(r"(DFS show[^.]*?)\b(one of )?his favorite\b", lambda m: m.group(1) + (m.group(2) or "") + "its favorite", t)
-    return t.replace("Langley", "one DFS show")
+    t = t.replace("in Tory Langley's view", "in one show's view").replace("Tory Langley's", "one show's")
+    t = re.sub(r"(^|[.!?]\s+)Tory Langley", lambda m: m.group(1) + "A show", t)
+    t = t.replace("Tory Langley", "a show")
+    t = re.sub(r"(\ba show[^.]*?)\b(one of )?his favorite\b", lambda m: m.group(1) + (m.group(2) or "") + "its favorite", t)
+    return t.replace("Langley", "a show")
 
 
 def walk(o):
