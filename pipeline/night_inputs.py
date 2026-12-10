@@ -2,10 +2,13 @@
 # 12/10: last night's notable players (top 8 DK scores plus everyone 10+ DK off our projection) with the box
 # score, our projection, who sat, and the season notes (newest first, including the morning-after recaps).
 import json, os, sys
+# 12/10: notes are sorted by the day the show said them (its source date), not the game they describe,
+# so a show's take from today about a game last week counts as today's news.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 from projections import norm  # noqa: E402
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(R, "data")
+SAID = {s["id"]: s.get("date", "") for s in json.load(open(os.path.join(D, "sources.json")))}
 J = lambda n: json.load(open(os.path.join(D, n)))
 day = sys.argv[1]
 night = J("nights.json")["nights"][day]
@@ -20,7 +23,7 @@ for p in night["players"]:
                 "box": {x: p.get(x) for x in ("start", "min", "pts", "reb", "ast", "stl", "blk", "to", "tpm", "dk")},
                 "our_projection": {"dk": p.get("proj"), "min": p.get("pmin")}, "beat_projection_by": p.get("diff"),
                 "teammates_out_that_night": [f["out"] for f in rf if f.get("team") == p["team"] and f.get("date") == day and f.get("kind") == "happened"],
-                "notes_newest_first": sorted([{"date": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
-                                             key=lambda e: e["date"], reverse=True)[:10]})
+                "notes_newest_first": sorted([{"said_on": SAID.get(e.get("src"), e["date"]), "about": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
+                                             key=lambda e: (e["said_on"], e["about"]), reverse=True)[:10]})
 json.dump({"date": day, "games": night.get("games"), "players": out}, open(sys.argv[2], "w"), indent=1, ensure_ascii=False)
 print(day, len(out), "players")

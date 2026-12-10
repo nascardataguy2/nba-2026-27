@@ -2,11 +2,14 @@
 # Writes OUTDIR/why_in_1.json, why_in_2.json ... : everything a helper needs to write each player's Why
 # for today's slate (projection, last games, notes, who is out, role facts). Run from the repo root.
 import json, os, sys
+# 12/10: notes are sorted by the day the show said them (its source date), not the game they describe,
+# so a show's take from today about a game last week counts as today's news.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 from projections import norm  # noqa: E402
 
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(R, "data")
+SAID = {s["id"]: s.get("date", "") for s in json.load(open(os.path.join(D, "sources.json")))}
 out_dir = sys.argv[1]
 size = int(sys.argv[2]) if len(sys.argv) > 2 else 20
 doc = json.load(open(os.path.join(D, "projections.json")))
@@ -40,8 +43,8 @@ for p in doc["players"]:
         continue
     last, avg = recent(p["player"])
     k = norm(p["player"])
-    notes = sorted([{"date": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
-                   key=lambda x: x["date"], reverse=True)[:6]
+    notes = sorted([{"said_on": SAID.get(e.get("src"), e["date"]), "about": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
+                   key=lambda x: (x["said_on"], x["about"]), reverse=True)[:6]
     facts = [f for f in rf if f.get("team") == p["team"] and (f.get("gains") == p["player"] or f.get("out") == p["player"])][-6:]
     g = games.get(p["team"], {})
     players.append({

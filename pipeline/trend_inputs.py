@@ -2,10 +2,13 @@
 # 12/10: the Trending list (hot/cold and minutes up/down) from data/brief.json, with each player's season notes,
 # last eight box scores and who sat in those games, so a helper can write WHY he is trending.
 import json, os, sys
+# 12/10: notes are sorted by the day the show said them (its source date), not the game they describe,
+# so a show's take from today about a game last week counts as today's news.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 from projections import norm  # noqa: E402
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(R, "data")
+SAID = {s["id"]: s.get("date", "") for s in json.load(open(os.path.join(D, "sources.json")))}
 J = lambda n: json.load(open(os.path.join(D, n)))
 b, gl, log, rf = J("brief.json"), J("gamelogs.json"), J("player_log.json"), J("role_facts.json")
 seen, out = set(), []
@@ -18,7 +21,7 @@ for h in b.get("hot", []) + b.get("minutes", []):
         "last8": [{"date": r[0], "start": r[4], "min": r[5], "pts": r[6], "reb": r[7], "ast": r[8], "dk": r[13]} for r in rows],
         "teammates_out_in_those_games": [{"date": f["date"], "out": f["out"], "what": f.get("what")} for f in rf
                                          if f.get("team") == h["team"] and f.get("date") in ds and f.get("kind") == "happened"][-8:],
-        "notes_newest_first": sorted([{"date": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
-                                     key=lambda e: e["date"], reverse=True)[:10]})
+        "notes_newest_first": sorted([{"said_on": SAID.get(e.get("src"), e["date"]), "about": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in log if norm(e["player"]) == k],
+                                     key=lambda e: (e["said_on"], e["about"]), reverse=True)[:10]})
 json.dump({"date": b["date"], "players": out}, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print(b["date"], len(out), "trending")

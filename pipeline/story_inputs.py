@@ -4,11 +4,14 @@
 # story is real news told by someone who knows the player, not a box-score read. Long-term outs are marked
 # "old news" with how many games they have missed, so they are never written up as tonight's story.
 import json, os, sys
+# 12/10: notes are sorted by the day the show said them (its source date), not the game they describe,
+# so a show's take from today about a game last week counts as today's news.
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 from projections import norm  # noqa: E402
 
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 D = os.path.join(R, "data")
+SAID = {s["id"]: s.get("date", "") for s in json.load(open(os.path.join(D, "sources.json")))}
 J = lambda n: json.load(open(os.path.join(D, n)))
 doc, gl, log, rf, brief = J("projections.json"), J("gamelogs.json"), J("player_log.json"), J("role_facts.json"), J("brief.json")
 day = doc["date"]
@@ -27,8 +30,8 @@ def missed(name, team):
 
 def notes(name, k=10):
     ks = norm(name)
-    ns = sorted([e for e in log if norm(e["player"]) == ks], key=lambda e: e["date"], reverse=True)
-    return [{"date": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in ns[:k]]
+    ns = sorted([e for e in log if norm(e["player"]) == ks], key=lambda e: (SAID.get(e.get("src"), e["date"]), e["date"]), reverse=True)
+    return [{"said_on": SAID.get(e.get("src"), e["date"]), "about": e["date"], "src": e.get("src", ""), "text": e["text"]} for e in ns[:k]]
 
 
 def box(name):
