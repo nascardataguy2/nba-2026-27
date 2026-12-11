@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "7:55 PM ET",
+ "updated": "8:03 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -324,12 +324,7 @@
     },
     "GSW": {
      "out": [],
-     "q": [
-      {
-       "player": "Gary Payton",
-       "min": 11.6
-      }
-     ]
+     "q": []
     }
    },
    "key": "Spencer Jones is out, so Trevon Brazile and Julian Strawther should play more than usual."
@@ -458,6 +453,14 @@
  ],
  "changed": [
   {
+   "player": "Gary Payton II",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "8:05 PM"
+  },
+  {
    "player": "P.J. Washington",
    "team": "DAL",
    "status": "Available",
@@ -527,14 +530,6 @@
    "status": "Available",
    "was": "Questionable",
    "why": "Illness",
-   "time": "6:34 PM"
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "Left Toe Soreness",
    "time": "6:34 PM"
   }
  ],
@@ -1161,23 +1156,23 @@
    "salary": 8400
   },
   {
-   "player": "Ja Morant",
+   "player": "Deni Avdija",
    "team": "POR",
-   "own": 37.4,
-   "dk": 32.7,
-   "salary": 6200
+   "own": 37.8,
+   "dk": 51.6,
+   "salary": 9400
   },
   {
    "player": "Austin Reaves",
    "team": "LAL",
-   "own": 37.0,
+   "own": 37.5,
    "dk": 41.1,
    "salary": 7400
   },
   {
    "player": "Collin Sexton",
    "team": "LAL",
-   "own": 36.7,
+   "own": 36.5,
    "dk": 23.5,
    "salary": 3400
   }
@@ -1186,16 +1181,9 @@
   {
    "player": "Nah'Shon Hyland",
    "team": "MIN",
-   "own": 5.4,
+   "own": 6.6,
    "dk": 33.4,
    "salary": 5900
-  },
-  {
-   "player": "Rudy Gobert",
-   "team": "MIN",
-   "own": 8.0,
-   "dk": 34.5,
-   "salary": 6200
   },
   {
    "player": "Tristan da Silva",
@@ -1203,6 +1191,13 @@
    "own": 8.0,
    "dk": 24.1,
    "salary": 4400
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "team": "MIN",
+   "own": 5.6,
+   "dk": 36.0,
+   "salary": 6700
   }
  ],
  "last": {
@@ -1289,8 +1284,8 @@
   ]
  },
  "injuries": {
-  "report": "07:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_45PM.pdf",
+  "report": "08:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1782,7 +1777,7 @@
     "was": "",
     "known": true,
     "changed_at": "3:55 PM",
-    "salary": 3000,
+    "salary": null,
     "min": 10.7,
     "benefits": [],
     "estimate": false
@@ -2037,62 +2032,6 @@
    },
    {
     "last": {
-     "date": "2026-12-01",
-     "dk": 9.5,
-     "min": 14,
-     "opp": "UTA",
-     "ha": "vs",
-     "res": "L",
-     "score": "114-110"
-    },
-    "game": "DEN at GSW",
-    "time": "2026-12-11T03:00Z",
-    "team": "GSW",
-    "player": "Gary Payton II",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 14.3,
-    "benefits": [
-     {
-      "player": "L.J. Cryer",
-      "salary": 3000,
-      "why": "19 minutes, up from 10",
-      "much": "+6.6 DK without him (2 games)",
-      "score": 6.6,
-      "min": 8.6,
-      "dk": 7.8,
-      "avg": 10.4
-     },
-     {
-      "player": "Brandin Podziemski",
-      "salary": 7000,
-      "why": "about 33 minutes either way, but more DK per minute without him",
-      "much": "+6.4 DK without him (3 games)",
-      "score": 6.4,
-      "min": 31.3,
-      "dk": 29.4,
-      "avg": 31.0
-     },
-     {
-      "player": "Charles Bassey",
-      "salary": 5100,
-      "why": "about 16 minutes either way, but more DK per minute without him",
-      "much": "+5.3 DK without him (3 games)",
-      "score": 5.3,
-      "min": 17.9,
-      "dk": 21.9,
-      "avg": 21.4
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-12-06",
      "dk": 33.5,
      "min": 36,
@@ -2113,6 +2052,31 @@
     "changed_at": "2:55 PM",
     "salary": 6100,
     "min": 31.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-01",
+     "dk": 9.5,
+     "min": 14,
+     "opp": "UTA",
+     "ha": "vs",
+     "res": "L",
+     "score": "114-110"
+    },
+    "game": "DEN at GSW",
+    "time": "2026-12-11T03:00Z",
+    "team": "GSW",
+    "player": "Gary Payton II",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "8:05 PM",
+    "salary": 3000,
+    "min": 14.3,
     "benefits": [],
     "estimate": false
    },
@@ -2728,7 +2692,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6600,
+    "salary": null,
     "min": 32.0,
     "benefits": [
      {
@@ -2784,7 +2748,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6500,
+    "salary": null,
     "min": 30.3,
     "benefits": [
      {
@@ -2820,7 +2784,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4900,
+    "salary": null,
     "min": 23.3,
     "benefits": [
      {
@@ -2876,7 +2840,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3800,
+    "salary": null,
     "min": 13.3,
     "benefits": [
      {
@@ -2912,7 +2876,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 12.7,
     "benefits": [
      {
