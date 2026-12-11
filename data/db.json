@@ -2,7 +2,7 @@
  "updated": "2026-12-11",
  "brief": {
   "date": "2026-12-11",
-  "updated": "4:18 AM ET",
+  "updated": "5:18 AM ET",
   "games": 1,
   "pending": [],
   "first_report": "1:03 AM",
@@ -35,11 +35,11 @@
       "q": [
        {
         "player": "Victor Wembanyama",
-        "min": 32.8
+        "min": 32.0
        },
        {
         "player": "Dylan Harper",
-        "min": 29.8
+        "min": 30.4
        }
       ]
      },
@@ -48,7 +48,7 @@
       "q": []
      }
     },
-    "key": "Keldon Johnson and Luke Kornet are out, so Devin Vassell should play more than usual."
+    "key": "Keldon Johnson and Luke Kornet are out, so Devin Vassell and Harrison Barnes and Carter Bryant should play more than usual."
    }
   ],
   "changed": [],
@@ -79,9 +79,29 @@
       "why": "35 minutes, up from 31",
       "much": "+13.4 DK without them (1 game)",
       "score": 13.4,
-      "min": 28.5,
-      "dk": 24.3,
+      "min": 27.4,
+      "dk": 23.4,
       "avg": 26.4
+     },
+     {
+      "player": "Harrison Barnes",
+      "salary": 1200,
+      "why": "shows expect about 10 more minutes (12/10)",
+      "much": "+4.9 DK projected vs. last 3",
+      "score": 4.883333333333334,
+      "min": 19.8,
+      "dk": 12.3,
+      "avg": 8.3
+     },
+     {
+      "player": "Carter Bryant",
+      "salary": 2400,
+      "why": "shows expect about 6 more minutes (12/10)",
+      "much": "+3.8 DK projected vs. last 3",
+      "score": 3.783333333333333,
+      "min": 17.5,
+      "dk": 12.2,
+      "avg": 9.1
      }
     ],
     "split_of": [
@@ -134,52 +154,52 @@
     "player": "Victor Wembanyama",
     "team": "SAS",
     "own": 0.0,
-    "dk": 56.9,
+    "dk": 63.3,
     "salary": 13000
    },
    {
     "player": "Jayson Tatum",
     "team": "BOS",
     "own": 0.0,
-    "dk": 49.6,
+    "dk": 50.9,
     "salary": 11400
+   },
+   {
+    "player": "Paul George",
+    "team": "BOS",
+    "own": 0.0,
+    "dk": 36.7,
+    "salary": 8400
    },
    {
     "player": "Stephon Castle",
     "team": "SAS",
     "own": 0.0,
-    "dk": 38.1,
+    "dk": 33.9,
     "salary": 9400
-   },
-   {
-    "player": "De'Aaron Fox",
-    "team": "SAS",
-    "own": 0.0,
-    "dk": 36.1,
-    "salary": 7400
    }
   ],
   "leverage": [
    {
-    "player": "De'Aaron Fox",
+    "player": "Victor Wembanyama",
     "team": "SAS",
     "own": 0.0,
-    "dk": 36.1,
-    "salary": 7400
+    "dk": 63.3,
+    "salary": 13000
    },
    {
-    "player": "Payton Pritchard",
+    "player": "Jayson Tatum",
     "team": "BOS",
     "own": 0.0,
-    "dk": 30.8,
-    "salary": 6600
+    "dk": 50.9,
+    "salary": 11400
    },
    {
-    "player": "Dylan Harper",
-    "team": "SAS",
+    "player": "Neemias Queta",
+    "team": "BOS",
     "own": 0.0,
-    "dk": 35.9,
-    "salary": 8000
+    "dk": 23.6,
+    "salary": 5400
    }
   ],
   "last": {
@@ -273,8 +293,8 @@
    ]
   },
   "injuries": {
-   "report": "04:15 AM",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_04_15AM.pdf",
+   "report": "05:15 AM",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_15AM.pdf",
    "pending": [],
    "rows": [
     {
@@ -301,24 +321,34 @@
      "min": 18.3,
      "benefits": [
       {
+       "player": "Julian Champagnie",
+       "salary": 6000,
+       "why": "projected 30 minutes tonight",
+       "much": "+7.0 DK projected vs. last 3",
+       "score": 7.0,
+       "min": 30.5,
+       "dk": 25.5,
+       "avg": 22.9
+      },
+      {
        "player": "Harrison Barnes",
        "salary": 1200,
-       "why": "projected 17 minutes tonight, up from 9",
-       "much": "+3.0 DK projected vs. last 3",
-       "score": 2.9833333333333334,
-       "min": 16.8,
-       "dk": 10.4,
+       "why": "projected 20 minutes tonight, up from 9",
+       "much": "+4.9 DK projected vs. last 3",
+       "score": 4.883333333333334,
+       "min": 19.8,
+       "dk": 12.3,
        "avg": 8.3
       },
       {
-       "player": "Tarris Reed Jr.",
-       "salary": 1600,
-       "why": "projected 12 minutes tonight, up from 9",
-       "much": "+1.6 DK projected vs. last 3",
-       "score": 1.5666666666666669,
-       "min": 12.3,
-       "dk": 5.4,
-       "avg": 6.9
+       "player": "Carter Bryant",
+       "salary": 2400,
+       "why": "projected 18 minutes tonight",
+       "much": "+3.8 DK projected vs. last 3",
+       "score": 3.783333333333333,
+       "min": 17.5,
+       "dk": 12.2,
+       "avg": 9.1
       }
      ],
      "estimate": false
@@ -352,8 +382,8 @@
        "why": "36 minutes, up from 30",
        "much": "+23.4 DK without him (2 games)",
        "score": 23.4,
-       "min": 28.9,
-       "dk": 38.1,
+       "min": 28.1,
+       "dk": 33.9,
        "avg": 37.4
       },
       {
@@ -362,8 +392,8 @@
        "why": "started 2 of 2",
        "much": "+19.1 DK without him (2 games)",
        "score": 19.1,
-       "min": 27.8,
-       "dk": 19.1,
+       "min": 30.5,
+       "dk": 25.5,
        "avg": 22.9
       },
       {
@@ -372,8 +402,8 @@
        "why": "35 minutes, up from 31",
        "much": "+17.0 DK without him (2 games)",
        "score": 17.0,
-       "min": 28.5,
-       "dk": 24.3,
+       "min": 27.4,
+       "dk": 23.4,
        "avg": 26.4
       }
      ],
@@ -408,8 +438,8 @@
        "why": "34 minutes, up from 30",
        "much": "+14.5 DK without him (5 games)",
        "score": 14.5,
-       "min": 28.9,
-       "dk": 38.1,
+       "min": 28.1,
+       "dk": 33.9,
        "avg": 37.4
       },
       {
@@ -418,8 +448,8 @@
        "why": "about 33 minutes either way, but more DK per minute without him",
        "much": "+9.5 DK without him (5 games)",
        "score": 9.5,
-       "min": 28.5,
-       "dk": 24.3,
+       "min": 27.4,
+       "dk": 23.4,
        "avg": 26.4
       },
       {
@@ -428,8 +458,8 @@
        "why": "started 5 of 5",
        "much": "+9.2 DK without him (5 games)",
        "score": 9.2,
-       "min": 27.8,
-       "dk": 19.1,
+       "min": 30.5,
+       "dk": 25.5,
        "avg": 22.9
       }
      ],
@@ -464,8 +494,8 @@
        "why": "35 minutes, up from 31",
        "much": "+13.4 DK without him (1 game)",
        "score": 13.4,
-       "min": 28.5,
-       "dk": 24.3,
+       "min": 27.4,
+       "dk": 23.4,
        "avg": 26.4
       }
      ],
@@ -10345,7 +10375,7 @@
    "role": "Started 3 of last 5 (G)",
    "minutes": "25 avg last 5; 8 on Tuesday 12/8",
    "usage": "31% (our estimate, last 5 games)",
-   "status": "Questionable: Right Ankle Sprain (NBA injury report, 04:15 AM)",
+   "status": "Questionable: Right Ankle Sprain (NBA injury report, 05:15 AM)",
    "note": "He is questionable tonight at BOS.",
    "source": "AUTO-1211"
   },
@@ -10375,7 +10405,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 04:15 AM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 05:15 AM)",
    "note": "",
    "source": ""
   },
@@ -10405,7 +10435,7 @@
    "role": "Bench (F)",
    "minutes": "19 avg last 5; 16 on Tuesday 12/8",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 04:15 AM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 AM)",
    "note": "He is ruled out tonight (right hamstring strain).",
    "source": "AUTO-1211"
   },
@@ -10415,7 +10445,7 @@
    "role": "Started 1 of last 5 (C)",
    "minutes": "Missed his team's last game; before that 14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
-   "status": "Out: Personal Reasons (NBA injury report, 04:15 AM)",
+   "status": "Out: Personal Reasons (NBA injury report, 05:15 AM)",
    "note": "Kornet was a late scratch for personal reasons before Tuesday's Cup semifinal, so Tarris Reed Jr. took the backup center minutes behind Victor Wembanyama.",
    "source": "ESPN-1209"
   },
@@ -10455,7 +10485,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 04:15 AM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 05:15 AM)",
    "note": "The show said San Antonio might get Harris back for the 12/8 Cup semifinal. He did not play on 12/8 and has not appeared in a game this season, so his return is still pending.",
    "source": "KOC-1207"
   },
@@ -10465,7 +10495,7 @@
    "role": "Starter (F)",
    "minutes": "34 avg last 5; 35 on Tuesday 12/8",
    "usage": "38% (our estimate, last 5 games)",
-   "status": "Questionable: Left Knee Contusion (NBA injury report, 04:15 AM)",
+   "status": "Questionable: Left Knee Contusion (NBA injury report, 05:15 AM)",
    "note": "Knee soreness put Victor Wembanyama on the injury report for the Cup final, but Yahoo NBA called the questionable tag gamesmanship and expects him to play. His shot creation has grown since a slow first seven games, with strong post-up and pull-up efficiency, and he has been playing 35 or 36 minutes as the stakes rose. If he is active, the slate is built around him at $13,000.",
    "source": "STORY-1211"
   },
@@ -15899,7 +15929,7 @@
    "role": "Started 3 of last 5 (G)",
    "minutes": "25 avg last 5; 8 on Tuesday 12/8",
    "usage": "31% (our estimate, last 5 games)",
-   "status": "Questionable: Right Ankle Sprain (NBA injury report, 04:15 AM)",
+   "status": "Questionable: Right Ankle Sprain (NBA injury report, 05:15 AM)",
    "note": "He is questionable tonight at BOS.",
    "source": "AUTO-1211"
   },
@@ -15929,7 +15959,7 @@
    "role": "Injured",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Right Knee Surgery (NBA injury report, 04:15 AM)",
+   "status": "Out: Right Knee Surgery (NBA injury report, 05:15 AM)",
    "note": "",
    "source": ""
   },
@@ -15959,7 +15989,7 @@
    "role": "Bench (F)",
    "minutes": "19 avg last 5; 16 on Tuesday 12/8",
    "usage": "17% (our estimate, last 5 games)",
-   "status": "Out: Right Hamstring Strain (NBA injury report, 04:15 AM)",
+   "status": "Out: Right Hamstring Strain (NBA injury report, 05:15 AM)",
    "note": "He is ruled out tonight (right hamstring strain).",
    "source": "AUTO-1211"
   },
@@ -15969,7 +15999,7 @@
    "role": "Started 1 of last 5 (C)",
    "minutes": "Missed his team's last game; before that 14 avg last 5; 12 on Friday 12/4",
    "usage": "9% (our estimate, last 5 games)",
-   "status": "Out: Personal Reasons (NBA injury report, 04:15 AM)",
+   "status": "Out: Personal Reasons (NBA injury report, 05:15 AM)",
    "note": "Kornet was a late scratch for personal reasons before Tuesday's Cup semifinal, so Tarris Reed Jr. took the backup center minutes behind Victor Wembanyama.",
    "source": "ESPN-1209"
   },
@@ -16009,7 +16039,7 @@
    "role": "Starter (PF)",
    "minutes": "No games this season in our box scores",
    "usage": "",
-   "status": "Out: Left Calf Strain (NBA injury report, 04:15 AM)",
+   "status": "Out: Left Calf Strain (NBA injury report, 05:15 AM)",
    "note": "The show said San Antonio might get Harris back for the 12/8 Cup semifinal. He did not play on 12/8 and has not appeared in a game this season, so his return is still pending.",
    "source": "KOC-1207"
   },
@@ -16019,7 +16049,7 @@
    "role": "Starter (F)",
    "minutes": "34 avg last 5; 35 on Tuesday 12/8",
    "usage": "38% (our estimate, last 5 games)",
-   "status": "Questionable: Left Knee Contusion (NBA injury report, 04:15 AM)",
+   "status": "Questionable: Left Knee Contusion (NBA injury report, 05:15 AM)",
    "note": "Knee soreness put Victor Wembanyama on the injury report for the Cup final, but Yahoo NBA called the questionable tag gamesmanship and expects him to play. His shot creation has grown since a slow first seven games, with strong post-up and pull-up efficiency, and he has been playing 35 or 36 minutes as the stakes rose. If he is active, the slate is built around him at $13,000.",
    "source": "STORY-1211"
   },
@@ -29337,7 +29367,7 @@
   {
    "rank": 408,
    "player": "Ron Harper Jr.",
-   "pos": "SG",
+   "pos": "PG,SG",
    "team": "BOS",
    "flag": "",
    "change": "",
