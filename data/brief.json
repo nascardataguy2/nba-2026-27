@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "8:32 PM ET",
+ "updated": "8:47 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -356,12 +356,7 @@
        "min": 18.7
       }
      ],
-     "q": [
-      {
-       "player": "Lauri Markkanen",
-       "min": 25.0
-      }
-     ]
+     "q": []
     },
     "LAL": {
      "out": [
@@ -453,6 +448,14 @@
  ],
  "changed": [
   {
+   "player": "Lauri Markkanen",
+   "team": "UTA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Hand Fracture",
+   "time": "8:50 PM"
+  },
+  {
    "player": "Gary Payton II",
    "team": "GSW",
    "status": "Available",
@@ -523,14 +526,6 @@
    "was": "Questionable",
    "why": "Left Plantar Fasciitis",
    "time": "6:34 PM"
-  },
-  {
-   "player": "DeAndre Jordan",
-   "team": "NOP",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:34 PM"
   }
  ],
  "chg": [
@@ -596,6 +591,27 @@
    ],
    "time": "6:04 PM",
    "size": 34.1
+  },
+  {
+   "key": "UTA",
+   "team": "UTA",
+   "head": "Markkanen CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Kyle Filipowski",
+     "salary": 3500,
+     "much": "+12.2 DK without Markkanen"
+    },
+    {
+     "player": "Brice Sensabaugh",
+     "salary": 5700,
+     "much": "+11.1 DK without Markkanen"
+    }
+   ],
+   "time": "8:50 PM",
+   "size": 33.2
   },
   {
    "key": "OG Anunoby",
@@ -691,7 +707,7 @@
     {
      "player": "Rudy Gobert",
      "salary": 6200,
-     "much": "+3.8 DK projected vs. last 3"
+     "much": "+3.7 DK projected vs. last 3"
     }
    ],
    "time": "2:55 PM",
@@ -768,7 +784,7 @@
      "much": "+15.7 DK without them (5 games)",
      "score": 15.7,
      "min": 24.5,
-     "dk": 33.4,
+     "dk": 33.3,
      "avg": 21.8
     },
     {
@@ -778,7 +794,7 @@
      "much": "+6.1 DK without them (5 games)",
      "score": 6.1,
      "min": 37.0,
-     "dk": 36.0,
+     "dk": 36.1,
      "avg": 28.5
     },
     {
@@ -788,7 +804,7 @@
      "much": "+6.0 DK without them (5 games)",
      "score": 6.0,
      "min": 25.1,
-     "dk": 21.6,
+     "dk": 21.5,
      "avg": 16.3
     }
    ],
@@ -889,7 +905,7 @@
      "much": "+9.8 DK without him (2 games)",
      "score": 9.8,
      "min": 22.5,
-     "dk": 23.5,
+     "dk": 23.6,
      "avg": 17.1
     },
     {
@@ -1166,14 +1182,14 @@
    "player": "Austin Reaves",
    "team": "LAL",
    "own": 37.5,
-   "dk": 41.1,
+   "dk": 41.2,
    "salary": 7400
   },
   {
    "player": "Collin Sexton",
    "team": "LAL",
-   "own": 36.4,
-   "dk": 23.5,
+   "own": 36.5,
+   "dk": 23.6,
    "salary": 3400
   }
  ],
@@ -1181,15 +1197,15 @@
   {
    "player": "Nah'Shon Hyland",
    "team": "MIN",
-   "own": 6.5,
-   "dk": 33.4,
+   "own": 7.3,
+   "dk": 33.3,
    "salary": 5900
   },
   {
    "player": "Rudy Gobert",
    "team": "MIN",
-   "own": 9.5,
-   "dk": 34.6,
+   "own": 9.3,
+   "dk": 34.5,
    "salary": 6200
   },
   {
@@ -1284,8 +1300,8 @@
   ]
  },
  "injuries": {
-  "report": "08:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_30PM.pdf",
+  "report": "08:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1922,7 +1938,7 @@
       "much": "+9.8 DK without him (2 games)",
       "score": 9.8,
       "min": 22.5,
-      "dk": 23.5,
+      "dk": 23.6,
       "avg": 17.1
      },
      {
@@ -1965,10 +1981,10 @@
       "player": "Rudy Gobert",
       "salary": 6200,
       "why": "subs in for him 37 of 66 times",
-      "much": "+3.8 DK projected vs. last 3",
-      "score": 3.7666666666666693,
+      "much": "+3.7 DK projected vs. last 3",
+      "score": 3.666666666666668,
       "min": 35.0,
-      "dk": 34.6,
+      "dk": 34.5,
       "avg": 26.9
      }
     ],
@@ -1988,46 +2004,15 @@
     "time": "2026-12-11T03:00Z",
     "team": "UTA",
     "player": "Lauri Markkanen",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Right Hand Fracture",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:50 PM",
     "salary": 7200,
     "min": 34.7,
-    "benefits": [
-     {
-      "player": "Kyle Filipowski",
-      "salary": 3500,
-      "why": "13 minutes, up from 7",
-      "much": "+12.2 DK without him (11 games)",
-      "score": 12.2,
-      "min": 11.3,
-      "dk": 11.8,
-      "avg": 11.4
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5700,
-      "why": "24 minutes, up from 14",
-      "much": "+11.1 DK without him (16 games)",
-      "score": 11.1,
-      "min": 24.7,
-      "dk": 24.2,
-      "avg": 20.5
-     },
-     {
-      "player": "Darryn Peterson",
-      "salary": 7700,
-      "why": "about 31 minutes either way, but more DK per minute without him",
-      "much": "+6.0 DK without him (16 games)",
-      "score": 6.0,
-      "min": 27.7,
-      "dk": 28.3,
-      "avg": 32.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2110,7 +2095,7 @@
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
       "min": 30.0,
-      "dk": 34.2,
+      "dk": 34.1,
       "avg": 35.9
      },
      {
@@ -2932,7 +2917,7 @@
       "much": "+16.4 DK without him (20 games)",
       "score": 16.4,
       "min": 24.5,
-      "dk": 33.4,
+      "dk": 33.3,
       "avg": 21.8
      },
      {
@@ -2952,7 +2937,7 @@
       "much": "+6.3 DK without him (20 games)",
       "score": 6.3,
       "min": 25.1,
-      "dk": 21.6,
+      "dk": 21.5,
       "avg": 16.3
      }
     ],
@@ -3034,7 +3019,7 @@
       "much": "+15.7 DK without him (5 games)",
       "score": 15.7,
       "min": 24.5,
-      "dk": 33.4,
+      "dk": 33.3,
       "avg": 21.8
      },
      {
@@ -3044,7 +3029,7 @@
       "much": "+6.1 DK without him (5 games)",
       "score": 6.1,
       "min": 37.0,
-      "dk": 36.0,
+      "dk": 36.1,
       "avg": 28.5
      },
      {
@@ -3054,7 +3039,7 @@
       "much": "+6.0 DK without him (5 games)",
       "score": 6.0,
       "min": 25.1,
-      "dk": 21.6,
+      "dk": 21.5,
       "avg": 16.3
      }
     ],
@@ -3140,6 +3125,16 @@
     "min": 25.3,
     "benefits": [
      {
+      "player": "Lauri Markkanen",
+      "salary": 7200,
+      "why": "33 minutes, up from 28",
+      "much": "+12.1 DK without him (4 games)",
+      "score": 12.1,
+      "min": 25.0,
+      "dk": 26.2,
+      "avg": 33.2
+     },
+     {
       "player": "Kyle Filipowski",
       "salary": 3500,
       "why": "11 minutes, up from 8",
@@ -3158,16 +3153,6 @@
       "min": 27.7,
       "dk": 28.3,
       "avg": 32.2
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5700,
-      "why": "22 minutes, up from 14",
-      "much": "+8.2 DK without him (20 games)",
-      "score": 8.2,
-      "min": 24.7,
-      "dk": 24.2,
-      "avg": 20.5
      }
     ],
     "estimate": false
@@ -3248,7 +3233,7 @@
       "much": "+5.0 DK without him (3 games)",
       "score": 5.0,
       "min": 18.6,
-      "dk": 16.7,
+      "dk": 16.6,
       "avg": 17.2
      }
     ],
