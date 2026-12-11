@@ -80,9 +80,19 @@
     <div id='r4p-ogames'></div>
     <div class='toolbar'>
       <select aria-label='Slate' hidden='hidden' id='r4p-oslate'></select>
-      <select aria-label='Number of lineups' id='r4p-on'><option value='1'>1 lineup</option><option value='3'>3 lineups</option><option value='5' selected='selected'>5 lineups</option><option value='10'>10 lineups</option><option value='20'>20 lineups</option></select>
+      <select aria-label='Number of lineups' id='r4p-on'><option value='1'>1 lineup</option><option value='3'>3 lineups</option><option value='5' selected='selected'>5 lineups</option><option value='10'>10 lineups</option><option value='20'>20 lineups</option><option value='50'>50 lineups</option><option value='100'>100 lineups</option><option value='150'>150 lineups</option></select>
       <select aria-label='Different players between lineups' id='r4p-odiff'><option value='1'>1 new player per lineup</option><option value='2' selected='selected'>2 new players per lineup</option><option value='3'>3 new players per lineup</option><option value='4'>4 new players per lineup</option></select>
       <select aria-label='Minimum salary' id='r4p-ofloor'><option value='0'>No salary minimum</option><option value='48000'>Use $48,000 or more</option><option value='49000'>Use $49,000 or more</option><option value='49500'>Use $49,500 or more</option></select>
+    </div>
+    <div class='panel omass' hidden='hidden' id='r4p-omass'>
+      <h2>Mass Entry</h2>
+      <p class='hint'>For 50 to 150 lineups. Set how often any one player can show up, and how much each lineup&#8217;s projections are varied so the lineups do not all look alike. You can also set a minimum and maximum for single players in the pool below.</p>
+      <div class='toolbar'>
+        <select aria-label='Most any one player can be in' id='r4p-omax'><option value='100'>Any player in up to 100% of lineups</option><option value='80'>Any player in up to 80%</option><option value='70'>Any player in up to 70%</option><option value='60' selected='selected'>Any player in up to 60%</option><option value='50'>Any player in up to 50%</option><option value='40'>Any player in up to 40%</option><option value='30'>Any player in up to 30%</option><option value='20'>Any player in up to 20%</option></select>
+        <select aria-label='Variety' id='r4p-orand'><option value='0.08'>Low variety</option><option value='0.15' selected='selected'>Medium variety</option><option value='0.25'>High variety</option></select>
+        <label class='btn ofile' for='r4p-ofile'>Load DraftKings entries file</label><input accept='.csv,text/csv' hidden='hidden' id='r4p-ofile' type='file'/>
+      </div>
+      <p class='hint' id='r4p-ofilemsg'>Already entered your contests? On DraftKings go to Lineups, then Edit Entries, pick the NBA slate and click Download. Load that file here, and the download below will fill every entry with your lineups, ready to upload back on the same Edit Entries page.</p>
     </div>
     <div class='toolbar obar'>
       <button class='btn solid' id='r4p-obuild' type='button'>Build lineups</button>
@@ -91,6 +101,7 @@
       <button class='btn' id='r4p-ocsv' type='button'>Download for DraftKings</button>
     </div>
     <p class='msg' id='r4p-omsg'></p>
+    <div id='r4p-oexp'></div>
     <div id='r4p-olines'></div>
     <div class='panel opool'>
       <h2>Player Pool</h2>

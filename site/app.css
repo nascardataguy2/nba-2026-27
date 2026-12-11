@@ -575,3 +575,35 @@ img.b2b{height:16px;width:auto;vertical-align:-3px;margin:0 3px 0 5px;display:in
 .gm-t img.b2b{height:15px;margin:0 2px 0 3px}
 .nr-t{display:inline-flex;align-items:center;white-space:nowrap}
 .nr-t img.b2b{height:13px;margin:0 0 0 4px}
+
+/* Mass entry (12/11) */
+.omass{margin:0 0 12px}
+.omass .toolbar{margin:8px 0 6px}
+.ofile{cursor:pointer}
+#r4p-opool.mass .op-head,#r4p-opool.mass .op-row{grid-template-columns:minmax(0,1fr) 48px 52px 58px 52px 52px 58px 96px 170px}
+.op-eh{text-align:center}
+.op-e{display:flex;gap:4px;justify-content:center}
+.oe{width:44px;padding:6px 4px;border:1px solid var(--line);border-radius:6px;font:600 13px/1 var(--head);text-align:center;background:#fff}
+.oexp{margin:0 0 14px}
+.ox-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:2px 18px}
+.ox-row{display:grid;grid-template-columns:minmax(0,1fr) 44px 90px 40px 32px;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid var(--soft);font-size:14px}
+.ox-who{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ox-bar{height:8px;background:var(--soft);border-radius:4px;overflow:hidden}
+.ox-bar i{display:block;height:100%;background:var(--navy)}
+.ox-p{font:700 14px/1 var(--head);text-align:right}
+.ox-n{font-size:12px;color:var(--muted);text-align:right}
+.ol-table{border:1px solid var(--line);border-radius:12px;background:#fff;margin:0 0 16px;max-height:560px;overflow:auto}
+.ol-th,.ol-tr{display:grid;grid-template-columns:36px repeat(8,minmax(90px,1fr)) 70px 52px;gap:6px;align-items:center;padding:6px 10px;font-size:13px}
+.ol-th{position:sticky;top:0;background:#fff;font:700 12px/1 var(--head);letter-spacing:.06em;color:var(--muted);border-bottom:1px solid var(--line)}
+.ol-tr{border-top:1px solid var(--soft)}
+.ol-tr .ol-c{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ol-tr .ol-c.lk{color:#1f7a45;font-weight:700}
+.ol-tr .ol-c.q{color:#b82e2e}
+.ol-tr .ol-s,.ol-tr .ol-dk{text-align:right;font:700 13px/1 var(--head)}
+@media (max-width:600px){
+  #r4p-opool.mass .op-head,#r4p-opool.mass .op-row{grid-template-columns:minmax(0,1fr) 50px 46px 50px}
+  .op-eh{display:none}
+  .op-e{grid-column:1 / -1;justify-content:flex-start}
+  .ox-grid{grid-template-columns:minmax(0,1fr)}
+  .ol-th,.ol-tr{grid-template-columns:30px repeat(8,minmax(80px,1fr)) 64px 48px}
+}

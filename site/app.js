@@ -31,6 +31,10 @@
     'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/site/lp.js',
     'https://nascardataguy2.github.io/nba-2026-27/site/lp.js'
   ];
+  var MASSSOURCES = [
+    'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/site/mass.js',
+    'https://nascardataguy2.github.io/nba-2026-27/site/mass.js'
+  ];
   var GBASE = [
     'https://nascardataguy2.github.io/nba-2026-27/data/games/',
     'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/data/games/'
@@ -1171,6 +1175,26 @@
     LPP.catch(function(){ LPP = null; });
     return LPP;
   }
+  var MASSP = null;
+  function massLoad(){
+    if (MASSP) return MASSP;
+    MASSP = new Promise(function(res, rej){
+      var i = 0;
+      (function next(){
+        if (window.R4PMASS) return res(window.R4PMASS);
+        if (i >= MASSSOURCES.length) return rej(new Error('mass'));
+        var sc = document.createElement('script'); sc.src = MASSSOURCES[i++] + '?v=' + (PJ && PJ.date || '');
+        sc.onload = function(){ if (window.R4PMASS) res(window.R4PMASS); else next(); };
+        sc.onerror = next; document.head.appendChild(sc);
+      })();
+    });
+    MASSP.catch(function(){ MASSP = null; });
+    return MASSP;
+  }
+  // Mass entry (50-150 lineups): per-player exposure {key: {min, max}} in percent, and the
+  // DraftKings entries file the user loaded (Lineups > Edit Entries > Download).
+  var OEXP = {}, OENT = null;
+  function oMassMode(){ return +$('r4p-on').value >= 50; }
   function oElig(pos){
     var e = {};
     String(pos || '').split('/').forEach(function(x){ e[x] = 1; if (x === 'PG' || x === 'SG') e.G = 1; if (x === 'SF' || x === 'PF') e.F = 1; });
@@ -1246,6 +1270,7 @@
     if (!oToday()){ oMsg('Tonight\u2019s projections are not posted yet.'); return; }
     var n = +$('r4p-on').value, diff = +$('r4p-odiff').value, floor = +$('r4p-ofloor').value;
     var pool = oPool(), locked = pool.filter(function(p){ return OLOCK[nkey(p.player)]; });
+    if (n >= 50) return optMass(pre, n, diff, floor, pool, locked);
 
     var lsal = locked.reduce(function(a, p){ return a + p.salary; }, 0);
     if (locked.length > 8){ oMsg('You have ' + locked.length + ' players locked. A lineup only has 8 spots.'); return; }
@@ -1265,7 +1290,56 @@
       })();
     }).catch(function(){ OBUSY = false; oMsg('The optimizer could not load right now. Please refresh the page in a minute.'); });
   }
+  function optMass(pre, n, diff, floor, pool, locked){
+    var lsal = locked.reduce(function(a, p){ return a + p.salary; }, 0);
+    if (locked.length > 8){ oMsg('You have ' + locked.length + ' players locked. A lineup only has 8 spots.'); return; }
+    if (lsal > 50000){ oMsg('Your locked players cost ' + money(lsal) + ', which is over the $50,000 cap.'); return; }
+    var minSum = 0;
+    Object.keys(OEXP).forEach(function(k){ if (OEXP[k] && OEXP[k].min) minSum += OEXP[k].min; });
+    if (minSum > 800){ oMsg('Your player minimums add up to more than 8 players a lineup. Lower some of them.'); return; }
+    OBUSY = true; OLINES = []; optLines(); $('r4p-oexp').innerHTML = '';
+    oMsg('Building ' + n + ' lineups\u2026');
+    var mp = pool.map(function(p){ var o = {}; for (var k in p) o[k] = p[k]; o.key = nkey(p.player); return o; });
+    var locks = {}; locked.forEach(function(p){ locks[nkey(p.player)] = 1; });
+    Promise.all([lpLoad(), massLoad()]).then(function(r){
+      var lp = r[0], M = r[1];
+      return M.buildAsync(lp, mp, {n:n, diff:diff, floor:floor, maxExp:+$('r4p-omax').value, rand:+$('r4p-orand').value, exp:OEXP, locks:locks, seed:20261211},
+        function(i, t){ oMsg('Built ' + i + ' of ' + t + ' lineups\u2026'); }).then(function(out){
+        OBUSY = false; OLINES = out.lines;
+        var msg = out.lines.length ? pre + 'Built ' + out.lines.length + ' lineups.' : 'No lineup fits these settings. Try fewer locks, looser limits or a lower salary minimum.';
+        if (out.note) msg += ' ' + out.note;
+        if (OENT && out.lines.length) msg += ' Your entries file has ' + OENT.entries.length + ' entries.';
+        oMsg(msg); optLines(); optExp(M);
+      });
+    }).catch(function(){ OBUSY = false; oMsg('The optimizer could not load right now. Please refresh the page in a minute.'); });
+  }
+  // After a mass build: how often each player made it, with flags for news that matters.
+  function optExp(M){
+    var el = $('r4p-oexp');
+    if (!el) return;
+    if (!OLINES.length || OLINES.length < 50){ el.innerHTML = ''; return; }
+    var by = {}, st = oStarted();
+    PJ.players.forEach(function(p){ by[nkey(p.player)] = p; });
+    var ex = M.exposures(OLINES, by);
+    var avg = OLINES.reduce(function(a, L){ return a + L.dk; }, 0) / OLINES.length;
+    var sal = OLINES.reduce(function(a, L){ return a + L.salary; }, 0) / OLINES.length;
+    el.innerHTML = '<div class="panel oexp"><h2>Exposure</h2><p class="hint">' + ex.length + ' players used across ' + OLINES.length + ' lineups. The average lineup projects ' + n1(avg) + ' DK points and uses $' + Math.round(sal).toLocaleString('en-US') + '. Q means questionable tonight, so check his news before lock.</p>' +
+      '<div class="ox-grid">' + ex.map(function(e){
+        var p = by[e.key] || {}, flag = (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '');
+        return '<div class="ox-row"><span class="ox-who">' + esc(e.player) + flag + '</span>' + tm(e.team, true) + '<span class="ox-bar"><i style="width:' + Math.round(e.pct) + '%"></i></span><span class="ox-p">' + Math.round(e.pct) + '%</span><span class="ox-n">' + e.n + '</span></div>';
+      }).join('') + '</div></div>';
+  }
   function optLines(){
+    if (OLINES.length < 50 && $('r4p-oexp')) $('r4p-oexp').innerHTML = '';
+    if (OLINES.length > 20){
+      $('r4p-olines').innerHTML = '<div class="ol-table"><div class="ol-th"><span>#</span>' + OSLOTS.map(function(s){ return '<span>' + s + '</span>'; }).join('') + '<span>Sal</span><span>DK</span></div>' +
+        OLINES.map(function(L, i){
+          return '<div class="ol-tr"><span class="ol-n">' + (i + 1) + '</span>' + OSLOTS.map(function(s){ var p = L.slots[s];
+            return '<span class="ol-c' + (OLOCK[nkey(p.player)] ? ' lk' : '') + (p.q ? ' q' : '') + '" title="' + esc(p.player + ' (' + p.team + ')') + '">' + esc(p.player) + '</span>'; }).join('') +
+            '<span class="ol-s">$' + L.salary.toLocaleString('en-US') + '</span><span class="ol-dk">' + n1(L.dk) + '</span></div>';
+        }).join('') + '</div>';
+      return;
+    }
     $('r4p-olines').innerHTML = OLINES.length ? '<div class="ol-grid">' + OLINES.map(function(L, i){
       return '<div class="ol-card"><div class="ol-top"><span class="ol-n">Lineup ' + (i + 1) + '</span><span class="ol-dk">' + n1(L.dk) + ' DK</span><span class="ol-sal">$' + L.salary.toLocaleString('en-US') + '</span></div>' +
         OSLOTS.map(function(s){
@@ -1331,6 +1405,8 @@
       if (!p.salary || !oMain(p) || !oPicked(p)) return false;
       return !q || (p.player + ' ' + p.team + ' ' + (NAMES[p.team] || '')).toLowerCase().indexOf(q) > -1;
     });
+    $('r4p-opool').className = oMassMode() ? 'mass' : '';
+    $('r4p-omass').hidden = !oMassMode();
     $('r4p-opool').innerHTML = (
     (function(){
       // Heat map pools: every value on the slate for each column (see heat()).
@@ -1338,7 +1414,7 @@
       OHEAT = {min: rng(function(p){ return p.min; }), ou: rng(function(p){ return p.ou; }), sal: rng(function(p){ return p.salary; }), dk: rng(function(p){ return p.dk; }), val: rng(function(p){ return p.salary ? p.dk / p.salary * 1000 : null; }), own: rng(function(p){ return p.own; })};
     })(),
     '<div class="op-key"><span>Colors:</span> <i class="k-best"></i> best tonight <i class="k-good"></i> good <i class="k-bad"></i> bad (cheap salary is good) <i class="k-hi"></i> Own% high <i class="k-lo"></i> Own% low</div>' +
-    '<div class="op-head"><span>Player</span><span class="op-x">Min</span><span class="op-x">O/U</span><span>Sal</span><span>DK</span><span class="op-xp">Val</span><span>Own%</span><span></span></div>' + list.map(function(p){
+    '<div class="op-head"><span>Player</span><span class="op-x">Min</span><span class="op-x">O/U</span><span>Sal</span><span>DK</span><span class="op-xp">Val</span><span>Own%</span>' + (oMassMode() ? '<span class="op-eh">Min% / Max%</span>' : '') + '<span></span></div>' + list.map(function(p){
       var k = nkey(p.player), lk = !!OLOCK[k], ex = !!OEXCL[k];
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[k];
       var tags = b2bTag(p.team) + (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
@@ -1348,6 +1424,7 @@
         '<span class="op-s"' + heat('sal', p.salary) + '>' + money(p.salary) + '</span><span class="op-d"' + heat('dk', p.dk) + '>' + n1(p.dk) + '</span>' +
         '<span class="op-v op-xp"' + heat('val', p.salary ? p.dk / p.salary * 1000 : null) + '>' + (p.salary ? (p.dk / p.salary * 1000).toFixed(2) : '\u2013') + '</span>' +
         '<span class="op-o"' + heat('own', p.own) + '>' + (p.own == null ? '\u2013' : n1(p.own) + '%') + '</span>' +
+        (oMassMode() ? '<span class="op-e"><input aria-label="Minimum percent for ' + esc(p.player) + '" class="oe" data-emin="' + esc(p.player) + '" inputmode="numeric" placeholder="Min" value="' + ((OEXP[k] && OEXP[k].min) || '') + '"/><input aria-label="Maximum percent for ' + esc(p.player) + '" class="oe" data-emax="' + esc(p.player) + '" inputmode="numeric" placeholder="Max" value="' + ((OEXP[k] && OEXP[k].max != null) ? OEXP[k].max : '') + '"/></span>' : '') +
         '<span class="op-b"><button class="ob' + (lk ? ' on' : '') + '" data-lock="' + esc(p.player) + '" type="button" aria-pressed="' + lk + '">' + (lk ? 'Locked' : 'Lock') + '</button>' +
         '<button class="ob x' + (ex ? ' on' : '') + '" data-excl="' + esc(p.player) + '" type="button" aria-pressed="' + ex + '">' + (ex ? 'Out' : 'Take out') + '</button></span>' +
         (open ? '<div class="op-notes">' + noteHtml(bits, p.player) + '</div>' : '') + '</div>';
@@ -1371,6 +1448,17 @@
     var miss = false;
     var rows = OLINES.map(function(L){ return OSLOTS.map(function(s){ var id = L.slots[s].dkid; if (!id) miss = true; return id || ''; }).join(','); });
     if (miss){ oMsg('DraftKings player IDs are missing for tonight, so the download is not available yet.'); return; }
+    if (OENT && window.R4PMASS){
+      var f = window.R4PMASS.fillEntries(OENT, OLINES);
+      if (f.missing.length > 2){ oMsg('Your entries file is for a different slate: ' + f.missing.slice(0, 3).join(', ') + ' and others are not in it. Download the file for tonight\u2019s ' + (OSLATE === 'late' ? otherSlate().toLowerCase() : 'main') + ' slate and load it again.'); return; }
+      var b = document.createElement('a');
+      b.href = URL.createObjectURL(new Blob([f.csv], {type:'text/csv'}));
+      b.download = 'DKEntries-nbadfs-' + PJ.date + '.csv';
+      document.body.appendChild(b); b.click();
+      setTimeout(function(){ URL.revokeObjectURL(b.href); b.remove(); }, 500);
+      oMsg('Filled ' + f.filled + (f.filled === 1 ? ' entry' : ' entries') + ' with your lineups.' + (f.extra ? ' ' + f.extra + ' more ' + (f.extra === 1 ? 'entry was' : 'entries were') + ' left as they were, so build more lineups to fill them.' : '') + (f.missing.length ? ' Not on their list: ' + f.missing.join(', ') + '.' : '') + ' On DraftKings, go to Lineups, then Edit Entries, and upload this file.');
+      return;
+    }
     var csv = OSLOTS.join(',') + '\n' + rows.join('\n') + '\n';
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
@@ -1842,6 +1930,43 @@
   $('r4p-oss').addEventListener('click', optStars);
   $('r4p-oclear').addEventListener('click', function(){ OLOCK = {}; OEXCL = {}; optPool(); oMsg('Cleared all locks and players taken out.'); });
   $('r4p-ocsv').addEventListener('click', optCsv);
+  $('r4p-on').addEventListener('change', function(){ optPool(); });
+  document.addEventListener('change', function(e){
+    var t = e.target;
+    if (!t || !t.getAttribute) return;
+    var nmin = t.getAttribute('data-emin'), nmax = t.getAttribute('data-emax'), who = nmin || nmax;
+    if (!who) return;
+    var k = nkey(who), v = String(t.value).replace(/[^0-9]/g, ''), x = OEXP[k] || {};
+    v = v === '' ? null : Math.max(0, Math.min(100, +v));
+    if (nmin) x.min = v || 0; else x.max = v;
+    if (x.min && x.max != null && x.min > x.max) x.max = x.min;
+    if (!x.min && x.max == null) delete OEXP[k]; else OEXP[k] = x;
+    t.value = v == null ? '' : v;
+  });
+  $('r4p-ofile').addEventListener('change', function(){
+    var f = this.files && this.files[0], el = $('r4p-ofilemsg');
+    if (!f) return;
+    var rd = new FileReader();
+    rd.onload = function(){
+      massLoad().then(function(M){
+        var e = M.readEntries(rd.result);
+        if (e.error){ OENT = null; el.textContent = e.error; return; }
+        if (!e.entries.length){ OENT = null; el.textContent = 'That file has no entries in it. Enter your contests on DraftKings first, then download the file again.'; return; }
+        OENT = e;
+        var contests = {};
+        e.entries.forEach(function(r){ contests[e.rows[r][2]] = 1; });
+        var nc = Object.keys(contests).length, sel = $('r4p-on'), ne = e.entries.length;
+        if (!Array.prototype.some.call(sel.options, function(o){ return +o.value === ne; })){
+          var o = document.createElement('option'); o.value = ne; o.textContent = ne + ' lineups'; o.setAttribute('data-ent', '1'); sel.appendChild(o);
+        }
+        if (ne >= 50) sel.value = ne;
+        el.textContent = 'Loaded ' + ne + (ne === 1 ? ' entry' : ' entries') + ' in ' + nc + (nc === 1 ? ' contest' : ' contests') + '. Build ' + (ne >= 50 ? ne + ' lineups' : 'your lineups') + ', then use Download for DraftKings to get the filled file.';
+        optPool();
+      }).catch(function(){ el.textContent = 'The entries reader could not load right now. Please refresh the page in a minute.'; });
+    };
+    rd.readAsText(f);
+    this.value = '';
+  });
   $('r4p-oq').addEventListener('input', optPool);
   ['r4p-sq','r4p-steam','r4p-spos'].forEach(function(id){ $(id).addEventListener(id === 'r4p-sq' ? 'input' : 'change', research); });
   fetchFirst(GLSOURCES, false).then(function(d){ GL = d || {}; GLIDX = null; proj(); research(); optPool(); if (db) quick(); }).catch(function(){});
