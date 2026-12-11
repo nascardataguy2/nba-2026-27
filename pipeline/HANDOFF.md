@@ -22,7 +22,7 @@ Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyli
 - Never name Tory Langley on the site, and do not credit his points ("one DFS show" is also out); state them plainly. scripts/scrub.py is a safety net in build.py.
 - Never mention SportsLine. Own% must never look stupid.
 - Notes sort by the day the show said them (source date), not the game they describe.
-- After helpers write, check for repeated three-word openers across the whole slate and fix by hand; check every new claim against the box score.
+- After helpers write, check for repeated three-word openers across the whole slate and fix by hand; check every new claim against the box score (`pipeline/check_claims.py LASTNIGHT` flags out/sat claims about players who played; 12/11 it caught Markkanen called out on 12/10 after he returned).
 - Fallback automatic text shows before the morning bundle is processed. Pearce was told; making sections wait for hand-written text is a NEW change that needs his "go".
 
 ## Name aliases added in scripts/projections.py ALIAS
