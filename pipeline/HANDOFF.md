@@ -30,3 +30,9 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 
 ## One-game nights (12/11)
 - scripts/ownership.py: when the sim cannot run (one game, no classic slate), Own% uses the shows' stated field numbers from data/show_own.json and leaves everyone else blank, instead of 0.0% for all.
+
+## Optimizer mass entry (built 12/11)
+- site/mass.js (loaded by app.js like lp.js): 50/100/150 lineups, "any player up to X%", per-player Min%/Max% in the pool, variety, and filling a DraftKings entries file (Lineups > Edit Entries > Download) with DraftKings' own "Name (ID)" text.
+- scripts/lineup_sim.py runs in the hourly job after ownership.py (skips when projections are unchanged): 2,000 sims from each player's real game-to-game DK ratios (league blend for small samples), blowout risk by spread (regulars -8%, measured 12/11), field of 3,000 (450 optimizer-style, rest by Own%). Writes data/sim_lineups.json with top1/win/cash per lineup; the site picks 150 by top 1% rate inside the user's limits and fills any shortfall from projections.
+- Measured 12/11 from this season's box scores: DK swing about 31% of average; teammate and opponent correlation about 0.02 (no stacking bonus); blowouts (20+) are about 20% of games.
+

@@ -31,6 +31,10 @@
     'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/site/lp.js',
     'https://nascardataguy2.github.io/nba-2026-27/site/lp.js'
   ];
+  var SIMSOURCES = [
+    'https://nascardataguy2.github.io/nba-2026-27/data/sim_lineups.json',
+    'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/data/sim_lineups.json'
+  ];
   var MASSSOURCES = [
     'https://cdn.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/site/mass.js',
     'https://nascardataguy2.github.io/nba-2026-27/site/mass.js'
@@ -1301,12 +1305,27 @@
     oMsg('Building ' + n + ' lineups\u2026');
     var mp = pool.map(function(p){ var o = {}; for (var k in p) o[k] = p[k]; o.key = nkey(p.player); return o; });
     var locks = {}; locked.forEach(function(p){ locks[nkey(p.player)] = 1; });
-    Promise.all([lpLoad(), massLoad()]).then(function(r){
-      var lp = r[0], M = r[1];
-      return M.buildAsync(lp, mp, {n:n, diff:diff, floor:floor, maxExp:+$('r4p-omax').value, rand:+$('r4p-orand').value, exp:OEXP, locks:locks, seed:20261211},
-        function(i, t){ oMsg('Built ' + i + ' of ' + t + ' lineups\u2026'); }).then(function(out){
+    var useSim = $('r4p-osrc').value === 'sim';
+    var simP = useSim ? fetchFirst(SIMSOURCES, false).catch(function(){ return null; }) : Promise.resolve(null);
+    Promise.all([lpLoad(), massLoad(), simP]).then(function(r){
+      var lp = r[0], M = r[1], sim = r[2], fromSim = [], simNote = '';
+      var opts = {n:n, diff:diff, floor:floor, maxExp:+$('r4p-omax').value, rand:+$('r4p-orand').value, exp:OEXP, locks:locks, seed:20261211};
+      if (useSim){
+        var sl = sim && sim.date === PJ.date && sim.slates && sim.slates[OSLATE];
+        if (!sl) simNote = 'The sim is not posted for tonight\u2019s ' + (OSLATE === 'late' ? otherSlate().toLowerCase() : 'main') + ' slate yet, so these come from our projections.';
+        else {
+          var byId = {};
+          mp.forEach(function(p){ if (p.dkid) byId[String(p.dkid)] = p; });
+          fromSim = M.pickSim(sl.lineups, byId, opts);
+          if (fromSim.length < n) simNote = fromSim.length + ' came from the sim and the other ' + (n - fromSim.length) + ' from our projections, because the sim ran out of lineups that fit your limits.';
+        }
+      }
+      opts.have = fromSim;
+      var go = fromSim.length >= n ? Promise.resolve({lines:fromSim, note:''}) : M.buildAsync(lp, mp, opts, function(i, t){ oMsg('Built ' + i + ' of ' + t + ' lineups\u2026'); });
+      return go.then(function(out){
         OBUSY = false; OLINES = out.lines;
-        var msg = out.lines.length ? pre + 'Built ' + out.lines.length + ' lineups.' : 'No lineup fits these settings. Try fewer locks, looser limits or a lower salary minimum.';
+        var msg = out.lines.length ? pre + 'Built ' + out.lines.length + ' lineups' + (fromSim.length >= n ? ' from the sim.' : '.') : 'No lineup fits these settings. Try fewer locks, looser limits or a lower salary minimum.';
+        if (simNote) msg += ' ' + simNote;
         if (out.note) msg += ' ' + out.note;
         if (OENT && out.lines.length) msg += ' Your entries file has ' + OENT.entries.length + ' entries.';
         oMsg(msg); optLines(); optExp(M);
@@ -1323,7 +1342,9 @@
     var ex = M.exposures(OLINES, by);
     var avg = OLINES.reduce(function(a, L){ return a + L.dk; }, 0) / OLINES.length;
     var sal = OLINES.reduce(function(a, L){ return a + L.salary; }, 0) / OLINES.length;
-    el.innerHTML = '<div class="panel oexp"><h2>Exposure</h2><p class="hint">' + ex.length + ' players used across ' + OLINES.length + ' lineups. The average lineup projects ' + n1(avg) + ' DK points and uses $' + Math.round(sal).toLocaleString('en-US') + '. Q means questionable tonight, so check his news before lock.</p>' +
+    var sims = OLINES.filter(function(L){ return L.top1 != null; });
+    var simTxt = sims.length ? ' In the sim, these ' + sims.length + ' lineups finish in the top 1% ' + (sims.reduce(function(a, L){ return a + L.top1; }, 0) / sims.length).toFixed(1) + '% of the time on average, where a random field lineup does it 1% of the time.' : '';
+    el.innerHTML = '<div class="panel oexp"><h2>Exposure</h2><p class="hint">' + ex.length + ' players used across ' + OLINES.length + ' lineups. The average lineup projects ' + n1(avg) + ' DK points and uses $' + Math.round(sal).toLocaleString('en-US') + '.' + simTxt + ' Q means questionable tonight, so check his news before lock.</p>' +
       '<div class="ox-grid">' + ex.map(function(e){
         var p = by[e.key] || {}, flag = (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '');
         return '<div class="ox-row"><span class="ox-who">' + esc(e.player) + flag + '</span>' + tm(e.team, true) + '<span class="ox-bar"><i style="width:' + Math.round(e.pct) + '%"></i></span><span class="ox-p">' + Math.round(e.pct) + '%</span><span class="ox-n">' + e.n + '</span></div>';
@@ -1332,11 +1353,11 @@
   function optLines(){
     if (OLINES.length < 50 && $('r4p-oexp')) $('r4p-oexp').innerHTML = '';
     if (OLINES.length > 20){
-      $('r4p-olines').innerHTML = '<div class="ol-table"><div class="ol-th"><span>#</span>' + OSLOTS.map(function(s){ return '<span>' + s + '</span>'; }).join('') + '<span>Sal</span><span>DK</span></div>' +
+      $('r4p-olines').innerHTML = '<div class="ol-table"><div class="ol-th"><span>#</span>' + OSLOTS.map(function(s){ return '<span>' + s + '</span>'; }).join('') + '<span>Sal</span><span>DK</span><span title="How often the lineup finished in the top 1% in our sim">Top 1%</span></div>' +
         OLINES.map(function(L, i){
           return '<div class="ol-tr"><span class="ol-n">' + (i + 1) + '</span>' + OSLOTS.map(function(s){ var p = L.slots[s];
             return '<span class="ol-c' + (OLOCK[nkey(p.player)] ? ' lk' : '') + (p.q ? ' q' : '') + '" title="' + esc(p.player + ' (' + p.team + ')') + '">' + esc(p.player) + '</span>'; }).join('') +
-            '<span class="ol-s">$' + L.salary.toLocaleString('en-US') + '</span><span class="ol-dk">' + n1(L.dk) + '</span></div>';
+            '<span class="ol-s">$' + L.salary.toLocaleString('en-US') + '</span><span class="ol-dk">' + n1(L.dk) + '</span><span class="ol-t1">' + (L.top1 != null ? L.top1.toFixed(1) + '%' : '\u2013') + '</span></div>';
         }).join('') + '</div>';
       return;
     }

@@ -86,14 +86,18 @@
     }
     // Big builds always vary projections a little: identical inputs make the solver crawl.
     if (n >= 20 && !(opts.rand > 0)) opts = Object.assign({}, opts, {rand:0.05});
-    return {n:n, pool:pool, lines:[], misses:0, done:false, r:rng(opts.seed || 20261211), locks:locks,
+    var S0 = {n:n, pool:pool, lines:[], misses:0, done:false, r:rng(opts.seed || 20261211), locks:locks,
       diff:Math.max(1, opts.diff || 1), floor:opts.floor || 0, rand:opts.rand || 0, vol:opts.vol || {},
       cnt:pool.map(function(){ return 0; }),
       cap:pool.map(function(p){
+        // A player's own minimum beats the "any player" limit.
         var e = exp[p.key], mx = e && e.max != null ? e.max : (locks[p.key] ? 100 : (opts.maxExp == null ? 100 : opts.maxExp));
-        return Math.max(0, Math.floor(mx / 100 * n + 1e-9));
+        return Math.max(e && e.min ? Math.ceil(e.min / 100 * n - 1e-9) : 0, Math.floor(mx / 100 * n + 1e-9));
       }),
       need:pool.map(function(p){ var e = exp[p.key]; return e && e.min ? Math.ceil(e.min / 100 * n - 1e-9) : 0; })};
+    // Lineups already chosen (from the sim) count toward exposure and the "different players" rule.
+    (opts.have || []).forEach(function(L){ S0.lines.push(L); pool.forEach(function(p, j){ if (L.keys[p.key]) S0.cnt[j]++; }); });
+    return S0;
   }
   // Builds lineups until there are `upto` of them (or nothing more fits).
   function more(lp, S, upto){
@@ -143,6 +147,56 @@
         setTimeout(step, 0);
       })();
     });
+  }
+
+  /* Picks lineups from the sim (data/sim_lineups.json), best top 1% rate first, inside the
+     same limits as build(): caps, minimums, locks, players taken out, "different players". 
+     cands: [{ids, top1, win}], byId: {dkid: player in tonight's pool (with .key)}. */
+  function pickSim(cands, byId, opts){
+    var n = opts.n, diff = Math.max(1, opts.diff || 1), exp = opts.exp || {}, locks = opts.locks || {}, floor = opts.floor || 0;
+    var cnt = {}, lines = [], lk = Object.keys(locks).filter(function(k){ return locks[k]; });
+    function need(k){ var e = exp[k]; return e && e.min ? Math.ceil(e.min / 100 * n - 1e-9) : 0; }
+    function cap(k){ var e = exp[k]; var mx = e && e.max != null ? e.max : (locks[k] ? 100 : (opts.maxExp == null ? 100 : opts.maxExp)); return Math.max(need(k), Math.floor(mx / 100 * n + 1e-9)); }
+    var mins = Object.keys(exp).filter(function(k){ return need(k) > 0; });
+    var C = cands.map(function(c){
+      var pl = c.ids.map(function(id){ return byId[String(id)]; });
+      if (pl.some(function(p){ return !p; })) return null;
+      var keys = {}, sal = 0, dk = 0, slots = {};
+      pl.forEach(function(p, i){ keys[p.key] = 1; sal += p.salary; dk += p.dk; slots[SLOTS[i]] = p; });
+      if (sal < floor || sal > 50000) return null;
+      return {slots:slots, keys:keys, salary:sal, dk:dk, top1:c.top1, win:c.win, cash:c.cash};
+    }).filter(function(x){ return x; });
+    var used = {};
+    function find(must){
+      var pick = -1;
+      for (var i = 0; i < C.length && pick < 0; i++){
+        if (used[i]) continue;
+        var L = C[i], ok = true, ks = Object.keys(L.keys);
+        for (var a = 0; a < must.length && ok; a++) if (!L.keys[must[a]]) ok = false;
+        for (var b = 0; b < ks.length && ok; b++) if ((cnt[ks[b]] || 0) >= cap(ks[b])) ok = false;
+        for (var c2 = 0; c2 < lines.length && ok; c2++){
+          var same = 0; for (var d = 0; d < ks.length; d++) if (lines[c2].keys[ks[d]]) same++;
+          if (same > 8 - diff) ok = false;
+        }
+        if (ok) pick = i;
+      }
+      return pick;
+    }
+    while (lines.length < n){
+      var left = n - lines.length, hard = lk.slice(), pace = lk.slice();
+      mins.forEach(function(k){
+        var c = cnt[k] || 0;
+        if (need(k) - c >= left) hard.push(k);
+        // Keep minimums on pace: behind schedule means this lineup should include him.
+        if (c < need(k) * (lines.length + 1) / n) pace.push(k);
+      });
+      var pick = pace.length > hard.length ? find(pace) : -1;
+      if (pick < 0) pick = find(hard);
+      if (pick < 0) break;
+      used[pick] = 1; lines.push(C[pick]);
+      Object.keys(C[pick].keys).forEach(function(k){ cnt[k] = (cnt[k] || 0) + 1; });
+    }
+    return lines;
   }
 
   // Exposure table: [{key, player, team, n, pct}] sorted high to low.
@@ -216,6 +270,6 @@
     return {csv:csv, filled:filled, extra:Math.max(0, file.entries.length - lines.length), missing:Object.keys(missing)};
   }
 
-  root.R4PMASS = {build:build, buildAsync:buildAsync, exposures:exposures, readEntries:readEntries, fillEntries:fillEntries, parseCsv:parseCsv, SLOTS:SLOTS};
+  root.R4PMASS = {pickSim:pickSim, build:build, buildAsync:buildAsync, exposures:exposures, readEntries:readEntries, fillEntries:fillEntries, parseCsv:parseCsv, SLOTS:SLOTS};
   if (typeof module !== 'undefined') module.exports = root.R4PMASS;
 })(typeof window !== 'undefined' ? window : this);

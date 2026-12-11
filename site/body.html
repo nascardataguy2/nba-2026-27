@@ -89,9 +89,11 @@
       <p class='hint'>For 50 to 150 lineups. Set how often any one player can show up, and how much each lineup&#8217;s projections are varied so the lineups do not all look alike. You can also set a minimum and maximum for single players in the pool below.</p>
       <div class='toolbar'>
         <select aria-label='Most any one player can be in' id='r4p-omax'><option value='100'>Any player in up to 100% of lineups</option><option value='80'>Any player in up to 80%</option><option value='70'>Any player in up to 70%</option><option value='60' selected='selected'>Any player in up to 60%</option><option value='50'>Any player in up to 50%</option><option value='40'>Any player in up to 40%</option><option value='30'>Any player in up to 30%</option><option value='20'>Any player in up to 20%</option></select>
+        <select aria-label='Build from' id='r4p-osrc'><option value='sim' selected='selected'>Build from our sim (best top 1% rate)</option><option value='proj'>Build from our projections</option></select>
         <select aria-label='Variety' id='r4p-orand'><option value='0.08'>Low variety</option><option value='0.15' selected='selected'>Medium variety</option><option value='0.25'>High variety</option></select>
         <label class='btn ofile' for='r4p-ofile'>Load DraftKings entries file</label><input accept='.csv,text/csv' hidden='hidden' id='r4p-ofile' type='file'/>
       </div>
+      <p class='hint' id='r4p-osimmsg'>The sim plays tonight&#8217;s slate 2,000 times, using each player&#8217;s real game-to-game swings and the blowout risk in each game, against a field of 3,000 lineups shaped by our Own%, some built like an optimizer user&#8217;s and some like a casual player&#8217;s. It then picks the lineups that finish in the top 1% most often. It is our estimate, not a promise. Variety only applies to lineups built from projections.</p>
       <p class='hint' id='r4p-ofilemsg'>Already entered your contests? On DraftKings go to Lineups, then Edit Entries, pick the NBA slate and click Download. Load that file here, and the download below will fill every entry with your lineups, ready to upload back on the same Edit Entries page.</p>
     </div>
     <div class='toolbar obar'>
