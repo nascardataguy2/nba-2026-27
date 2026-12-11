@@ -302,6 +302,7 @@ def main():
     ss_names = {p["player"] for p in ss.get("stars", []) + ss.get("scrubs", [])} if ss.get("date") == doc.get("date") else set()
     has_ids = any(p.get("dkid") for p in doc["players"])
     own, sims = {}, {}
+    no_sim = set()  # slates where the sim could not run (one-game nights)
     # Projected ownership the shows stated for today's slate (the transcript helpers write it).
     show = {}
     for name, val in load_json(os.path.join(D, "show_own.json"), {}).get(doc.get("date"), {}).items():
@@ -313,21 +314,32 @@ def main():
         pool = [p for p in doc["players"] if p.get("salary") and p.get("dk") and p.get("min", 0) >= 8
                 and (p.get("slate") or "main") == slate and (p.get("dkid") or not has_ids) and not p.get("out")]
         raw = simulate(pool, ss_names if slate == "main" else set(), seed=k + 1)
+        if pool and not any(raw.values()):
+            # One-game night (12/11 Cup Final): classic lineups need two games, so the sim
+            # returns nothing and every player showed 0.0%. Use the shows' stated ownership
+            # for that slate and leave everyone else blank ("–") instead of a fake 0%.
+            for p in pool:
+                if p["player"] in show and slate == "main":
+                    own[p["player"]] = round(show[p["player"]], 1)
+                else:
+                    own[p["player"]] = None
+            no_sim.add(slate)
+            continue
         for p in pool:
             sims[p["player"]] = (raw.get(p["player"], 0.0), p.get("_fdk") or p["dk"], slate)
         own.update(calibrate(pool, raw, show if slate == "main" else None))
     for p in doc["players"]:
         if (p.get("slate") or "main") in ("main", "late") and p.get("salary"):
-            p["own"] = own.get(p["player"], 0.0)
+            p["own"] = own.get(p["player"], None if (p.get("slate") or "main") in no_sim else 0.0)
         else:
             p.pop("own", None)
     for p in doc["players"]:
         p.pop("_fdk", None)
-    doc["own_note"] = "Estimated ownership from %d simulated lineups per slate built on public projections, corrected against real DraftKings ownership from past slates and blended with projected ownership stated on today's DFS shows. It is our estimate, not real ownership." % N
+    doc["own_note"] = ("Tonight is a one-game slate, so ownership shown is what today's DFS shows stated; players they did not give a number for are left blank." if "main" in no_sim else None) or "Estimated ownership from %d simulated lineups per slate built on public projections, corrected against real DraftKings ownership from past slates and blended with projected ownership stated on today's DFS shows. It is our estimate, not real ownership." % N
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(doc, fh, indent=1, ensure_ascii=False)
     save_history_own(doc, sims)
-    top = sorted(((v, k) for k, v in own.items()), reverse=True)[:5]
+    top = sorted(((v, k) for k, v in own.items() if v is not None), reverse=True)[:5]
     print("ownership:", ", ".join("%s %.0f%%" % (k, v) for v, k in top))
 
 
