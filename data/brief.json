@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "6:58 PM ET",
+ "updated": "7:02 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -156,7 +156,7 @@
    "away": "CLE",
    "home": "MIA",
    "time": "2026-12-11T00:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 233.5,
    "fav": "MIA",
    "line": 1.5,
@@ -187,7 +187,7 @@
    "away": "NOP",
    "home": "BKN",
    "time": "2026-12-11T00:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 228.5,
    "fav": "NOP",
    "line": 1.5,
@@ -293,16 +293,7 @@
        "min": 13.3
       }
      ],
-     "q": [
-      {
-       "player": "PJ Washington",
-       "min": 30.2
-      },
-      {
-       "player": "Walter Clayton Jr.",
-       "min": 11.3
-      }
-     ]
+     "q": []
     }
    },
    "key": "Damian Lillard and Jrue Holiday are out, so Ja Morant should play more than usual."
@@ -311,7 +302,7 @@
    "away": "DEN",
    "home": "GSW",
    "time": "2026-12-11T03:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 233.5,
    "fav": "DEN",
    "line": 1.5,
@@ -347,7 +338,7 @@
    "away": "UTA",
    "home": "LAL",
    "time": "2026-12-11T03:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 222.5,
    "fav": "LAL",
    "line": 6.5,
@@ -393,7 +384,7 @@
    "away": "MIN",
    "home": "SAC",
    "time": "2026-12-11T03:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 217.5,
    "fav": "MIN",
    "line": 10.5,
@@ -440,7 +431,7 @@
    "away": "HOU",
    "home": "LAC",
    "time": "2026-12-11T03:30Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 221.5,
    "fav": "HOU",
    "line": 8.5,
@@ -466,6 +457,30 @@
   }
  ],
  "changed": [
+  {
+   "player": "P.J. Washington",
+   "team": "DAL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Walter Clayton Jr.",
+   "team": "DAL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Knee Sprain",
+   "time": "7:04 PM"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Left Toe Soreness",
+   "time": "7:04 PM"
+  },
   {
    "player": "RJ Barrett",
    "team": "TOR",
@@ -521,30 +536,6 @@
    "was": "Questionable",
    "why": "Left Toe Soreness",
    "time": "6:34 PM"
-  },
-  {
-   "player": "AJ Dybantsa",
-   "team": "WAS",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:04 PM"
-  },
-  {
-   "player": "Adem Bona",
-   "team": "PHI",
-   "status": "Available",
-   "was": "Probable",
-   "why": "",
-   "time": "5:34 PM"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "NYK",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "",
-   "time": "4:55 PM"
   }
  ],
  "chg": [
@@ -631,6 +622,27 @@
    ],
    "time": "4:55 PM",
    "size": 31.3
+  },
+  {
+   "key": "DAL",
+   "team": "DAL",
+   "head": "Washington CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Morez Johnson Jr.",
+     "salary": 3400,
+     "much": "+8.0 DK without Washington"
+    },
+    {
+     "player": "Zaccharie Risacher",
+     "salary": 4100,
+     "much": "+6.1 DK without Washington"
+    }
+   ],
+   "time": "7:04 PM",
+   "size": 27.8
   },
   {
    "key": "MIN",
@@ -1156,41 +1168,41 @@
    "salary": 6200
   },
   {
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "own": 37.7,
-   "dk": 41.1,
-   "salary": 7400
+   "player": "Jalen Green",
+   "team": "NOP",
+   "own": 38.4,
+   "dk": 23.5,
+   "salary": 5300
   },
   {
-   "player": "Collin Sexton",
-   "team": "LAL",
-   "own": 37.2,
-   "dk": 23.5,
-   "salary": 3400
+   "player": "Julius Randle",
+   "team": "BKN",
+   "own": 38.0,
+   "dk": 38.7,
+   "salary": 7500
   }
  ],
  "leverage": [
   {
-   "player": "Deni Avdija",
-   "team": "POR",
-   "own": 9.0,
-   "dk": 51.6,
-   "salary": 9400
+   "player": "Nah'Shon Hyland",
+   "team": "MIN",
+   "own": 3.2,
+   "dk": 33.4,
+   "salary": 5900
   },
   {
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "own": 8.0,
-   "dk": 24.1,
-   "salary": 4400
+   "player": "Rudy Gobert",
+   "team": "MIN",
+   "own": 2.7,
+   "dk": 34.6,
+   "salary": 6200
   },
   {
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "own": 6.0,
-   "dk": 49.0,
-   "salary": 9200
+   "player": "Ziaire Williams",
+   "team": "LAL",
+   "own": 7.6,
+   "dk": 19.3,
+   "salary": 3500
   }
  ],
  "last": {
@@ -1277,8 +1289,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1301,7 +1313,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "4:55 PM",
-    "salary": 6400,
+    "salary": null,
     "min": 34.7,
     "benefits": [
      {
@@ -1357,7 +1369,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 5400,
+    "salary": null,
     "min": 21.7,
     "benefits": [
      {
@@ -1413,7 +1425,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4100,
+    "salary": null,
     "min": 10.3,
     "benefits": [],
     "estimate": false
@@ -1664,12 +1676,12 @@
     "time": "2026-12-11T00:30Z",
     "team": "MIA",
     "player": "Giannis Antetokounmpo",
-    "status": "Probable",
+    "status": "Available",
     "reason": "Left Toe Soreness",
     "new": true,
-    "was": "Questionable",
+    "was": "Probable",
     "known": true,
-    "changed_at": "6:34 PM",
+    "changed_at": "7:04 PM",
     "salary": 11200,
     "min": 32.7,
     "benefits": [],
@@ -1770,111 +1782,9 @@
     "was": "",
     "known": true,
     "changed_at": "3:55 PM",
-    "salary": 3000,
+    "salary": null,
     "min": 10.7,
     "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-04",
-     "dk": 32.0,
-     "min": 39,
-     "opp": "SAS",
-     "ha": "vs",
-     "res": "L",
-     "score": "129-124"
-    },
-    "game": "POR at DAL",
-    "time": "2026-12-11T01:00Z",
-    "team": "DAL",
-    "player": "P.J. Washington",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 5400,
-    "min": 34.7,
-    "benefits": [
-     {
-      "player": "Morez Johnson Jr.",
-      "salary": 3400,
-      "why": "about 18 minutes either way, but more DK per minute without him",
-      "much": "+8.0 DK without him (2 games)",
-      "score": 8.0,
-      "min": 14.9,
-      "dk": 12.8,
-      "avg": 15.6
-     },
-     {
-      "player": "Zaccharie Risacher",
-      "salary": 4100,
-      "why": "started 2 of 2",
-      "much": "+6.1 DK without him (2 games)",
-      "score": 6.1,
-      "min": 21.0,
-      "dk": 17.4,
-      "avg": 20.1
-     },
-     {
-      "player": "Daniel Gafford",
-      "salary": 4800,
-      "why": "30 minutes, up from 23",
-      "much": "+6.0 DK without him (2 games)",
-      "score": 6.0,
-      "min": 23.8,
-      "dk": 24.5,
-      "avg": 24.1
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-04",
-     "dk": 1.5,
-     "min": 5,
-     "opp": "SAS",
-     "ha": "vs",
-     "res": "L",
-     "score": "129-124"
-    },
-    "game": "POR at DAL",
-    "time": "2026-12-11T01:00Z",
-    "team": "DAL",
-    "player": "Walter Clayton Jr.",
-    "status": "Questionable",
-    "reason": "Left Knee Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 3500,
-    "min": 11.7,
-    "benefits": [
-     {
-      "player": "Marcus Sasser",
-      "salary": 3000,
-      "why": "24 minutes, up from 13",
-      "much": "+15.7 DK without him (1 game)",
-      "score": 15.7,
-      "min": 7.7,
-      "dk": 4.9,
-      "avg": 8.7
-     },
-     {
-      "player": "Naji Marshall",
-      "salary": 4300,
-      "why": "29 minutes, up from 23",
-      "much": "+8.8 DK without him (1 game)",
-      "score": 8.8,
-      "min": 16.9,
-      "dk": 15.4,
-      "avg": 21.2
-     }
-    ],
     "estimate": false
    },
    {
@@ -1904,6 +1814,31 @@
    },
    {
     "last": {
+     "date": "2026-12-04",
+     "dk": 32.0,
+     "min": 39,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "129-124"
+    },
+    "game": "POR at DAL",
+    "time": "2026-12-11T01:00Z",
+    "team": "DAL",
+    "player": "P.J. Washington",
+    "status": "Available",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 5400,
+    "min": 34.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-27",
      "dk": 16.8,
      "min": 14,
@@ -1924,6 +1859,31 @@
     "changed_at": "",
     "salary": 4000,
     "min": 24.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-04",
+     "dk": 1.5,
+     "min": 5,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "129-124"
+    },
+    "game": "POR at DAL",
+    "time": "2026-12-11T01:00Z",
+    "team": "DAL",
+    "player": "Walter Clayton Jr.",
+    "status": "Available",
+    "reason": "Left Knee Sprain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:04 PM",
+    "salary": 3500,
+    "min": 11.7,
     "benefits": [],
     "estimate": false
    },
@@ -2232,7 +2192,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9300,
+    "salary": null,
     "min": 35.7,
     "benefits": [
      {
@@ -2278,7 +2238,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8300,
+    "salary": null,
     "min": 33.5,
     "benefits": [
      {
@@ -2334,7 +2294,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4000,
+    "salary": null,
     "min": 28.7,
     "benefits": [
      {
@@ -2380,7 +2340,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 7400,
+    "salary": null,
     "min": 26.3,
     "benefits": [
      {
@@ -2426,7 +2386,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6100,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -2482,7 +2442,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6100,
+    "salary": null,
     "min": 19.0,
     "benefits": [
      {
@@ -2538,7 +2498,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 18.0,
     "benefits": [
      {
@@ -2594,7 +2554,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -2640,7 +2600,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 12.0,
     "benefits": [
      {
@@ -2768,7 +2728,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6600,
+    "salary": null,
     "min": 32.0,
     "benefits": [
      {
@@ -2824,7 +2784,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6500,
+    "salary": null,
     "min": 30.3,
     "benefits": [
      {
@@ -2860,7 +2820,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4900,
+    "salary": null,
     "min": 23.3,
     "benefits": [
      {
@@ -2916,7 +2876,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3800,
+    "salary": null,
     "min": 13.3,
     "benefits": [
      {
@@ -2952,7 +2912,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 12.7,
     "benefits": [
      {
