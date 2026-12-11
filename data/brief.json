@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "9:17 PM ET",
+ "updated": "9:32 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -323,11 +323,16 @@
      "q": []
     },
     "GSW": {
-     "out": [],
+     "out": [
+      {
+       "player": "De'Anthony Melton",
+       "min": 25.3
+      }
+     ],
      "q": []
     }
    },
-   "key": "Spencer Jones is out, so Trevon Brazile and Julian Strawther should play more than usual."
+   "key": "De'Anthony Melton is out, so Will Richard should play more than usual."
   },
   {
    "away": "UTA",
@@ -448,6 +453,14 @@
  ],
  "changed": [
   {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "9:34 PM"
+  },
+  {
    "player": "Yanic Konan Niederhauser",
    "team": "LAC",
    "status": "Out",
@@ -518,14 +531,6 @@
    "was": "Probable",
    "why": "Left Great Toe Sprain",
    "time": "6:50 PM"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "NOP",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Achilles Soreness",
-   "time": "6:34 PM"
   }
  ],
  "chg": [
@@ -654,6 +659,22 @@
    ],
    "time": "7:04 PM",
    "size": 27.8
+  },
+  {
+   "key": "De'Anthony Melton",
+   "team": "GSW",
+   "head": "De'Anthony Melton OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Will Richard",
+     "salary": 3400,
+     "much": "+3.9 DK projected vs. last 3"
+    }
+   ],
+   "time": "9:34 PM",
+   "size": 23.5
   },
   {
    "key": "MIN",
@@ -993,6 +1014,32 @@
    ]
   },
   {
+   "team": "GSW",
+   "outs": [
+    {
+     "player": "De'Anthony Melton",
+     "min": 25.3,
+     "note": "Ruled out tonight.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 25.3,
+   "benefits": [
+    {
+     "player": "Will Richard",
+     "salary": 3400,
+     "why": "subs in for him 22 of 111 times",
+     "much": "+3.9 DK projected vs. last 3",
+     "score": 3.8666666666666663,
+     "min": 17.4,
+     "dk": 11.7,
+     "avg": 12.3
+    }
+   ],
+   "split_of": []
+  },
+  {
    "team": "UTA",
    "outs": [
     {
@@ -1052,41 +1099,6 @@
     "Svi Mykhailiuk",
     "Jaren Jackson Jr.",
     "Josh Green"
-   ]
-  },
-  {
-   "team": "POR",
-   "outs": [
-    {
-     "player": "Damian Lillard",
-     "min": 32.0,
-     "note": "Damian Lillard has not played since 11/25 because of a right calf injury. The show was very cautious about the calf because he is coming off an Achilles injury, even though his price is cheap.",
-     "new": false
-    },
-    {
-     "player": "Jrue Holiday",
-     "min": 30.3,
-     "note": "Ruled out tonight.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 62.3,
-   "benefits": [
-    {
-     "player": "Ja Morant",
-     "salary": 6200,
-     "why": "33 minutes, up from 27",
-     "much": "+5.8 DK without them (1 game)",
-     "score": 5.8,
-     "min": 28.9,
-     "dk": 32.7,
-     "avg": 30.2
-    }
-   ],
-   "split_of": [
-    "Damian Lillard",
-    "Jrue Holiday"
    ]
   }
  ],
@@ -1202,14 +1214,14 @@
   {
    "player": "Austin Reaves",
    "team": "LAL",
-   "own": 37.4,
+   "own": 37.1,
    "dk": 41.2,
    "salary": 7400
   },
   {
    "player": "Collin Sexton",
    "team": "LAL",
-   "own": 36.5,
+   "own": 35.1,
    "dk": 23.6,
    "salary": 3400
   }
@@ -1218,14 +1230,14 @@
   {
    "player": "Nah'Shon Hyland",
    "team": "MIN",
-   "own": 7.5,
+   "own": 7.8,
    "dk": 33.3,
    "salary": 5900
   },
   {
    "player": "Rudy Gobert",
    "team": "MIN",
-   "own": 9.3,
+   "own": 9.2,
    "dk": 34.5,
    "salary": 6200
   },
@@ -1321,8 +1333,8 @@
   ]
  },
  "injuries": {
-  "report": "09:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
+  "report": "09:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1971,6 +1983,42 @@
       "min": 14.0,
       "dk": 11.2,
       "avg": 8.4
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-07",
+     "dk": 21.8,
+     "min": 22,
+     "opp": "NOP",
+     "ha": "@",
+     "res": "W",
+     "score": "120-119"
+    },
+    "game": "DEN at GSW",
+    "time": "2026-12-11T03:00Z",
+    "team": "GSW",
+    "player": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "9:34 PM",
+    "salary": 5400,
+    "min": 25.3,
+    "benefits": [
+     {
+      "player": "Will Richard",
+      "salary": 3400,
+      "why": "subs in for him 22 of 111 times",
+      "much": "+3.9 DK projected vs. last 3",
+      "score": 3.8666666666666663,
+      "min": 17.4,
+      "dk": 11.7,
+      "avg": 12.3
      }
     ],
     "estimate": false
