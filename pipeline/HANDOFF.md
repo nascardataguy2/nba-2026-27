@@ -1,0 +1,29 @@
+# Handoff for a new chat (updated 12/11 morning)
+
+Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
+
+## Where things stand
+- Last transcript x499, last cfg136, last K144. Next: x500, cfg137, K145.
+- All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
+- Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
+
+## Setup in a fresh container
+- `pip install --break-system-packages highspy`, `mkdir -p transcripts/extra /tmp/claude-0/log`, `cp pipeline/prompt_tpl.txt /tmp/claude-0/log/prompt_tpl.txt`.
+- Commit as nascardataguy2 (see README) and push with the pull-rebase line.
+
+## Standing facts already in prompt_tpl
+- Jalen Green to NOP and Dejounte Murray to PHX (12/2). MPJ and Terance Mann to NOP, Trey Murphy III and Jordan Poole to BKN (after 12/10 games).
+- Kings: Mike Woodson interim (12/3). Wizards: Adam Caporn interim.
+- Ty Jerome out at least 3 more weeks (12/10). Cade Cunningham out at least 2 more weeks (12/10).
+
+## Rules Pearce gave (12/10) that every word on the site must follow
+- "We watch ball. We know ball." Not a sim or spreadsheet site. Every Why, Storyline, Trending reason and Last Night line is written by a helper from the season's notes (style, role, coach usage), never stat reads.
+- Long-term outs (3+ straight games) are never a storyline.
+- Never name Tory Langley on the site, and do not credit his points ("one DFS show" is also out); state them plainly. scripts/scrub.py is a safety net in build.py.
+- Never mention SportsLine. Own% must never look stupid.
+- Notes sort by the day the show said them (source date), not the game they describe.
+- After helpers write, check for repeated three-word openers across the whole slate and fix by hand; check every new claim against the box score.
+- Fallback automatic text shows before the morning bundle is processed. Pearce was told; making sections wait for hand-written text is a NEW change that needs his "go".
+
+## Name aliases added in scripts/projections.py ALIAS
+nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton carrington -> bub carrington.
