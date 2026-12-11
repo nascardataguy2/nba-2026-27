@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "updated": "10:02 PM ET",
+ "updated": "10:17 PM ET",
  "games": 12,
  "pending": [],
  "first_report": "12:45 AM",
@@ -453,6 +453,14 @@
  ],
  "changed": [
   {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "10:19 PM"
+  },
+  {
    "player": "De'Anthony Melton",
    "team": "GSW",
    "status": "Out",
@@ -522,14 +530,6 @@
    "status": "Out",
    "was": "Doubtful",
    "why": "Illness",
-   "time": "6:50 PM"
-  },
-  {
-   "player": "Evan Mobley",
-   "team": "CLE",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Left Great Toe Sprain",
    "time": "6:50 PM"
   }
  ],
@@ -717,6 +717,27 @@
    ],
    "time": "6:50 PM",
    "size": 21.7
+  },
+  {
+   "key": "Draymond Green",
+   "team": "GSW",
+   "head": "Draymond Green OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Brandon Williams",
+     "salary": 3800,
+     "much": "+14.7 DK without him (2 games)"
+    },
+    {
+     "player": "Yaxel Lendeborg",
+     "salary": 8500,
+     "much": "+11.5 DK without him (3 games)"
+    }
+   ],
+   "time": "10:19 PM",
+   "size": 21.3
   },
   {
    "key": "Joan Beringer",
@@ -1333,8 +1354,8 @@
   ]
  },
  "injuries": {
-  "report": "10:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_00PM.pdf",
+  "report": "10:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1983,6 +2004,62 @@
       "min": 14.0,
       "dk": 11.2,
       "avg": 8.4
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-07",
+     "dk": 29.0,
+     "min": 26,
+     "opp": "NOP",
+     "ha": "@",
+     "res": "W",
+     "score": "120-119"
+    },
+    "game": "DEN at GSW",
+    "time": "2026-12-11T03:00Z",
+    "team": "GSW",
+    "player": "Draymond Green",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "10:19 PM",
+    "salary": 4900,
+    "min": 25.3,
+    "benefits": [
+     {
+      "player": "Brandon Williams",
+      "salary": 3800,
+      "why": "started 1 of 2",
+      "much": "+14.7 DK without him (2 games)",
+      "score": 14.7,
+      "min": 15.2,
+      "dk": 17.6,
+      "avg": 18.8
+     },
+     {
+      "player": "Yaxel Lendeborg",
+      "salary": 8500,
+      "why": "about 34 minutes either way, but more DK per minute without him",
+      "much": "+11.5 DK without him (3 games)",
+      "score": 11.5,
+      "min": 34.6,
+      "dk": 39.6,
+      "avg": 36.8
+     },
+     {
+      "player": "Charles Bassey",
+      "salary": 5100,
+      "why": "started 2 of 3",
+      "much": "+9.3 DK without him (3 games)",
+      "score": 9.3,
+      "min": 18.7,
+      "dk": 22.9,
+      "avg": 21.4
      }
     ],
     "estimate": false
