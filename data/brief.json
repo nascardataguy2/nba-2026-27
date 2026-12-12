@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "8:53 AM ET",
+ "updated": "9:53 AM ET",
  "games": 6,
  "pending": [],
  "first_report": "1:02 AM",
@@ -11,10 +11,10 @@
    "time": "2026-12-13T00:00Z",
    "slate": "main",
    "ou": 216.5,
-   "fav": "CHA",
+   "fav": "WAS",
    "line": 1.5,
-   "away_pts": 109.0,
-   "home_pts": 107.5,
+   "away_pts": 107.5,
+   "home_pts": 109.0,
    "tags": [
     "Close game"
    ],
@@ -40,11 +40,11 @@
    "home": "PHI",
    "time": "2026-12-13T00:30Z",
    "slate": "main",
-   "ou": 214.5,
+   "ou": 213.5,
    "fav": "PHI",
    "line": 3.5,
-   "away_pts": 105.5,
-   "home_pts": 109.0,
+   "away_pts": 105.0,
+   "home_pts": 108.5,
    "tags": [
     "Lowest total"
    ],
@@ -79,11 +79,11 @@
    "home": "CLE",
    "time": "2026-12-13T01:00Z",
    "slate": "main",
-   "ou": 232.5,
+   "ou": 233.5,
    "fav": "CLE",
    "line": 3.5,
-   "away_pts": 114.5,
-   "home_pts": 118.0,
+   "away_pts": 115.0,
+   "home_pts": 118.5,
    "tags": [],
    "teams": {
     "GSW": {
@@ -213,17 +213,22 @@
    "home": "UTA",
    "time": "2026-12-13T02:30Z",
    "slate": "main",
-   "ou": 235.5,
+   "ou": 234.5,
    "fav": "DEN",
    "line": 5.5,
-   "away_pts": 120.5,
-   "home_pts": 115.0,
+   "away_pts": 120.0,
+   "home_pts": 114.5,
    "tags": [
     "Highest total"
    ],
    "teams": {
     "DEN": {
-     "out": [],
+     "out": [
+      {
+       "player": "Spencer Jones",
+       "min": 16.7
+      }
+     ],
      "q": []
     },
     "UTA": {
@@ -282,7 +287,7 @@
     {
      "player": "Joan Beringer",
      "min": 24.7,
-     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 08:30 AM).",
+     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 08:45 AM).",
      "new": true
     }
    ],
@@ -470,7 +475,7 @@
     {
      "player": "Jaylen Brown",
      "min": 26.3,
-     "note": "Brown has not played since 11/25 and is ruled out tonight. The show said that when he returns, usage in Philadelphia will be split among him, LeBron James, Joel Embiid, Tyrese Maxey and VJ Edgecombe, so each will have quieter nights.",
+     "note": "Brown is ruled out against Orlando on Saturday, 12/12, his seventh straight missed game with a hamstring injury, even though he was a full participant in practice on Wednesday.",
      "new": false
     }
    ],
@@ -665,53 +670,53 @@
   {
    "player": "Khaman Maluach",
    "team": "PHX",
-   "own": 32.5,
+   "own": 29.1,
    "dk": 26.3,
    "salary": 4000
   },
   {
    "player": "Anthony Black",
    "team": "ORL",
-   "own": 26.6,
+   "own": 28.2,
    "dk": 30.7,
    "salary": 5400
   },
   {
-   "player": "Goga Bitadze",
-   "team": "ORL",
-   "own": 25.4,
-   "dk": 19.1,
-   "salary": 4200
-  },
-  {
    "player": "Jarrett Allen",
    "team": "CLE",
-   "own": 23.5,
+   "own": 24.0,
    "dk": 27.3,
    "salary": 6200
+  },
+  {
+   "player": "Keyonte George",
+   "team": "UTA",
+   "own": 22.8,
+   "dk": 31.5,
+   "salary": 7800
   }
  ],
  "leverage": [
   {
    "player": "Dillon Brooks",
    "team": "PHX",
-   "own": 7.5,
+   "own": 7.7,
    "dk": 31.2,
    "salary": 5400
   },
   {
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "own": 7.3,
-   "dk": 47.9,
-   "salary": 9000
-  },
-  {
    "player": "Davion Mitchell",
    "team": "MIA",
-   "own": 8.6,
+   "own": 9.7,
    "dk": 35.2,
    "salary": 6800
+  },
+  {
+   "player": "Devin Booker",
+   "team": "PHX",
+   "own": 5.0,
+   "dk": 42.9,
+   "salary": 8400
   }
  ],
  "last": {
@@ -755,7 +760,7 @@
     "pts": 14.0,
     "reb": 10.0,
     "ast": 2.0,
-    "why": "He played 28 minutes, 11 more than we projected."
+    "why": "Scheierman came off the bench for 28 minutes in Friday's Cup final, three times as many as starter Jordan Walsh, and closed the game for Boston."
    },
    {
     "player": "Derrick White",
@@ -771,20 +776,20 @@
   "surprise": [],
   "injuries": [
    {
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "text": "Dylan Harper left early on 12/8 after only 8 minutes but started and played 32 minutes on 12/11. The show said he heals quickly, so he looks back in his normal role."
-   },
-   {
     "player": "Nolan Traore",
     "team": "BKN",
     "text": "Nolan Traore is out with a hamstring injury, and he has not appeared in a box score since 11/20. The show said he was playing very well before he went down. No return timeline was given."
+   },
+   {
+    "player": "Spencer Jones",
+    "team": "DEN",
+    "text": "Spencer Jones is ruled out at Utah on Saturday, 12/12, with his left thumb sprain; he has not played since leaving the 11/29 game at Toronto."
    }
   ]
  },
  "injuries": {
-  "report": "08:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_45AM.pdf",
+  "report": "09:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1911,8 +1916,8 @@
       "why": "22 minutes, up from 13",
       "much": "+9.4 DK without him (11 games)",
       "score": 9.4,
-      "min": 17.2,
-      "dk": 13.8,
+      "min": 18.7,
+      "dk": 14.9,
       "avg": 13.8
      },
      {
@@ -1921,8 +1926,8 @@
       "why": "20 minutes, up from 16",
       "much": "+7.0 DK without him (4 games)",
       "score": 7.0,
-      "min": 17.8,
-      "dk": 16.7,
+      "min": 19.1,
+      "dk": 17.9,
       "avg": 18.9
      }
     ],
