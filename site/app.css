@@ -620,3 +620,19 @@ img.b2b{height:16px;width:auto;vertical-align:-3px;margin:0 3px 0 5px;display:in
 #r4p-teamcards{grid-template-columns:minmax(0,1fr)}
 .dcard .dc{max-width:980px}
 .dcard .row{max-width:980px}
+
+/* Optimizer pool drawn like the Projections table (12/12) */
+.pjt.opt th.c-exp,.pjt.opt th.c-ctl{cursor:default;text-align:center}
+.pjt.opt td.c-exp{text-align:center}
+.pjt.opt td.c-exp .oe{margin:0 2px}
+.pjt.opt td.c-ctl{text-align:right;padding-right:10px}
+.pjt.opt td.c-ctl .ob{margin-left:6px}
+.pjt.opt tr.lk td.c-player{box-shadow:inset 4px 0 0 #1f7a45,1px 0 0 var(--line)}
+.pjt.opt tr.lk .pj-name{color:#1f7a45}
+.pjt.opt tr.ex td{opacity:.45}
+.pjt.opt tr.ex td.c-ctl{opacity:1}
+#r4p-opool .pjc-nums{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pjc-ctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.pjc-ctl .pjc-exp{display:flex;gap:4px;margin-right:auto}
+.pjc.lk .pj-name{color:#1f7a45}
+.pjc.ex{opacity:.5}

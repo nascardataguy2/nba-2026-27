@@ -1415,29 +1415,80 @@
     });
     $('r4p-opool').className = oMassMode() ? 'mass' : '';
     $('r4p-omass').hidden = !oMassMode();
-    $('r4p-opool').innerHTML = (
-    (function(){
-      // Heat map pools: every value on the slate for each column (see heat()).
-      function rng(f){ return list.map(f).filter(function(x){ return x != null && !isNaN(x); }); }
-      OHEAT = {min: rng(function(p){ return p.min; }), ou: rng(function(p){ return p.ou; }), sal: rng(function(p){ return p.salary; }), dk: rng(function(p){ return p.dk; }), val: rng(function(p){ return p.salary ? p.dk / p.salary * 1000 : null; }), own: rng(function(p){ return p.own; })};
-    })(),
-    '<div class="op-key"><span>Colors:</span> <i class="k-best"></i> best tonight <i class="k-good"></i> good <i class="k-bad"></i> bad (cheap salary is good) <i class="k-hi"></i> Own% high <i class="k-lo"></i> Own% low</div>' +
-    '<div class="op-head"><span>Player</span><span class="op-x">Min</span><span class="op-x">O/U</span><span>Sal</span><span>DK</span><span class="op-xp">Val</span><span>Own%</span>' + (oMassMode() ? '<span class="op-eh">Min% / Max%</span>' : '') + '<span></span></div>' + list.map(function(p){
+    $('r4p-opool').innerHTML = oTable(list, st);
+  }
+  // 12/12: the pool is drawn like the Projections table (same columns, colors, sorting and
+  // note rows), with the optimizer's controls at the end of each row.
+  var OCOLS = [
+    ['player','Player','t'], ['pos','Pos','p'], ['salary','Sal','n'], ['team','Team','t'], ['opp','Opp','t'],
+    ['ou','O/U','n'], ['spread','Spread','s'], ['dk','DK','n'], ['value','Val','n'], ['own','Own%','n'], ['min','Min','n'], ['usg','Usg','n']
+  ];
+  var OSORT = {key:'dk', dir:-1};
+  function oSetSort(k){
+    if (OSORT.key === k) OSORT.dir = -OSORT.dir;
+    else { var typ = ''; OCOLS.forEach(function(c){ if (c[0] === k) typ = c[2]; }); OSORT = {key:k, dir:(typ === 't' || typ === 'p' || typ === 's') ? 1 : -1}; }
+    optPool();
+  }
+  function oBtns(p, k, lk, ex){
+    return '<button class="ob' + (lk ? ' on' : '') + '" data-lock="' + esc(p.player) + '" type="button" aria-pressed="' + lk + '">' + (lk ? 'Locked' : 'Lock') + '</button>' +
+      '<button class="ob x' + (ex ? ' on' : '') + '" data-excl="' + esc(p.player) + '" type="button" aria-pressed="' + ex + '">' + (ex ? 'Out' : 'Take out') + '</button>';
+  }
+  function oExpIn(p, k){
+    return '<input aria-label="Minimum percent for ' + esc(p.player) + '" class="oe" data-emin="' + esc(p.player) + '" inputmode="numeric" placeholder="Min" value="' + ((OEXP[k] && OEXP[k].min) || '') + '"/>' +
+      '<input aria-label="Maximum percent for ' + esc(p.player) + '" class="oe" data-emax="' + esc(p.player) + '" inputmode="numeric" placeholder="Max" value="' + ((OEXP[k] && OEXP[k].max != null) ? OEXP[k].max : '') + '"/>';
+  }
+  function oTable(list, st){
+    var k0 = OSORT.key, dir = OSORT.dir, mass = oMassMode();
+    list = list.slice().sort(function(a, b){
+      var x = sortVal(a, k0), y = sortVal(b, k0);
+      if (x == null && y == null) return b.dk - a.dk;
+      if (x == null) return 1;
+      if (y == null) return -1;
+      if (typeof x === 'string') return dir * x.localeCompare(y) || (b.dk - a.dk);
+      return dir * (x - y) || (b.dk - a.dk);
+    });
+    var arrow = function(c){ return c === k0 ? (dir > 0 ? ' \u25b2' : ' \u25bc') : ''; };
+    var ncol = OCOLS.length + (mass ? 2 : 1);
+    var th = OCOLS.map(function(c){
+      return '<th class="c-' + c[0] + (c[0] === k0 ? ' on' : '') + '" data-k="' + c[0] + '" scope="col" tabindex="0" aria-sort="' + (c[0] === k0 ? (dir > 0 ? 'ascending' : 'descending') : 'none') + '">' + c[1] + arrow(c[0]) + '</th>';
+    }).join('') + (mass ? '<th class="c-exp" scope="col">Min% / Max%</th>' : '') + '<th class="c-ctl" scope="col"></th>';
+    var rows = list.map(function(p){
       var k = nkey(p.player), lk = !!OLOCK[k], ex = !!OEXCL[k];
       var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[k];
-      var tags = b2bTag(p.team) + (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
-      return '<div class="op-row' + (lk ? ' lk' : '') + (ex ? ' ex' : '') + '"><div class="op-who"><div class="op-id"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags +
-        '<div class="op-sub"><span class="pk-pos">' + esc(p.pos) + '</span> ' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + '</div></div>' + oCtx(p) + '</div>' +
-        '<span class="op-m op-x"' + heat('min', p.min) + '>' + n1(p.min) + '</span><span class="op-m op-x"' + heat('ou', p.ou) + '>' + (p.ou ? n1(p.ou) : '\u2013') + '</span>' +
-        '<span class="op-s"' + heat('sal', p.salary) + '>' + money(p.salary) + '</span><span class="op-d"' + heat('dk', p.dk) + '>' + n1(p.dk) + '</span>' +
-        '<span class="op-v op-xp"' + heat('val', p.salary ? p.dk / p.salary * 1000 : null) + '>' + (p.salary ? (p.dk / p.salary * 1000).toFixed(2) : '\u2013') + '</span>' +
-        '<span class="op-o"' + heat('own', p.own) + '>' + (p.own == null ? '\u2013' : n1(p.own) + '%') + '</span>' +
-        (oMassMode() ? '<span class="op-e"><input aria-label="Minimum percent for ' + esc(p.player) + '" class="oe" data-emin="' + esc(p.player) + '" inputmode="numeric" placeholder="Min" value="' + ((OEXP[k] && OEXP[k].min) || '') + '"/><input aria-label="Maximum percent for ' + esc(p.player) + '" class="oe" data-emax="' + esc(p.player) + '" inputmode="numeric" placeholder="Max" value="' + ((OEXP[k] && OEXP[k].max != null) ? OEXP[k].max : '') + '"/></span>' : '') +
-        '<span class="op-b"><button class="ob' + (lk ? ' on' : '') + '" data-lock="' + esc(p.player) + '" type="button" aria-pressed="' + lk + '">' + (lk ? 'Locked' : 'Lock') + '</button>' +
-        '<button class="ob x' + (ex ? ' on' : '') + '" data-excl="' + esc(p.player) + '" type="button" aria-pressed="' + ex + '">' + (ex ? 'Out' : 'Take out') + '</button></span>' +
-        (open ? '<div class="op-notes">' + noteHtml(bits, p.player) + '</div>' : '') + '</div>';
-    }).join(''));
+      var tags = b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Q</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
+      var tds = OCOLS.map(function(c){
+        var key = c[0];
+        if (key === 'player') return '<td class="c-player"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span>' + tags + '</td>';
+        if (key === 'team') return '<td class="c-team">' + tm(p.team, true) + '</td>';
+        if (key === 'opp') return '<td class="c-opp">' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + '</td>';
+        if (key === 'pos') return '<td class="c-pos">' + esc(p.pos) + '</td>';
+        var css = heatCss(key, p[key]);
+        return '<td class="c-' + key + '"' + (css ? ' style="' + css + '"' : '') + '>' + fmt(p, key) + '</td>';
+      }).join('') + (mass ? '<td class="c-exp">' + oExpIn(p, k) + '</td>' : '') + '<td class="c-ctl">' + oBtns(p, k, lk, ex) + '</td>';
+      return '<tr class="' + (lk ? 'lk' : '') + (ex ? ' ex' : '') + (open ? ' nt-open' : '') + '">' + tds + '</tr>' + (open ? '<tr class="pj-notes"><td colspan="' + ncol + '">' + noteHtml(bits, p.player) + '</td></tr>' : '');
+    }).join('') || '<tr><td colspan="' + ncol + '">No players match.</td></tr>';
+    var cards = list.map(function(p){
+      var k = nkey(p.player), lk = !!OLOCK[k], ex = !!OEXCL[k];
+      var bits = noteBits(p.player), has = bits.length > 0 || glRows(p.player).length > 0, open = has && NOPEN[k];
+      var tags = b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '') + (st[p.team] ? '<span class="role">Started</span>' : '') + nbtn(p.player, has);
+      var box = function(key, lbl){ var css = heatCss(key, p[key]); return '<div class="pjc-n"' + (css ? ' style="' + css + '"' : '') + '><span>' + lbl + '</span>' + fmt(p, key) + '</div>'; };
+      return '<div class="pjc' + (lk ? ' lk' : '') + (ex ? ' ex' : '') + '"><div class="pjc-who"><span class="pj-name' + (has ? ' has' : '') + '" data-n="' + esc(p.player) + '">' + esc(p.player) + '</span> <span class="pk-pos">' + esc(p.pos) + '</span>' + tags + '</div>' +
+        '<div class="pjc-game">' + tm(p.team, true) + ' vs ' + (p.opp ? tm(p.opp, true) + b2bTag(p.opp) : '') + ' \u00b7 O/U ' + fmt(p, 'ou') + ' \u00b7 Spread ' + fmt(p, 'spread') + '</div>' +
+        '<div class="pjc-nums">' + box('salary', 'Sal') + box('dk', 'DK') + box('value', 'Val') + box('own', 'Own%') + box('min', 'Min') + box('usg', 'Usg') + '</div>' +
+        '<div class="pjc-ctl">' + (mass ? '<span class="pjc-exp">' + oExpIn(p, k) + '</span>' : '') + oBtns(p, k, lk, ex) + '</div>' +
+        (open ? noteHtml(bits, p.player) : '') + '</div>';
+    }).join('') || '<div class="pjc"><p class="pj-note">No players match.</p></div>';
+    return '<div class="pjt-wrap"><table class="pjt opt"><thead><tr>' + th + '</tr></thead><tbody>' + rows + '</tbody></table></div><div class="pjc-list">' + cards + '</div>';
   }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest ? e.target.closest('#r4p-opool .pjt th[data-k]') : null;
+    if (t) oSetSort(t.getAttribute('data-k'));
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var t = e.target.closest ? e.target.closest('#r4p-opool .pjt th[data-k]') : null;
+    if (t){ e.preventDefault(); oSetSort(t.getAttribute('data-k')); }
+  });
   function optStars(){
     if (OSLATE === 'late'){ oMsg('Stars & Scrubs covers the main slate only. Switch to the main slate to start from it.'); return; }
     if (!SS || !oToday() || SS.date !== PJ.date){ oMsg('Tonight\u2019s Stars & Scrubs are not posted yet.'); return; }
