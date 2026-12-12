@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "1:27 AM ET",
+ "updated": "1:34 AM ET",
  "games": 6,
  "pending": [],
  "first_report": "1:02 AM",
@@ -104,16 +104,16 @@
      ]
     },
     "CLE": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Meleek Thomas",
-       "min": 19.3
+       "min": 22.0
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Donovan Mitchell has the top projection in this game at 42.3 DK points."
+   "key": "Donovan Mitchell has the top projection in this game at 41.8 DK points."
   },
   {
    "away": "NYK",
@@ -178,18 +178,13 @@
       {
        "player": "LaMelo Ball",
        "min": 30.3
-      }
-     ],
-     "q": [
-      {
-       "player": "Joan Beringer",
-       "min": 22.9
       },
       {
-       "player": "Jaylen Clark",
-       "min": 2.5
+       "player": "Joan Beringer",
+       "min": 24.7
       }
-     ]
+     ],
+     "q": []
     },
     "PHX": {
      "out": [
@@ -201,7 +196,7 @@
      "q": []
     }
    },
-   "key": "Anthony Edwards and LaMelo Ball are out, so Bones Hyland and Trey Lyles and Rudy Gobert should play more than usual."
+   "key": "Anthony Edwards and LaMelo Ball are out, so Zyon Pullin and Trey Lyles and Rudy Gobert should play more than usual."
   },
   {
    "away": "DEN",
@@ -241,10 +236,6 @@
       {
        "player": "Jusuf Nurkic",
        "min": 21.0
-      },
-      {
-       "player": "Svi Mykhailiuk",
-       "min": 20.9
       }
      ]
     }
@@ -255,6 +246,68 @@
  "changed": [],
  "chg": [],
  "sits": [
+  {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "Edwards played only four games, the last on 10/26, before getting hurt, and he is still listed out. The show said he is still out for a while and flagged him as an injury case rather than ranking him on health.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "Ruled out tonight (left ankle sprain).",
+     "new": false
+    },
+    {
+     "player": "Joan Beringer",
+     "min": 24.7,
+     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 01:15 AM).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 89.0,
+   "benefits": [
+    {
+     "player": "Zyon Pullin",
+     "salary": 3500,
+     "why": "17 minutes, up from 8",
+     "much": "+14.2 DK without them (1 game)",
+     "score": 14.2,
+     "min": 14.8,
+     "dk": 13.7,
+     "avg": 7.9
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4300,
+     "why": "shows expect steady 20-plus bench minutes (12/02)",
+     "much": "+9.5 DK without them (1 game)",
+     "score": 9.5,
+     "min": 25.5,
+     "dk": 21.6,
+     "avg": 16.6
+    },
+    {
+     "player": "Rudy Gobert",
+     "salary": 6200,
+     "why": "36 minutes, up from 30",
+     "much": "+6.8 DK without them (1 game)",
+     "score": 6.8,
+     "min": 33.2,
+     "dk": 30.7,
+     "avg": 27.2
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball",
+    "Joan Beringer"
+   ]
+  },
   {
    "team": "MIA",
    "outs": [
@@ -337,73 +390,18 @@
      "avg": 9.9
     },
     {
-     "player": "Pacome Dadiet",
-     "salary": 3000,
-     "why": "17 minutes, up from 7",
-     "much": "+6.1 DK without him (3 games)",
-     "score": 6.1,
-     "min": 8.7,
-     "dk": 4.8,
-     "avg": 6.9
+     "player": "Landry Shamet",
+     "salary": 4300,
+     "why": "started 3 of 3",
+     "much": "+5.7 DK without him (3 games)",
+     "score": 5.7,
+     "min": 32.9,
+     "dk": 24.4,
+     "avg": 19.2
     }
    ],
    "split_of": [
     "Miles McBride"
-   ]
-  },
-  {
-   "team": "MIN",
-   "outs": [
-    {
-     "player": "Anthony Edwards",
-     "min": 34.0,
-     "note": "Edwards played only four games, the last on 10/26, before getting hurt, and he is still listed out. The show said he is still out for a while and flagged him as an injury case rather than ranking him on health.",
-     "new": false
-    },
-    {
-     "player": "LaMelo Ball",
-     "min": 30.3,
-     "note": "Ruled out tonight (left ankle sprain).",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 64.3,
-   "benefits": [
-    {
-     "player": "Bones Hyland",
-     "salary": 5900,
-     "why": "25 minutes, up from 14",
-     "much": "+14.7 DK without them (6 games)",
-     "score": 14.7,
-     "min": 25.6,
-     "dk": 35.3,
-     "avg": 22.0
-    },
-    {
-     "player": "Trey Lyles",
-     "salary": 4300,
-     "why": "24 minutes, up from 19",
-     "much": "+6.8 DK without them (6 games)",
-     "score": 6.8,
-     "min": 25.2,
-     "dk": 21.4,
-     "avg": 16.6
-    },
-    {
-     "player": "Rudy Gobert",
-     "salary": 6200,
-     "why": "about 32 minutes either way, but more DK per minute without them",
-     "much": "+5.7 DK without them (5 games)",
-     "score": 5.7,
-     "min": 31.9,
-     "dk": 29.4,
-     "avg": 27.2
-    }
-   ],
-   "split_of": [
-    "Anthony Edwards",
-    "LaMelo Ball"
    ]
   },
   {
@@ -496,8 +494,8 @@
      "why": "about 18 minutes either way, but more DK per minute without them",
      "much": "+8.1 DK without them (1 game)",
      "score": 8.1,
-     "min": 6.0,
-     "dk": 7.2,
+     "min": 17.6,
+     "dk": 21.2,
      "avg": 16.8
     },
     {
@@ -575,24 +573,6 @@
    "n": 10
   },
   {
-   "player": "Svi Mykhailiuk",
-   "team": "UTA",
-   "kind": "hot",
-   "last": 28.2,
-   "before": 11.7,
-   "n": 17,
-   "why": "His last 3 games came with Lauri Markkanen out."
-  },
-  {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "kind": "hot",
-   "last": 32.0,
-   "before": 16.3,
-   "n": 21,
-   "why": "Joan Beringer went back to the bench on 12/6 because Rudy Gobert returned, and his minutes fell from 40 on 12/2 to 16."
-  },
-  {
    "player": "Bones Hyland",
    "team": "MIN",
    "kind": "hot",
@@ -609,6 +589,24 @@
    "before": 22.3,
    "n": 18,
    "why": "Jaxson Hayes outplayed Jusuf Nurkic again off the bench, playing 26 minutes to Nurkic's 22 as a starter."
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "team": "UTA",
+   "kind": "cold",
+   "last": 24.4,
+   "before": 37.0,
+   "n": 3,
+   "why": "Jusuf Nurkic has started but played only 18 to 22 minutes in each of his last five games."
+  },
+  {
+   "player": "Stephen Curry",
+   "team": "GSW",
+   "kind": "cold",
+   "last": 33.4,
+   "before": 45.9,
+   "n": 9,
+   "why": "Curry returned from injury on 12/7 and scored 47 points with nine three-pointers in 31 minutes."
   }
  ],
  "minutes": [
@@ -660,55 +658,55 @@
  ],
  "chalk": [
   {
+   "player": "Khaman Maluach",
+   "team": "PHX",
+   "own": 31.6,
+   "dk": 24.7,
+   "salary": 4000
+  },
+  {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "own": 27.8,
+   "dk": 29.3,
+   "salary": 5400
+  },
+  {
    "player": "Goga Bitadze",
    "team": "ORL",
-   "own": 28.4,
+   "own": 26.7,
    "dk": 16.0,
    "salary": 4200
   },
   {
    "player": "Jarrett Allen",
    "team": "CLE",
-   "own": 26.4,
-   "dk": 32.4,
+   "own": 25.4,
+   "dk": 31.6,
    "salary": 6200
-  },
-  {
-   "player": "Kevin Porter Jr.",
-   "team": "ORL",
-   "own": 26.3,
-   "dk": 21.2,
-   "salary": 3300
-  },
-  {
-   "player": "Anthony Black",
-   "team": "ORL",
-   "own": 25.0,
-   "dk": 29.3,
-   "salary": 5400
   }
  ],
  "leverage": [
   {
    "player": "Jaxson Hayes",
    "team": "UTA",
-   "own": 8.7,
+   "own": 2.7,
    "dk": 35.4,
    "salary": 4800
   },
   {
    "player": "Ryan Conwell",
    "team": "MIA",
-   "own": 6.9,
+   "own": 9.4,
    "dk": 25.1,
    "salary": 3700
   },
   {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "own": 0.9,
-   "dk": 29.8,
-   "salary": 4400
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "own": 3.3,
+   "dk": 35.7,
+   "salary": 5400
   }
  ],
  "last": {
@@ -766,8 +764,8 @@
   "injuries": []
  },
  "injuries": {
-  "report": "01:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_15AM.pdf",
+  "report": "01:30 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_30AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -950,9 +948,9 @@
       "salary": 8600,
       "why": "plays his position (G), 34 minutes tonight",
       "much": "about +5.7 DK",
-      "score": 5.6743902439024385,
-      "min": 34.0,
-      "dk": 42.3,
+      "score": 5.726027397260273,
+      "min": 33.6,
+      "dk": 41.8,
       "avg": 42.4
      },
      {
@@ -960,19 +958,19 @@
       "salary": 7400,
       "why": "plays his position (G), 31 minutes tonight",
       "much": "about +4.6 DK",
-      "score": 4.574390243902439,
-      "min": 31.0,
-      "dk": 34.1,
+      "score": 4.6438356164383565,
+      "min": 30.9,
+      "dk": 33.9,
       "avg": 36.3
      },
      {
       "player": "Peyton Watson",
       "salary": 5300,
-      "why": "plays his position (G), 27 minutes tonight",
-      "much": "about +3.4 DK",
-      "score": 3.3536585365853657,
-      "min": 27.0,
-      "dk": 25.0,
+      "why": "plays his position (G), 26 minutes tonight",
+      "much": "about +3.3 DK",
+      "score": 3.2739726027397253,
+      "min": 25.8,
+      "dk": 23.9,
       "avg": 24.8
      }
     ],
@@ -1083,14 +1081,14 @@
       "avg": 9.9
      },
      {
-      "player": "Pacome Dadiet",
-      "salary": 3000,
-      "why": "17 minutes, up from 7",
-      "much": "+6.1 DK without him (3 games)",
-      "score": 6.1,
-      "min": 8.7,
-      "dk": 4.8,
-      "avg": 6.9
+      "player": "Landry Shamet",
+      "salary": 4300,
+      "why": "started 3 of 3",
+      "much": "+5.7 DK without him (3 games)",
+      "score": 5.7,
+      "min": 32.9,
+      "dk": 24.4,
+      "avg": 19.2
      }
     ],
     "estimate": false
@@ -1287,13 +1285,23 @@
     "min": 24.7,
     "benefits": [
      {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "17 minutes, up from 8",
+      "much": "+14.2 DK without him (1 game)",
+      "score": 14.2,
+      "min": 14.8,
+      "dk": 13.7,
+      "avg": 7.9
+     },
+     {
       "player": "Trey Lyles",
       "salary": 4300,
       "why": "about 23 minutes either way, but more DK per minute without him",
       "much": "+9.5 DK without him (1 game)",
       "score": 9.5,
-      "min": 25.2,
-      "dk": 21.4,
+      "min": 25.5,
+      "dk": 21.6,
       "avg": 16.6
      },
      {
@@ -1302,19 +1310,9 @@
       "why": "36 minutes, up from 30",
       "much": "+6.8 DK without him (1 game)",
       "score": 6.8,
-      "min": 31.9,
-      "dk": 29.4,
+      "min": 33.2,
+      "dk": 30.7,
       "avg": 27.2
-     },
-     {
-      "player": "Bones Hyland",
-      "salary": 5900,
-      "why": "25 minutes, up from 17",
-      "much": "+6.5 DK without him (1 game)",
-      "score": 6.5,
-      "min": 25.6,
-      "dk": 35.3,
-      "avg": 22.0
      }
     ],
     "estimate": false
@@ -1348,9 +1346,19 @@
       "why": "27 minutes, up from 21",
       "much": "+6.8 DK without him (13 games)",
       "score": 6.8,
-      "min": 29.9,
-      "dk": 24.9,
+      "min": 28.5,
+      "dk": 23.8,
       "avg": 23.0
+     },
+     {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "11 minutes, up from 4",
+      "much": "+6.6 DK without him (8 games)",
+      "score": 6.6,
+      "min": 14.8,
+      "dk": 13.7,
+      "avg": 7.9
      }
     ],
     "estimate": false
@@ -1384,8 +1392,8 @@
       "why": "about 18 minutes either way, but more DK per minute without him",
       "much": "+8.1 DK without him (1 game)",
       "score": 8.1,
-      "min": 6.0,
-      "dk": 7.2,
+      "min": 17.6,
+      "dk": 21.2,
       "avg": 16.8
      },
      {
@@ -1670,8 +1678,8 @@
       "why": "19 minutes, up from 8",
       "much": "+16.5 DK without him (21 games)",
       "score": 16.5,
-      "min": 25.6,
-      "dk": 35.3,
+      "min": 25.8,
+      "dk": 35.5,
       "avg": 22.0
      },
      {
@@ -1680,8 +1688,8 @@
       "why": "started 21 of 21",
       "much": "+8.6 DK without him (21 games)",
       "score": 8.6,
-      "min": 34.1,
-      "dk": 24.6,
+      "min": 33.2,
+      "dk": 24.0,
       "avg": 31.9
      },
      {
@@ -1690,8 +1698,8 @@
       "why": "22 minutes, up from 14",
       "much": "+6.7 DK without him (21 games)",
       "score": 6.7,
-      "min": 25.2,
-      "dk": 21.4,
+      "min": 25.5,
+      "dk": 21.6,
       "avg": 16.6
      }
     ],
@@ -1726,9 +1734,19 @@
       "why": "25 minutes, up from 14",
       "much": "+14.7 DK without him (6 games)",
       "score": 14.7,
-      "min": 25.6,
-      "dk": 35.3,
+      "min": 25.8,
+      "dk": 35.5,
       "avg": 22.0
+     },
+     {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "13 minutes, up from 3",
+      "much": "+7.2 DK without him (6 games)",
+      "score": 7.2,
+      "min": 14.8,
+      "dk": 13.7,
+      "avg": 7.9
      },
      {
       "player": "Trey Lyles",
@@ -1736,19 +1754,9 @@
       "why": "24 minutes, up from 19",
       "much": "+6.8 DK without him (6 games)",
       "score": 6.8,
-      "min": 25.2,
-      "dk": 21.4,
+      "min": 25.5,
+      "dk": 21.6,
       "avg": 16.6
-     },
-     {
-      "player": "Rudy Gobert",
-      "salary": 6200,
-      "why": "about 32 minutes either way, but more DK per minute without him",
-      "much": "+5.7 DK without him (5 games)",
-      "score": 5.7,
-      "min": 31.9,
-      "dk": 29.4,
-      "avg": 27.2
      }
     ],
     "estimate": false
