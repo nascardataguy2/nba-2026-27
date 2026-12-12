@@ -476,7 +476,8 @@ def main():
                    "min": sum(x["min"] for x in g) / n, "ast": sum(x.get("ast", 0) for x in g) / n,
                    "reb": sum(x.get("reb", 0) for x in g) / n, "blk": sum(x.get("blk", 0) for x in g) / n,
                    "stl": sum(x.get("stl", 0) for x in g) / n, "to": sum(x.get("to", 0) for x in g) / n,
-                   "fga": 0.0, "fta": 0.0, "added": len(g), "early": len(g) if early else 0,
+                   # 12/12: shot attempts too, so early (box-score) projections get a Usg% like the rest.
+                   "fga": sum(x.get("fga") or 0 for x in g) / n, "fta": sum(x.get("fta") or 0 for x in g) / n, "added": len(g), "early": len(g) if early else 0,
                    "back": g[-1]["date"] if back else ""})
         have.add((k, d["team"]))
         added.append(d["player"])
@@ -948,7 +949,7 @@ def main():
     for r in rows:
         t = tpl.get(r["team"])
         poss = r["fga"] + 0.44 * r["fta"] + r["to"]
-        r["usg"] = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and not r.get("added")) else None
+        r["usg"] = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and not (r.get("added") and not r["fga"])) else None
 
     pub = []
     # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).

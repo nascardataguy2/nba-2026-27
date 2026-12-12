@@ -40,3 +40,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - Games tab is now "Rotations", Research is "Season", Teams is "Lineups", and Rankings was removed (the Season tab covers the same numbers). Tab ids (data-v) are unchanged.
 - Lineups: scripts/depth.py writes teams.json "depth" = {PG,SG,SF,PF,C: [{player, min, start}]}: starters fill the five rows by DraftKings position (from proj_history), bench in his first DK position by minutes, each player once. The site draws it like ESPN's depth chart, average minutes in parentheses.
 - 12/12: pipeline/trend_inputs.py now builds "teammates_out_in_those_games" from the box scores (regulars averaging 15+ minutes who did not play), and keeps role facts only when the named player really sat.
+- 12/12: early (box-score) projections now carry shot attempts, so Usg% shows before the daily baseline posts (it was blank for everyone every morning). Optimizer tab sits right after Projections.
