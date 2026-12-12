@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "6:17 PM ET",
+ "updated": "6:32 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "1:02 AM",
@@ -105,12 +105,7 @@
     },
     "CLE": {
      "out": [],
-     "q": [
-      {
-       "player": "Meleek Thomas",
-       "min": 18.3
-      }
-     ]
+     "q": []
     }
    },
    "key": "Draymond Green is out, so De'Anthony Melton and Yaxel Lendeborg and Brandon Williams should play more than usual."
@@ -178,20 +173,20 @@
       {
        "player": "LaMelo Ball",
        "min": 30.3
+      },
+      {
+       "player": "Terrence Shannon Jr.",
+       "min": 30.0
       }
      ],
      "q": [
       {
-       "player": "Terrence Shannon Jr.",
-       "min": 29.9
-      },
-      {
        "player": "Joan Beringer",
-       "min": 21.7
+       "min": 23.0
       },
       {
        "player": "Jaylen Clark",
-       "min": 6.8
+       "min": 13.7
       }
      ]
     },
@@ -258,6 +253,30 @@
  ],
  "changed": [
   {
+   "player": "Terrence Shannon Jr",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Wrist Contusion",
+   "time": "6:34 PM"
+  },
+  {
+   "player": "Meleek Thomas",
+   "team": "CLE",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "6:34 PM"
+  },
+  {
+   "player": "Craig Porter Jr.",
+   "team": "CLE",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "6:34 PM"
+  },
+  {
    "player": "Alex Morales",
    "team": "ORL",
    "status": "Out",
@@ -312,14 +331,6 @@
    "was": "",
    "why": "Illness",
    "time": "12:42 PM"
-  },
-  {
-   "player": "Tyus Jones",
-   "team": "DEN",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "8:42 AM"
   }
  ],
  "chg": [
@@ -345,6 +356,27 @@
    "size": 23.5
   },
   {
+   "key": "Terrence Shannon Jr",
+   "team": "MIN",
+   "head": "Terrence Shannon Jr OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Ayo Dosunmu",
+     "salary": 7700,
+     "much": "+10.4 DK without him (3 games)"
+    },
+    {
+     "player": "Jonathan Kuminga",
+     "salary": 6700,
+     "much": "+8.0 DK without him (3 games)"
+    }
+   ],
+   "time": "6:34 PM",
+   "size": 23.0
+  },
+  {
    "key": "Pelle Larsson",
    "team": "MIA",
    "head": "Pelle Larsson OUT",
@@ -363,6 +395,16 @@
     }
    ],
    "time": "12:54 PM",
+   "size": 21.7
+  },
+  {
+   "key": "CLE",
+   "team": "CLE",
+   "head": "Thomas CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "6:34 PM",
    "size": 21.7
   },
   {
@@ -385,30 +427,70 @@
    ],
    "time": "12:42 PM",
    "size": 21.3
-  },
-  {
-   "key": "Terrence Shannon Jr",
-   "team": "MIN",
-   "head": "Terrence Shannon Jr QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Ayo Dosunmu",
-     "salary": 7700,
-     "much": "+10.4 DK without him (3 games)"
-    },
-    {
-     "player": "Jonathan Kuminga",
-     "salary": 6700,
-     "much": "+8.0 DK without him (3 games)"
-    }
-   ],
-   "time": "1:55 PM",
-   "size": 11.5
   }
  ],
  "sits": [
+  {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "The show said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "Ball is ruled out for Minnesota on 12/12 at Phoenix with a left ankle sprain, and he has not played since 11/25. The show said Bones Hyland and Rudy Gobert are in good spots in that game.",
+     "new": false
+    },
+    {
+     "player": "Terrence Shannon Jr.",
+     "min": 30.0,
+     "note": "Terrence Shannon Jr was moved from questionable to out for tonight (left wrist contusion) on the NBA's 06:30 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 94.3,
+   "benefits": [
+    {
+     "player": "Nah'Shon Hyland",
+     "salary": 5900,
+     "why": "25 minutes, up from 14",
+     "much": "+14.7 DK without them (6 games)",
+     "score": 14.7,
+     "min": 27.1,
+     "dk": 35.6,
+     "avg": 22.0
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4300,
+     "why": "24 minutes, up from 19",
+     "much": "+6.8 DK without them (6 games)",
+     "score": 6.8,
+     "min": 27.1,
+     "dk": 23.1,
+     "avg": 16.6
+    },
+    {
+     "player": "Rudy Gobert",
+     "salary": 6200,
+     "why": "about 32 minutes either way, but more DK per minute without them",
+     "much": "+5.7 DK without them (5 games)",
+     "score": 5.7,
+     "min": 34.5,
+     "dk": 32.8,
+     "avg": 27.2
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball"
+   ]
+  },
   {
    "team": "GSW",
    "outs": [
@@ -590,61 +672,6 @@
    "split_of": []
   },
   {
-   "team": "MIN",
-   "outs": [
-    {
-     "player": "Anthony Edwards",
-     "min": 34.0,
-     "note": "The show said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
-     "new": false
-    },
-    {
-     "player": "LaMelo Ball",
-     "min": 30.3,
-     "note": "Ball is ruled out for Minnesota on 12/12 at Phoenix with a left ankle sprain, and he has not played since 11/25. The show said Bones Hyland and Rudy Gobert are in good spots in that game.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 64.3,
-   "benefits": [
-    {
-     "player": "Nah'Shon Hyland",
-     "salary": 5900,
-     "why": "25 minutes, up from 14",
-     "much": "+14.7 DK without them (6 games)",
-     "score": 14.7,
-     "min": 24.8,
-     "dk": 32.5,
-     "avg": 22.0
-    },
-    {
-     "player": "Trey Lyles",
-     "salary": 4300,
-     "why": "24 minutes, up from 19",
-     "much": "+6.8 DK without them (6 games)",
-     "score": 6.8,
-     "min": 24.3,
-     "dk": 20.7,
-     "avg": 16.6
-    },
-    {
-     "player": "Rudy Gobert",
-     "salary": 6200,
-     "why": "about 32 minutes either way, but more DK per minute without them",
-     "much": "+5.7 DK without them (5 games)",
-     "score": 5.7,
-     "min": 31.7,
-     "dk": 30.2,
-     "avg": 27.2
-    }
-   ],
-   "split_of": [
-    "Anthony Edwards",
-    "LaMelo Ball"
-   ]
-  },
-  {
    "team": "PHI",
    "outs": [
     {
@@ -796,53 +823,53 @@
   {
    "player": "Charles Bassey",
    "team": "GSW",
-   "own": 37.6,
+   "own": 37.3,
    "dk": 24.4,
    "salary": 5000
   },
   {
    "player": "Khaman Maluach",
    "team": "PHX",
-   "own": 32.6,
+   "own": 31.1,
    "dk": 26.3,
    "salary": 4000
   },
   {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "own": 25.2,
-   "dk": 40.7,
-   "salary": 8400
-  },
-  {
    "player": "Coby White",
    "team": "CHA",
-   "own": 25.1,
+   "own": 26.5,
    "dk": 31.8,
    "salary": 6400
+  },
+  {
+   "player": "Jamal Murray",
+   "team": "DEN",
+   "own": 24.6,
+   "dk": 40.7,
+   "salary": 8400
   }
  ],
  "leverage": [
   {
+   "player": "Nah'Shon Hyland",
+   "team": "MIN",
+   "own": 6.5,
+   "dk": 35.6,
+   "salary": 5900
+  },
+  {
    "player": "Anthony Black",
    "team": "ORL",
-   "own": 4.5,
+   "own": 3.4,
    "dk": 30.7,
    "salary": 5400
   },
   {
-   "player": "Nah'Shon Hyland",
-   "team": "MIN",
-   "own": 6.3,
-   "dk": 32.5,
-   "salary": 5900
-  },
-  {
-   "player": "Devin Booker",
-   "team": "PHX",
-   "own": 5.0,
-   "dk": 42.8,
-   "salary": 8400
+   "player": "Ryan Conwell",
+   "team": "MIA",
+   "own": 8.3,
+   "dk": 20.6,
+   "salary": 3700
   }
  ],
  "last": {
@@ -914,8 +941,8 @@
   ]
  },
  "injuries": {
-  "report": "06:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_15PM.pdf",
+  "report": "06:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1051,62 +1078,6 @@
    },
    {
     "last": {
-     "date": "2026-12-03",
-     "dk": 11.5,
-     "min": 16,
-     "opp": "CHI",
-     "ha": "@",
-     "res": "W",
-     "score": "116-104"
-    },
-    "game": "GSW at CLE",
-    "time": "2026-12-13T01:00Z",
-    "team": "CLE",
-    "player": "Meleek Thomas",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4400,
-    "min": 22.0,
-    "benefits": [
-     {
-      "player": "Donovan Mitchell",
-      "salary": 8600,
-      "why": "plays his position (G), 30 minutes tonight",
-      "much": "about +5.9 DK",
-      "score": 5.948432055749129,
-      "min": 30.5,
-      "dk": 38.8,
-      "avg": 42.4
-     },
-     {
-      "player": "James Harden",
-      "salary": 7400,
-      "why": "plays his position (G), 29 minutes tonight",
-      "much": "about +4.8 DK",
-      "score": 4.813937282229964,
-      "min": 28.7,
-      "dk": 31.4,
-      "avg": 36.3
-     },
-     {
-      "player": "Peyton Watson",
-      "salary": 5300,
-      "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +3.4 DK",
-      "score": 3.403484320557492,
-      "min": 25.0,
-      "dk": 22.2,
-      "avg": 24.8
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
      "date": "2026-12-10",
      "dk": 23.8,
      "min": 21,
@@ -1143,31 +1114,6 @@
    },
    {
     "last": {
-     "date": "2026-12-06",
-     "dk": 0,
-     "min": 1,
-     "opp": "ORL",
-     "ha": "vs",
-     "res": "L",
-     "score": "118-105"
-    },
-    "game": "GSW at CLE",
-    "time": "2026-12-13T01:00Z",
-    "team": "CLE",
-    "player": "Craig Porter Jr.",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 4.0,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-12-07",
      "dk": 21.8,
      "min": 22,
@@ -1188,6 +1134,31 @@
     "changed_at": "12:42 PM",
     "salary": 5400,
     "min": 25.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 11.5,
+     "min": 16,
+     "opp": "CHI",
+     "ha": "@",
+     "res": "W",
+     "score": "116-104"
+    },
+    "game": "GSW at CLE",
+    "time": "2026-12-13T01:00Z",
+    "team": "CLE",
+    "player": "Meleek Thomas",
+    "status": "Available",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:34 PM",
+    "salary": 4400,
+    "min": 22.0,
     "benefits": [],
     "estimate": false
    },
@@ -1361,6 +1332,52 @@
    },
    {
     "last": {
+     "date": "2026-12-10",
+     "dk": 15.5,
+     "min": 24,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "L",
+     "score": "109-106"
+    },
+    "game": "MIN at PHX",
+    "time": "2026-12-13T02:00Z",
+    "team": "MIN",
+    "player": "Terrence Shannon Jr",
+    "status": "Out",
+    "reason": "Left Wrist Contusion",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:34 PM",
+    "salary": 6100,
+    "min": 30.0,
+    "benefits": [
+     {
+      "player": "Ayo Dosunmu",
+      "salary": 7700,
+      "why": "37 minutes, up from 32",
+      "much": "+10.4 DK without him (3 games)",
+      "score": 10.4,
+      "min": 38.0,
+      "dk": 38.3,
+      "avg": 31.9
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "salary": 6700,
+      "why": "about 33 minutes either way, but more DK per minute without him",
+      "much": "+8.0 DK without him (3 games)",
+      "score": 8.0,
+      "min": 37.8,
+      "dk": 35.2,
+      "avg": 28.1
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-12-06",
      "dk": 3.2,
      "min": 14,
@@ -1407,52 +1424,6 @@
    },
    {
     "last": {
-     "date": "2026-12-10",
-     "dk": 15.5,
-     "min": 24,
-     "opp": "SAC",
-     "ha": "@",
-     "res": "L",
-     "score": "109-106"
-    },
-    "game": "MIN at PHX",
-    "time": "2026-12-13T02:00Z",
-    "team": "MIN",
-    "player": "Terrence Shannon Jr",
-    "status": "Questionable",
-    "reason": "Left Wrist Contusion",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "1:55 PM",
-    "salary": 6100,
-    "min": 30.0,
-    "benefits": [
-     {
-      "player": "Ayo Dosunmu",
-      "salary": 7700,
-      "why": "37 minutes, up from 32",
-      "much": "+10.4 DK without him (3 games)",
-      "score": 10.4,
-      "min": 33.8,
-      "dk": 34.1,
-      "avg": 31.9
-     },
-     {
-      "player": "Jonathan Kuminga",
-      "salary": 6700,
-      "why": "about 33 minutes either way, but more DK per minute without him",
-      "much": "+8.0 DK without him (3 games)",
-      "score": 8.0,
-      "min": 33.4,
-      "dk": 31.2,
-      "avg": 28.1
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-12-06",
      "dk": 21.8,
      "min": 16,
@@ -1480,8 +1451,8 @@
       "why": "23 minutes off bench (12/10)",
       "much": "+9.5 DK without him (1 game)",
       "score": 9.5,
-      "min": 24.3,
-      "dk": 20.7,
+      "min": 27.1,
+      "dk": 23.1,
       "avg": 16.6
      },
      {
@@ -1490,8 +1461,8 @@
       "why": "36 minutes, up from 30",
       "much": "+6.8 DK without him (1 game)",
       "score": 6.8,
-      "min": 31.7,
-      "dk": 30.2,
+      "min": 34.5,
+      "dk": 32.8,
       "avg": 27.2
      },
      {
@@ -1500,8 +1471,8 @@
       "why": "25 minutes, up from 17",
       "much": "+6.5 DK without him (1 game)",
       "score": 6.5,
-      "min": 24.8,
-      "dk": 32.5,
+      "min": 27.1,
+      "dk": 35.6,
       "avg": 22.0
      }
     ],
@@ -1533,21 +1504,21 @@
      {
       "player": "Ayo Dosunmu",
       "salary": 7700,
-      "why": "plays his position (G), 34 minutes tonight",
+      "why": "plays his position (G), 38 minutes tonight",
       "much": "about +8.0 DK",
-      "score": 7.952787258248011,
-      "min": 33.8,
-      "dk": 34.1,
+      "score": 8.040450588837686,
+      "min": 38.0,
+      "dk": 38.3,
       "avg": 31.9
      },
      {
       "player": "Nah'Shon Hyland",
       "salary": 5900,
-      "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +7.6 DK",
-      "score": 7.5796359499431185,
-      "min": 24.8,
-      "dk": 32.5,
+      "why": "plays his position (G), 27 minutes tonight",
+      "much": "about +7.5 DK",
+      "score": 7.47363031233999,
+      "min": 27.1,
+      "dk": 35.6,
       "avg": 22.0
      }
     ],
@@ -1888,8 +1859,8 @@
       "why": "19 minutes, up from 8",
       "much": "+16.5 DK without him (21 games)",
       "score": 16.5,
-      "min": 24.8,
-      "dk": 32.5,
+      "min": 27.1,
+      "dk": 35.6,
       "avg": 22.0
      },
      {
@@ -1898,8 +1869,8 @@
       "why": "started 21 of 21",
       "much": "+8.6 DK without him (21 games)",
       "score": 8.6,
-      "min": 33.8,
-      "dk": 34.1,
+      "min": 38.0,
+      "dk": 38.3,
       "avg": 31.9
      },
      {
@@ -1908,8 +1879,8 @@
       "why": "22 minutes, up from 14",
       "much": "+6.7 DK without him (21 games)",
       "score": 6.7,
-      "min": 24.3,
-      "dk": 20.7,
+      "min": 27.1,
+      "dk": 23.1,
       "avg": 16.6
      }
     ],
@@ -1944,8 +1915,8 @@
       "why": "25 minutes, up from 14",
       "much": "+14.7 DK without him (6 games)",
       "score": 14.7,
-      "min": 24.8,
-      "dk": 32.5,
+      "min": 27.1,
+      "dk": 35.6,
       "avg": 22.0
      },
      {
@@ -1954,8 +1925,8 @@
       "why": "24 minutes, up from 19",
       "much": "+6.8 DK without him (6 games)",
       "score": 6.8,
-      "min": 24.3,
-      "dk": 20.7,
+      "min": 27.1,
+      "dk": 23.1,
       "avg": 16.6
      },
      {
@@ -1964,8 +1935,8 @@
       "why": "about 32 minutes either way, but more DK per minute without him",
       "much": "+5.7 DK without him (5 games)",
       "score": 5.7,
-      "min": 31.7,
-      "dk": 30.2,
+      "min": 34.5,
+      "dk": 32.8,
       "avg": 27.2
      }
     ],
@@ -2111,6 +2082,11 @@
    }
   ],
   "minor": [
+   {
+    "player": "Craig Porter Jr.",
+    "team": "CLE",
+    "status": "Available"
+   },
    {
     "player": "Kon Knueppel",
     "team": "CHA",
