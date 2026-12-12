@@ -327,6 +327,25 @@ def auto_storylines(day, doc):
             json.dump(srcs, fh, indent=1, ensure_ascii=False)
 
 
+def last_season_usage():
+    """{norm name: 2025-26 USG%} from data/stats/bbref-2025-26-advanced.csv (first row per
+    player is his full season, traded players included)."""
+    import csv
+    out = {}
+    try:
+        with open(os.path.join(D, "stats", "bbref-2025-26-advanced.csv"), encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                k = norm(row.get("Player") or "")
+                if k and k not in out and row.get("USG%"):
+                    try:
+                        out[k] = float(row["USG%"])
+                    except ValueError:
+                        pass
+    except OSError:
+        pass
+    return out
+
+
 def season_usage(day):
     """{norm name: season Usg%} from data/proj_history/box/*.json before DAY."""
     bd = os.path.join(D, "proj_history", "box")
@@ -981,9 +1000,15 @@ def main():
     # through the day as the projected box fills in.
     if any(r["usg"] is None for r in rows):
         su = season_usage(day)
+        last = last_season_usage()
         for r in rows:
             if r["usg"] is None:
-                r["usg"] = su.get(norm(r["player"]))
+                # Next steps back: last season's Usg% (Basketball-Reference), then tonight's
+                # projected box even for an early added player, if it has any shots.
+                t = tpl.get(r["team"])
+                poss = r["fga"] + 0.44 * r["fta"] + r["to"]
+                box = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and poss > 0) else None
+                r["usg"] = su.get(norm(r["player"])) or last.get(norm(r["player"])) or box
 
     pub = []
     # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).
