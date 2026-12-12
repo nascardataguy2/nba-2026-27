@@ -36,3 +36,7 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - scripts/lineup_sim.py runs in the hourly job after ownership.py (skips when projections are unchanged): 2,000 sims from each player's real game-to-game DK ratios (league blend for small samples), blowout risk by spread (regulars -8%, measured 12/11), field of 3,000 (450 optimizer-style, rest by Own%). Writes data/sim_lineups.json with top1/win/cash per lineup; the site picks 150 by top 1% rate inside the user's limits and fills any shortfall from projections.
 - Measured 12/11 from this season's box scores: DK swing about 31% of average; teammate and opponent correlation about 0.02 (no stacking bonus); blowouts (20+) are about 20% of games.
 
+## Tabs (12/11)
+- Games tab is now "Rotations", Research is "Season", Teams is "Lineups", and Rankings was removed (the Season tab covers the same numbers). Tab ids (data-v) are unchanged.
+- Lineups: scripts/depth.py writes teams.json "depth" = {PG,SG,SF,PF,C: [{player, min, start}]}: starters fill the five rows by DraftKings position (from proj_history), bench in his first DK position by minutes, each player once. The site draws it like ESPN's depth chart, average minutes in parentheses.
+

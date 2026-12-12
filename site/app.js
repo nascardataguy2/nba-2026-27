@@ -208,24 +208,13 @@
   }
   function renderAll(){
     if (!db) return;
-    syncToggles(); quick(); ranks(); teams(); players(); injuries(); moves(); research();
+    syncToggles(); quick(); teams(); players(); injuries(); moves(); research();
   }
   document.addEventListener('click', function(e){
     var t = e.target.closest ? e.target.closest('.tonly') : null;
     if (!t) return;
     TONLY = !TONLY; renderAll();
   });
-  function badgeInit(){
-    (db.picks || []).forEach(function(p){ BMAP[nkey(p.player)] = p; });
-    var icons = db.badge_icons || {};
-    $('r4p-bfilter').innerHTML = BADGES.map(function(b){
-      return '<button class="bf" data-b="' + b[0] + '" type="button"><img alt="" src="' + (icons[b[0]] || '') + '"/>' + b[1] + '</button>';
-    }).join('');
-    var btns = document.querySelectorAll('#r4p-bfilter .bf');
-    for (var i = 0; i < btns.length; i++) btns[i].addEventListener('click', function(){
-      var k = this.getAttribute('data-b'); bOn[k] = !bOn[k]; this.classList.toggle('on', !!bOn[k]); ranks();
-    });
-  }
   function badgesOf(name){ var p = BMAP[nkey(name)]; return p ? p.badges : {}; }
   // Stat badges are shown only on the Rankings tab.
   function bdg(name){
@@ -239,26 +228,6 @@
       return '<span class="bdg ' + tier + '" title="' + esc(tip) + '"><img alt="' + esc(tip) + '" src="' + (icons[b[0]] || '') + '"/></span>';
     }).join('');
     return out ? '<span class="bdgs">' + out + '</span>' : '';
-  }
-
-  function ranks(){
-    var q = $('r4p-rq').value.trim().toLowerCase(), pos = $('r4p-rpos').value, fl = $('r4p-rflag').value;
-    var all = db.rankings || [];
-    var list = all.filter(function(r){
-      if (pos && !posHas(r.pos, pos)) return false;
-      if (fl && r.flag !== fl) return false;
-      if (!keep(r.team)) return false;
-      var bb = badgesOf(r.player);
-      for (var k in bOn) if (bOn[k] && !bb[k]) return false;
-      if (!q) return true;
-      return (r.player + ' ' + r.team + ' ' + (NAMES[r.team] || '')).toLowerCase().indexOf(q) > -1;
-    });
-    $('r4p-rcount').textContent = list.length + ' of ' + all.length + ' players';
-    $('r4p-ranklist').innerHTML = list.map(function(r){
-      return '<div class="rk-row"><div class="rk-n">' + r.rank + '</div><div><span class="rk-name">' + esc(r.player) + b2bN(r.player, r.team) + '</span>' + tm(r.team) + '<span class="rk-pos">' + esc(r.pos) + '</span>' + tn(r.team, r.player) + bdg(r.player) +
-        (r.flag ? '<span class="tag ' + esc(r.flag) + '">' + esc(r.change) + '</span>' : '') + '</div>' +
-        (r.note ? '<p class="rk-note">' + esc(r.note) + '</p>' : '') + '</div>';
-    }).join('') || '<div class="rk-row"><div></div><p class="rk-note">No players match.</p></div>';
   }
 
   function teamOptions(sel){
@@ -281,16 +250,34 @@
     var k = nkey(p.player), r = (PJ.players || []).filter(function(x){ return nkey(x.player) === k; })[0];
     return r && r.dk ? r.dk : 0.001;
   }
+  // Lineups tab: each team's depth chart, laid out like ESPN's (a row per position, starters
+  // first), built from real games by scripts/depth.py. Numbers are average minutes.
+  var DROWS = ['PG', 'SG', 'SF', 'PF', 'C'], DCOLS = ['Starter', '2nd', '3rd', '4th', '5th'];
+  function depthGrid(x){
+    var g = x.depth;
+    if (!g) return '<span class="lbl">Projected starters</span><div class="row">' + esc(x.starters) + '</div>' + (x.bench ? '<span class="lbl">Bench order</span><div class="row">' + esc(x.bench) + '</div>' : '');
+    var cols = 1;
+    DROWS.forEach(function(r){ cols = Math.max(cols, (g[r] || []).length); });
+    cols = Math.min(cols, DCOLS.length);
+    return '<div class="dc"><table><thead><tr><th></th>' + DCOLS.slice(0, cols).map(function(c){ return '<th>' + c + '</th>'; }).join('') + '</tr></thead><tbody>' +
+      DROWS.map(function(r){
+        var row = g[r] || [], cells = '';
+        for (var i = 0; i < cols; i++){
+          var p = row[i];
+          cells += '<td' + (p && p.start ? ' class="st"' : '') + '>' + (p ? esc(p.player) + ' <span class="dm">(' + p.min + ')</span>' : '\u2013') + '</td>';
+        }
+        return '<tr><th>' + r + '</th>' + cells + '</tr>';
+      }).join('') + '</tbody></table></div>';
+  }
   function teams(){
     var t = $('r4p-team').value;
     var list = db.teams.slice().sort(function(a,b){ var ra = slateRank(a.team), rb = slateRank(b.team); if (ra !== rb) return ra < rb ? -1 : 1; return a.team < b.team ? -1 : 1; }).filter(function(x){ return (!t || x.team === t) && keep(x.team); });
     $('r4p-teamcards').innerHTML = list.map(function(x){
-      return '<div class="card"><h3>' + esc(NAMES[x.team] || x.team) + b2bTag(x.team) + tm(x.team) + tn(x.team) + '</h3>' +
-        '<span class="lbl">Projected starters</span><div class="row">' + esc(x.starters) + '</div>' +
-        (x.bench ? '<span class="lbl">Bench order</span><div class="row">' + esc(x.bench) + '</div>' : '') +
-        (x.backup_c ? '<span class="lbl">Backup center</span><div class="row">' + esc(x.backup_c) + '</div>' : '') +
+      return '<div class="card dcard"><h3>' + esc(NAMES[x.team] || x.team) + b2bTag(x.team) + tm(x.team) + tn(x.team) + '</h3>' +
+        depthGrid(x) +
+        (x.out ? '<span class="lbl">Out</span><div class="row">' + esc(x.out) + '</div>' : '') +
+        (x.depth_through ? '<div class="row sub">Starters and order from games through ' + esc(new Date(x.depth_through + 'T12:00:00').toLocaleDateString('en-US', {month:'short', day:'numeric'})) + ', with tonight\u2019s outs swapped out. Numbers in parentheses are average minutes this season.</div>' : '') +
         (x.coach ? '<span class="lbl">Coach</span><div class="row">' + esc(x.coach) + '</div>' : '') +
-        (x.depth_through ? '<div class="row sub">Depth chart from games through ' + esc(new Date(x.depth_through + 'T12:00:00').toLocaleDateString('en-US', {month:'short', day:'numeric'})) + '.</div>' : '') +
         '<span class="lbl">Preseason notes</span><div class="row">' + esc(x.notes) + '</div>' + srcLink(x.source) + '</div>';
     }).join('') || '<p class="sub">No team preview has been processed for this team yet.</p>';
   }
@@ -2022,11 +2009,7 @@
     try { starsRender(); } catch (e) {}
     setSub();
     teamOptions($('r4p-team')); teamOptions($('r4p-pteam')); teamOptions($('r4p-steam'));
-    if (db.rankings_rule && $('r4p-rrule')) $('r4p-rrule').textContent = db.rankings_rule;
-    badgeInit(); syncToggles(); quick(); ranks(); teams(); players(); injuries(); moves(); proj(); research(); optPool();
-    $('r4p-rq').addEventListener('input', ranks);
-    $('r4p-rpos').addEventListener('change', ranks);
-    $('r4p-rflag').addEventListener('change', ranks);
+    syncToggles(); quick(); teams(); players(); injuries(); moves(); proj(); research(); optPool();
     $('r4p-team').addEventListener('change', teams);
     $('r4p-pteam').addEventListener('change', players);
     $('r4p-q').addEventListener('input', players);

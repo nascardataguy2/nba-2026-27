@@ -608,3 +608,15 @@ img.b2b{height:16px;width:auto;vertical-align:-3px;margin:0 3px 0 5px;display:in
   .ox-grid{grid-template-columns:minmax(0,1fr)}
   .ol-th,.ol-tr{grid-template-columns:30px repeat(8,minmax(80px,1fr)) 64px 48px 52px}
 }
+
+/* Lineups tab depth chart (12/11), laid out like ESPN's */
+.dcard .dc{overflow-x:auto;margin:4px 0 10px}
+.dc table{width:100%;border-collapse:collapse;font-size:14px}
+.dc th,.dc td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--soft);white-space:nowrap}
+.dc thead th{font:700 12px/1 var(--head);letter-spacing:.06em;color:var(--muted);text-transform:uppercase;border-bottom:1px solid var(--line)}
+.dc tbody th{font:700 13px/1 var(--head);color:var(--muted);width:36px}
+.dc td.st{font-weight:700}
+.dc .dm{color:var(--muted);font-weight:400}
+#r4p-teamcards{grid-template-columns:minmax(0,1fr)}
+.dcard .dc{max-width:980px}
+.dcard .row{max-width:980px}

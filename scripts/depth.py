@@ -61,6 +61,43 @@ def outs_tonight(day):
     return out
 
 
+ROWS = ["PG", "SG", "SF", "PF", "C"]
+GUESS = {"G": ["PG", "SG"], "F": ["SF", "PF"], "C": ["C"]}
+
+
+def depth_grid(keep, bench, name, avg, dkpos, box_pos):
+    """ESPN-style depth chart: {PG: [...], SG: [...], ...}, each a list of
+    {"player", "min", "start"}. The five starters fill the five rows (each where his
+    DraftKings positions allow, his first-listed position preferred); bench players go in
+    their first-listed position, by minutes. Each player appears once."""
+    def elig(k):
+        d = dkpos.get(k)
+        if d:
+            return [x for x in d.split("/") if x in ROWS] or ["SF"]
+        return GUESS.get(box_pos.get(k), ["SF"])
+
+    grid = {r: [] for r in ROWS}
+    best, best_score = None, -1
+    from itertools import permutations
+    for perm in permutations(keep, len(keep)):
+        score = 0
+        for r, k in zip(ROWS, perm):
+            e = elig(k)
+            if r in e:
+                score += 3 if e[0] == r else 2
+            elif (r in ("PG", "SG") and set(e) & {"PG", "SG"}) or (r in ("SF", "PF") and set(e) & {"SF", "PF"}):
+                score += 1
+        if score > best_score:
+            best, best_score = perm, score
+    for r, k in zip(ROWS, best or []):
+        grid[r].append({"player": name[k], "min": round(avg[k]), "start": True})
+    for k in sorted(bench, key=lambda k: -avg[k]):
+        grid[elig(k)[0]].append({"player": name[k], "min": round(avg[k]), "start": False})
+    for r in ROWS:
+        grid[r][1:] = sorted(grid[r][1:], key=lambda x: -x["min"]) if grid[r] and grid[r][0]["start"] else sorted(grid[r], key=lambda x: -x["min"])
+    return grid
+
+
 def main():
     day = datetime.now(ET).strftime("%Y-%m-%d")
     files = sorted(glob.glob(os.path.join(BOX, "*.json")))
@@ -78,6 +115,12 @@ def main():
     for r in rows:
         if r.get("min", 0) > 0:
             by_team.setdefault(r["team"], []).append(r)
+    # DraftKings positions (e.g. "PG/SG"), the most recent slate each player was on.
+    dkpos = {}
+    for f in sorted(glob.glob(os.path.join(D, "proj_history", "2026-*.json"))):
+        for k, v in load(f, {}).items():
+            if isinstance(v, dict) and v.get("pos"):
+                dkpos[alias.get(k, k)] = v["pos"]
     changed = 0
     for t in teams:
         g = by_team.get(t["team"])
@@ -119,6 +162,7 @@ def main():
         fmt = lambda k: "%s (%d)" % (name[k], round(avg[k]))
         t["starters"] = ", ".join(fmt(k) for k in keep)
         t["bench"] = ", ".join(fmt(k) for k in bench)
+        t["depth"] = depth_grid(keep, bench, name, avg, dkpos, pos)
         bc = [k for k in bench if pos.get(k) == "C"]
         if bc:
             t["backup_c"] = name[bc[0]]
