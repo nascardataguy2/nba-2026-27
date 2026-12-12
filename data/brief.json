@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "11:53 AM ET",
+ "updated": "12:40 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "1:02 AM",
@@ -30,7 +30,12 @@
        "min": 17.7
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Deandre Ayton",
+       "min": 11.7
+      }
+     ]
     }
    },
    "key": "Justin Champagnie is out, so Anthony Davis and Will Riley should play more than usual."
@@ -87,19 +92,16 @@
    "tags": [],
    "teams": {
     "GSW": {
-     "out": [],
-     "q": [
-      {
-       "player": "De'Anthony Melton",
-       "min": 22.9
-      },
-      {
-       "player": "Charles Bassey",
-       "min": 17.6
-      },
+     "out": [
       {
        "player": "Draymond Green",
-       "min": 22.3
+       "min": 25.3
+      }
+     ],
+     "q": [
+      {
+       "player": "Charles Bassey",
+       "min": 20.3
       }
      ]
     },
@@ -118,7 +120,7 @@
      ]
     }
    },
-   "key": "Donovan Mitchell has the top projection in this game at 37.9 DK points."
+   "key": "Draymond Green is out, so De'Anthony Melton and Yaxel Lendeborg and Brandon Williams should play more than usual."
   },
   {
    "away": "NYK",
@@ -259,6 +261,30 @@
  ],
  "changed": [
   {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Probable",
+   "was": "Questionable",
+   "why": "",
+   "time": "12:42 PM"
+  },
+  {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "12:42 PM"
+  },
+  {
+   "player": "Deandre Ayton",
+   "team": "WAS",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "12:42 PM"
+  },
+  {
    "player": "Tyus Jones",
    "team": "DEN",
    "status": "Out",
@@ -267,7 +293,71 @@
    "time": "8:42 AM"
   }
  ],
- "chg": [],
+ "chg": [
+  {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Melton CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Brandin Podziemski",
+     "salary": 6700,
+     "much": "+13.8 DK without Melton"
+    },
+    {
+     "player": "Gui Santos",
+     "salary": 4700,
+     "much": "+12.6 DK without Melton"
+    }
+   ],
+   "time": "12:42 PM",
+   "size": 23.5
+  },
+  {
+   "key": "Draymond Green",
+   "team": "GSW",
+   "head": "Draymond Green OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "De'Anthony Melton",
+     "salary": 5400,
+     "much": "+15.4 DK without him (3 games)"
+    },
+    {
+     "player": "Yaxel Lendeborg",
+     "salary": 8100,
+     "much": "+12.0 DK without him (4 games)"
+    }
+   ],
+   "time": "12:42 PM",
+   "size": 21.3
+  },
+  {
+   "key": "Deandre Ayton",
+   "team": "WAS",
+   "head": "Deandre Ayton QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Anthony Davis",
+     "salary": 9200,
+     "much": "+14.8 DK without him (2 games)"
+    },
+    {
+     "player": "Trae Young",
+     "salary": 7100,
+     "much": "+10.6 DK without him (2 games)"
+    }
+   ],
+   "time": "12:42 PM",
+   "size": 4.9
+  }
+ ],
  "sits": [
   {
    "team": "MIN",
@@ -287,7 +377,7 @@
     {
      "player": "Joan Beringer",
      "min": 24.7,
-     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 10:45 AM).",
+     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 11:45 AM).",
      "new": true
     }
    ],
@@ -329,6 +419,54 @@
     "Anthony Edwards",
     "LaMelo Ball",
     "Joan Beringer"
+   ]
+  },
+  {
+   "team": "GSW",
+   "outs": [
+    {
+     "player": "Draymond Green",
+     "min": 25.3,
+     "note": "Draymond Green was moved from questionable to out for tonight on the NBA's 12:30 PM injury report. He had averaged 26 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 25.3,
+   "benefits": [
+    {
+     "player": "De'Anthony Melton",
+     "salary": 5400,
+     "why": "started 2 of 3",
+     "much": "+15.4 DK without him (3 games)",
+     "score": 15.4,
+     "min": 23.7,
+     "dk": 23.7,
+     "avg": 23.5
+    },
+    {
+     "player": "Yaxel Lendeborg",
+     "salary": 8100,
+     "why": "about 34 minutes either way, but more DK per minute without him",
+     "much": "+12.0 DK without him (4 games)",
+     "score": 12.0,
+     "min": 32.4,
+     "dk": 37.2,
+     "avg": 37.3
+    },
+    {
+     "player": "Brandon Williams",
+     "salary": 3900,
+     "why": "22 minutes, up from 14",
+     "much": "+11.1 DK without him (3 games)",
+     "score": 11.1,
+     "min": 16.1,
+     "dk": 18.4,
+     "avg": 18.9
+    }
+   ],
+   "split_of": [
+    "Draymond Green"
    ]
   },
   {
@@ -517,61 +655,6 @@
     "Dean Wade",
     "Jaylen Brown"
    ]
-  },
-  {
-   "team": "UTA",
-   "outs": [
-    {
-     "player": "Jaren Jackson Jr.",
-     "min": 25.3,
-     "note": "Jackson has not played since 10/26 and he did not play on 12/10. The show said he was taking part in parts of practice as of Tuesday 12/8 and guessed he returns in about two weeks or less.",
-     "new": false
-    },
-    {
-     "player": "Josh Green",
-     "min": 18.7,
-     "note": "Green left the 12/1 game after 3 minutes and has not played since. The show said it is a bad ankle injury and guessed he misses another one to two weeks.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 44.0,
-   "benefits": [
-    {
-     "player": "Jaxson Hayes",
-     "salary": 4800,
-     "why": "26 bench minutes (12/10)",
-     "much": "+13.2 DK without them (3 games)",
-     "score": 13.2,
-     "min": 19.8,
-     "dk": 19.5,
-     "avg": 24.1
-    },
-    {
-     "player": "Isaiah Collier",
-     "salary": 3000,
-     "why": "about 18 minutes either way, but more DK per minute without them",
-     "much": "+8.1 DK without them (1 game)",
-     "score": 8.1,
-     "min": 14.1,
-     "dk": 14.7,
-     "avg": 16.8
-    },
-    {
-     "player": "Brice Sensabaugh",
-     "salary": 5500,
-     "why": "started 2 of 3",
-     "much": "+6.0 DK without them (3 games)",
-     "score": 6.0,
-     "min": 22.1,
-     "dk": 22.1,
-     "avg": 20.7
-    }
-   ],
-   "split_of": [
-    "Jaren Jackson Jr.",
-    "Josh Green"
-   ]
   }
  ],
  "hot": [
@@ -670,44 +753,44 @@
   {
    "player": "Khaman Maluach",
    "team": "PHX",
-   "own": 37.5,
+   "own": 37.6,
    "dk": 26.3,
    "salary": 4000
   },
   {
    "player": "Coby White",
    "team": "CHA",
-   "own": 27.2,
+   "own": 27.7,
    "dk": 31.9,
    "salary": 6400
   },
   {
-   "player": "Moussa Diabate",
-   "team": "CHA",
-   "own": 25.5,
-   "dk": 28.7,
-   "salary": 5500
-  },
-  {
    "player": "Andrew Wiggins",
    "team": "MIA",
-   "own": 25.5,
+   "own": 26.9,
    "dk": 20.2,
    "salary": 3600
+  },
+  {
+   "player": "Moussa Diabate",
+   "team": "CHA",
+   "own": 25.6,
+   "dk": 28.7,
+   "salary": 5500
   }
  ],
  "leverage": [
   {
    "player": "Anthony Black",
    "team": "ORL",
-   "own": 1.3,
+   "own": 0.9,
    "dk": 30.7,
    "salary": 5400
   },
   {
    "player": "Nah'Shon Hyland",
    "team": "MIN",
-   "own": 6.6,
+   "own": 6.1,
    "dk": 31.8,
    "salary": 5900
   },
@@ -788,10 +871,66 @@
   ]
  },
  "injuries": {
-  "report": "11:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_11_45AM.pdf",
+  "report": "12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
   "pending": [],
   "rows": [
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 6.5,
+     "min": 10,
+     "opp": "MIA",
+     "ha": "@",
+     "res": "L",
+     "score": "123-121"
+    },
+    "game": "CHA at WAS",
+    "time": "2026-12-13T00:00Z",
+    "team": "WAS",
+    "player": "Deandre Ayton",
+    "status": "Questionable",
+    "reason": "Illness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "12:42 PM",
+    "salary": 3000,
+    "min": 13.7,
+    "benefits": [
+     {
+      "player": "Anthony Davis",
+      "salary": 9200,
+      "why": "about 36 minutes either way, but more DK per minute without him",
+      "much": "+14.8 DK without him (2 games)",
+      "score": 14.8,
+      "min": 34.3,
+      "dk": 46.5,
+      "avg": 48.1
+     },
+     {
+      "player": "Trae Young",
+      "salary": 7100,
+      "why": "about 34 minutes either way, but more DK per minute without him",
+      "much": "+10.6 DK without him (2 games)",
+      "score": 10.6,
+      "min": 32.0,
+      "dk": 34.8,
+      "avg": 37.9
+     },
+     {
+      "player": "Will Riley",
+      "salary": 3600,
+      "why": "18 minutes, up from 9",
+      "much": "+10.4 DK without him (2 games)",
+      "score": 10.4,
+      "min": 13.1,
+      "dk": 8.4,
+      "avg": 6.1
+     }
+    ],
+    "estimate": false
+   },
    {
     "last": {
      "date": "2026-11-28",
@@ -856,23 +995,33 @@
     "time": "2026-12-13T01:00Z",
     "team": "GSW",
     "player": "Draymond Green",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "12:42 PM",
     "salary": 4900,
     "min": 25.3,
     "benefits": [
+     {
+      "player": "De'Anthony Melton",
+      "salary": 5400,
+      "why": "started 2 of 3",
+      "much": "+15.4 DK without him (3 games)",
+      "score": 15.4,
+      "min": 23.7,
+      "dk": 23.7,
+      "avg": 23.5
+     },
      {
       "player": "Yaxel Lendeborg",
       "salary": 8100,
       "why": "about 34 minutes either way, but more DK per minute without him",
       "much": "+12.0 DK without him (4 games)",
       "score": 12.0,
-      "min": 30.3,
-      "dk": 34.7,
+      "min": 32.4,
+      "dk": 37.2,
       "avg": 37.3
      },
      {
@@ -881,65 +1030,9 @@
       "why": "22 minutes, up from 14",
       "much": "+11.1 DK without him (3 games)",
       "score": 11.1,
-      "min": 14.9,
-      "dk": 17.1,
+      "min": 16.1,
+      "dk": 18.4,
       "avg": 18.9
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-07",
-     "dk": 21.8,
-     "min": 22,
-     "opp": "NOP",
-     "ha": "@",
-     "res": "W",
-     "score": "120-119"
-    },
-    "game": "GSW at CLE",
-    "time": "2026-12-13T01:00Z",
-    "team": "GSW",
-    "player": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 5400,
-    "min": 25.3,
-    "benefits": [
-     {
-      "player": "Brandin Podziemski",
-      "salary": 6700,
-      "why": "about 33 minutes either way, but more DK per minute without him",
-      "much": "+13.8 DK without him (1 game)",
-      "score": 13.8,
-      "min": 31.3,
-      "dk": 29.3,
-      "avg": 31.6
-     },
-     {
-      "player": "Gui Santos",
-      "salary": 4700,
-      "why": "started that game",
-      "much": "+12.6 DK without him (1 game)",
-      "score": 12.6,
-      "min": 22.2,
-      "dk": 20.0,
-      "avg": 17.8
-     },
-     {
-      "player": "Yaxel Lendeborg",
-      "salary": 8100,
-      "why": "about 33 minutes either way, but more DK per minute without him",
-      "much": "+12.0 DK without him (1 game)",
-      "score": 12.0,
-      "min": 30.3,
-      "dk": 34.7,
-      "avg": 37.3
      }
     ],
     "estimate": false
@@ -1028,9 +1121,9 @@
       "salary": 3400,
       "why": "subs in for him 18 of 92 times",
       "much": "about +3.5 DK",
-      "score": 3.47355613238157,
-      "min": 13.4,
-      "dk": 11.7,
+      "score": 3.4868286445012786,
+      "min": 17.0,
+      "dk": 14.9,
       "avg": 15.1
      }
     ],
@@ -1058,6 +1151,31 @@
     "changed_at": "",
     "salary": 3000,
     "min": 4.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-07",
+     "dk": 21.8,
+     "min": 22,
+     "opp": "NOP",
+     "ha": "@",
+     "res": "W",
+     "score": "120-119"
+    },
+    "game": "GSW at CLE",
+    "time": "2026-12-13T01:00Z",
+    "team": "GSW",
+    "player": "De'Anthony Melton",
+    "status": "Probable",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "12:42 PM",
+    "salary": 5400,
+    "min": 25.3,
     "benefits": [],
     "estimate": false
    },
@@ -1586,7 +1704,7 @@
     "team": "PHI",
     "player": "Dean Wade",
     "status": "Out",
-    "reason": "Left Hamstring Injury",
+    "reason": "",
     "new": false,
     "was": "",
     "known": true,
