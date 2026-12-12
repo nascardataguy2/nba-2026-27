@@ -41,3 +41,5 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - Lineups: scripts/depth.py writes teams.json "depth" = {PG,SG,SF,PF,C: [{player, min, start}]}: starters fill the five rows by DraftKings position (from proj_history), bench in his first DK position by minutes, each player once. The site draws it like ESPN's depth chart, average minutes in parentheses.
 - 12/12: pipeline/trend_inputs.py now builds "teammates_out_in_those_games" from the box scores (regulars averaging 15+ minutes who did not play), and keeps role facts only when the named player really sat.
 - 12/12: early (box-score) projections now carry shot attempts, so Usg% shows before the daily baseline posts (it was blank for everyone every morning). Optimizer tab sits right after Projections.
+
+**Usg% never blank (12/12).** If tonight's projected box can't give a Usg% (an early added player with no shots, say), projections.py shows his season usage from data/proj_history/box (same formula, season totals). It updates through the day as the projected box fills in. Only a player with no games this season stays "–".
