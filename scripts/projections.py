@@ -327,6 +327,32 @@ def auto_storylines(day, doc):
             json.dump(srcs, fh, indent=1, ensure_ascii=False)
 
 
+def season_usage(day):
+    """{norm name: season Usg%} from data/proj_history/box/*.json before DAY."""
+    bd = os.path.join(D, "proj_history", "box")
+    acc = {}
+    try:
+        files = sorted(x for x in os.listdir(bd) if x.endswith(".json") and x[:10] < day)
+    except OSError:
+        return {}
+    for fn in files:
+        tm = {}
+        rows = load_json(os.path.join(bd, fn), [])
+        for b in rows:
+            if (b.get("min") or 0) > 0:
+                t = tm.setdefault((b.get("date"), b.get("team")), [0.0, 0.0])
+                t[0] += (b.get("fga") or 0) + 0.44 * (b.get("fta") or 0) + (b.get("to") or 0)
+                t[1] += b["min"]
+        for b in rows:
+            t = tm.get((b.get("date"), b.get("team")))
+            if not t or not (b.get("min") or 0) > 0 or t[0] <= 0:
+                continue
+            a = acc.setdefault(norm(b["player"]), [0.0, 0.0, 0.0])
+            a[0] += ((b.get("fga") or 0) + 0.44 * (b.get("fta") or 0) + (b.get("to") or 0)) * (t[1] / 5.0)
+            a[1] += b["min"] * t[0]
+    return {k: round(100.0 * a[0] / a[1], 1) for k, a in acc.items() if a[1] > 0}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
@@ -950,6 +976,14 @@ def main():
         t = tpl.get(r["team"])
         poss = r["fga"] + 0.44 * r["fta"] + r["to"]
         r["usg"] = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and not (r.get("added") and not r["fga"])) else None
+    # 12/12: a blank Usg% is never OK. When tonight's projected box can't give one, show his
+    # season usage from this season's box scores (same formula, season totals). It updates
+    # through the day as the projected box fills in.
+    if any(r["usg"] is None for r in rows):
+        su = season_usage(day)
+        for r in rows:
+            if r["usg"] is None:
+                r["usg"] = su.get(norm(r["player"]))
 
     pub = []
     # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).
