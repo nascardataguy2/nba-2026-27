@@ -702,6 +702,15 @@
   "src": "OMS-1211b"
  },
  {
+  "player": "Baylor Scheierman",
+  "team": "BOS",
+  "date": "2026-12-11",
+  "kind": "role",
+  "text": "Scheierman came off the bench for 28 minutes in Friday's Cup final, three times as many as starter Jordan Walsh, and closed the game for Boston. His 5 offensive rebounds were part of the 17 that Wembanyama said decided the game.",
+  "expires": null,
+  "src": "ESPN-1212"
+ },
+ {
   "player": "Ben Sheppard",
   "team": "IND",
   "date": "2026-10-28",
@@ -1982,24 +1991,6 @@
  {
   "player": "De'Aaron Fox",
   "team": "SAS",
-  "date": "2026-12-02",
-  "kind": "usage",
-  "text": "Fox played 33 minutes on 12/2 with Stephon Castle out, scoring 19 points. The show said Fox still did not take on a huge role even with Castle out, while Dylan Harper started and scored 31 in 30 minutes.",
-  "expires": null,
-  "src": "RW-1204"
- },
- {
-  "player": "De'Aaron Fox",
-  "team": "SAS",
-  "date": "2026-12-04",
-  "kind": "role",
-  "text": "Fox posted a triple-double with 19 points, 10 rebounds and 13 assists in 34 minutes in the win over Dallas on 12/4. The show said Fox is starting to feel more like himself, that his ball care lowers the turnover load for Harper and Castle, and that his lob chemistry with Wembanyama keeps growing.",
-  "expires": null,
-  "src": "YN-1208"
- },
- {
-  "player": "De'Aaron Fox",
-  "team": "SAS",
   "date": "2026-12-05",
   "kind": "stat",
   "text": "De'Aaron Fox scored only 2 points in 26 minutes on 11/29, but he has bounced back with 17, 19 and 19 points in 33 or 34 minutes in his three games since. The show called 11/29 his rock bottom and said it does not believe he stays a 30% shooter. Dylan Harper came off the bench on 11/27 and 11/29 after missing two games and has been back in the starting lineup with 31 points in each of his last two games.",
@@ -2023,6 +2014,15 @@
   "text": "The show said De'Aaron Fox has a 19.1% usage rate and is averaging 12.7 points, his lowest since his rookie year. The show said he is fourth in the pecking order behind Victor Wembanyama, Stephon Castle and Dylan Harper, and that he averaged only 10 points and 6 assists in three games when Harper missed time earlier.",
   "expires": null,
   "src": "RW-1210"
+ },
+ {
+  "player": "De'Aaron Fox",
+  "team": "SAS",
+  "date": "2026-12-11",
+  "kind": "role",
+  "text": "Fox started the Cup final on Friday but played only 20 minutes and never returned after the middle of the third quarter. San Antonio played the fourth quarter mostly with Wembanyama, Stephon Castle, Devin Vassell, Dylan Harper and Julian Champagnie, which fits his shrinking role in the offense.",
+  "expires": null,
+  "src": "ESPN-1212"
  },
  {
   "player": "De'Aaron Fox",
@@ -2632,9 +2632,9 @@
   "team": "SAS",
   "date": "2026-12-11",
   "kind": "injury",
-  "text": "Dylan Harper left early on 12/8 after only 8 minutes but started and played 32 minutes on 12/11. The show said he heals quickly, so he looks back in his normal role.",
+  "text": "Harper was questionable with a right ankle sprain but started Friday's Cup final, played 32 minutes and was on the floor at the finish, so the ankle did not limit him.",
   "expires": null,
-  "src": "OMS-1211b"
+  "src": "ESPN-1212"
  },
  {
   "player": "Dylan Harper",
@@ -3883,9 +3883,9 @@
   "team": "PHI",
   "date": "2026-12-12",
   "kind": "injury",
-  "text": "Brown has not played since 11/25 and is ruled out tonight. The show said that when he returns, usage in Philadelphia will be split among him, LeBron James, Joel Embiid, Tyrese Maxey and VJ Edgecombe, so each will have quieter nights.",
-  "expires": null,
-  "src": "OMS-1212"
+  "text": "Brown is ruled out against Orlando on Saturday, 12/12, his seventh straight missed game with a hamstring injury, even though he was a full participant in practice on Wednesday.",
+  "expires": "2026-12-12",
+  "src": "WEB-1212"
  },
  {
   "player": "Jaylen Wells",
@@ -4009,9 +4009,9 @@
   "team": "BOS",
   "date": "2026-12-11",
   "kind": "minutes",
-  "text": "Tatum has played 38, 37 and 37 minutes in his last three games, so Boston is not holding his minutes down. The show said his efficiency has not yet returned to his pre-injury level but should keep improving as the season goes on.",
+  "text": "Tatum played 41 minutes in Friday's Cup final and was named tournament MVP, his fourth straight game of 37 or more minutes. His shot is still off (5 of 21, 0 of 7 from three), but Boston leans on him as a rebounder and passer while it waits.",
   "expires": null,
-  "src": "SP-1211"
+  "src": "ESPN-1212"
  },
  {
   "player": "Jerami Grant",
@@ -4323,10 +4323,10 @@
   "player": "Jordan Poole",
   "team": "BKN",
   "date": "2026-12-11",
-  "kind": "role",
-  "text": "Jordan Poole goes to Brooklyn in the Trey Murphy III trade, and the show said it is not certain he will even be in the Nets' rotation. The show said Poole has averaged about 12 points in 20 minutes off the bench in New Orleans, and that if anyone loses minutes to him it could be Keon Ellis. The show also noted Brooklyn plays six games in nine nights starting Sunday, 12/13.",
+  "kind": "news",
+  "text": "Poole is set to make his Nets debut on Sunday, 12/13, against Boston after the trade from New Orleans.",
   "expires": null,
-  "src": "RW-1212"
+  "src": "WEB-1212"
  },
  {
   "player": "Jordan Walsh",
@@ -4342,9 +4342,9 @@
   "team": "BOS",
   "date": "2026-12-11",
   "kind": "role",
-  "text": "Walsh has kept a nominal starting spot for Boston but played only 13 minutes in his last game on 12/8. The show said his start does not come with a big role.",
+  "text": "Walsh kept his starting spot in Friday's Cup final but played only 9 minutes and did not return after the third quarter. Baylor Scheierman took the wing minutes instead and closed the game.",
   "expires": null,
-  "src": "SP-1211"
+  "src": "ESPN-1212"
  },
  {
   "player": "Josh Giddey",
@@ -4570,6 +4570,15 @@
   "text": "The show called Champagnie the clear pickup for the week of 12/14 because Dylan Harper is out with an ankle sprain and the Spurs play four games. The show warned that Tobias Harris, who has not played this season and is listed out with a left calf strain, could cut into Champagnie's role when he returns. Keldon Johnson is also out with a hamstring strain.",
   "expires": null,
   "src": "SE-1210d"
+ },
+ {
+  "player": "Julian Champagnie",
+  "team": "SAS",
+  "date": "2026-12-11",
+  "kind": "minutes",
+  "text": "With Keldon Johnson out for weeks with a right hamstring strain, Champagnie played 30 minutes off the bench in Friday's Cup final, more than starter De'Aaron Fox, including most of the fourth quarter.",
+  "expires": null,
+  "src": "ESPN-1212"
  },
  {
   "player": "Julius Randle",
@@ -5889,6 +5898,15 @@
   "player": "Mitchell Robinson",
   "team": "BOS",
   "date": "2026-12-11",
+  "kind": "minutes",
+  "text": "Robinson again outplayed starter Neemias Queta in minutes, 26 to 22, in Friday's Cup final, and the two split the center job down the stretch. Boston won the offensive glass 17 to 5, with Robinson and Queta grabbing 4 each.",
+  "expires": null,
+  "src": "ESPN-1212"
+ },
+ {
+  "player": "Mitchell Robinson",
+  "team": "BOS",
+  "date": "2026-12-11",
   "kind": "news",
   "text": "Mitchell Robinson missed Boston's first meeting with San Antonio, and foul trouble hurt Neemias Queta in that game. Robinson grabbed 15 rebounds in 21 minutes in the semifinal, but he said his cardio is not all the way back after an illness, which has kept him between 18 and 22 minutes.",
   "expires": null,
@@ -5947,6 +5965,15 @@
   "text": "The show said Moses Moody is a little ahead of Jimmy Butler in his recovery and is doing some practice work with the team. The Warriors said the next update will not come until January, and the show expects a February return.",
   "expires": "2027-01-05",
   "src": "LO-1211"
+ },
+ {
+  "player": "Mouhamed Gueye",
+  "team": "ATL",
+  "date": "2026-12-11",
+  "kind": "injury",
+  "text": "Gueye is still recovering from a left foot fracture and will be re-evaluated in about three to four weeks.",
+  "expires": null,
+  "src": "WEB-1212"
  },
  {
   "player": "Moussa Diabate",
@@ -6624,6 +6651,15 @@
   "src": "OMS-1209"
  },
  {
+  "player": "Paul George",
+  "team": "BOS",
+  "date": "2026-12-11",
+  "kind": "stat",
+  "text": "George broke out of a shooting slump in Friday's Cup final, leading Boston with 22 points in 37 minutes and hitting 4 of 9 threes after a 9-point game on 15 shots on 12/8. He was on the floor for the whole fourth quarter.",
+  "expires": null,
+  "src": "ESPN-1212"
+ },
+ {
   "player": "Paul Reed",
   "team": "DET",
   "date": "2026-12-02",
@@ -7292,11 +7328,11 @@
  {
   "player": "Spencer Jones",
   "team": "DEN",
-  "date": "2026-12-03",
+  "date": "2026-12-12",
   "kind": "injury",
-  "text": "Denver coach David Adelman said Spencer Jones will see a specialist for his left thumb sprain. Jones has not played since he left the 11/29 game at Toronto. The show said his absence helps Julian Strawther the most in deeper leagues.",
-  "expires": null,
-  "src": "SE-1204"
+  "text": "Spencer Jones is ruled out at Utah on Saturday, 12/12, with his left thumb sprain; he has not played since leaving the 11/29 game at Toronto.",
+  "expires": "2026-12-12",
+  "src": "NBA-INJ"
  },
  {
   "player": "Stephen Curry",
@@ -7713,6 +7749,15 @@
   "src": "OMS-1211"
  },
  {
+  "player": "Trey Murphy III",
+  "team": "BKN",
+  "date": "2026-12-11",
+  "kind": "news",
+  "text": "Murphy is set to make his Nets debut on Sunday, 12/13, against Boston after the trade from New Orleans.",
+  "expires": null,
+  "src": "WEB-1212"
+ },
+ {
   "player": "Tristan da Silva",
   "team": "ORL",
   "date": "2026-12-06",
@@ -7936,6 +7981,15 @@
   "text": "The show expects Wembanyama to play both games of San Antonio's 12/15 to 12/16 back-to-back because his minutes are already controlled. It noted the Spurs rested him once against Milwaukee and lost. He is questionable for 12/11 with a left knee contusion.",
   "expires": "2026-12-16",
   "src": "SE-1210d"
+ },
+ {
+  "player": "Victor Wembanyama",
+  "team": "SAS",
+  "date": "2026-12-11",
+  "kind": "minutes",
+  "text": "Wembanyama was questionable with a left knee contusion but played 39 minutes in Friday's NBA Cup final loss to Boston, well above his usual workload of about 31. The Cup final does not count in official stats, and San Antonio's next game is Sunday, 12/13, against the Clippers.",
+  "expires": null,
+  "src": "ESPN-1212"
  },
  {
   "player": "Vit Krejci",

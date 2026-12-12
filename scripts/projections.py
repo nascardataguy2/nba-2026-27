@@ -457,8 +457,8 @@ def main():
     for x in list(dff) + list(sl):
         known.setdefault(norm(x["player"]), fix_team(x.get("team") or ""))
     for k, op in list(official.items()):
-        if k in known:
-            continue
+        if k in known or k in ours:
+            continue  # 12/12: a real player of ours (Spencer Jones) must not be mapped onto a teammate (Tyus Jones)
         t = fix_team(op.get("team") or "")
         c = [n2 for n2, t2 in known.items() if t2 == t and n2.split()[-1:] == k.split()[-1:]]
         if len(c) == 1:
