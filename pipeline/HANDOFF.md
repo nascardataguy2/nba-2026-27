@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x500 (Splash Play 12/11), last cfg137, last K145. Next: x501, cfg138, K146.
+- Last transcript x508 (12/12 bundle), last cfg138, last K146. Next: x509, cfg139, K147.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
@@ -39,4 +39,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 ## Tabs (12/11)
 - Games tab is now "Rotations", Research is "Season", Teams is "Lineups", and Rankings was removed (the Season tab covers the same numbers). Tab ids (data-v) are unchanged.
 - Lineups: scripts/depth.py writes teams.json "depth" = {PG,SG,SF,PF,C: [{player, min, start}]}: starters fill the five rows by DraftKings position (from proj_history), bench in his first DK position by minutes, each player once. The site draws it like ESPN's depth chart, average minutes in parentheses.
-
+- 12/12: pipeline/trend_inputs.py now builds "teammates_out_in_those_games" from the box scores (regulars averaging 15+ minutes who did not play), and keeps role facts only when the named player really sat.
