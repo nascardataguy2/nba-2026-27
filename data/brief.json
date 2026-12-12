@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "8:40 AM ET",
+ "updated": "8:53 AM ET",
  "games": 6,
  "pending": [],
  "first_report": "1:02 AM",
@@ -104,16 +104,21 @@
      ]
     },
     "CLE": {
-     "out": [],
+     "out": [
+      {
+       "player": "Meleek Thomas",
+       "min": 22.0
+      }
+     ],
      "q": [
       {
        "player": "Meleek Thomas",
-       "min": 18.3
+       "min": 18.1
       }
      ]
     }
    },
-   "key": "Donovan Mitchell has the top projection in this game at 38.7 DK points."
+   "key": "Donovan Mitchell has the top projection in this game at 37.9 DK points."
   },
   {
    "away": "NYK",
@@ -178,12 +183,16 @@
       {
        "player": "LaMelo Ball",
        "min": 30.3
+      },
+      {
+       "player": "Joan Beringer",
+       "min": 24.7
       }
      ],
      "q": [
       {
        "player": "Joan Beringer",
-       "min": 21.7
+       "min": 21.6
       }
      ]
     },
@@ -197,7 +206,7 @@
      "q": []
     }
    },
-   "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Zyon Pullin and Trey Lyles should play more than usual."
+   "key": "Anthony Edwards and LaMelo Ball are out, so Zyon Pullin and Trey Lyles and Rudy Gobert should play more than usual."
   },
   {
    "away": "DEN",
@@ -255,6 +264,68 @@
  ],
  "chg": [],
  "sits": [
+  {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "The show said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "Ball is ruled out for Minnesota on 12/12 at Phoenix with a left ankle sprain, and he has not played since 11/25. The show said Bones Hyland and Rudy Gobert are in good spots in that game.",
+     "new": false
+    },
+    {
+     "player": "Joan Beringer",
+     "min": 24.7,
+     "note": "Listed out. Questionable: Left Knee Soreness (NBA injury report, 08:30 AM).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 89.0,
+   "benefits": [
+    {
+     "player": "Zyon Pullin",
+     "salary": 3500,
+     "why": "17 minutes, up from 8",
+     "much": "+14.2 DK without them (1 game)",
+     "score": 14.2,
+     "min": 9.6,
+     "dk": 9.0,
+     "avg": 7.9
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4300,
+     "why": "23 minutes off bench (12/10)",
+     "much": "+9.5 DK without them (1 game)",
+     "score": 9.5,
+     "min": 23.8,
+     "dk": 20.3,
+     "avg": 16.6
+    },
+    {
+     "player": "Rudy Gobert",
+     "salary": 6200,
+     "why": "36 minutes, up from 30",
+     "much": "+6.8 DK without them (1 game)",
+     "score": 6.8,
+     "min": 32.9,
+     "dk": 31.3,
+     "avg": 27.2
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball",
+    "Joan Beringer"
+   ]
+  },
   {
    "team": "MIA",
    "outs": [
@@ -386,61 +457,6 @@
     }
    ],
    "split_of": []
-  },
-  {
-   "team": "MIN",
-   "outs": [
-    {
-     "player": "Anthony Edwards",
-     "min": 34.0,
-     "note": "The show said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
-     "new": false
-    },
-    {
-     "player": "LaMelo Ball",
-     "min": 30.3,
-     "note": "Ball is ruled out for Minnesota on 12/12 at Phoenix with a left ankle sprain, and he has not played since 11/25. The show said Bones Hyland and Rudy Gobert are in good spots in that game.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 64.3,
-   "benefits": [
-    {
-     "player": "Nah'Shon Hyland",
-     "salary": 5900,
-     "why": "25 minutes, up from 14",
-     "much": "+14.7 DK without them (6 games)",
-     "score": 14.7,
-     "min": 24.8,
-     "dk": 32.6,
-     "avg": 22.0
-    },
-    {
-     "player": "Zyon Pullin",
-     "salary": 3500,
-     "why": "13 minutes, up from 3",
-     "much": "+7.2 DK without them (6 games)",
-     "score": 7.2,
-     "min": 6.8,
-     "dk": 6.3,
-     "avg": 7.9
-    },
-    {
-     "player": "Trey Lyles",
-     "salary": 4300,
-     "why": "24 minutes, up from 19",
-     "much": "+6.8 DK without them (6 games)",
-     "score": 6.8,
-     "min": 24.3,
-     "dk": 20.8,
-     "avg": 16.6
-    }
-   ],
-   "split_of": [
-    "Anthony Edwards",
-    "LaMelo Ball"
-   ]
   },
   {
    "team": "PHI",
@@ -649,53 +665,53 @@
   {
    "player": "Khaman Maluach",
    "team": "PHX",
-   "own": 31.1,
+   "own": 32.5,
    "dk": 26.3,
    "salary": 4000
   },
   {
    "player": "Anthony Black",
    "team": "ORL",
-   "own": 25.8,
+   "own": 26.6,
    "dk": 30.7,
    "salary": 5400
   },
   {
    "player": "Goga Bitadze",
    "team": "ORL",
-   "own": 23.6,
+   "own": 25.4,
    "dk": 19.1,
    "salary": 4200
   },
   {
-   "player": "Keyonte George",
-   "team": "UTA",
-   "own": 23.3,
-   "dk": 31.5,
-   "salary": 7800
+   "player": "Jarrett Allen",
+   "team": "CLE",
+   "own": 23.5,
+   "dk": 27.3,
+   "salary": 6200
   }
  ],
  "leverage": [
   {
    "player": "Dillon Brooks",
    "team": "PHX",
-   "own": 6.1,
+   "own": 7.5,
    "dk": 31.2,
    "salary": 5400
   },
   {
    "player": "Karl-Anthony Towns",
    "team": "NYK",
-   "own": 9.4,
+   "own": 7.3,
    "dk": 47.9,
    "salary": 9000
   },
   {
-   "player": "Christian Braun",
-   "team": "DEN",
-   "own": 9.8,
-   "dk": 28.7,
-   "salary": 5600
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "own": 8.6,
+   "dk": 35.2,
+   "salary": 6800
   }
  ],
  "last": {
@@ -767,8 +783,8 @@
   ]
  },
  "injuries": {
-  "report": "08:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30AM.pdf",
+  "report": "08:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_45AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -951,29 +967,29 @@
       "salary": 8600,
       "why": "plays his position (G), 30 minutes tonight",
       "much": "about +5.9 DK",
-      "score": 5.933101045296168,
-      "min": 30.5,
-      "dk": 38.7,
+      "score": 5.867698803659395,
+      "min": 29.8,
+      "dk": 37.9,
       "avg": 42.4
      },
      {
       "player": "James Harden",
       "salary": 7400,
-      "why": "plays his position (G), 29 minutes tonight",
+      "why": "plays his position (G), 28 minutes tonight",
       "much": "about +4.8 DK",
-      "score": 4.813937282229964,
-      "min": 28.7,
-      "dk": 31.4,
+      "score": 4.783954961294862,
+      "min": 28.2,
+      "dk": 30.9,
       "avg": 36.3
      },
      {
       "player": "Peyton Watson",
       "salary": 5300,
-      "why": "plays his position (G), 25 minutes tonight",
-      "much": "about +3.4 DK",
-      "score": 3.4188153310104528,
-      "min": 25.1,
-      "dk": 22.3,
+      "why": "plays his position (G), 24 minutes tonight",
+      "much": "about +3.3 DK",
+      "score": 3.2667135819845186,
+      "min": 23.8,
+      "dk": 21.1,
       "avg": 24.8
      }
     ],
@@ -1283,8 +1299,8 @@
       "why": "17 minutes, up from 8",
       "much": "+14.2 DK without him (1 game)",
       "score": 14.2,
-      "min": 6.8,
-      "dk": 6.3,
+      "min": 9.6,
+      "dk": 9.0,
       "avg": 7.9
      },
      {
@@ -1293,8 +1309,8 @@
       "why": "23 minutes off bench (12/10)",
       "much": "+9.5 DK without him (1 game)",
       "score": 9.5,
-      "min": 24.3,
-      "dk": 20.8,
+      "min": 23.8,
+      "dk": 20.3,
       "avg": 16.6
      },
      {
@@ -1303,8 +1319,8 @@
       "why": "36 minutes, up from 30",
       "much": "+6.8 DK without him (1 game)",
       "score": 6.8,
-      "min": 31.7,
-      "dk": 30.2,
+      "min": 32.9,
+      "dk": 31.3,
       "avg": 27.2
      }
     ],
@@ -1339,8 +1355,8 @@
       "why": "27 minutes, up from 21",
       "much": "+6.8 DK without him (13 games)",
       "score": 6.8,
-      "min": 29.9,
-      "dk": 28.4,
+      "min": 28.5,
+      "dk": 27.1,
       "avg": 23.0
      },
      {
@@ -1349,8 +1365,8 @@
       "why": "11 minutes, up from 4",
       "much": "+6.6 DK without him (8 games)",
       "score": 6.6,
-      "min": 6.8,
-      "dk": 6.3,
+      "min": 9.6,
+      "dk": 9.0,
       "avg": 7.9
      }
     ],
@@ -1691,8 +1707,8 @@
       "why": "19 minutes, up from 8",
       "much": "+16.5 DK without him (21 games)",
       "score": 16.5,
-      "min": 24.8,
-      "dk": 32.6,
+      "min": 24.2,
+      "dk": 31.8,
       "avg": 22.0
      },
      {
@@ -1701,8 +1717,8 @@
       "why": "started 21 of 21",
       "much": "+8.6 DK without him (21 games)",
       "score": 8.6,
-      "min": 33.8,
-      "dk": 34.1,
+      "min": 32.8,
+      "dk": 33.1,
       "avg": 31.9
      },
      {
@@ -1711,8 +1727,8 @@
       "why": "22 minutes, up from 14",
       "much": "+6.7 DK without him (21 games)",
       "score": 6.7,
-      "min": 24.3,
-      "dk": 20.8,
+      "min": 23.8,
+      "dk": 20.3,
       "avg": 16.6
      }
     ],
@@ -1747,8 +1763,8 @@
       "why": "25 minutes, up from 14",
       "much": "+14.7 DK without him (6 games)",
       "score": 14.7,
-      "min": 24.8,
-      "dk": 32.6,
+      "min": 24.2,
+      "dk": 31.8,
       "avg": 22.0
      },
      {
@@ -1757,8 +1773,8 @@
       "why": "13 minutes, up from 3",
       "much": "+7.2 DK without him (6 games)",
       "score": 7.2,
-      "min": 6.8,
-      "dk": 6.3,
+      "min": 9.6,
+      "dk": 9.0,
       "avg": 7.9
      },
      {
@@ -1767,8 +1783,8 @@
       "why": "24 minutes, up from 19",
       "much": "+6.8 DK without him (6 games)",
       "score": 6.8,
-      "min": 24.3,
-      "dk": 20.8,
+      "min": 23.8,
+      "dk": 20.3,
       "avg": 16.6
      }
     ],
