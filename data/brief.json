@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "updated": "7:17 PM ET",
+ "updated": "7:32 PM ET",
  "games": 1,
  "pending": [],
  "first_report": "1:03 AM",
@@ -30,16 +30,7 @@
        "min": 16.0
       }
      ],
-     "q": [
-      {
-       "player": "Victor Wembanyama",
-       "min": 32.0
-      },
-      {
-       "player": "Dylan Harper",
-       "min": 30.4
-      }
-     ]
+     "q": []
     },
     "BOS": {
      "out": [],
@@ -49,8 +40,47 @@
    "key": "Keldon Johnson and Luke Kornet are out, so Devin Vassell and Harrison Barnes and Carter Bryant should play more than usual."
   }
  ],
- "changed": [],
- "chg": [],
+ "changed": [
+  {
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "-",
+   "time": "7:32 PM"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "-",
+   "time": "7:32 PM"
+  }
+ ],
+ "chg": [
+  {
+   "key": "SAS",
+   "team": "SAS",
+   "head": "Wembanyama, Harper CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Stephon Castle",
+     "salary": 9400,
+     "much": "+23.4 DK without Wembanyama"
+    },
+    {
+     "player": "Julian Champagnie",
+     "salary": 6000,
+     "much": "+19.1 DK without Wembanyama"
+    }
+   ],
+   "time": "7:32 PM",
+   "size": 95.9
+  }
+ ],
  "sits": [
   {
    "team": "SAS",
@@ -263,8 +293,8 @@
   "injuries": []
  },
  "injuries": {
-  "report": "07:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_15PM.pdf",
+  "report": "07:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -291,34 +321,14 @@
     "min": 18.3,
     "benefits": [
      {
-      "player": "Julian Champagnie",
-      "salary": 6000,
-      "why": "projected 30 minutes tonight",
-      "much": "+7.0 DK projected vs. last 3",
-      "score": 7.0,
-      "min": 30.5,
-      "dk": 25.5,
-      "avg": 22.9
-     },
-     {
-      "player": "Harrison Barnes",
-      "salary": 1200,
-      "why": "projected 20 minutes tonight, up from 9",
-      "much": "+4.9 DK projected vs. last 3",
-      "score": 4.883333333333334,
-      "min": 19.8,
-      "dk": 12.3,
-      "avg": 8.3
-     },
-     {
-      "player": "Carter Bryant",
-      "salary": 2400,
-      "why": "projected 18 minutes tonight",
-      "much": "+3.8 DK projected vs. last 3",
-      "score": 3.783333333333333,
-      "min": 17.5,
-      "dk": 12.2,
-      "avg": 9.1
+      "player": "Dylan Harper",
+      "salary": 8000,
+      "why": "subs in for him 20 of 90 times",
+      "much": "+3.5 DK projected vs. last 3",
+      "score": 3.533333333333335,
+      "min": 30.4,
+      "dk": 33.2,
+      "avg": 33.0
      }
     ],
     "estimate": false
@@ -337,46 +347,15 @@
     "time": "2026-12-12T01:00Z",
     "team": "SAS",
     "player": "Victor Wembanyama",
-    "status": "Questionable",
-    "reason": "Left Knee Contusion",
+    "status": "Available",
+    "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:32 PM",
     "salary": 13000,
     "min": 35.3,
-    "benefits": [
-     {
-      "player": "Stephon Castle",
-      "salary": 9400,
-      "why": "36 minutes, up from 30",
-      "much": "+23.4 DK without him (2 games)",
-      "score": 23.4,
-      "min": 28.1,
-      "dk": 33.9,
-      "avg": 37.4
-     },
-     {
-      "player": "Julian Champagnie",
-      "salary": 6000,
-      "why": "started 2 of 2",
-      "much": "+19.1 DK without him (2 games)",
-      "score": 19.1,
-      "min": 30.5,
-      "dk": 25.5,
-      "avg": 22.9
-     },
-     {
-      "player": "Devin Vassell",
-      "salary": 7000,
-      "why": "35 minutes, up from 31",
-      "much": "+17.0 DK without him (2 games)",
-      "score": 17.0,
-      "min": 27.4,
-      "dk": 23.5,
-      "avg": 26.4
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -393,46 +372,15 @@
     "time": "2026-12-12T01:00Z",
     "team": "SAS",
     "player": "Dylan Harper",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
+    "status": "Available",
+    "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:32 PM",
     "salary": 8000,
     "min": 24.7,
-    "benefits": [
-     {
-      "player": "Stephon Castle",
-      "salary": 9400,
-      "why": "34 minutes, up from 30",
-      "much": "+14.5 DK without him (5 games)",
-      "score": 14.5,
-      "min": 28.1,
-      "dk": 33.9,
-      "avg": 37.4
-     },
-     {
-      "player": "Devin Vassell",
-      "salary": 7000,
-      "why": "about 33 minutes either way, but more DK per minute without him",
-      "much": "+9.5 DK without him (5 games)",
-      "score": 9.5,
-      "min": 27.4,
-      "dk": 23.5,
-      "avg": 26.4
-     },
-     {
-      "player": "Julian Champagnie",
-      "salary": 6000,
-      "why": "started 5 of 5",
-      "much": "+9.2 DK without him (5 games)",
-      "score": 9.2,
-      "min": 30.5,
-      "dk": 25.5,
-      "avg": 22.9
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
