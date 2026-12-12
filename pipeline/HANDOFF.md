@@ -43,3 +43,5 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - 12/12: early (box-score) projections now carry shot attempts, so Usg% shows before the daily baseline posts (it was blank for everyone every morning). Optimizer tab sits right after Projections.
 
 **Usg% never blank (12/12).** If tonight's projected box can't give a Usg% (an early added player with no shots, say), projections.py shows his season usage from data/proj_history/box (same formula, season totals). It updates through the day as the projected box fills in. Next steps back: last season's USG% (data/stats/bbref-2025-26-advanced.csv), then tonight's projected box if he has any shots. Only a player with none of those (an NBA debut with no projected shots) could show "–".
+
+**Optimizer games (12/12).** Every game starts in. Clicking a game tile takes it out (faded, "Out"); clicking again puts it back; "Use all games" resets. At least one game must stay in. Sim lineups with a player from a game taken out are skipped.

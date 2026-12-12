@@ -1200,10 +1200,10 @@
   function oMainOnly(){ return !!(PJ && PJ.players.some(function(p){ return p.dkid; })); }
   var OGSEL = {};
   function oMain(p){ return !oMainOnly() || (!!p.dkid && (p.slate || 'main') === OSLATE); }
-  // Optimizer game picker: when games are picked, only their players are in the pool.
+  // Optimizer game picker (12/12): every game is in; clicking a game takes it out (OGSEL holds
+  // the games taken out), and clicking it again puts it back.
   function oPicked(p){
-    var ks = Object.keys(OGSEL);
-    return !ks.length || ks.some(function(x){ var gg = x.split('|'); return p.team === gg[0] || p.team === gg[1]; });
+    return !Object.keys(OGSEL).some(function(x){ var gg = x.split('|'); return p.team === gg[0] || p.team === gg[1]; });
   }
   function oGames(){
     if (!PJ) return [];
@@ -1395,8 +1395,8 @@
     if (ogEl){
       var nog = Object.keys(OGSEL).length;
       ogEl.innerHTML = '<div class="games">' + og.map(function(g){ var key = g.away + '|' + g.home;
-        return '<div class="gm gm-pick' + (OGSEL[key] ? ' on' : '') + '" data-og="' + key + '" role="button" tabindex="0"><div class="gm-t">' + tm(g.away, true) + b2bTag(g.away) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + b2bTag(g.home) + '<span class="gm-time">' + esc(gameTime(g.time)) + '</span></div><div class="gm-l">Total ' + n1(g.ou) + '</div></div>'; }).join('') + '</div>' +
-        '<p class="count">' + (nog ? 'Building from ' + nog + (nog === 1 ? ' game' : ' games') + ' \u00b7 <a href="#" data-ogclr="1">Use all games</a>' : 'Click games to build from only those games.') + '</p>';
+        return '<div class="gm gm-pick' + (OGSEL[key] ? ' off' : '') + '" data-og="' + key + '" role="button" tabindex="0" title="' + (OGSEL[key] ? 'Click to put this game back' : 'Click to take this game out') + '"><div class="gm-t">' + tm(g.away, true) + b2bTag(g.away) + ' <span class="gm-at">at</span> ' + tm(g.home, true) + b2bTag(g.home) + '<span class="gm-time">' + (OGSEL[key] ? 'Out' : esc(gameTime(g.time))) + '</span></div><div class="gm-l">Total ' + n1(g.ou) + '</div></div>'; }).join('') + '</div>' +
+        '<p class="count">' + (nog ? 'Building from ' + (og.length - nog) + ' of ' + og.length + ' games \u00b7 <a href="#" data-ogclr="1">Use all games</a>' : 'Building from all ' + og.length + ' games. Click a game to take it out.') + '</p>';
     }
     var hasLate = PJ.players.some(function(p){ return p.slate === 'late' && p.dkid; });
     var ss = $('r4p-oslate');
@@ -1983,7 +1983,12 @@
     else if (t.hasAttribute('data-pg')){ var k = t.getAttribute('data-pg'); if (PGSEL[k]) delete PGSEL[k]; else PGSEL[k] = 1; }
     if (t.hasAttribute('data-pg') || t.hasAttribute('data-pgclr')){ projGames(); proj(); return; }
     if (t.hasAttribute('data-ogclr')) OGSEL = {};
-    else { var o = t.getAttribute('data-og'); if (OGSEL[o]) delete OGSEL[o]; else OGSEL[o] = 1; }
+    else {
+      var o = t.getAttribute('data-og');
+      if (OGSEL[o]) delete OGSEL[o];
+      else if (Object.keys(OGSEL).length + 1 >= oGames().length){ oMsg('Keep at least one game in.'); return; }
+      else OGSEL[o] = 1;
+    }
     OLINES = []; optLines(); optPool();
   });
   $('r4p-oss').addEventListener('click', optStars);
