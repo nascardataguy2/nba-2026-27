@@ -440,13 +440,13 @@
  },
  {
   "team": "BOS",
-  "starters": "Jayson Tatum (35), Paul George (31), Derrick White (30), Neemias Queta (24), Jordan Walsh (14)",
-  "bench": "Mitchell Robinson (19), Baylor Scheierman (19), Sam Hauser (20), Hugo Gonzalez (14)",
+  "starters": "Jayson Tatum (35), Derrick White (30), Jordan Walsh (14), Baylor Scheierman (19), Hugo Gonzalez (14)",
+  "bench": "Mitchell Robinson (19), Sam Hauser (20)",
   "backup_c": "Mitchell Robinson",
   "coach": "Joe Mazzulla",
   "notes": "Jaylen Brown is gone, and Paul George is the No. 2 option behind Tatum. Derrick White's team is unconfirmed. Boston has the most back-to-backs (16), including 3 in the fantasy playoffs.",
   "source": "LO-1018",
-  "out": "Payton Pritchard",
+  "out": "Neemias Queta, Paul George, Payton Pritchard",
   "depth_through": "2026-12-11",
   "games": 25,
   "depth": {
@@ -462,16 +462,6 @@
      "player": "Jordan Walsh",
      "min": 14,
      "start": true
-    },
-    {
-     "player": "Baylor Scheierman",
-     "min": 19,
-     "start": false
-    },
-    {
-     "player": "Hugo Gonzalez",
-     "min": 14,
-     "start": false
     }
    ],
    "SF": [
@@ -488,15 +478,15 @@
    ],
    "PF": [
     {
-     "player": "Paul George",
-     "min": 31,
+     "player": "Baylor Scheierman",
+     "min": 19,
      "start": true
     }
    ],
    "C": [
     {
-     "player": "Neemias Queta",
-     "min": 24,
+     "player": "Hugo Gonzalez",
+     "min": 14,
      "start": true
     },
     {
@@ -1344,12 +1334,12 @@
  {
   "team": "CHI",
   "starters": "Matas Buzelis (28), Isaac Okoro (25), Jalen Smith (25), Josh Giddey (29), Buddy Hield (20)",
-  "bench": "Tre Jones (20), Nic Claxton (21), Noa Essengue (13), Patrick Williams (20), Jordan Hawkins (14), Dailyn Swain (9), Leonard Miller (14)",
+  "bench": "Tre Jones (20), Nic Claxton (21), Noa Essengue (13), Patrick Williams (20), Jordan Hawkins (14), Dailyn Swain (9)",
   "backup_c": "Nic Claxton",
   "coach": "Tiago Splitter (new)",
   "notes": "Coby White and Ayo Dosunmu are gone, and Norman Powell, Nic Claxton, Buddy Hield and rookie Caleb Wilson arrived. Leonard Miller gets about 25 minutes if Buzelis or Wilson is hurt. Fantasy playoff weeks run 3-3-4 (March 28 end) and 3-4-4 (April 4 end). Chicago has 15 back-to-backs, and no one is hurt to start the season.",
   "source": "LO-1018",
-  "out": "Caleb Wilson, Jaylin Sellers, Norman Powell, Tobe Awaka",
+  "out": "Caleb Wilson, Jaylin Sellers, Leonard Miller, Norman Powell, Tobe Awaka",
   "depth_through": "2026-12-10",
   "games": 23,
   "depth": {
@@ -1415,11 +1405,6 @@
     {
      "player": "Nic Claxton",
      "min": 21,
-     "start": false
-    },
-    {
-     "player": "Leonard Miller",
-     "min": 14,
      "start": false
     }
    ]
@@ -1832,13 +1817,13 @@
  },
  {
   "team": "OKC",
-  "starters": "Shai Gilgeous-Alexander (34), Ajay Mitchell (29), Isaiah Hartenstein (27), Jared McCain (28), Alex Caruso (22)",
-  "bench": "Kenrich Williams (22), Aday Mara (23), Bennett Stirtz (19), Nique Clifford (15)",
+  "starters": "Shai Gilgeous-Alexander (34), Ajay Mitchell (29), Jared McCain (28), Alex Caruso (22), Kenrich Williams (22)",
+  "bench": "Aday Mara (23), Bennett Stirtz (19), Nique Clifford (15)",
   "backup_c": "Aday Mara",
   "coach": "",
   "notes": "OKC lost Aaron Wiggins, Isaiah Joe and Lu Dort this offseason. Sunday cost them Jalen Williams (lower left leg, taken off on a stretcher), Cason Wallace (left shoulder) and Jaylin Williams (right wrist); Ajay Mitchell had 18 points in 27 minutes off the bench.",
   "source": "LO-1019b",
-  "out": "Cason Wallace, Chet Holmgren, Jalen Williams, Josh Dix, Micah Peavy",
+  "out": "Cason Wallace, Chet Holmgren, Isaiah Hartenstein, Jalen Williams, Josh Dix, Micah Peavy",
   "depth_through": "2026-12-10",
   "games": 24,
   "depth": {
@@ -1868,14 +1853,9 @@
    ],
    "SF": [
     {
-     "player": "Ajay Mitchell",
-     "min": 29,
-     "start": true
-    },
-    {
      "player": "Kenrich Williams",
      "min": 22,
-     "start": false
+     "start": true
     }
    ],
    "PF": [
@@ -1892,8 +1872,8 @@
    ],
    "C": [
     {
-     "player": "Isaiah Hartenstein",
-     "min": 27,
+     "player": "Ajay Mitchell",
+     "min": 29,
      "start": true
     }
    ]
