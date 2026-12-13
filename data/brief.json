@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "6:33 PM ET",
+ "updated": "6:47 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "12:11 AM",
@@ -233,7 +233,7 @@
      "q": []
     }
    },
-   "key": "De'Aaron Fox and Dylan Harper are out, so Luke Kornet and Victor Wembanyama and Stephon Castle should play more than usual."
+   "key": "De'Aaron Fox and Dylan Harper are out, so Luke Kornet and Tarris Reed Jr. and Victor Wembanyama should play more than usual."
   },
   {
    "away": "NOP",
@@ -669,9 +669,19 @@
      "why": "started 1 of 2",
      "much": "+15.9 DK without them (2 games)",
      "score": 15.9,
-     "min": 29.0,
-     "dk": 24.3,
+     "min": 26.5,
+     "dk": 22.9,
      "avg": 11.7
+    },
+    {
+     "player": "Tarris Reed Jr.",
+     "salary": 3000,
+     "why": "15 minutes, up from 7",
+     "much": "+15.2 DK without them (1 game)",
+     "score": 15.2,
+     "min": 6.5,
+     "dk": 5.9,
+     "avg": 6.5
     },
     {
      "player": "Victor Wembanyama",
@@ -679,19 +689,9 @@
      "why": "35 minutes, up from 32",
      "much": "+14.1 DK without them (1 game)",
      "score": 14.1,
-     "min": 31.2,
-     "dk": 62.2,
+     "min": 30.0,
+     "dk": 61.4,
      "avg": 62.4
-    },
-    {
-     "player": "Stephon Castle",
-     "salary": 8100,
-     "why": "36 minutes, up from 31",
-     "much": "+12.7 DK without them (2 games)",
-     "score": 12.7,
-     "min": 37.0,
-     "dk": 45.5,
-     "avg": 37.1
     }
    ],
    "split_of": [
@@ -994,20 +994,20 @@
    "player": "Tobias Harris",
    "team": "SAS",
    "own": 7.5,
-   "dk": 36.6,
+   "dk": 37.6,
    "salary": 4300
   },
   {
    "player": "Luke Kornet",
    "team": "SAS",
-   "own": 1.1,
-   "dk": 24.3,
+   "own": 1.0,
+   "dk": 22.9,
    "salary": 3500
   },
   {
    "player": "Jalen Smith",
    "team": "CHI",
-   "own": 8.1,
+   "own": 9.6,
    "dk": 35.4,
    "salary": 6100
   }
@@ -1115,8 +1115,8 @@
   ]
  },
  "injuries": {
-  "report": "06:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_30PM.pdf",
+  "report": "06:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1556,13 +1556,23 @@
     "min": 28.7,
     "benefits": [
      {
+      "player": "Tarris Reed Jr.",
+      "salary": 3000,
+      "why": "15 minutes, up from 7",
+      "much": "+15.2 DK without him (1 game)",
+      "score": 15.2,
+      "min": 6.5,
+      "dk": 5.9,
+      "avg": 6.5
+     },
+     {
       "player": "Stephon Castle",
       "salary": 8100,
       "why": "35 minutes, up from 30",
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
-      "min": 37.0,
-      "dk": 45.5,
+      "min": 34.0,
+      "dk": 43.3,
       "avg": 37.1
      },
      {
@@ -1571,19 +1581,9 @@
       "why": "18 minutes, up from 15",
       "much": "+8.3 DK without him (3 games)",
       "score": 8.3,
-      "min": 29.0,
-      "dk": 24.3,
+      "min": 26.5,
+      "dk": 22.9,
       "avg": 11.7
-     },
-     {
-      "player": "Victor Wembanyama",
-      "salary": 12000,
-      "why": "35 minutes, up from 31",
-      "much": "+7.1 DK without him (2 games)",
-      "score": 7.1,
-      "min": 31.2,
-      "dk": 62.2,
-      "avg": 62.4
      }
     ],
     "estimate": false
@@ -1617,8 +1617,8 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+15.1 DK without him (3 games)",
       "score": 15.1,
-      "min": 31.2,
-      "dk": 62.2,
+      "min": 30.0,
+      "dk": 61.4,
       "avg": 62.4
      },
      {
@@ -1627,8 +1627,8 @@
       "why": "34 minutes, up from 30",
       "much": "+14.8 DK without him (5 games)",
       "score": 14.8,
-      "min": 37.0,
-      "dk": 45.5,
+      "min": 34.0,
+      "dk": 43.3,
       "avg": 37.1
      },
      {
@@ -1637,8 +1637,8 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+9.5 DK without him (5 games)",
       "score": 9.5,
-      "min": 34.5,
-      "dk": 30.7,
+      "min": 31.9,
+      "dk": 29.1,
       "avg": 26.4
      }
     ],
@@ -1709,7 +1709,7 @@
       "much": "+5.5 DK without him (2 games)",
       "score": 5.5,
       "min": 12.0,
-      "dk": 10.9,
+      "dk": 11.0,
       "avg": 12.7
      }
     ],
@@ -2445,10 +2445,10 @@
       "player": "Harrison Barnes",
       "salary": 3000,
       "why": "shows expect about 10 more minutes (12/10)",
-      "much": "+9.0 DK projected vs. last 3",
-      "score": 9.0,
-      "min": 22.4,
-      "dk": 14.0,
+      "much": "+8.3 DK projected vs. last 3",
+      "score": 8.3,
+      "min": 20.4,
+      "dk": 13.3,
       "avg": 8.0
      },
      {
@@ -2457,19 +2457,9 @@
       "why": "22 minutes, up from 13",
       "much": "+6.1 DK without him (1 game)",
       "score": 6.1,
-      "min": 17.5,
-      "dk": 12.6,
+      "min": 16.4,
+      "dk": 12.1,
       "avg": 9.3
-     },
-     {
-      "player": "Devin Vassell",
-      "salary": 5500,
-      "why": "shows expect keeps starting, about 10 shots a game (12/11)",
-      "much": "+3.9 DK projected vs. last 3",
-      "score": 3.9499999999999993,
-      "min": 34.5,
-      "dk": 30.7,
-      "avg": 26.4
      }
     ],
     "estimate": false
@@ -2496,7 +2486,7 @@
       "much": "+6.1 DK without him (5 games)",
       "score": 6.1,
       "min": 26.5,
-      "dk": 20.5,
+      "dk": 20.6,
       "avg": 22.3
      },
      {
@@ -2506,7 +2496,7 @@
       "much": "+5.9 DK without him (5 games)",
       "score": 5.9,
       "min": 24.5,
-      "dk": 25.1,
+      "dk": 25.2,
       "avg": 26.2
      }
     ],
