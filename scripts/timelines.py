@@ -285,7 +285,13 @@ def main():
     for day in days:
         path = os.path.join(GDIR, day + ".json")
         if not args.date and not args.since and os.path.exists(path):
-            continue  # already built; the hourly runs do not need to fetch it again
+            # Already built; refetch only when last night's box scores (results.py) have a
+            # team this file is missing, i.e. it was built before a late game ended (12/13:
+            # ATL at POR was left off 12/12 and never added).
+            have = {t for g in load_json(path, []) for t in (g.get("away"), g.get("home"))}
+            box = {b.get("team") for b in load_json(os.path.join(D, "proj_history", "box", day + ".json"), [])}
+            if not (box - have):
+                continue
         gs = day_games(day)
         if gs:
             with open(os.path.join(GDIR, day + ".json"), "w", encoding="utf-8") as fh:
