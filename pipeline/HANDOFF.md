@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x508 (12/12 bundle), last cfg138, last K146. Next: x509, cfg139, K147.
+- Last transcript x518 (12/13 bundle), last cfg139, last K147. Next: x519, cfg140, K148.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
@@ -45,3 +45,6 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 **Usg% never blank (12/12).** If tonight's projected box can't give a Usg% (an early added player with no shots, say), projections.py shows his season usage from data/proj_history/box (same formula, season totals). It updates through the day as the projected box fills in. Next steps back: last season's USG% (data/stats/bbref-2025-26-advanced.csv), then tonight's projected box if he has any shots. Only a player with none of those (an NBA debut with no projected shots) could show "–".
 
 **Optimizer games (12/12).** Every game starts in. Clicking a game tile takes it out (faded, "Out"); clicking again puts it back; "Use all games" resets. At least one game must stay in. Sim lineups with a player from a game taken out are skipped.
+
+**12/13 fixes.** scripts/timelines.py rebuilds a night's Rotations file when last night's box scores have a team the file is missing (12/12 ATL at POR ended after the file was built and was never added). site/mass.js never builds past the count asked for (sim 97 + projection steps of 3 made 151). pipeline/trend_inputs.py role facts now carry "gains" (without it, "out: Traore, what: started 34 minutes" read as if Traore started).
+- 12/13 was the first real split night: early slate BOS-BKN and TOR-OKC (DK labels it the non-main slate; data calls it "late", the site shows "Early"). Sim, slate picker and 150-lineup build all worked on it.
