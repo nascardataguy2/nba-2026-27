@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "7:25 PM ET",
+ "updated": "7:33 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
@@ -109,7 +109,7 @@
    "away": "NYK",
    "home": "MIA",
    "time": "2026-12-13T01:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 221.5,
    "fav": "MIA",
    "line": 2.5,
@@ -144,7 +144,7 @@
    "away": "MIN",
    "home": "PHX",
    "time": "2026-12-13T02:00Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 215.5,
    "fav": "MIN",
    "line": 1.5,
@@ -917,55 +917,55 @@
  ],
  "chalk": [
   {
-   "player": "Anthony Black",
-   "team": "ORL",
-   "own": 40.0,
-   "dk": 30.7,
-   "salary": 5400
-  },
-  {
-   "player": "Gui Santos",
-   "team": "GSW",
-   "own": 38.8,
-   "dk": 17.6,
-   "salary": 4700
-  },
-  {
    "player": "Charles Bassey",
    "team": "GSW",
-   "own": 38.0,
+   "own": 37.9,
    "dk": 24.5,
    "salary": 5000
   },
   {
    "player": "Ja Morant",
    "team": "POR",
-   "own": 37.3,
+   "own": 37.5,
    "dk": 31.9,
    "salary": 6300
+  },
+  {
+   "player": "Nah'Shon Hyland",
+   "team": "MIN",
+   "own": 35.3,
+   "dk": 35.9,
+   "salary": 5900
+  },
+  {
+   "player": "Khaman Maluach",
+   "team": "PHX",
+   "own": 33.9,
+   "dk": 26.3,
+   "salary": 4000
   }
  ],
  "leverage": [
   {
-   "player": "Dillon Brooks",
-   "team": "PHX",
-   "own": 9.0,
-   "dk": 31.3,
+   "player": "Anthony Black",
+   "team": "ORL",
+   "own": 8.4,
+   "dk": 30.7,
    "salary": 5400
-  },
-  {
-   "player": "Ryan Conwell",
-   "team": "MIA",
-   "own": 8.7,
-   "dk": 20.7,
-   "salary": 3700
   },
   {
    "player": "Joan Beringer",
    "team": "MIN",
-   "own": 1.0,
+   "own": 1.1,
    "dk": 23.8,
    "salary": 4400
+  },
+  {
+   "player": "Trey Lyles",
+   "team": "MIN",
+   "own": 3.7,
+   "dk": 23.1,
+   "salary": 4300
   }
  ],
  "last": {
@@ -1037,8 +1037,8 @@
   ]
  },
  "injuries": {
-  "report": "07:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_15PM.pdf",
+  "report": "07:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1086,7 +1086,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:04 PM",
-    "salary": 3000,
+    "salary": null,
     "min": 3.3,
     "benefits": [],
     "estimate": false
@@ -1136,7 +1136,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "12:42 PM",
-    "salary": 4900,
+    "salary": null,
     "min": 25.3,
     "benefits": [
      {
@@ -1267,7 +1267,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": null,
+    "salary": 3500,
     "min": 23.0,
     "benefits": [
      {
@@ -1323,7 +1323,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "12:54 PM",
-    "salary": null,
+    "salary": 4500,
     "min": 23.0,
     "benefits": [
      {
@@ -1404,7 +1404,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:34 PM",
-    "salary": null,
+    "salary": 6100,
     "min": 30.0,
     "benefits": [
      {
@@ -1450,7 +1450,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "7:05 PM",
-    "salary": null,
+    "salary": 3000,
     "min": 13.7,
     "benefits": [
      {
@@ -1486,7 +1486,7 @@
     "was": "Out",
     "known": true,
     "changed_at": "",
-    "salary": null,
+    "salary": 3400,
     "min": 20.3,
     "benefits": [
      {
@@ -1782,7 +1782,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8000,
+    "salary": null,
     "min": 33.5,
     "benefits": [
      {
@@ -1838,7 +1838,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3900,
+    "salary": null,
     "min": 28.7,
     "benefits": [
      {
@@ -1894,7 +1894,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 7300,
+    "salary": null,
     "min": 26.3,
     "benefits": [
      {
@@ -1950,7 +1950,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": null,
+    "salary": 9100,
     "min": 34.0,
     "benefits": [
      {
@@ -2006,7 +2006,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": null,
+    "salary": 8300,
     "min": 30.3,
     "benefits": [
      {
