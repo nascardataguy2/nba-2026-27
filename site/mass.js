@@ -102,6 +102,7 @@
   // Builds lineups until there are `upto` of them (or nothing more fits).
   function more(lp, S, upto){
     var pool = S.pool;
+    upto = Math.min(upto, S.n);   // never past the count asked for (12/13: 97 from the sim + steps of 3 made 151)
     while (S.lines.length < upto && !S.done){
       var left = S.n - S.lines.length;
       var force = pool.map(function(p, j){
