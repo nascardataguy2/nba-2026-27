@@ -18,13 +18,13 @@
   "Charles Bassey": "Questionable",
   "Jimmy Butler III": "Out",
   "Draymond Green": "Out",
-  "De'Anthony Melton": "Probable",
+  "De'Anthony Melton": "Available",
   "Moses Moody": "Out",
   "Kristaps Porzingis": "Out",
   "Craig Porter Jr.": "Available",
   "Meleek Thomas": "Available",
   "Nae'Qwan Tomlin": "Out",
-  "OG Anunoby": "Questionable",
+  "OG Anunoby": "Available",
   "Jordan Clarkson": "Out",
   "Miles McBride": "Out",
   "Giannis Antetokounmpo": "Available",
@@ -32,7 +32,7 @@
   "Klay Thompson": "Available",
   "LaMelo Ball": "Out",
   "Joan Beringer": "Questionable",
-  "Jaylen Clark": "Questionable",
+  "Jaylen Clark": "Out",
   "Donte DiVincenzo": "Out",
   "Anthony Edwards": "Out",
   "Luke Kennard": "Doubtful",
@@ -44,7 +44,9 @@
   "Jusuf Nurkic": "Questionable",
   "Tyus Jones": "Out",
   "Deandre Ayton": "Available",
-  "Terrence Shannon Jr": "Out"
+  "Terrence Shannon Jr": "Out",
+  "Damian Lillard": "Doubtful",
+  "Hansen Yang": "Questionable"
  },
  "log": [
   {
@@ -134,9 +136,50 @@
    "was": "Questionable",
    "why": "Left Wrist Contusion",
    "time": "6:34 PM"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Probable",
+   "why": "",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Hamstring Strain",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Hamstring Strain",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "Damian Lillard",
+   "team": "POR",
+   "status": "Doubtful",
+   "was": "Out",
+   "why": "",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "Hansen Yang",
+   "team": "POR",
+   "status": "Questionable",
+   "was": "Out",
+   "why": "Left Ankle Sprain",
+   "time": "7:05 PM"
   }
  ],
  "teams": [
+  "ATL",
   "CHA",
   "CLE",
   "DEN",
@@ -147,6 +190,7 @@
   "ORL",
   "PHI",
   "PHX",
+  "POR",
   "UTA",
   "WAS"
  ]

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-12",
- "updated": "6:58 PM ET",
- "games": 6,
+ "updated": "7:02 PM ET",
+ "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
  "cards": [
@@ -39,7 +39,7 @@
    "away": "ORL",
    "home": "PHI",
    "time": "2026-12-13T00:30Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 213.5,
    "fav": "PHI",
    "line": 1.5,
@@ -79,7 +79,7 @@
    "away": "GSW",
    "home": "CLE",
    "time": "2026-12-13T01:00Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 233.5,
    "fav": "CLE",
    "line": 2.5,
@@ -131,12 +131,7 @@
        "min": 23.0
       }
      ],
-     "q": [
-      {
-       "player": "OG Anunoby",
-       "min": 33.7
-      }
-     ]
+     "q": []
     },
     "MIA": {
      "out": [
@@ -177,16 +172,16 @@
       {
        "player": "Terrence Shannon Jr.",
        "min": 30.0
+      },
+      {
+       "player": "Jaylen Clark",
+       "min": 13.7
       }
      ],
      "q": [
       {
        "player": "Joan Beringer",
-       "min": 23.0
-      },
-      {
-       "player": "Jaylen Clark",
-       "min": 13.7
+       "min": 23.1
       }
      ]
     },
@@ -200,7 +195,7 @@
      "q": []
     }
    },
-   "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Trey Lyles and Rudy Gobert should play more than usual."
+   "key": "Anthony Edwards and LaMelo Ball are out, so Nah'Shon Hyland and Zyon Pullin and Trey Lyles should play more than usual."
   },
   {
    "away": "DEN",
@@ -249,9 +244,100 @@
     }
    },
    "key": "Jaren Jackson Jr. and Josh Green are out, so Jaxson Hayes and Isaiah Collier and Brice Sensabaugh should play more than usual."
+  },
+  {
+   "away": "ATL",
+   "home": "POR",
+   "time": "2026-12-13T03:00Z",
+   "slate": "main",
+   "ou": 227.5,
+   "fav": "POR",
+   "line": 1.5,
+   "away_pts": 113.0,
+   "home_pts": 114.5,
+   "tags": [
+    "Close game"
+   ],
+   "teams": {
+    "ATL": {
+     "out": [
+      {
+       "player": "CJ McCollum",
+       "min": 28.7
+      },
+      {
+       "player": "Luguentz Dort",
+       "min": 20.0
+      },
+      {
+       "player": "Asa Newell",
+       "min": 15.3
+      }
+     ],
+     "q": []
+    },
+    "POR": {
+     "out": [
+      {
+       "player": "Damian Lillard",
+       "min": 32.0
+      },
+      {
+       "player": "Jrue Holiday",
+       "min": 30.3
+      },
+      {
+       "player": "Vit Krejci",
+       "min": 12.7
+      }
+     ],
+     "q": []
+    }
+   },
+   "key": "CJ McCollum and Luguentz Dort are out, so Onyeka Okongwu and Corey Kispert should play more than usual."
   }
  ],
  "changed": [
+  {
+   "player": "Hansen Yang",
+   "team": "POR",
+   "status": "Questionable",
+   "was": "Out",
+   "why": "Left Ankle Sprain",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "Damian Lillard",
+   "team": "POR",
+   "status": "Doubtful",
+   "was": "Out",
+   "why": "",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "Jaylen Clark",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Hamstring Strain",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "OG Anunoby",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right Hamstring Strain",
+   "time": "7:05 PM"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Probable",
+   "why": "",
+   "time": "7:05 PM"
+  },
   {
    "player": "Terrence Shannon Jr",
    "team": "MIN",
@@ -291,49 +377,51 @@
    "was": "Questionable",
    "why": "Illness",
    "time": "6:04 PM"
-  },
-  {
-   "player": "Terrence Shannon Jr",
-   "team": "MIN",
-   "status": "Questionable",
-   "was": "Available",
-   "why": "Left Wrist Contusion",
-   "time": "1:55 PM"
-  },
-  {
-   "player": "Pelle Larsson",
-   "team": "MIA",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Left Ankle Sprain",
-   "time": "12:54 PM"
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "GSW",
-   "status": "Probable",
-   "was": "Questionable",
-   "why": "",
-   "time": "12:42 PM"
-  },
-  {
-   "player": "Draymond Green",
-   "team": "GSW",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "",
-   "time": "12:42 PM"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "WAS",
-   "status": "Questionable",
-   "was": "",
-   "why": "Illness",
-   "time": "12:42 PM"
   }
  ],
  "chg": [
+  {
+   "key": "Damian Lillard",
+   "team": "POR",
+   "head": "Damian Lillard DOUBTFUL",
+   "st": "Doubtful",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Scoot Henderson",
+     "salary": 5300,
+     "much": "+13.5 DK without him (6 games)"
+    },
+    {
+     "player": "Toumani Camara",
+     "salary": 5200,
+     "much": "+8.5 DK without him (6 games)"
+    }
+   ],
+   "time": "7:05 PM",
+   "size": 33.5
+  },
+  {
+   "key": "NYK",
+   "team": "NYK",
+   "head": "Anunoby CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Josh Hart",
+     "salary": 6200,
+     "much": "+9.0 DK without Anunoby"
+    },
+    {
+     "player": "Jose Alvarado",
+     "salary": 3100,
+     "much": "+8.0 DK without Anunoby"
+    }
+   ],
+   "time": "7:05 PM",
+   "size": 31.3
+  },
   {
    "key": "GSW",
    "team": "GSW",
@@ -427,6 +515,22 @@
    ],
    "time": "12:42 PM",
    "size": 21.3
+  },
+  {
+   "key": "Jaylen Clark",
+   "team": "MIN",
+   "head": "Jaylen Clark OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Zyon Pullin",
+     "salary": 3500,
+     "much": "+6.6 DK without him (8 games)"
+    }
+   ],
+   "time": "7:05 PM",
+   "size": 10.5
   }
  ],
  "sits": [
@@ -461,9 +565,19 @@
      "why": "25 minutes, up from 14",
      "much": "+14.7 DK without them (6 games)",
      "score": 14.7,
-     "min": 27.1,
-     "dk": 35.7,
+     "min": 27.3,
+     "dk": 35.9,
      "avg": 22.0
+    },
+    {
+     "player": "Zyon Pullin",
+     "salary": 3500,
+     "why": "13 minutes, up from 3",
+     "much": "+7.2 DK without them (6 games)",
+     "score": 7.2,
+     "min": 12.3,
+     "dk": 11.4,
+     "avg": 7.9
     },
     {
      "player": "Trey Lyles",
@@ -471,19 +585,9 @@
      "why": "24 minutes, up from 19",
      "much": "+6.8 DK without them (6 games)",
      "score": 6.8,
-     "min": 27.1,
-     "dk": 23.1,
+     "min": 27.3,
+     "dk": 23.3,
      "avg": 16.6
-    },
-    {
-     "player": "Rudy Gobert",
-     "salary": 6200,
-     "why": "about 32 minutes either way, but more DK per minute without them",
-     "much": "+5.7 DK without them (5 games)",
-     "score": 5.7,
-     "min": 34.5,
-     "dk": 32.8,
-     "avg": 27.2
     }
    ],
    "split_of": [
@@ -672,58 +776,55 @@
    "split_of": []
   },
   {
-   "team": "PHI",
+   "team": "ATL",
    "outs": [
     {
-     "player": "Dean Wade",
+     "player": "CJ McCollum",
      "min": 28.7,
-     "note": "Dean Wade missed his sixth straight game on Thursday, 12/10, with hamstring and illness issues.",
+     "note": "McCollum has not played since 11/15, and the show spoke of him only as returning at some point. No timeline was given, and Kingston Flemings is starting in his place.",
      "new": false
     },
     {
-     "player": "Jaylen Brown",
-     "min": 26.3,
-     "note": "Brown is ruled out against Orlando on Saturday, 12/12, his seventh straight missed game with a hamstring injury, even though he was a full participant in practice on Wednesday.",
+     "player": "Luguentz Dort",
+     "min": 20.0,
+     "note": "Dort has not played since he left the 12/4 game after 4 minutes. The show said it is sure Dort will not be available on Saturday.",
+     "new": false
+    },
+    {
+     "player": "Asa Newell",
+     "min": 15.3,
+     "note": "Asa Newell had surgery Tuesday to repair a plantar plate tear in his left big toe, hurt November 4. He will be re-evaluated in about four months.",
      "new": false
     }
    ],
    "new": false,
-   "lost": 55.0,
+   "lost": 64.0,
    "benefits": [
     {
-     "player": "Joel Embiid",
-     "salary": 8700,
-     "why": "about 32 minutes either way, but more DK per minute without them",
-     "much": "+10.1 DK without them (6 games)",
-     "score": 10.1,
-     "min": 32.4,
-     "dk": 42.0,
-     "avg": 41.4
+     "player": "Onyeka Okongwu",
+     "salary": 6200,
+     "why": "37 minutes, up from 31",
+     "much": "+19.4 DK without them (1 game)",
+     "score": 19.4,
+     "min": 33.1,
+     "dk": 34.4,
+     "avg": 31.9
     },
     {
-     "player": "Dom Barlow",
-     "salary": 4300,
-     "why": "started 4 of 5",
-     "much": "+7.5 DK without them (5 games)",
-     "score": 7.5,
-     "min": 19.0,
-     "dk": 15.8,
-     "avg": null
-    },
-    {
-     "player": "Justin Edwards",
-     "salary": 3100,
-     "why": "13 minutes, up from 3",
-     "much": "+6.3 DK without them (5 games)",
-     "score": 6.3,
-     "min": 1.3,
-     "dk": 1.0,
-     "avg": 4.9
+     "player": "Corey Kispert",
+     "salary": 3800,
+     "why": "24 minutes, up from 14",
+     "much": "+6.7 DK without them (1 game)",
+     "score": 6.7,
+     "min": 20.5,
+     "dk": 21.2,
+     "avg": 15.3
     }
    ],
    "split_of": [
-    "Dean Wade",
-    "Jaylen Brown"
+    "CJ McCollum",
+    "Luguentz Dort",
+    "Asa Newell"
    ]
   }
  ],
@@ -823,52 +924,52 @@
   {
    "player": "Charles Bassey",
    "team": "GSW",
-   "own": 37.4,
+   "own": 38.0,
    "dk": 24.4,
    "salary": 5000
   },
   {
-   "player": "Nah'Shon Hyland",
-   "team": "MIN",
-   "own": 29.6,
-   "dk": 35.7,
-   "salary": 5900
+   "player": "Anthony Black",
+   "team": "ORL",
+   "own": 37.6,
+   "dk": 30.7,
+   "salary": 5400
   },
   {
-   "player": "Khaman Maluach",
-   "team": "PHX",
-   "own": 29.3,
-   "dk": 26.4,
-   "salary": 4000
+   "player": "Ja Morant",
+   "team": "POR",
+   "own": 37.2,
+   "dk": 31.9,
+   "salary": 6300
   },
   {
-   "player": "Jamal Murray",
-   "team": "DEN",
-   "own": 28.1,
-   "dk": 40.7,
-   "salary": 8400
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "own": 37.0,
+   "dk": 42.0,
+   "salary": 8700
   }
  ],
  "leverage": [
   {
-   "player": "Anthony Black",
-   "team": "ORL",
-   "own": 3.4,
-   "dk": 30.7,
+   "player": "Dillon Brooks",
+   "team": "PHX",
+   "own": 9.6,
+   "dk": 31.2,
    "salary": 5400
   },
   {
    "player": "Ryan Conwell",
    "team": "MIA",
-   "own": 8.3,
+   "own": 8.4,
    "dk": 20.6,
    "salary": 3700
   },
   {
    "player": "Joan Beringer",
    "team": "MIN",
-   "own": 0.9,
-   "dk": 23.8,
+   "own": 1.0,
+   "dk": 23.9,
    "salary": 4400
   }
  ],
@@ -941,8 +1042,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1126,12 +1227,12 @@
     "time": "2026-12-13T01:00Z",
     "team": "GSW",
     "player": "De'Anthony Melton",
-    "status": "Probable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "Questionable",
+    "was": "Probable",
     "known": true,
-    "changed_at": "12:42 PM",
+    "changed_at": "7:05 PM",
     "salary": 5400,
     "min": 25.3,
     "benefits": [],
@@ -1182,7 +1283,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3500,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -1238,7 +1339,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "12:54 PM",
-    "salary": 4500,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -1288,46 +1389,15 @@
     "time": "2026-12-13T01:30Z",
     "team": "NYK",
     "player": "OG Anunoby",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Right Hamstring Strain",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:05 PM",
     "salary": 6300,
     "min": 34.7,
-    "benefits": [
-     {
-      "player": "Josh Hart",
-      "salary": 6200,
-      "why": "34 minutes, up from 30",
-      "much": "+9.0 DK without him (6 games)",
-      "score": 9.0,
-      "min": 32.9,
-      "dk": 29.0,
-      "avg": 26.9
-     },
-     {
-      "player": "Jose Alvarado",
-      "salary": 3100,
-      "why": "15 minutes, up from 10",
-      "much": "+8.0 DK without him (6 games)",
-      "score": 8.0,
-      "min": 17.8,
-      "dk": 15.1,
-      "avg": 9.9
-     },
-     {
-      "player": "Landry Shamet",
-      "salary": 4300,
-      "why": "started 5 of 6",
-      "much": "+7.9 DK without him (6 games)",
-      "score": 7.9,
-      "min": 32.0,
-      "dk": 21.9,
-      "avg": 19.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1350,7 +1420,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:34 PM",
-    "salary": 6100,
+    "salary": null,
     "min": 30.0,
     "benefits": [
      {
@@ -1369,9 +1439,45 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+8.0 DK without him (3 games)",
       "score": 8.0,
-      "min": 37.8,
-      "dk": 35.2,
+      "min": 38.0,
+      "dk": 35.5,
       "avg": 28.1
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-14",
+     "dk": 2.0,
+     "min": 3,
+     "opp": "CHI",
+     "ha": "vs",
+     "res": "L",
+     "score": "117-106"
+    },
+    "game": "MIN at PHX",
+    "time": "2026-12-13T02:00Z",
+    "team": "MIN",
+    "player": "Jaylen Clark",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:05 PM",
+    "salary": null,
+    "min": 13.7,
+    "benefits": [
+     {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "11 minutes, up from 4",
+      "much": "+6.6 DK without him (8 games)",
+      "score": 6.6,
+      "min": 12.3,
+      "dk": 11.4,
+      "avg": 7.9
      }
     ],
     "estimate": false
@@ -1396,7 +1502,7 @@
     "was": "Out",
     "known": true,
     "changed_at": "",
-    "salary": 3400,
+    "salary": null,
     "min": 20.3,
     "benefits": [
      {
@@ -1446,13 +1552,23 @@
     "min": 24.7,
     "benefits": [
      {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "17 minutes, up from 8",
+      "much": "+14.2 DK without him (1 game)",
+      "score": 14.2,
+      "min": 12.3,
+      "dk": 11.4,
+      "avg": 7.9
+     },
+     {
       "player": "Trey Lyles",
       "salary": 4300,
       "why": "23 minutes off bench (12/10)",
       "much": "+9.5 DK without him (1 game)",
       "score": 9.5,
-      "min": 27.1,
-      "dk": 23.1,
+      "min": 27.3,
+      "dk": 23.3,
       "avg": 16.6
      },
      {
@@ -1461,65 +1577,9 @@
       "why": "36 minutes, up from 30",
       "much": "+6.8 DK without him (1 game)",
       "score": 6.8,
-      "min": 34.5,
-      "dk": 32.8,
+      "min": 34.6,
+      "dk": 33.0,
       "avg": 27.2
-     },
-     {
-      "player": "Nah'Shon Hyland",
-      "salary": 5900,
-      "why": "25 minutes, up from 17",
-      "much": "+6.5 DK without him (1 game)",
-      "score": 6.5,
-      "min": 27.1,
-      "dk": 35.7,
-      "avg": 22.0
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-11-14",
-     "dk": 2.0,
-     "min": 3,
-     "opp": "CHI",
-     "ha": "vs",
-     "res": "L",
-     "score": "117-106"
-    },
-    "game": "MIN at PHX",
-    "time": "2026-12-13T02:00Z",
-    "team": "MIN",
-    "player": "Jaylen Clark",
-    "status": "Questionable",
-    "reason": "Right Hamstring Strain",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3000,
-    "min": 13.7,
-    "benefits": [
-     {
-      "player": "Ayo Dosunmu",
-      "salary": 7700,
-      "why": "plays his position (G), 38 minutes tonight",
-      "much": "about +8.0 DK",
-      "score": 8.040450588837686,
-      "min": 38.0,
-      "dk": 38.3,
-      "avg": 31.9
-     },
-     {
-      "player": "Nah'Shon Hyland",
-      "salary": 5900,
-      "why": "plays his position (G), 27 minutes tonight",
-      "much": "about +7.5 DK",
-      "score": 7.494623655913979,
-      "min": 27.1,
-      "dk": 35.7,
-      "avg": 22.0
      }
     ],
     "estimate": false
@@ -1569,7 +1629,7 @@
      },
      {
       "player": "Ace Bailey",
-      "salary": 6600,
+      "salary": 6500,
       "why": "35 minutes, up from 30",
       "much": "+6.7 DK without him (5 games)",
       "score": 6.7,
@@ -1600,7 +1660,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 6200,
+    "salary": 6100,
     "min": 21.0,
     "benefits": [
      {
@@ -1612,6 +1672,62 @@
       "min": 14.0,
       "dk": 13.3,
       "avg": null
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-25",
+     "dk": 48.8,
+     "min": 34,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "W",
+     "score": "116-111"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "POR",
+    "player": "Damian Lillard",
+    "status": "Doubtful",
+    "reason": "",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "7:05 PM",
+    "salary": 6500,
+    "min": 32.0,
+    "benefits": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5300,
+      "why": "30 minutes, up from 23",
+      "much": "+13.5 DK without him (6 games)",
+      "score": 13.5,
+      "min": 28.5,
+      "dk": 22.7,
+      "avg": 19.4
+     },
+     {
+      "player": "Toumani Camara",
+      "salary": 5200,
+      "why": "34 minutes, up from 30",
+      "much": "+8.5 DK without him (6 games)",
+      "score": 8.5,
+      "min": 35.0,
+      "dk": 27.4,
+      "avg": 24.0
+     },
+     {
+      "player": "Micah Potter",
+      "salary": 3200,
+      "why": "14 minutes, up from 6",
+      "much": "+7.0 DK without him (6 games)",
+      "score": 7.0,
+      "min": 13.6,
+      "dk": 11.8,
+      "avg": 8.1
      }
     ],
     "estimate": false
@@ -1636,7 +1752,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -1850,7 +1966,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9100,
+    "salary": null,
     "min": 34.0,
     "benefits": [
      {
@@ -1859,8 +1975,8 @@
       "why": "19 minutes, up from 8",
       "much": "+16.5 DK without him (21 games)",
       "score": 16.5,
-      "min": 27.1,
-      "dk": 35.7,
+      "min": 27.3,
+      "dk": 35.9,
       "avg": 22.0
      },
      {
@@ -1879,8 +1995,8 @@
       "why": "22 minutes, up from 14",
       "much": "+6.7 DK without him (21 games)",
       "score": 6.7,
-      "min": 27.1,
-      "dk": 23.1,
+      "min": 27.3,
+      "dk": 23.3,
       "avg": 16.6
      }
     ],
@@ -1906,7 +2022,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8300,
+    "salary": null,
     "min": 30.3,
     "benefits": [
      {
@@ -1915,9 +2031,19 @@
       "why": "25 minutes, up from 14",
       "much": "+14.7 DK without him (6 games)",
       "score": 14.7,
-      "min": 27.1,
-      "dk": 35.7,
+      "min": 27.3,
+      "dk": 35.9,
       "avg": 22.0
+     },
+     {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "13 minutes, up from 3",
+      "much": "+7.2 DK without him (6 games)",
+      "score": 7.2,
+      "min": 12.3,
+      "dk": 11.4,
+      "avg": 7.9
      },
      {
       "player": "Trey Lyles",
@@ -1925,19 +2051,9 @@
       "why": "24 minutes, up from 19",
       "much": "+6.8 DK without him (6 games)",
       "score": 6.8,
-      "min": 27.1,
-      "dk": 23.1,
+      "min": 27.3,
+      "dk": 23.3,
       "avg": 16.6
-     },
-     {
-      "player": "Rudy Gobert",
-      "salary": 6200,
-      "why": "about 32 minutes either way, but more DK per minute without him",
-      "much": "+5.7 DK without him (5 games)",
-      "score": 5.7,
-      "min": 34.5,
-      "dk": 32.8,
-      "avg": 27.2
      }
     ],
     "estimate": false
@@ -1967,7 +2083,7 @@
     "benefits": [
      {
       "player": "Lauri Markkanen",
-      "salary": 6900,
+      "salary": 6800,
       "why": "32 minutes, up from 28",
       "much": "+10.5 DK without him (5 games)",
       "score": 10.5,
@@ -1987,7 +2103,7 @@
      },
      {
       "player": "Darryn Peterson",
-      "salary": 7600,
+      "salary": 7500,
       "why": "shows expect 37 minutes, value boost (12/03)",
       "much": "+10.2 DK without him (21 games)",
       "score": 10.2,
@@ -2079,6 +2195,216 @@
      }
     ],
     "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-03",
+     "dk": 21.8,
+     "min": 27,
+     "opp": "UTA",
+     "ha": "vs",
+     "res": "W",
+     "score": "118-109"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "POR",
+    "player": "Jrue Holiday",
+    "status": "Out",
+    "reason": "Left Shoulder Strain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6400,
+    "min": 30.3,
+    "benefits": [
+     {
+      "player": "Donovan Clingan",
+      "salary": 7400,
+      "why": "subs in for him 13 of 78 times",
+      "much": "+5.8 DK projected vs. last 3",
+      "score": 5.799999999999997,
+      "min": 28.3,
+      "dk": 35.3,
+      "avg": 34.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-15",
+     "dk": 36.5,
+     "min": 30,
+     "opp": "MIL",
+     "ha": "@",
+     "res": "W",
+     "score": "113-106"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "ATL",
+    "player": "CJ McCollum",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 5400,
+    "min": 28.7,
+    "benefits": [
+     {
+      "player": "Corey Kispert",
+      "salary": 3800,
+      "why": "17 minutes, up from 11",
+      "much": "+5.5 DK without him (9 games)",
+      "score": 5.5,
+      "min": 20.5,
+      "dk": 21.2,
+      "avg": 15.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-04",
+     "dk": 3.5,
+     "min": 4,
+     "opp": "PHI",
+     "ha": "vs",
+     "res": "W",
+     "score": "107-98"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "ATL",
+    "player": "Luguentz Dort",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 4000,
+    "min": 20.0,
+    "benefits": [
+     {
+      "player": "Onyeka Okongwu",
+      "salary": 6200,
+      "why": "37 minutes, up from 31",
+      "much": "+19.4 DK without him (1 game)",
+      "score": 19.4,
+      "min": 33.1,
+      "dk": 34.4,
+      "avg": 31.9
+     },
+     {
+      "player": "Corey Kispert",
+      "salary": 3800,
+      "why": "24 minutes, up from 14",
+      "much": "+6.7 DK without him (1 game)",
+      "score": 6.7,
+      "min": 20.5,
+      "dk": 21.2,
+      "avg": 15.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-04",
+     "dk": 9.8,
+     "min": 10,
+     "opp": "WAS",
+     "ha": "@",
+     "res": "W",
+     "score": "120-105"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "ATL",
+    "player": "Asa Newell",
+    "status": "Out",
+    "reason": "Left Great toe surgery",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3000,
+    "min": 15.3,
+    "benefits": [
+     {
+      "player": "Corey Kispert",
+      "salary": 3800,
+      "why": "17 minutes, up from 8",
+      "much": "+7.2 DK without him (11 games)",
+      "score": 7.2,
+      "min": 20.5,
+      "dk": 21.2,
+      "avg": 15.3
+     },
+     {
+      "player": "Jalen Johnson",
+      "salary": 8800,
+      "why": "35 minutes, up from 31",
+      "much": "+6.2 DK without him (17 games)",
+      "score": 6.2,
+      "min": 35.6,
+      "dk": 46.2,
+      "avg": 43.9
+     },
+     {
+      "player": "Dyson Daniels",
+      "salary": 7100,
+      "why": "34 minutes, up from 29",
+      "much": "+5.9 DK without him (18 games)",
+      "score": 5.9,
+      "min": 35.7,
+      "dk": 37.9,
+      "avg": 34.5
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-04",
+     "dk": 12.2,
+     "min": 12,
+     "opp": "PHX",
+     "ha": "@",
+     "res": "W",
+     "score": "132-119"
+    },
+    "game": "ATL at POR",
+    "time": "2026-12-13T03:00Z",
+    "team": "POR",
+    "player": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 3000,
+    "min": 12.7,
+    "benefits": [
+     {
+      "player": "Scoot Henderson",
+      "salary": 5300,
+      "why": "26 minutes, up from 22",
+      "much": "+7.2 DK without him (17 games)",
+      "score": 7.2,
+      "min": 28.5,
+      "dk": 22.7,
+      "avg": 19.4
+     }
+    ],
+    "estimate": false
    }
   ],
   "minor": [
@@ -2086,6 +2412,11 @@
     "player": "Craig Porter Jr.",
     "team": "CLE",
     "status": "Available"
+   },
+   {
+    "player": "Hansen Yang",
+    "team": "POR",
+    "status": "Questionable"
    },
    {
     "player": "Kon Knueppel",
@@ -2155,6 +2486,21 @@
    {
     "player": "Mark Williams",
     "team": "PHX",
+    "status": "Out"
+   },
+   {
+    "player": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out"
+   },
+   {
+    "player": "Henri Veesaar",
+    "team": "ATL",
+    "status": "Out"
+   },
+   {
+    "player": "Shaedon Sharpe",
+    "team": "POR",
     "status": "Out"
    }
   ]
