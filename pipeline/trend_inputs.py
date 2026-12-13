@@ -55,7 +55,7 @@ for h in b.get("hot", []) + b.get("minutes", []):
         h["kind"], h["last"], "DK points" if h["kind"] in ("hot", "cold") else "minutes", h["before"], h["n"]),
         "last8": [{"date": r[0], "start": r[4], "min": r[5], "pts": r[6], "reb": r[7], "ast": r[8], "dk": r[13]} for r in rows],
         "teammates_out_in_those_games": [{"date": d, "out": sat(h["team"], d)} for d in sorted(ds) if sat(h["team"], d)],
-        "role_facts_in_those_games": [{"date": f["date"], "out": f["out"], "what": f.get("what")} for f in rf
+        "role_facts_in_those_games": [{"date": f["date"], "out": f["out"], "gains": f.get("gains"), "what": f.get("what")} for f in rf
                                       if f.get("team") == h["team"] and f.get("date") in ds and f.get("kind") == "happened"
                                       and played(h["team"], f["date"]) is not None
                                       and all(norm(x.strip()) not in played(h["team"], f["date"]) for x in str(f["out"]).replace(" and ", ",").split(",") if x.strip())][-8:],
