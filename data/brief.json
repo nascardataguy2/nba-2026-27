@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "7:30 AM ET",
+ "updated": "8:40 AM ET",
  "games": 6,
  "pending": [],
  "first_report": "12:11 AM",
@@ -24,11 +24,11 @@
      "q": [
       {
        "player": "Paul George",
-       "min": 35.0
+       "min": 32.7
       },
       {
        "player": "Neemias Queta",
-       "min": 22.7
+       "min": 22.0
       }
      ]
     },
@@ -74,7 +74,7 @@
      "q": [
       {
        "player": "Collin Murray-Boyles",
-       "min": 23.8
+       "min": 22.3
       }
      ]
     },
@@ -143,7 +143,7 @@
      "q": [
       {
        "player": "Tyrese Haliburton",
-       "min": 26.3
+       "min": 24.4
       }
      ]
     }
@@ -179,10 +179,15 @@
        "min": 23.0
       }
      ],
-     "q": []
+     "q": [
+      {
+       "player": "Leonard Miller",
+       "min": 11.0
+      }
+     ]
     }
    },
-   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Jordan Hawkins and Josh Giddey should play more than usual."
+   "key": "Norman Powell and Caleb Wilson are out, so Buddy Hield and Josh Giddey and Tre Jones should play more than usual."
   },
   {
    "away": "LAC",
@@ -201,6 +206,10 @@
       {
        "player": "Jordan Miller",
        "min": 14.7
+      },
+      {
+       "player": "Yanic Konan Niederhauser",
+       "min": 12.0
       }
      ],
      "q": []
@@ -219,16 +228,20 @@
      "q": [
       {
        "player": "Victor Wembanyama",
-       "min": 36.7
+       "min": 34.6
       },
       {
        "player": "Dylan Harper",
-       "min": 31.6
+       "min": 29.3
+      },
+      {
+       "player": "Tobias Harris",
+       "min": 30.6
       }
      ]
     }
    },
-   "key": "De'Aaron Fox and Keldon Johnson are out, so Tarris Reed Jr. and Stephon Castle and Luke Kornet should play more than usual."
+   "key": "De'Aaron Fox and Keldon Johnson are out, so Stephon Castle and Luke Kornet and Harrison Barnes should play more than usual."
   },
   {
    "away": "NOP",
@@ -258,12 +271,12 @@
      "q": [
       {
        "player": "Keegan Murray",
-       "min": 34.7
+       "min": 29.6
       }
      ]
     }
    },
-   "key": "Zion Williamson has the top projection in this game at 48.8 DK points."
+   "key": "Darius Acuff Jr. has the top projection in this game at 38.1 DK points."
   }
  ],
  "changed": [],
@@ -294,19 +307,9 @@
      "why": "started 7 of 7",
      "much": "+13.7 DK without them (7 games)",
      "score": 13.7,
-     "min": 25.3,
-     "dk": 25.8,
+     "min": 24.6,
+     "dk": 24.5,
      "avg": 20.4
-    },
-    {
-     "player": "Jordan Hawkins",
-     "salary": 3400,
-     "why": "19 minutes, up from 10",
-     "much": "+9.7 DK without them (7 games)",
-     "score": 9.7,
-     "min": 19.9,
-     "dk": 14.3,
-     "avg": 11.4
     },
     {
      "player": "Josh Giddey",
@@ -314,9 +317,19 @@
      "why": "about 31 minutes either way, but more DK per minute without them",
      "much": "+9.0 DK without them (5 games)",
      "score": 9.0,
-     "min": 30.3,
-     "dk": 34.0,
+     "min": 30.1,
+     "dk": 35.9,
      "avg": 33.7
+    },
+    {
+     "player": "Tre Jones",
+     "salary": 5700,
+     "why": "23 minutes, up from 19",
+     "much": "+7.4 DK without them (7 games)",
+     "score": 7.4,
+     "min": 23.3,
+     "dk": 26.5,
+     "avg": 23.7
     }
    ],
    "split_of": [
@@ -344,23 +357,13 @@
    "lost": 47.0,
    "benefits": [
     {
-     "player": "Tarris Reed Jr.",
-     "salary": 3000,
-     "why": "15 minutes, up from 7",
-     "much": "+15.2 DK without them (1 game)",
-     "score": 15.2,
-     "min": 7.5,
-     "dk": 3.0,
-     "avg": 6.5
-    },
-    {
      "player": "Stephon Castle",
      "salary": 8100,
      "why": "35 minutes, up from 30",
      "much": "+12.0 DK without them (3 games)",
      "score": 12.0,
-     "min": 36.0,
-     "dk": 36.5,
+     "min": 32.8,
+     "dk": 39.6,
      "avg": 37.1
     },
     {
@@ -369,9 +372,19 @@
      "why": "18 minutes, up from 15",
      "much": "+8.3 DK without them (3 games)",
      "score": 8.3,
-     "min": 17.4,
-     "dk": 10.7,
+     "min": 16.8,
+     "dk": 13.8,
      "avg": 11.7
+    },
+    {
+     "player": "Harrison Barnes",
+     "salary": 3000,
+     "why": "shows expect about 10 more minutes (12/10)",
+     "much": "+7.2 DK projected vs. last 3",
+     "score": 7.199999999999999,
+     "min": 19.7,
+     "dk": 12.2,
+     "avg": 8.0
     }
    ],
    "split_of": [
@@ -410,7 +423,7 @@
      "much": "+18.8 DK without them (16 games)",
      "score": 18.8,
      "min": 24.5,
-     "dk": 32.3,
+     "dk": 27.4,
      "avg": 25.8
     },
     {
@@ -419,8 +432,8 @@
      "why": "22 minutes, up from 5",
      "much": "+16.0 DK without them (21 games)",
      "score": 16.0,
-     "min": 19.7,
-     "dk": 21.2,
+     "min": 19.9,
+     "dk": 16.2,
      "avg": 15.7
     },
     {
@@ -429,8 +442,8 @@
      "why": "started 12 of 21",
      "much": "+14.8 DK without them (21 games)",
      "score": 14.8,
-     "min": 24.5,
-     "dk": 19.6,
+     "min": 24.2,
+     "dk": 20.4,
      "avg": 18.6
     }
    ],
@@ -471,8 +484,8 @@
      "why": "21 minutes, up from 4",
      "much": "+24.1 DK without them (2 games)",
      "score": 24.1,
-     "min": 17.5,
-     "dk": 21.8,
+     "min": 14.4,
+     "dk": 17.9,
      "avg": 7.3
     },
     {
@@ -481,8 +494,8 @@
      "why": "started 2 of 2",
      "much": "+22.4 DK without them (2 games)",
      "score": 22.4,
-     "min": 32.5,
-     "dk": 29.5,
+     "min": 32.1,
+     "dk": 34.0,
      "avg": 26.4
     },
     {
@@ -491,8 +504,8 @@
      "why": "about 27 minutes either way, but more DK per minute without them",
      "much": "+14.8 DK without them (2 games)",
      "score": 14.8,
-     "min": 24.8,
-     "dk": 22.1,
+     "min": 28.9,
+     "dk": 27.7,
      "avg": 23.0
     }
    ],
@@ -521,8 +534,8 @@
      "why": "24 minutes, up from 20",
      "much": "+9.5 DK without him (21 games)",
      "score": 9.5,
-     "min": 25.8,
-     "dk": 25.4,
+     "min": 23.8,
+     "dk": 21.5,
      "avg": 22.0
     },
     {
@@ -531,9 +544,19 @@
      "why": "about 26 minutes either way, but more DK per minute without him",
      "much": "+7.4 DK without him (19 games)",
      "score": 7.4,
-     "min": 29.7,
-     "dk": 35.6,
+     "min": 27.4,
+     "dk": 27.4,
      "avg": 25.8
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "salary": 4900,
+     "why": "started, 30 minutes (12/07)",
+     "much": "+6.1 DK projected vs. last 3",
+     "score": 6.149999999999999,
+     "min": 28.3,
+     "dk": 19.9,
+     "avg": 22.2
     }
    ],
    "split_of": [
@@ -559,8 +582,8 @@
      "why": "started 8 of 8",
      "much": "+6.3 DK without him (8 games)",
      "score": 6.3,
-     "min": 30.8,
-     "dk": 34.0,
+     "min": 33.8,
+     "dk": 30.3,
      "avg": 23.4
     },
     {
@@ -569,8 +592,8 @@
      "why": "25 minutes, up from 21",
      "much": "+6.1 DK without him (9 games)",
      "score": 6.1,
-     "min": 26.1,
-     "dk": 17.1,
+     "min": 23.8,
+     "dk": 17.8,
      "avg": 17.1
     },
     {
@@ -579,8 +602,8 @@
      "why": "started 9 of 9",
      "much": "+5.7 DK without him (9 games)",
      "score": 5.7,
-     "min": 28.9,
-     "dk": 43.4,
+     "min": 27.1,
+     "dk": 25.5,
      "avg": 23.0
     }
    ],
@@ -674,66 +697,66 @@
    "why": "Cade Cunningham's knee trouble moved him into Detroit's starting lineup, and he has started the last four games as a secondary scorer and playmaker. That knee issue is lingering, so the role should hold until Cunningham returns."
   },
   {
-   "player": "Jordan Hawkins",
-   "team": "CHI",
+   "player": "Alex Caruso",
+   "team": "OKC",
    "kind": "up",
-   "last": 21.3,
-   "before": 12.4,
-   "n": 11,
-   "why": "Norman Powell's hamstring absence opened minutes, and Hawkins got a long run on 12/1 after the staff pulled Buddy Hield, then shrank once Powell returned. Powell is resting Sunday, so a little more playing time is expected tonight."
+   "last": 28.3,
+   "before": 20.4,
+   "n": 15,
+   "why": "Alex Caruso has moved into the starting lineup in Oklahoma City's last two games and played 28 to 30 minutes, with Jalen Williams and Chet Holmgren both out."
   }
  ],
  "chalk": [
   {
-   "player": "Jared McCain",
-   "team": "OKC",
-   "own": 40.0,
-   "dk": 25.7,
-   "salary": 5300
-  },
-  {
    "player": "Alex Caruso",
    "team": "OKC",
    "own": 40.0,
-   "dk": 18.0,
+   "dk": 22.3,
    "salary": 5200
   },
   {
-   "player": "Keon Ellis",
+   "player": "Noah Clowney",
    "team": "BKN",
    "own": 40.0,
-   "dk": 11.6,
-   "salary": 3300
+   "dk": 17.8,
+   "salary": 4100
+  },
+  {
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "own": 38.3,
+   "dk": 23.1,
+   "salary": 5000
   },
   {
    "player": "Scottie Barnes",
    "team": "TOR",
    "own": 38.0,
-   "dk": 64.0,
+   "dk": 46.8,
    "salary": 9900
   }
  ],
  "leverage": [
   {
-   "player": "Bryce McGowens",
-   "team": "NOP",
-   "own": 1.0,
-   "dk": 25.8,
-   "salary": 3600
+   "player": "Tobias Harris",
+   "team": "SAS",
+   "own": 1.1,
+   "dk": 28.9,
+   "salary": 4300
   },
   {
-   "player": "Derrick Jones Jr.",
-   "team": "LAC",
-   "own": 1.0,
-   "dk": 28.0,
-   "salary": 4600
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "own": 9.1,
+   "dk": 35.9,
+   "salary": 7300
   },
   {
-   "player": "Tari Eason",
-   "team": "HOU",
-   "own": 1.8,
-   "dk": 26.8,
-   "salary": 4500
+   "player": "Nicolas Claxton",
+   "team": "CHI",
+   "own": 1.1,
+   "dk": 19.3,
+   "salary": 4000
   }
  ],
  "last": {
@@ -829,8 +852,8 @@
   ]
  },
  "injuries": {
-  "report": "07:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_30AM.pdf",
+  "report": "08:30 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_30AM.pdf",
   "pending": [],
   "rows": [
    {
@@ -855,7 +878,28 @@
     "changed_at": "",
     "salary": 3200,
     "min": 13.3,
-    "benefits": [],
+    "benefits": [
+     {
+      "player": "Egor Demin",
+      "salary": 3900,
+      "why": "projected 22 minutes tonight, up from 19",
+      "much": "+5.2 DK projected vs. last 3",
+      "score": 5.199999999999999,
+      "min": 21.5,
+      "dk": 17.7,
+      "avg": 19.0
+     },
+     {
+      "player": "Mikel Brown Jr.",
+      "salary": 5500,
+      "why": "projected 34 minutes tonight, up from 30",
+      "much": "more minutes",
+      "score": -3.533333333333335,
+      "min": 33.8,
+      "dk": 30.3,
+      "avg": 23.4
+     }
+    ],
     "estimate": false
    },
    {
@@ -887,8 +931,8 @@
       "why": "started 3 of 4",
       "much": "+11.0 DK without him (4 games)",
       "score": 11.0,
-      "min": 21.0,
-      "dk": 20.1,
+      "min": 18.6,
+      "dk": 15.3,
       "avg": 15.3
      }
     ],
@@ -923,8 +967,8 @@
       "why": "32 minutes, up from 28",
       "much": "+10.7 DK without him (1 game)",
       "score": 10.7,
-      "min": 31.0,
-      "dk": 26.8,
+      "min": 30.1,
+      "dk": 27.6,
       "avg": 25.2
      }
     ],
@@ -959,8 +1003,8 @@
       "why": "started 2 of 3",
       "much": "+20.8 DK without him (3 games)",
       "score": 20.8,
-      "min": 23.6,
-      "dk": 20.8,
+      "min": 21.4,
+      "dk": 16.8,
       "avg": 15.4
      },
      {
@@ -969,8 +1013,8 @@
       "why": "31 minutes, up from 25",
       "much": "+11.6 DK without him (3 games)",
       "score": 11.6,
-      "min": 29.7,
-      "dk": 35.6,
+      "min": 27.4,
+      "dk": 27.4,
       "avg": 25.8
      },
      {
@@ -979,8 +1023,8 @@
       "why": "started 2 of 3",
       "much": "+11.4 DK without him (3 games)",
       "score": 11.4,
-      "min": 25.8,
-      "dk": 25.4,
+      "min": 23.8,
+      "dk": 21.5,
       "avg": 22.0
      }
     ],
@@ -1015,9 +1059,19 @@
       "why": "33 minutes, up from 30",
       "much": "+9.1 DK without him (14 games)",
       "score": 9.1,
-      "min": 30.6,
-      "dk": 25.5,
+      "min": 28.6,
+      "dk": 25.6,
       "avg": 29.5
+     },
+     {
+      "player": "Jalen Slawson",
+      "salary": 3300,
+      "why": "16 minutes, up from 8",
+      "much": "+6.7 DK without him (16 games)",
+      "score": 6.7,
+      "min": 8.5,
+      "dk": 8.3,
+      "avg": 13.7
      }
     ],
     "estimate": false
@@ -1046,23 +1100,13 @@
     "min": 28.3,
     "benefits": [
      {
-      "player": "Jordan Hawkins",
-      "salary": 3400,
-      "why": "19 minutes, up from 5",
-      "much": "+14.0 DK without him (9 games)",
-      "score": 14.0,
-      "min": 19.9,
-      "dk": 14.3,
-      "avg": 11.4
-     },
-     {
       "player": "Buddy Hield",
       "salary": 5600,
       "why": "started 7 of 7",
       "much": "+13.7 DK without him (7 games)",
       "score": 13.7,
-      "min": 25.3,
-      "dk": 25.8,
+      "min": 24.6,
+      "dk": 24.5,
       "avg": 20.4
      },
      {
@@ -1071,9 +1115,19 @@
       "why": "about 30 minutes either way, but more DK per minute without him",
       "much": "+8.1 DK without him (7 games)",
       "score": 8.1,
-      "min": 30.3,
-      "dk": 34.0,
+      "min": 30.1,
+      "dk": 35.9,
       "avg": 33.7
+     },
+     {
+      "player": "Noa Essengue",
+      "salary": 3200,
+      "why": "about 14 minutes either way, but more DK per minute without him",
+      "much": "+6.2 DK without him (9 games)",
+      "score": 6.2,
+      "min": 15.0,
+      "dk": 13.3,
+      "avg": 11.9
      }
     ],
     "estimate": false
@@ -1127,23 +1181,13 @@
     "min": 28.7,
     "benefits": [
      {
-      "player": "Tarris Reed Jr.",
-      "salary": 3000,
-      "why": "15 minutes, up from 7",
-      "much": "+15.2 DK without him (1 game)",
-      "score": 15.2,
-      "min": 7.5,
-      "dk": 3.0,
-      "avg": 6.5
-     },
-     {
       "player": "Stephon Castle",
       "salary": 8100,
       "why": "35 minutes, up from 30",
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
-      "min": 36.0,
-      "dk": 36.5,
+      "min": 32.8,
+      "dk": 39.6,
       "avg": 37.1
      },
      {
@@ -1152,8 +1196,8 @@
       "why": "18 minutes, up from 15",
       "much": "+8.3 DK without him (3 games)",
       "score": 8.3,
-      "min": 17.4,
-      "dk": 10.7,
+      "min": 16.8,
+      "dk": 13.8,
       "avg": 11.7
      }
     ],
@@ -1188,8 +1232,8 @@
       "why": "36 minutes, up from 31",
       "much": "+23.7 DK without him (2 games)",
       "score": 23.7,
-      "min": 36.0,
-      "dk": 36.5,
+      "min": 32.8,
+      "dk": 39.6,
       "avg": 37.1
      },
      {
@@ -1198,8 +1242,8 @@
       "why": "started 2 of 2",
       "much": "+19.3 DK without him (2 games)",
       "score": 19.3,
-      "min": 30.1,
-      "dk": 22.0,
+      "min": 29.6,
+      "dk": 24.8,
       "avg": 22.7
      },
      {
@@ -1208,8 +1252,8 @@
       "why": "35 minutes, up from 31",
       "much": "+17.0 DK without him (2 games)",
       "score": 17.0,
-      "min": 35.9,
-      "dk": 29.1,
+      "min": 30.8,
+      "dk": 26.7,
       "avg": 26.4
      }
     ],
@@ -1244,8 +1288,8 @@
       "why": "34 minutes, up from 30",
       "much": "+14.8 DK without him (5 games)",
       "score": 14.8,
-      "min": 36.0,
-      "dk": 36.5,
+      "min": 32.8,
+      "dk": 39.6,
       "avg": 37.1
      },
      {
@@ -1254,8 +1298,8 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+9.5 DK without him (5 games)",
       "score": 9.5,
-      "min": 35.9,
-      "dk": 29.1,
+      "min": 30.8,
+      "dk": 26.7,
       "avg": 26.4
      },
      {
@@ -1264,8 +1308,8 @@
       "why": "started 5 of 5",
       "much": "+9.3 DK without him (5 games)",
       "score": 9.3,
-      "min": 30.1,
-      "dk": 22.0,
+      "min": 29.6,
+      "dk": 24.8,
       "avg": 22.7
      }
     ],
@@ -1300,8 +1344,8 @@
       "why": "24 minutes, up from 17",
       "much": "+6.9 DK without him (4 games)",
       "score": 6.9,
-      "min": 17.7,
-      "dk": 15.1,
+      "min": 14.1,
+      "dk": 11.1,
       "avg": 14.5
      },
      {
@@ -1310,8 +1354,8 @@
       "why": "about 14 minutes either way, but more DK per minute without him",
       "much": "+5.5 DK without him (2 games)",
       "score": 5.5,
-      "min": 0.3,
-      "dk": 0.3,
+      "min": 10.9,
+      "dk": 9.8,
       "avg": 12.7
      }
     ],
@@ -1346,8 +1390,8 @@
       "why": "about 15 minutes either way, but more DK per minute without him",
       "much": "+7.6 DK without him (5 games)",
       "score": 7.6,
-      "min": 26.7,
-      "dk": 25.8,
+      "min": 18.2,
+      "dk": 15.7,
       "avg": 12.7
      }
     ],
@@ -1407,8 +1451,8 @@
       "why": "started 8 of 8",
       "much": "+6.3 DK without him (8 games)",
       "score": 6.3,
-      "min": 30.8,
-      "dk": 34.0,
+      "min": 33.8,
+      "dk": 30.3,
       "avg": 23.4
      },
      {
@@ -1417,8 +1461,8 @@
       "why": "25 minutes, up from 21",
       "much": "+6.1 DK without him (9 games)",
       "score": 6.1,
-      "min": 26.1,
-      "dk": 17.1,
+      "min": 23.8,
+      "dk": 17.8,
       "avg": 17.1
      },
      {
@@ -1427,8 +1471,8 @@
       "why": "started 9 of 9",
       "much": "+5.7 DK without him (9 games)",
       "score": 5.7,
-      "min": 28.9,
-      "dk": 43.4,
+      "min": 27.1,
+      "dk": 25.5,
       "avg": 23.0
      }
     ],
@@ -1463,8 +1507,8 @@
       "why": "started 6 of 6",
       "much": "+7.1 DK without him (6 games)",
       "score": 7.1,
-      "min": 30.8,
-      "dk": 34.0,
+      "min": 33.8,
+      "dk": 30.3,
       "avg": 23.4
      },
      {
@@ -1473,8 +1517,8 @@
       "why": "26 minutes, up from 23",
       "much": "+6.1 DK without him (6 games)",
       "score": 6.1,
-      "min": 28.9,
-      "dk": 43.4,
+      "min": 27.1,
+      "dk": 25.5,
       "avg": 23.0
      }
     ],
@@ -1510,7 +1554,7 @@
       "much": "+18.8 DK without him (16 games)",
       "score": 18.8,
       "min": 24.5,
-      "dk": 32.3,
+      "dk": 27.4,
       "avg": 25.8
      },
      {
@@ -1519,8 +1563,8 @@
       "why": "22 minutes, up from 5",
       "much": "+16.0 DK without him (21 games)",
       "score": 16.0,
-      "min": 19.7,
-      "dk": 21.2,
+      "min": 19.9,
+      "dk": 16.2,
       "avg": 15.7
      },
      {
@@ -1529,8 +1573,8 @@
       "why": "started 12 of 21",
       "much": "+14.8 DK without him (21 games)",
       "score": 14.8,
-      "min": 24.5,
-      "dk": 19.6,
+      "min": 24.2,
+      "dk": 20.4,
       "avg": 18.6
      }
     ],
@@ -1566,7 +1610,7 @@
       "much": "+18.8 DK without him (16 games)",
       "score": 18.8,
       "min": 24.5,
-      "dk": 32.3,
+      "dk": 27.4,
       "avg": 25.8
      },
      {
@@ -1575,8 +1619,8 @@
       "why": "22 minutes, up from 5",
       "much": "+16.0 DK without him (21 games)",
       "score": 16.0,
-      "min": 19.7,
-      "dk": 21.2,
+      "min": 19.9,
+      "dk": 16.2,
       "avg": 15.7
      },
      {
@@ -1585,8 +1629,8 @@
       "why": "started 12 of 21",
       "much": "+14.8 DK without him (21 games)",
       "score": 14.8,
-      "min": 24.5,
-      "dk": 19.6,
+      "min": 24.2,
+      "dk": 20.4,
       "avg": 18.6
      }
     ],
@@ -1621,8 +1665,8 @@
       "why": "24 minutes, up from 20",
       "much": "+9.5 DK without him (21 games)",
       "score": 9.5,
-      "min": 25.8,
-      "dk": 25.4,
+      "min": 23.8,
+      "dk": 21.5,
       "avg": 22.0
      },
      {
@@ -1631,9 +1675,19 @@
       "why": "about 26 minutes either way, but more DK per minute without him",
       "much": "+7.4 DK without him (19 games)",
       "score": 7.4,
-      "min": 29.7,
-      "dk": 35.6,
+      "min": 27.4,
+      "dk": 27.4,
       "avg": 25.8
+     },
+     {
+      "player": "Ja'Kobe Walter",
+      "salary": 4900,
+      "why": "started, 30 minutes (12/07)",
+      "much": "+6.1 DK projected vs. last 3",
+      "score": 6.149999999999999,
+      "min": 28.3,
+      "dk": 19.9,
+      "avg": 22.2
      }
     ],
     "estimate": false
@@ -1668,7 +1722,7 @@
       "much": "+18.8 DK without him (16 games)",
       "score": 18.8,
       "min": 24.5,
-      "dk": 32.3,
+      "dk": 27.4,
       "avg": 25.8
      },
      {
@@ -1677,8 +1731,8 @@
       "why": "22 minutes, up from 5",
       "much": "+16.0 DK without him (21 games)",
       "score": 16.0,
-      "min": 19.7,
-      "dk": 21.2,
+      "min": 19.9,
+      "dk": 16.2,
       "avg": 15.7
      },
      {
@@ -1687,8 +1741,8 @@
       "why": "started 12 of 21",
       "much": "+14.8 DK without him (21 games)",
       "score": 14.8,
-      "min": 24.5,
-      "dk": 19.6,
+      "min": 24.2,
+      "dk": 20.4,
       "avg": 18.6
      }
     ],
@@ -1723,9 +1777,19 @@
       "why": "started 5 of 8",
       "much": "+16.8 DK without him (8 games)",
       "score": 16.8,
-      "min": 32.5,
-      "dk": 29.5,
+      "min": 32.1,
+      "dk": 34.0,
       "avg": 26.4
+     },
+     {
+      "player": "EJ Harkless",
+      "salary": 3200,
+      "why": "16 minutes, up from 3",
+      "much": "+14.7 DK without him (7 games)",
+      "score": 14.7,
+      "min": 17.0,
+      "dk": 17.1,
+      "avg": null
      },
      {
       "player": "Tolu Smith",
@@ -1733,8 +1797,8 @@
       "why": "11 minutes, up from 4",
       "much": "+8.7 DK without him (5 games)",
       "score": 8.7,
-      "min": 17.5,
-      "dk": 21.8,
+      "min": 14.4,
+      "dk": 17.9,
       "avg": 7.3
      }
     ],
@@ -1769,8 +1833,8 @@
       "why": "21 minutes, up from 4",
       "much": "+24.1 DK without him (2 games)",
       "score": 24.1,
-      "min": 17.5,
-      "dk": 21.8,
+      "min": 14.4,
+      "dk": 17.9,
       "avg": 7.3
      },
      {
@@ -1779,8 +1843,8 @@
       "why": "started 2 of 2",
       "much": "+22.4 DK without him (2 games)",
       "score": 22.4,
-      "min": 32.5,
-      "dk": 29.5,
+      "min": 32.1,
+      "dk": 34.0,
       "avg": 26.4
      },
      {
@@ -1789,8 +1853,8 @@
       "why": "about 27 minutes either way, but more DK per minute without him",
       "much": "+14.8 DK without him (2 games)",
       "score": 14.8,
-      "min": 24.8,
-      "dk": 22.1,
+      "min": 28.9,
+      "dk": 27.7,
       "avg": 23.0
      }
     ],
@@ -1825,8 +1889,8 @@
       "why": "26 minutes, up from 18",
       "much": "+10.4 DK without him (11 games)",
       "score": 10.4,
-      "min": 32.5,
-      "dk": 29.5,
+      "min": 32.1,
+      "dk": 34.0,
       "avg": 26.4
      },
      {
@@ -1835,8 +1899,8 @@
       "why": "30 minutes, up from 26",
       "much": "+9.9 DK without him (20 games)",
       "score": 9.9,
-      "min": 31.5,
-      "dk": 42.1,
+      "min": 33.8,
+      "dk": 40.6,
       "avg": 35.0
      },
      {
@@ -1845,8 +1909,8 @@
       "why": "started 15 of 21",
       "much": "+8.9 DK without him (21 games)",
       "score": 8.9,
-      "min": 32.0,
-      "dk": 33.3,
+      "min": 34.4,
+      "dk": 32.3,
       "avg": 28.0
      }
     ],
@@ -1881,8 +1945,8 @@
       "why": "30 minutes, up from 24",
       "much": "+11.8 DK without him (3 games)",
       "score": 11.8,
-      "min": 28.0,
-      "dk": 34.8,
+      "min": 26.3,
+      "dk": 28.8,
       "avg": 27.6
      },
      {
@@ -1891,18 +1955,18 @@
       "why": "33 minutes, up from 28",
       "much": "+10.4 DK without him (3 games)",
       "score": 10.4,
-      "min": 32.3,
-      "dk": 27.3,
+      "min": 28.2,
+      "dk": 21.2,
       "avg": 21.6
      },
      {
-      "player": "Kelly Oubre Jr.",
+      "player": "Kelly Oubre",
       "salary": 4900,
       "why": "34 minutes, up from 25",
       "much": "+6.5 DK without him (3 games)",
       "score": 6.5,
-      "min": 32.3,
-      "dk": 29.5,
+      "min": 28.8,
+      "dk": 25.0,
       "avg": 22.9
      }
     ],
@@ -1932,24 +1996,14 @@
     "min": 12.0,
     "benefits": [
      {
-      "player": "Ivica Zubac",
-      "salary": 6200,
-      "why": "projected 28 minutes tonight",
-      "much": "+3.7 DK projected vs. last 3",
-      "score": 3.716666666666665,
-      "min": 28.0,
-      "dk": 34.8,
-      "avg": 27.6
-     },
-     {
-      "player": "Larry Nance Jr.",
-      "salary": 3100,
-      "why": "projected 14 minutes tonight, up from 12",
-      "much": "more minutes",
-      "score": 0.31666666666666643,
-      "min": 14.3,
-      "dk": 14.4,
-      "avg": 10.5
+      "player": "Jarace Walker",
+      "salary": 3000,
+      "why": "projected 13 minutes tonight, up from 10",
+      "much": "+1.6 DK projected vs. last 3",
+      "score": 1.6333333333333346,
+      "min": 13.2,
+      "dk": 11.3,
+      "avg": 14.9
      }
     ],
     "estimate": false
@@ -2008,8 +2062,8 @@
       "why": "started 7 of 13",
       "much": "+14.4 DK without him (13 games)",
       "score": 14.4,
-      "min": 25.3,
-      "dk": 25.8,
+      "min": 24.6,
+      "dk": 24.5,
       "avg": 20.4
      },
      {
@@ -2018,8 +2072,8 @@
       "why": "started 13 of 13",
       "much": "+9.6 DK without him (13 games)",
       "score": 9.6,
-      "min": 25.6,
-      "dk": 15.9,
+      "min": 25.8,
+      "dk": 16.4,
       "avg": 15.7
      },
      {
@@ -2028,8 +2082,8 @@
       "why": "about 30 minutes either way, but more DK per minute without him",
       "much": "+8.4 DK without him (11 games)",
       "score": 8.4,
-      "min": 30.3,
-      "dk": 34.0,
+      "min": 30.1,
+      "dk": 35.9,
       "avg": 33.7
      }
     ],
@@ -2059,13 +2113,23 @@
     "min": 18.3,
     "benefits": [
      {
+      "player": "Harrison Barnes",
+      "salary": 3000,
+      "why": "shows expect about 10 more minutes (12/10)",
+      "much": "+7.2 DK projected vs. last 3",
+      "score": 7.199999999999999,
+      "min": 19.7,
+      "dk": 12.2,
+      "avg": 8.0
+     },
+     {
       "player": "Carter Bryant",
       "salary": 3600,
       "why": "22 minutes, up from 13",
       "much": "+6.1 DK without him (1 game)",
       "score": 6.1,
-      "min": 19.2,
-      "dk": 8.4,
+      "min": 15.8,
+      "dk": 11.0,
       "avg": 9.3
      }
     ],
@@ -2092,8 +2156,8 @@
       "why": "about 30 minutes either way, but more DK per minute without him",
       "much": "+6.1 DK without him (5 games)",
       "score": 6.1,
-      "min": 29.3,
-      "dk": 28.0,
+      "min": 26.5,
+      "dk": 20.5,
       "avg": 22.3
      },
      {
@@ -2102,8 +2166,8 @@
       "why": "27 minutes, up from 24",
       "much": "+5.9 DK without him (5 games)",
       "score": 5.9,
-      "min": 26.0,
-      "dk": 27.7,
+      "min": 24.5,
+      "dk": 25.1,
       "avg": 26.2
      }
     ],
