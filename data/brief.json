@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "7:56 PM ET",
+ "updated": "8:02 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
@@ -169,16 +169,11 @@
        "min": 30.0
       },
       {
-       "player": "Jaylen Clark",
-       "min": 13.7
+       "player": "Joan Beringer",
+       "min": 24.7
       }
      ],
-     "q": [
-      {
-       "player": "Joan Beringer",
-       "min": 22.2
-      }
-     ]
+     "q": []
     },
     "PHX": {
      "out": [
@@ -294,6 +289,14 @@
  ],
  "changed": [
   {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Knee Soreness",
+   "time": "8:04 PM"
+  },
+  {
    "player": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
@@ -359,14 +362,6 @@
   },
   {
    "player": "Meleek Thomas",
-   "team": "CLE",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:34 PM"
-  },
-  {
-   "player": "Craig Porter Jr.",
    "team": "CLE",
    "status": "Available",
    "was": "Questionable",
@@ -512,6 +507,27 @@
    "size": 21.3
   },
   {
+   "key": "Joan Beringer",
+   "team": "MIN",
+   "head": "Joan Beringer OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Zyon Pullin",
+     "salary": 3500,
+     "much": "+14.2 DK without him (1 game)"
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4300,
+     "much": "+9.5 DK without him (1 game)"
+    }
+   ],
+   "time": "8:04 PM",
+   "size": 18.2
+  },
+  {
    "key": "Luke Kennard",
    "team": "PHX",
    "head": "Luke Kennard OUT",
@@ -570,10 +586,16 @@
      "min": 30.0,
      "note": "Terrence Shannon Jr was moved from questionable to out for tonight (left wrist contusion) on the NBA's 06:30 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
+    },
+    {
+     "player": "Joan Beringer",
+     "min": 24.7,
+     "note": "Joan Beringer was moved from questionable to out for tonight (left knee soreness) on the NBA's 08:00 PM injury report. He had averaged 22 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
     }
    ],
    "new": true,
-   "lost": 94.3,
+   "lost": 119.0,
    "benefits": [
     {
      "player": "Nah'Shon Hyland",
@@ -581,8 +603,8 @@
      "why": "25 minutes, up from 14",
      "much": "+14.7 DK without them (6 games)",
      "score": 14.7,
-     "min": 26.1,
-     "dk": 35.9,
+     "min": 26.8,
+     "dk": 36.9,
      "avg": 22.0
     },
     {
@@ -591,8 +613,8 @@
      "why": "13 minutes, up from 3",
      "much": "+7.2 DK without them (6 games)",
      "score": 7.2,
-     "min": 13.5,
-     "dk": 12.5,
+     "min": 14.0,
+     "dk": 13.0,
      "avg": 7.9
     },
     {
@@ -601,8 +623,8 @@
      "why": "24 minutes, up from 19",
      "much": "+6.8 DK without them (6 games)",
      "score": 6.8,
-     "min": 26.2,
-     "dk": 23.1,
+     "min": 27.4,
+     "dk": 24.2,
      "avg": 16.6
     }
    ],
@@ -864,15 +886,6 @@
    "why": "His last 3 games came with Lauri Markkanen out."
   },
   {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "kind": "hot",
-   "last": 32.0,
-   "before": 16.3,
-   "n": 21,
-   "why": "Joan Beringer went back to the bench on 12/6 because Rudy Gobert returned, and his minutes fell from 40 on 12/2 to 16."
-  },
-  {
    "player": "Nah'Shon Hyland",
    "team": "MIN",
    "kind": "hot",
@@ -888,6 +901,15 @@
    "last": 9.2,
    "before": 22.7,
    "n": 14
+  },
+  {
+   "player": "Jaxson Hayes",
+   "team": "UTA",
+   "kind": "hot",
+   "last": 35.4,
+   "before": 22.3,
+   "n": 18,
+   "why": "Jaren Jackson Jr. is out with a right MCL injury and still listed out for 12/12, which keeps Hayes at 25 or 26 bench minutes. Nurkic is questionable tonight, so the role should hold, but it shrinks once Jackson returns."
   }
  ],
  "minutes": [
@@ -938,11 +960,11 @@
  ],
  "chalk": [
   {
-   "player": "Charles Bassey",
-   "team": "GSW",
-   "own": 37.9,
-   "dk": 24.5,
-   "salary": 5000
+   "player": "Nah'Shon Hyland",
+   "team": "MIN",
+   "own": 37.8,
+   "dk": 36.9,
+   "salary": 5900
   },
   {
    "player": "Ja Morant",
@@ -952,41 +974,41 @@
    "salary": 6300
   },
   {
-   "player": "Nah'Shon Hyland",
-   "team": "MIN",
-   "own": 35.3,
-   "dk": 35.9,
-   "salary": 5900
+   "player": "Charles Bassey",
+   "team": "GSW",
+   "own": 32.7,
+   "dk": 24.5,
+   "salary": 5000
   },
   {
-   "player": "Khaman Maluach",
-   "team": "PHX",
-   "own": 33.9,
-   "dk": 26.3,
-   "salary": 4000
+   "player": "Aaron Wiggins",
+   "team": "ATL",
+   "own": 32.2,
+   "dk": 28.7,
+   "salary": 4900
   }
  ],
  "leverage": [
   {
    "player": "Anthony Black",
    "team": "ORL",
-   "own": 8.4,
+   "own": 7.0,
    "dk": 30.7,
    "salary": 5400
   },
   {
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "own": 1.1,
-   "dk": 23.8,
-   "salary": 4400
-  },
-  {
    "player": "Trey Lyles",
    "team": "MIN",
-   "own": 3.7,
-   "dk": 23.1,
+   "own": 3.1,
+   "dk": 24.2,
    "salary": 4300
+  },
+  {
+   "player": "Jaden McDaniels",
+   "team": "MIN",
+   "own": 9.9,
+   "dk": 41.6,
+   "salary": 7900
   }
  ],
  "last": {
@@ -1058,8 +1080,8 @@
   ]
  },
  "injuries": {
-  "report": "07:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf",
+  "report": "08:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1444,9 +1466,65 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+8.0 DK without him (3 games)",
       "score": 8.0,
-      "min": 36.4,
-      "dk": 35.6,
+      "min": 40.0,
+      "dk": 39.2,
       "avg": 28.1
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-06",
+     "dk": 21.8,
+     "min": 16,
+     "opp": "LAC",
+     "ha": "vs",
+     "res": "W",
+     "score": "105-104"
+    },
+    "game": "MIN at PHX",
+    "time": "2026-12-13T02:00Z",
+    "team": "MIN",
+    "player": "Joan Beringer",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "8:04 PM",
+    "salary": 4400,
+    "min": 24.7,
+    "benefits": [
+     {
+      "player": "Zyon Pullin",
+      "salary": 3500,
+      "why": "17 minutes, up from 8",
+      "much": "+14.2 DK without him (1 game)",
+      "score": 14.2,
+      "min": 14.0,
+      "dk": 13.0,
+      "avg": 7.9
+     },
+     {
+      "player": "Trey Lyles",
+      "salary": 4300,
+      "why": "23 minutes off bench (12/10)",
+      "much": "+9.5 DK without him (1 game)",
+      "score": 9.5,
+      "min": 27.4,
+      "dk": 24.2,
+      "avg": 16.6
+     },
+     {
+      "player": "Rudy Gobert",
+      "salary": 6200,
+      "why": "36 minutes, up from 30",
+      "much": "+6.8 DK without him (1 game)",
+      "score": 6.8,
+      "min": 36.0,
+      "dk": 35.6,
+      "avg": 27.2
      }
     ],
     "estimate": false
@@ -1526,65 +1604,9 @@
       "why": "11 minutes, up from 4",
       "much": "+6.6 DK without him (8 games)",
       "score": 6.6,
-      "min": 13.5,
-      "dk": 12.5,
+      "min": 14.0,
+      "dk": 13.0,
       "avg": 7.9
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-06",
-     "dk": 21.8,
-     "min": 16,
-     "opp": "LAC",
-     "ha": "vs",
-     "res": "W",
-     "score": "105-104"
-    },
-    "game": "MIN at PHX",
-    "time": "2026-12-13T02:00Z",
-    "team": "MIN",
-    "player": "Joan Beringer",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4400,
-    "min": 24.7,
-    "benefits": [
-     {
-      "player": "Zyon Pullin",
-      "salary": 3500,
-      "why": "17 minutes, up from 8",
-      "much": "+14.2 DK without him (1 game)",
-      "score": 14.2,
-      "min": 13.5,
-      "dk": 12.5,
-      "avg": 7.9
-     },
-     {
-      "player": "Trey Lyles",
-      "salary": 4300,
-      "why": "23 minutes off bench (12/10)",
-      "much": "+9.5 DK without him (1 game)",
-      "score": 9.5,
-      "min": 26.2,
-      "dk": 23.1,
-      "avg": 16.6
-     },
-     {
-      "player": "Rudy Gobert",
-      "salary": 6200,
-      "why": "36 minutes, up from 30",
-      "much": "+6.8 DK without him (1 game)",
-      "score": 6.8,
-      "min": 32.8,
-      "dk": 32.4,
-      "avg": 27.2
      }
     ],
     "estimate": false
@@ -1980,9 +2002,19 @@
       "why": "19 minutes, up from 8",
       "much": "+16.5 DK without him (21 games)",
       "score": 16.5,
-      "min": 26.1,
-      "dk": 35.9,
+      "min": 26.8,
+      "dk": 36.9,
       "avg": 22.0
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "salary": 6700,
+      "why": "started, 38 minutes (12/06)",
+      "much": "+9.7 DK projected vs. last 3",
+      "score": 9.700000000000003,
+      "min": 40.0,
+      "dk": 39.2,
+      "avg": 28.1
      },
      {
       "player": "Ayo Dosunmu",
@@ -1993,16 +2025,6 @@
       "min": 38.0,
       "dk": 40.3,
       "avg": 31.9
-     },
-     {
-      "player": "Trey Lyles",
-      "salary": 4300,
-      "why": "22 minutes, up from 14",
-      "much": "+6.7 DK without him (21 games)",
-      "score": 6.7,
-      "min": 26.2,
-      "dk": 23.1,
-      "avg": 16.6
      }
     ],
     "estimate": false
@@ -2036,8 +2058,8 @@
       "why": "25 minutes, up from 14",
       "much": "+14.7 DK without him (6 games)",
       "score": 14.7,
-      "min": 26.1,
-      "dk": 35.9,
+      "min": 26.8,
+      "dk": 36.9,
       "avg": 22.0
      },
      {
@@ -2046,8 +2068,8 @@
       "why": "13 minutes, up from 3",
       "much": "+7.2 DK without him (6 games)",
       "score": 7.2,
-      "min": 13.5,
-      "dk": 12.5,
+      "min": 14.0,
+      "dk": 13.0,
       "avg": 7.9
      },
      {
@@ -2056,8 +2078,8 @@
       "why": "24 minutes, up from 19",
       "much": "+6.8 DK without him (6 games)",
       "score": 6.8,
-      "min": 26.2,
-      "dk": 23.1,
+      "min": 27.4,
+      "dk": 24.2,
       "avg": 16.6
      }
     ],
