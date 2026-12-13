@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "7:02 PM ET",
+ "updated": "7:17 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
@@ -96,12 +96,7 @@
        "min": 25.3
       }
      ],
-     "q": [
-      {
-       "player": "Charles Bassey",
-       "min": 20.0
-      }
-     ]
+     "q": []
     },
     "CLE": {
      "out": [],
@@ -299,6 +294,14 @@
  ],
  "changed": [
   {
+   "player": "Charles Bassey",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:20 PM"
+  },
+  {
    "player": "Hansen Yang",
    "team": "POR",
    "status": "Questionable",
@@ -369,17 +372,30 @@
    "was": "Questionable",
    "why": "Left Thumb Sprain",
    "time": "6:04 PM"
-  },
-  {
-   "player": "Deandre Ayton",
-   "team": "WAS",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:04 PM"
   }
  ],
  "chg": [
+  {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Melton, Bassey CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Brandin Podziemski",
+     "salary": 6700,
+     "much": "+13.8 DK without Melton"
+    },
+    {
+     "player": "Gui Santos",
+     "salary": 4700,
+     "much": "+12.6 DK without Melton"
+    }
+   ],
+   "time": "7:20 PM",
+   "size": 45.0
+  },
   {
    "key": "Damian Lillard",
    "team": "POR",
@@ -421,27 +437,6 @@
    ],
    "time": "7:05 PM",
    "size": 31.3
-  },
-  {
-   "key": "GSW",
-   "team": "GSW",
-   "head": "Melton CLEARED",
-   "st": "Probable",
-   "act": "Less value",
-   "names": [
-    {
-     "player": "Brandin Podziemski",
-     "salary": 6700,
-     "much": "+13.8 DK without Melton"
-    },
-    {
-     "player": "Gui Santos",
-     "salary": 4700,
-     "much": "+12.6 DK without Melton"
-    }
-   ],
-   "time": "12:42 PM",
-   "size": 23.5
   },
   {
    "key": "Terrence Shannon Jr",
@@ -922,18 +917,18 @@
  ],
  "chalk": [
   {
+   "player": "Anthony Black",
+   "team": "ORL",
+   "own": 39.9,
+   "dk": 30.7,
+   "salary": 5400
+  },
+  {
    "player": "Charles Bassey",
    "team": "GSW",
    "own": 38.0,
    "dk": 24.4,
    "salary": 5000
-  },
-  {
-   "player": "Anthony Black",
-   "team": "ORL",
-   "own": 37.6,
-   "dk": 30.7,
-   "salary": 5400
   },
   {
    "player": "Ja Morant",
@@ -943,11 +938,11 @@
    "salary": 6300
   },
   {
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "own": 37.0,
-   "dk": 42.0,
-   "salary": 8700
+   "player": "Gui Santos",
+   "team": "GSW",
+   "own": 35.3,
+   "dk": 17.6,
+   "salary": 4700
   }
  ],
  "leverage": [
@@ -1042,8 +1037,8 @@
   ]
  },
  "injuries": {
-  "report": "07:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
+  "report": "07:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1179,42 +1174,6 @@
    },
    {
     "last": {
-     "date": "2026-12-10",
-     "dk": 23.8,
-     "min": 21,
-     "opp": "DEN",
-     "ha": "vs",
-     "res": "W",
-     "score": "142-119"
-    },
-    "game": "GSW at CLE",
-    "time": "2026-12-13T01:00Z",
-    "team": "GSW",
-    "player": "Charles Bassey",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 5000,
-    "min": 20.3,
-    "benefits": [
-     {
-      "player": "Al Horford",
-      "salary": 3400,
-      "why": "subs in for him 18 of 92 times",
-      "much": "about +3.5 DK",
-      "score": 3.5209895052473765,
-      "min": 17.4,
-      "dk": 15.4,
-      "avg": 15.1
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
      "date": "2026-12-07",
      "dk": 21.8,
      "min": 22,
@@ -1260,6 +1219,31 @@
     "changed_at": "6:34 PM",
     "salary": 4400,
     "min": 22.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-10",
+     "dk": 23.8,
+     "min": 21,
+     "opp": "DEN",
+     "ha": "vs",
+     "res": "W",
+     "score": "142-119"
+    },
+    "game": "GSW at CLE",
+    "time": "2026-12-13T01:00Z",
+    "team": "GSW",
+    "player": "Charles Bassey",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:20 PM",
+    "salary": 5000,
+    "min": 20.3,
     "benefits": [],
     "estimate": false
    },
