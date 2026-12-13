@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "8:25 PM ET",
+ "updated": "8:32 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
@@ -221,16 +221,7 @@
        "min": 18.7
       }
      ],
-     "q": [
-      {
-       "player": "Jusuf Nurkic",
-       "min": 16.7
-      },
-      {
-       "player": "Svi Mykhailiuk",
-       "min": 16.0
-      }
-     ]
+     "q": []
     }
    },
    "key": "Jaren Jackson Jr. and Josh Green are out, so Jaxson Hayes and Isaiah Collier and Brice Sensabaugh should play more than usual."
@@ -289,6 +280,38 @@
  ],
  "changed": [
   {
+   "player": "Hansen Yang",
+   "team": "POR",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Ankle Sprain",
+   "time": "8:33 PM"
+  },
+  {
+   "player": "Damian Lillard",
+   "team": "POR",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "",
+   "time": "8:33 PM"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "team": "UTA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "8:33 PM"
+  },
+  {
+   "player": "Svi Mykhailiuk",
+   "team": "UTA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Calf Strain",
+   "time": "8:33 PM"
+  },
+  {
    "player": "Joan Beringer",
    "team": "MIN",
    "status": "Out",
@@ -335,38 +358,6 @@
    "was": "Questionable",
    "why": "Right Hamstring Strain",
    "time": "7:05 PM"
-  },
-  {
-   "player": "OG Anunoby",
-   "team": "NYK",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Right Hamstring Strain",
-   "time": "7:05 PM"
-  },
-  {
-   "player": "De'Anthony Melton",
-   "team": "GSW",
-   "status": "Available",
-   "was": "Probable",
-   "why": "",
-   "time": "7:05 PM"
-  },
-  {
-   "player": "Terrence Shannon Jr",
-   "team": "MIN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Wrist Contusion",
-   "time": "6:34 PM"
-  },
-  {
-   "player": "Meleek Thomas",
-   "team": "CLE",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Illness",
-   "time": "6:34 PM"
   }
  ],
  "chg": [
@@ -392,10 +383,31 @@
    "size": 45.0
   },
   {
+   "key": "UTA",
+   "team": "UTA",
+   "head": "Nurkic, Mykhailiuk CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Mohamed Bamba",
+     "salary": 3700,
+     "much": "+19.6 DK without Nurkic"
+    },
+    {
+     "player": "Isaiah Collier",
+     "salary": 3000,
+     "much": "+8.1 DK without Mykhailiuk"
+    }
+   ],
+   "time": "8:33 PM",
+   "size": 44.8
+  },
+  {
    "key": "Damian Lillard",
    "team": "POR",
-   "head": "Damian Lillard DOUBTFUL",
-   "st": "Doubtful",
+   "head": "Damian Lillard OUT",
+   "st": "Out",
    "act": "Play",
    "names": [
     {
@@ -409,7 +421,7 @@
      "much": "+8.5 DK without him (6 games)"
     }
    ],
-   "time": "7:05 PM",
+   "time": "8:33 PM",
    "size": 33.5
   },
   {
@@ -1080,8 +1092,8 @@
   ]
  },
  "injuries": {
-  "report": "08:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_15PM.pdf",
+  "report": "08:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1310,7 +1322,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3500,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -1366,7 +1378,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "12:54 PM",
-    "salary": 4500,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -1447,7 +1459,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "6:34 PM",
-    "salary": 6100,
+    "salary": null,
     "min": 30.0,
     "benefits": [
      {
@@ -1493,7 +1505,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "8:04 PM",
-    "salary": 4400,
+    "salary": null,
     "min": 24.7,
     "benefits": [
      {
@@ -1549,7 +1561,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "7:48 PM",
-    "salary": 3400,
+    "salary": null,
     "min": 20.3,
     "benefits": [
      {
@@ -1595,7 +1607,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "7:05 PM",
-    "salary": 3000,
+    "salary": null,
     "min": 13.7,
     "benefits": [
      {
@@ -1625,46 +1637,15 @@
     "time": "2026-12-13T02:30Z",
     "team": "UTA",
     "player": "Svi Mykhailiuk",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Calf Strain",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:33 PM",
     "salary": 4100,
     "min": 28.3,
-    "benefits": [
-     {
-      "player": "Isaiah Collier",
-      "salary": 3000,
-      "why": "about 18 minutes either way, but more DK per minute without him",
-      "much": "+8.1 DK without him (1 game)",
-      "score": 8.1,
-      "min": 14.1,
-      "dk": 14.7,
-      "avg": 16.8
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5500,
-      "why": "29 minutes, up from 18",
-      "much": "+6.9 DK without him (5 games)",
-      "score": 6.9,
-      "min": 22.1,
-      "dk": 22.1,
-      "avg": 20.7
-     },
-     {
-      "player": "Ace Bailey",
-      "salary": 6500,
-      "why": "35 minutes, up from 30",
-      "much": "+6.7 DK without him (5 games)",
-      "score": 6.7,
-      "min": 26.8,
-      "dk": 24.6,
-      "avg": 28.7
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1681,26 +1662,15 @@
     "time": "2026-12-13T02:30Z",
     "team": "UTA",
     "player": "Jusuf Nurkic",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Illness",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:33 PM",
     "salary": 6100,
     "min": 21.0,
-    "benefits": [
-     {
-      "player": "Mohamed Bamba",
-      "salary": 3700,
-      "why": "22 minutes, up from 4",
-      "much": "+19.6 DK without him (15 games)",
-      "score": 19.6,
-      "min": 14.0,
-      "dk": 13.3,
-      "avg": null
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1717,12 +1687,12 @@
     "time": "2026-12-13T03:00Z",
     "team": "POR",
     "player": "Damian Lillard",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Doubtful",
     "known": true,
-    "changed_at": "7:05 PM",
+    "changed_at": "8:33 PM",
     "salary": 6500,
     "min": 32.0,
     "benefits": [
@@ -1993,7 +1963,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9100,
+    "salary": null,
     "min": 34.0,
     "benefits": [
      {
@@ -2049,7 +2019,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8300,
+    "salary": null,
     "min": 30.3,
     "benefits": [
      {
@@ -2443,7 +2413,7 @@
    {
     "player": "Hansen Yang",
     "team": "POR",
-    "status": "Questionable"
+    "status": "Available"
    },
    {
     "player": "Kon Knueppel",
