@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "updated": "7:33 PM ET",
+ "updated": "7:47 PM ET",
  "games": 7,
  "pending": [],
  "first_report": "1:02 AM",
@@ -294,6 +294,14 @@
  ],
  "changed": [
   {
+   "player": "Luke Kennard",
+   "team": "PHX",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "",
+   "time": "7:48 PM"
+  },
+  {
    "player": "Charles Bassey",
    "team": "GSW",
    "status": "Available",
@@ -364,14 +372,6 @@
    "was": "Questionable",
    "why": "Illness",
    "time": "6:34 PM"
-  },
-  {
-   "player": "Alex Morales",
-   "team": "ORL",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Thumb Sprain",
-   "time": "6:04 PM"
   }
  ],
  "chg": [
@@ -510,6 +510,27 @@
    ],
    "time": "12:42 PM",
    "size": 21.3
+  },
+  {
+   "key": "Luke Kennard",
+   "team": "PHX",
+   "head": "Luke Kennard OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Oso Ighodaro",
+     "salary": 4400,
+     "much": "+4.5 DK projected vs. last 3"
+    },
+    {
+     "player": "Devin Booker",
+     "salary": 8400,
+     "much": "+3.7 DK projected vs. last 3"
+    }
+   ],
+   "time": "7:48 PM",
+   "size": 12.8
   },
   {
    "key": "Jaylen Clark",
@@ -740,7 +761,7 @@
     {
      "player": "Luke Kennard",
      "min": 20.3,
-     "note": "Luke Kennard sat out Thursday, 12/10, with cervical thoracic soreness.",
+     "note": "Luke Kennard was moved from doubtful to out for tonight on the NBA's 07:45 PM injury report. He had averaged 17 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
      "new": true
     }
    ],
@@ -1037,8 +1058,8 @@
   ]
  },
  "injuries": {
-  "report": "07:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_30PM.pdf",
+  "report": "07:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1432,6 +1453,52 @@
    },
    {
     "last": {
+     "date": "2026-12-06",
+     "dk": 3.2,
+     "min": 14,
+     "opp": "HOU",
+     "ha": "@",
+     "res": "L",
+     "score": "121-110"
+    },
+    "game": "MIN at PHX",
+    "time": "2026-12-13T02:00Z",
+    "team": "PHX",
+    "player": "Luke Kennard",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "7:48 PM",
+    "salary": 3400,
+    "min": 20.3,
+    "benefits": [
+     {
+      "player": "Oso Ighodaro",
+      "salary": 4400,
+      "why": "subs in for him 13 of 62 times",
+      "much": "+4.5 DK projected vs. last 3",
+      "score": 4.4833333333333325,
+      "min": 20.5,
+      "dk": 16.4,
+      "avg": 18.8
+     },
+     {
+      "player": "Devin Booker",
+      "salary": 8400,
+      "why": "subs in for him 11 of 62 times",
+      "much": "+3.7 DK projected vs. last 3",
+      "score": 3.7333333333333343,
+      "min": 38.9,
+      "dk": 42.9,
+      "avg": 38.3
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-14",
      "dk": 2.0,
      "min": 3,
@@ -1462,52 +1529,6 @@
       "min": 13.5,
       "dk": 12.5,
       "avg": 7.9
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-06",
-     "dk": 3.2,
-     "min": 14,
-     "opp": "HOU",
-     "ha": "@",
-     "res": "L",
-     "score": "121-110"
-    },
-    "game": "MIN at PHX",
-    "time": "2026-12-13T02:00Z",
-    "team": "PHX",
-    "player": "Luke Kennard",
-    "status": "Doubtful",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 3400,
-    "min": 20.3,
-    "benefits": [
-     {
-      "player": "Oso Ighodaro",
-      "salary": 4400,
-      "why": "subs in for him 13 of 62 times",
-      "much": "+4.5 DK projected vs. last 3",
-      "score": 4.4833333333333325,
-      "min": 20.5,
-      "dk": 16.4,
-      "avg": 18.8
-     },
-     {
-      "player": "Devin Booker",
-      "salary": 8400,
-      "why": "subs in for him 11 of 62 times",
-      "much": "+3.7 DK projected vs. last 3",
-      "score": 3.7333333333333343,
-      "min": 38.9,
-      "dk": 42.9,
-      "avg": 38.3
      }
     ],
     "estimate": false
