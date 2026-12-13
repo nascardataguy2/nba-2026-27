@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "3:26 PM ET",
+ "updated": "3:53 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "12:11 AM",
@@ -139,6 +139,10 @@
     "IND": {
      "out": [
       {
+       "player": "Tyrese Haliburton",
+       "min": 21.0
+      },
+      {
        "player": "Quenton Jackson",
        "min": 18.0
       },
@@ -147,12 +151,7 @@
        "min": 12.0
       }
      ],
-     "q": [
-      {
-       "player": "Tyrese Haliburton",
-       "min": 27.0
-      }
-     ]
+     "q": []
     }
    },
    "key": "Cade Cunningham and Paul Reed are out, so Tolu Smith and Isaiah Joe and John Collins should play more than usual."
@@ -278,6 +277,14 @@
  ],
  "changed": [
   {
+   "player": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "3:55 PM"
+  },
+  {
    "player": "Karlo Matkovic",
    "team": "NOP",
    "status": "Probable",
@@ -335,6 +342,27 @@
   }
  ],
  "chg": [
+  {
+   "key": "Tyrese Haliburton",
+   "team": "IND",
+   "head": "Tyrese Haliburton OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Andrew Nembhard",
+     "salary": 6000,
+     "much": "+9.1 DK without him (14 games)"
+    },
+    {
+     "player": "Jalen Slawson",
+     "salary": 3300,
+     "much": "+6.7 DK without him (16 games)"
+    }
+   ],
+   "time": "3:55 PM",
+   "size": 41.4
+  },
   {
    "key": "Paul George",
    "team": "BOS",
@@ -705,65 +733,58 @@
    ]
   },
   {
-   "team": "DET",
+   "team": "IND",
    "outs": [
     {
-     "player": "Cade Cunningham",
-     "min": 35.7,
-     "note": "Cunningham has not played since 11/22. The show said he will miss at least two more weeks and could need a ramp-up period once he is healthy.",
-     "new": false
+     "player": "Tyrese Haliburton",
+     "min": 21.0,
+     "note": "Tyrese Haliburton was moved from questionable to out for tonight on the NBA's 03:45 PM injury report. He had averaged 26 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
     },
     {
-     "player": "Paul Reed",
-     "min": 21.7,
-     "note": "Ruled out tonight (right ankle sprain).",
-     "new": false
-    },
-    {
-     "player": "Jalen Duren",
-     "min": 19.0,
-     "note": "Duren has been cleared to resume on-court activity after spraining his left ankle during his G League rehab for a hamstring injury. He is still listed out for Sunday at Indiana.",
+     "player": "Quenton Jackson",
+     "min": 18.0,
+     "note": "The show said Quenton Jackson fractured his foot and will be out for about 10 weeks. He last played on 12/2 and did not play on 12/7.",
      "new": false
     }
    ],
-   "new": false,
-   "lost": 76.4,
+   "new": true,
+   "lost": 39.0,
    "benefits": [
     {
-     "player": "Tolu Smith",
-     "salary": 3600,
-     "why": "21 minutes, up from 4",
-     "much": "+24.1 DK without them (2 games)",
-     "score": 24.1,
-     "min": 17.5,
-     "dk": 21.8,
-     "avg": 7.3
+     "player": "Aaron Nesmith",
+     "salary": 4800,
+     "why": "35 minutes, up from 28",
+     "much": "+16.2 DK without them (1 game)",
+     "score": 16.2,
+     "min": 30.6,
+     "dk": 23.3,
+     "avg": 21.6
     },
     {
-     "player": "Isaiah Joe",
-     "salary": 6400,
-     "why": "started 2 of 2",
-     "much": "+22.4 DK without them (2 games)",
-     "score": 22.4,
-     "min": 29.9,
-     "dk": 32.8,
-     "avg": 26.4
+     "player": "Ivica Zubac",
+     "salary": 6200,
+     "why": "34 minutes, up from 25",
+     "much": "+14.1 DK without them (1 game)",
+     "score": 14.1,
+     "min": 29.6,
+     "dk": 33.0,
+     "avg": 27.6
     },
     {
-     "player": "John Collins",
-     "salary": 5500,
-     "why": "about 27 minutes either way, but more DK per minute without them",
-     "much": "+14.8 DK without them (2 games)",
-     "score": 14.8,
-     "min": 26.2,
-     "dk": 26.3,
-     "avg": 23.0
+     "player": "Kelly Oubre",
+     "salary": 4900,
+     "why": "37 minutes, up from 25",
+     "much": "+8.5 DK without them (1 game)",
+     "score": 8.5,
+     "min": 31.5,
+     "dk": 27.4,
+     "avg": 22.9
     }
    ],
    "split_of": [
-    "Cade Cunningham",
-    "Paul Reed",
-    "Jalen Duren"
+    "Tyrese Haliburton",
+    "Quenton Jackson"
    ]
   }
  ],
@@ -825,15 +846,6 @@
    "why": "Two spot starts with Herbert Jones out built this trend, but Jalen Green's arrival sent him back to the bench on 12/7. The latest trade should keep him in the rotation, just not in a starting-sized role tonight."
   },
   {
-   "player": "Tyrese Haliburton",
-   "team": "IND",
-   "kind": "down",
-   "last": 21.0,
-   "before": 33.0,
-   "n": 4,
-   "why": "Indiana is still ramping him up from a left hamstring strain, so his minutes are lower than in October but climbing each game. He is questionable tonight with calf soreness, and T.J. McConnell and Braden Smith gain time if he sits."
-  },
-  {
    "player": "Tolu Smith",
    "team": "DET",
    "kind": "up",
@@ -859,43 +871,52 @@
    "before": 20.4,
    "n": 15,
    "why": "Alex Caruso has moved into the starting lineup in Oklahoma City's last two games and played 28 to 30 minutes, with Jalen Williams and Chet Holmgren both out."
+  },
+  {
+   "player": "Luka Garza",
+   "team": "BOS",
+   "kind": "down",
+   "last": 5.7,
+   "before": 13.4,
+   "n": 20,
+   "why": "Boston tightened to a 10-man rotation in the 12/8 Cup semifinal, and Luka Garza got his first DNP of the season."
   }
  ],
  "chalk": [
   {
+   "player": "Julius Randle",
+   "team": "BKN",
+   "own": 39.6,
+   "dk": 36.5,
+   "salary": 7900
+  },
+  {
+   "player": "Danny Wolf",
+   "team": "BKN",
+   "own": 39.6,
+   "dk": 26.1,
+   "salary": 5100
+  },
+  {
    "player": "Jared McCain",
    "team": "OKC",
-   "own": 40.0,
+   "own": 39.6,
    "dk": 25.8,
    "salary": 5300
   },
   {
-   "player": "Jordan Walsh",
+   "player": "Jayson Tatum",
    "team": "BOS",
-   "own": 40.0,
-   "dk": 15.5,
-   "salary": 3500
-  },
-  {
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "own": 38.3,
-   "dk": 20.6,
-   "salary": 4900
-  },
-  {
-   "player": "Mitchell Robinson",
-   "team": "BOS",
-   "own": 38.0,
-   "dk": 24.6,
-   "salary": 3700
+   "own": 37.7,
+   "dk": 63.6,
+   "salary": 10000
   }
  ],
  "leverage": [
   {
    "player": "Tobias Harris",
    "team": "SAS",
-   "own": 7.5,
+   "own": 1.0,
    "dk": 31.6,
    "salary": 4300
   },
@@ -907,11 +928,11 @@
    "salary": 3500
   },
   {
-   "player": "Jamal Shead",
-   "team": "TOR",
-   "own": 6.0,
-   "dk": 25.8,
-   "salary": 4500
+   "player": "Nicolas Claxton",
+   "team": "CHI",
+   "own": 3.6,
+   "dk": 19.5,
+   "salary": 4000
   }
  ],
  "last": {
@@ -1022,8 +1043,8 @@
   ]
  },
  "injuries": {
-  "report": "03:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_15PM.pdf",
+  "report": "03:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1326,12 +1347,12 @@
     "time": "2026-12-13T22:00Z",
     "team": "IND",
     "player": "Tyrese Haliburton",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "3:55 PM",
     "salary": 7800,
     "min": 21.0,
     "benefits": [
@@ -1341,8 +1362,8 @@
       "why": "33 minutes, up from 30",
       "much": "+9.1 DK without him (14 games)",
       "score": 9.1,
-      "min": 28.3,
-      "dk": 25.5,
+      "min": 33.9,
+      "dk": 30.5,
       "avg": 29.5
      },
      {
@@ -1351,8 +1372,8 @@
       "why": "16 minutes, up from 8",
       "much": "+6.7 DK without him (16 games)",
       "score": 6.7,
-      "min": 8.4,
-      "dk": 8.3,
+      "min": 11.3,
+      "dk": 11.2,
       "avg": 13.7
      }
     ],
@@ -1535,7 +1556,7 @@
       "much": "+17.0 DK without him (2 games)",
       "score": 17.0,
       "min": 30.4,
-      "dk": 26.9,
+      "dk": 27.0,
       "avg": 26.4
      }
     ],
@@ -1581,7 +1602,7 @@
       "much": "+9.5 DK without him (5 games)",
       "score": 9.5,
       "min": 30.4,
-      "dk": 26.9,
+      "dk": 27.0,
       "avg": 26.4
      },
      {
@@ -2045,7 +2066,7 @@
       "much": "+14.7 DK without him (7 games)",
       "score": 14.7,
       "min": 15.0,
-      "dk": 17.3,
+      "dk": 17.1,
       "avg": null
      },
      {
@@ -2111,7 +2132,7 @@
       "much": "+14.8 DK without him (2 games)",
       "score": 14.8,
       "min": 26.2,
-      "dk": 26.3,
+      "dk": 26.2,
       "avg": 23.0
      }
     ],
@@ -2157,7 +2178,7 @@
       "much": "+9.9 DK without him (20 games)",
       "score": 9.9,
       "min": 30.9,
-      "dk": 38.3,
+      "dk": 38.4,
       "avg": 35.0
      },
      {
@@ -2202,8 +2223,8 @@
       "why": "30 minutes, up from 24",
       "much": "+11.8 DK without him (3 games)",
       "score": 11.8,
-      "min": 26.0,
-      "dk": 28.9,
+      "min": 29.6,
+      "dk": 33.0,
       "avg": 27.6
      },
      {
@@ -2212,8 +2233,8 @@
       "why": "33 minutes, up from 28",
       "much": "+10.4 DK without him (3 games)",
       "score": 10.4,
-      "min": 27.9,
-      "dk": 21.2,
+      "min": 30.6,
+      "dk": 23.3,
       "avg": 21.6
      },
      {
@@ -2222,8 +2243,8 @@
       "why": "34 minutes, up from 25",
       "much": "+6.5 DK without him (3 games)",
       "score": 6.5,
-      "min": 28.5,
-      "dk": 24.8,
+      "min": 31.5,
+      "dk": 27.4,
       "avg": 22.9
      }
     ],
@@ -2255,11 +2276,11 @@
      {
       "player": "Jarace Walker",
       "salary": 3000,
-      "why": "projected 13 minutes tonight, up from 10",
-      "much": "+1.5 DK projected vs. last 3",
-      "score": 1.5333333333333332,
-      "min": 13.0,
-      "dk": 11.2,
+      "why": "subs in for him 1 of 3 times",
+      "much": "+3.6 DK projected vs. last 3",
+      "score": 3.6333333333333346,
+      "min": 15.5,
+      "dk": 13.3,
       "avg": 14.9
      }
     ],
