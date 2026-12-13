@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "6:02 PM ET",
+ "updated": "6:17 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "12:11 AM",
@@ -222,27 +222,18 @@
        "min": 28.7
       },
       {
+       "player": "Dylan Harper",
+       "min": 25.3
+      },
+      {
        "player": "Keldon Johnson",
        "min": 18.3
       }
      ],
-     "q": [
-      {
-       "player": "Victor Wembanyama",
-       "min": 28.6
-      },
-      {
-       "player": "Dylan Harper",
-       "min": 28.9
-      },
-      {
-       "player": "Tobias Harris",
-       "min": 30.2
-      }
-     ]
+     "q": []
     }
    },
-   "key": "De'Aaron Fox and Keldon Johnson are out, so Stephon Castle and Luke Kornet and Harrison Barnes should play more than usual."
+   "key": "De'Aaron Fox and Dylan Harper are out, so Luke Kornet and Victor Wembanyama and Stephon Castle should play more than usual."
   },
   {
    "away": "NOP",
@@ -276,6 +267,30 @@
   }
  ],
  "changed": [
+  {
+   "player": "Victor Wembanyama",
+   "team": "SAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "-",
+   "time": "6:19 PM"
+  },
+  {
+   "player": "Tobias Harris",
+   "team": "SAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "-",
+   "time": "6:19 PM"
+  },
+  {
+   "player": "Dylan Harper",
+   "team": "SAS",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Right Ankle Soreness",
+   "time": "6:19 PM"
+  },
   {
    "player": "Keegan Murray",
    "team": "SAC",
@@ -331,25 +346,30 @@
    "was": "Questionable",
    "why": "Rest",
    "time": "1:56 PM"
-  },
-  {
-   "player": "Paul George",
-   "team": "BOS",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Rest",
-   "time": "1:56 PM"
-  },
-  {
-   "player": "Payton Pritchard",
-   "team": "BOS",
-   "status": "Out",
-   "was": "",
-   "why": "Personal Reasons",
-   "time": "9:55 AM"
   }
  ],
  "chg": [
+  {
+   "key": "SAS",
+   "team": "SAS",
+   "head": "Wembanyama CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Stephon Castle",
+     "salary": 8100,
+     "much": "+23.7 DK without Wembanyama"
+    },
+    {
+     "player": "Julian Champagnie",
+     "salary": 4800,
+     "much": "+19.3 DK without Wembanyama"
+    }
+   ],
+   "time": "6:19 PM",
+   "size": 62.4
+  },
   {
    "key": "Tyrese Haliburton",
    "team": "IND",
@@ -386,6 +406,27 @@
    ],
    "time": "1:56 PM",
    "size": 36.0
+  },
+  {
+   "key": "Dylan Harper",
+   "team": "SAS",
+   "head": "Dylan Harper OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Victor Wembanyama",
+     "salary": 12000,
+     "much": "+15.1 DK without him (3 games)"
+    },
+    {
+     "player": "Stephon Castle",
+     "salary": 8100,
+     "much": "+14.8 DK without him (5 games)"
+    }
+   ],
+   "time": "6:19 PM",
+   "size": 32.6
   },
   {
    "key": "Isaiah Hartenstein",
@@ -598,6 +639,67 @@
    ]
   },
   {
+   "team": "SAS",
+   "outs": [
+    {
+     "player": "De'Aaron Fox",
+     "min": 28.7,
+     "note": "Fox played only 20 minutes in the Cup final loss to Boston and went 1-of-8 from the field after averaging over 30 minutes in his prior games. The show said he is hurt and that it is unclear which version of Fox the Spurs will get. He is ruled out for San Antonio's 12/13 game, which pushes more of the ball-handling to Dylan Harper and Stephon Castle.",
+     "new": true
+    },
+    {
+     "player": "Dylan Harper",
+     "min": 25.3,
+     "note": "Dylan Harper was moved from questionable to out for tonight (right ankle soreness) on the NBA's 06:15 PM injury report. He had averaged 27 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    },
+    {
+     "player": "Keldon Johnson",
+     "min": 18.3,
+     "note": "The show said Keldon Johnson blew a hamstring and is out three to four weeks. He played 16 minutes off the bench on 12/8 and did not play on 12/11.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 72.3,
+   "benefits": [
+    {
+     "player": "Luke Kornet",
+     "salary": 3500,
+     "why": "started 1 of 2",
+     "much": "+15.9 DK without them (2 games)",
+     "score": 15.9,
+     "min": 29.0,
+     "dk": 24.3,
+     "avg": 11.7
+    },
+    {
+     "player": "Victor Wembanyama",
+     "salary": 12000,
+     "why": "35 minutes, up from 32",
+     "much": "+14.1 DK without them (1 game)",
+     "score": 14.1,
+     "min": 31.2,
+     "dk": 62.2,
+     "avg": 62.4
+    },
+    {
+     "player": "Stephon Castle",
+     "salary": 8100,
+     "why": "36 minutes, up from 31",
+     "much": "+12.7 DK without them (2 games)",
+     "score": 12.7,
+     "min": 37.0,
+     "dk": 45.5,
+     "avg": 37.1
+    }
+   ],
+   "split_of": [
+    "De'Aaron Fox",
+    "Dylan Harper"
+   ]
+  },
+  {
    "team": "CHI",
    "outs": [
     {
@@ -705,60 +807,6 @@
    "split_of": [
     "Kawhi Leonard",
     "Collin Murray-Boyles"
-   ]
-  },
-  {
-   "team": "SAS",
-   "outs": [
-    {
-     "player": "De'Aaron Fox",
-     "min": 28.7,
-     "note": "Fox played only 20 minutes in the Cup final loss to Boston and went 1-of-8 from the field after averaging over 30 minutes in his prior games. The show said he is hurt and that it is unclear which version of Fox the Spurs will get. He is ruled out for San Antonio's 12/13 game, which pushes more of the ball-handling to Dylan Harper and Stephon Castle.",
-     "new": true
-    },
-    {
-     "player": "Keldon Johnson",
-     "min": 18.3,
-     "note": "The show said Keldon Johnson blew a hamstring and is out three to four weeks. He played 16 minutes off the bench on 12/8 and did not play on 12/11.",
-     "new": false
-    }
-   ],
-   "new": true,
-   "lost": 47.0,
-   "benefits": [
-    {
-     "player": "Stephon Castle",
-     "salary": 8100,
-     "why": "35 minutes, up from 30",
-     "much": "+12.0 DK without them (3 games)",
-     "score": 12.0,
-     "min": 32.4,
-     "dk": 39.9,
-     "avg": 37.1
-    },
-    {
-     "player": "Luke Kornet",
-     "salary": 3500,
-     "why": "18 minutes, up from 15",
-     "much": "+8.3 DK without them (3 games)",
-     "score": 8.3,
-     "min": 25.3,
-     "dk": 21.2,
-     "avg": 11.7
-    },
-    {
-     "player": "Harrison Barnes",
-     "salary": 3000,
-     "why": "shows expect about 10 more minutes (12/10)",
-     "much": "+7.2 DK projected vs. last 3",
-     "score": 7.199999999999999,
-     "min": 19.5,
-     "dk": 12.2,
-     "avg": 8.0
-    }
-   ],
-   "split_of": [
-    "De'Aaron Fox"
    ]
   },
   {
@@ -915,30 +963,30 @@
   {
    "player": "Julius Randle",
    "team": "BKN",
-   "own": 39.6,
+   "own": 39.7,
    "dk": 36.5,
    "salary": 7900
   },
   {
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "own": 39.7,
+   "dk": 29.7,
+   "salary": 6400
+  },
+  {
    "player": "Danny Wolf",
    "team": "BKN",
-   "own": 39.6,
+   "own": 39.7,
    "dk": 26.1,
    "salary": 5100
   },
   {
    "player": "Jared McCain",
    "team": "OKC",
-   "own": 39.6,
+   "own": 39.7,
    "dk": 25.8,
    "salary": 5300
-  },
-  {
-   "player": "Jayson Tatum",
-   "team": "BOS",
-   "own": 37.7,
-   "dk": 63.6,
-   "salary": 10000
   }
  ],
  "leverage": [
@@ -946,22 +994,22 @@
    "player": "Tobias Harris",
    "team": "SAS",
    "own": 7.5,
-   "dk": 31.8,
+   "dk": 36.6,
    "salary": 4300
   },
   {
    "player": "Luke Kornet",
    "team": "SAS",
    "own": 1.0,
-   "dk": 21.2,
+   "dk": 24.3,
    "salary": 3500
   },
   {
-   "player": "Leaky Black",
-   "team": "SAC",
-   "own": 1.0,
-   "dk": 17.2,
-   "salary": 3500
+   "player": "Jalen Smith",
+   "team": "CHI",
+   "own": 9.5,
+   "dk": 35.4,
+   "salary": 6100
   }
  ],
  "last": {
@@ -1050,11 +1098,6 @@
   ],
   "injuries": [
    {
-    "player": "Dylan Harper",
-    "team": "SAS",
-    "text": "The show said Harper rolled his ankle again and that it did not know how serious it is. He is listed as questionable for the 12/13 game against the Clippers."
-   },
-   {
     "player": "Franz Wagner",
     "team": "ORL",
     "text": "Wagner sprained his left ankle on a drive in the third quarter on Saturday and left after 18 minutes. Orlando said he would be evaluated once the team returned home, before Monday's rematch with Philadelphia in Orlando."
@@ -1072,8 +1115,8 @@
   ]
  },
  "injuries": {
-  "report": "06:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_00PM.pdf",
+  "report": "06:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1504,7 +1547,7 @@
     "team": "SAS",
     "player": "De'Aaron Fox",
     "status": "Out",
-    "reason": "",
+    "reason": "Right Hamstring Strain",
     "new": true,
     "was": "",
     "known": true,
@@ -1518,8 +1561,8 @@
       "why": "35 minutes, up from 30",
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
-      "min": 32.4,
-      "dk": 39.9,
+      "min": 37.0,
+      "dk": 45.5,
       "avg": 37.1
      },
      {
@@ -1528,65 +1571,19 @@
       "why": "18 minutes, up from 15",
       "much": "+8.3 DK without him (3 games)",
       "score": 8.3,
-      "min": 25.3,
-      "dk": 21.2,
+      "min": 29.0,
+      "dk": 24.3,
       "avg": 11.7
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-11",
-     "dk": 53.0,
-     "min": 39,
-     "opp": "BOS",
-     "ha": "@",
-     "res": "L",
-     "score": "94-84"
-    },
-    "game": "LAC at SAS",
-    "time": "2026-12-14T00:00Z",
-    "team": "SAS",
-    "player": "Victor Wembanyama",
-    "status": "Questionable",
-    "reason": "Left Hip Contusion",
-    "new": true,
-    "was": "Available",
-    "known": true,
-    "changed_at": "",
-    "salary": 12000,
-    "min": 36.7,
-    "benefits": [
-     {
-      "player": "Stephon Castle",
-      "salary": 8100,
-      "why": "36 minutes, up from 31",
-      "much": "+23.7 DK without him (2 games)",
-      "score": 23.7,
-      "min": 32.4,
-      "dk": 39.9,
-      "avg": 37.1
      },
      {
-      "player": "Julian Champagnie",
-      "salary": 4800,
-      "why": "started 2 of 2",
-      "much": "+19.3 DK without him (2 games)",
-      "score": 19.3,
-      "min": 29.2,
-      "dk": 24.8,
-      "avg": 22.7
-     },
-     {
-      "player": "Devin Vassell",
-      "salary": 5500,
+      "player": "Victor Wembanyama",
+      "salary": 12000,
       "why": "35 minutes, up from 31",
-      "much": "+17.0 DK without him (2 games)",
-      "score": 17.0,
-      "min": 30.4,
-      "dk": 27.0,
-      "avg": 26.4
+      "much": "+7.1 DK without him (2 games)",
+      "score": 7.1,
+      "min": 31.2,
+      "dk": 62.2,
+      "avg": 62.4
      }
     ],
     "estimate": false
@@ -1605,23 +1602,33 @@
     "time": "2026-12-14T00:00Z",
     "team": "SAS",
     "player": "Dylan Harper",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Ankle Soreness",
     "new": true,
-    "was": "Available",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:19 PM",
     "salary": 7000,
     "min": 25.3,
     "benefits": [
+     {
+      "player": "Victor Wembanyama",
+      "salary": 12000,
+      "why": "about 33 minutes either way, but more DK per minute without him",
+      "much": "+15.1 DK without him (3 games)",
+      "score": 15.1,
+      "min": 31.2,
+      "dk": 62.2,
+      "avg": 62.4
+     },
      {
       "player": "Stephon Castle",
       "salary": 8100,
       "why": "34 minutes, up from 30",
       "much": "+14.8 DK without him (5 games)",
       "score": 14.8,
-      "min": 32.4,
-      "dk": 39.9,
+      "min": 37.0,
+      "dk": 45.5,
       "avg": 37.1
      },
      {
@@ -1630,21 +1637,36 @@
       "why": "about 33 minutes either way, but more DK per minute without him",
       "much": "+9.5 DK without him (5 games)",
       "score": 9.5,
-      "min": 30.4,
-      "dk": 27.0,
+      "min": 34.5,
+      "dk": 30.7,
       "avg": 26.4
-     },
-     {
-      "player": "Julian Champagnie",
-      "salary": 4800,
-      "why": "started 5 of 5",
-      "much": "+9.3 DK without him (5 games)",
-      "score": 9.3,
-      "min": 29.2,
-      "dk": 24.8,
-      "avg": 22.7
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-11",
+     "dk": 53.0,
+     "min": 39,
+     "opp": "BOS",
+     "ha": "@",
+     "res": "L",
+     "score": "94-84"
+    },
+    "game": "LAC at SAS",
+    "time": "2026-12-14T00:00Z",
+    "team": "SAS",
+    "player": "Victor Wembanyama",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "6:19 PM",
+    "salary": 12000,
+    "min": 36.7,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2423,10 +2445,10 @@
       "player": "Harrison Barnes",
       "salary": 3000,
       "why": "shows expect about 10 more minutes (12/10)",
-      "much": "+7.2 DK projected vs. last 3",
-      "score": 7.199999999999999,
-      "min": 19.5,
-      "dk": 12.2,
+      "much": "+9.0 DK projected vs. last 3",
+      "score": 9.0,
+      "min": 22.4,
+      "dk": 14.0,
       "avg": 8.0
      },
      {
@@ -2435,9 +2457,19 @@
       "why": "22 minutes, up from 13",
       "much": "+6.1 DK without him (1 game)",
       "score": 6.1,
-      "min": 15.6,
-      "dk": 11.2,
+      "min": 17.5,
+      "dk": 12.6,
       "avg": 9.3
+     },
+     {
+      "player": "Devin Vassell",
+      "salary": 5500,
+      "why": "shows expect keeps starting, about 10 shots a game (12/11)",
+      "much": "+3.9 DK projected vs. last 3",
+      "score": 3.9499999999999993,
+      "min": 34.5,
+      "dk": 30.7,
+      "avg": 26.4
      }
     ],
     "estimate": false
@@ -2495,7 +2527,7 @@
    {
     "player": "Tobias Harris",
     "team": "SAS",
-    "status": "Questionable"
+    "status": "Available"
    },
    {
     "player": "Karlo Matkovic",
