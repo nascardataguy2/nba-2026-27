@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "11:53 AM ET",
+ "updated": "12:40 PM ET",
  "games": 11,
  "pending": [
   "BKN",
@@ -156,11 +156,7 @@
      "q": [
       {
        "player": "Paul George",
-       "min": 31.2
-      },
-      {
-       "player": "Payton Pritchard",
-       "min": 28.8
+       "min": 31.3
       },
       {
        "player": "Neemias Queta",
@@ -188,12 +184,7 @@
    "teams": {
     "MIA": {
      "out": [],
-     "q": [
-      {
-       "player": "Pelle Larsson",
-       "min": 23.7
-      }
-     ]
+     "q": []
     },
     "CHI": {
      "out": [
@@ -229,7 +220,7 @@
      "q": [
       {
        "player": "Kyle Kuzma",
-       "min": 24.8
+       "min": 25.5
       }
      ]
     },
@@ -320,11 +311,11 @@
      "q": [
       {
        "player": "Jalen Brunson",
-       "min": 36.9
+       "min": 36.3
       },
       {
        "player": "Andre Drummond",
-       "min": 12.9
+       "min": 14.3
       }
      ]
     },
@@ -476,6 +467,22 @@
  ],
  "changed": [
   {
+   "player": "Pelle Larsson",
+   "team": "MIA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Ankle Sprain",
+   "time": "12:43 PM"
+  },
+  {
+   "player": "Joel Embiid",
+   "team": "PHI",
+   "status": "Probable",
+   "was": "",
+   "why": "",
+   "time": "12:43 PM"
+  },
+  {
    "player": "Andre Drummond",
    "team": "NYK",
    "status": "Questionable",
@@ -493,6 +500,27 @@
   }
  ],
  "chg": [
+  {
+   "key": "MIA",
+   "team": "MIA",
+   "head": "Larsson CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Myron Gardner",
+     "salary": 3600,
+     "much": "+12.4 DK without Larsson"
+    },
+    {
+     "player": "Ryan Conwell",
+     "salary": 3900,
+     "much": "+10.9 DK without Larsson"
+    }
+   ],
+   "time": "12:43 PM",
+   "size": 21.7
+  },
   {
    "key": "Andre Drummond",
    "team": "NYK",
@@ -568,7 +596,7 @@
      "much": "+8.7 DK without them (3 games)",
      "score": 8.7,
      "min": 17.5,
-     "dk": 15.7,
+     "dk": 15.6,
      "avg": 12.5
     }
    ],
@@ -602,7 +630,7 @@
      "much": "+12.9 DK without them (20 games)",
      "score": 12.9,
      "min": 35.4,
-     "dk": 34.6,
+     "dk": 34.9,
      "avg": 31.9
     },
     {
@@ -622,7 +650,7 @@
      "much": "+5.0 DK without them (19 games)",
      "score": 5.0,
      "min": 32.2,
-     "dk": 26.1,
+     "dk": 26.2,
      "avg": 23.9
     }
    ],
@@ -656,7 +684,7 @@
      "much": "+11.5 DK without them (4 games)",
      "score": 11.5,
      "min": 25.0,
-     "dk": 25.4,
+     "dk": 25.3,
      "avg": 21.7
     },
     {
@@ -695,7 +723,7 @@
      "much": "+7.3 DK without him (4 games)",
      "score": 7.3,
      "min": 16.6,
-     "dk": 15.4,
+     "dk": 15.3,
      "avg": 15.6
     },
     {
@@ -717,9 +745,9 @@
    "team": "MEM",
    "outs": [
     {
-     "player": "Paul George",
-     "min": 35.0,
-     "note": "Ruled out tonight (: Rest (NBA injury report, 11:15 PM).",
+     "player": "Cameron Boozer",
+     "min": 28.0,
+     "note": "The show said Cameron Boozer is out with an ankle sprain and is not scheduled to be reevaluated for at least another week and a half. He has not played since 11/19 and was ruled out again for 12/14.",
      "new": false
     },
     {
@@ -922,8 +950,8 @@
   {
    "player": "Matisse Thybulle",
    "team": "LAL",
-   "own": 38.7,
-   "dk": 20.2,
+   "own": 39.2,
+   "dk": 20.1,
    "salary": 4200
   },
   {
@@ -936,39 +964,39 @@
   {
    "player": "Naji Marshall",
    "team": "DAL",
-   "own": 37.0,
+   "own": 37.2,
    "dk": 23.6,
    "salary": 4100
   },
   {
-   "player": "Keyonte George",
-   "team": "UTA",
-   "own": 35.9,
-   "dk": 33.0,
-   "salary": 7300
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "own": 35.8,
+   "dk": 36.9,
+   "salary": 6100
   }
  ],
  "leverage": [
   {
    "player": "Taylor Hendricks",
    "team": "MEM",
-   "own": 2.4,
+   "own": 2.0,
    "dk": 22.5,
    "salary": 3800
   },
   {
    "player": "Mikel Brown Jr.",
    "team": "BKN",
-   "own": 2.6,
+   "own": 1.4,
    "dk": 29.7,
    "salary": 5400
   },
   {
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "own": 7.2,
-   "dk": 47.3,
-   "salary": 8800
+   "player": "Tristan da Silva",
+   "team": "ORL",
+   "own": 2.3,
+   "dk": 26.2,
+   "salary": 4900
   }
  ],
  "last": {
@@ -1063,8 +1091,8 @@
   ]
  },
  "injuries": {
-  "report": "11:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_45AM.pdf",
+  "report": "12:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_30PM.pdf",
   "pending": [
    "BKN",
    "DET",
@@ -1101,13 +1129,38 @@
       "player": "Tristan da Silva",
       "salary": 4900,
       "why": "shows expect expected to start, ~30 minutes (12/14)",
-      "much": "+7.7 DK projected vs. last 3",
-      "score": 7.683333333333334,
+      "much": "+7.8 DK projected vs. last 3",
+      "score": 7.783333333333331,
       "min": 32.2,
-      "dk": 26.1,
+      "dk": 26.2,
       "avg": 23.9
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-12",
+     "dk": 39.2,
+     "min": 35,
+     "opp": "ORL",
+     "ha": "vs",
+     "res": "L",
+     "score": "118-100"
+    },
+    "game": "PHI at ORL",
+    "time": "2026-12-15T00:00Z",
+    "team": "PHI",
+    "player": "Joel Embiid",
+    "status": "Probable",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "12:43 PM",
+    "salary": 8500,
+    "min": 32.3,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1226,7 +1279,7 @@
       "much": "+7.3 DK without him (4 games)",
       "score": 7.3,
       "min": 16.6,
-      "dk": 15.4,
+      "dk": 15.3,
       "avg": 15.6
      },
      {
@@ -1352,8 +1405,8 @@
       "why": "22 minutes, up from 15",
       "much": "+15.7 DK without him (2 games)",
       "score": 15.7,
-      "min": 18.4,
-      "dk": 15.4,
+      "min": 18.7,
+      "dk": 15.6,
       "avg": 13.8
      },
      {
@@ -1362,8 +1415,8 @@
       "why": "started 2 of 3",
       "much": "+10.7 DK without him (3 games)",
       "score": 10.7,
-      "min": 19.3,
-      "dk": 14.6,
+      "min": 19.1,
+      "dk": 14.4,
       "avg": 14.6
      },
      {
@@ -1372,65 +1425,9 @@
       "why": "started 2 of 3",
       "much": "+9.2 DK without him (3 games)",
       "score": 9.2,
-      "min": 27.9,
-      "dk": 33.2,
+      "min": 28.4,
+      "dk": 33.8,
       "avg": 26.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-10",
-     "dk": 16.8,
-     "min": 23,
-     "opp": "CLE",
-     "ha": "vs",
-     "res": "W",
-     "score": "139-89"
-    },
-    "game": "MIA at CHI",
-    "time": "2026-12-15T01:00Z",
-    "team": "MIA",
-    "player": "Pelle Larsson",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4500,
-    "min": 23.0,
-    "benefits": [
-     {
-      "player": "Myron Gardner",
-      "salary": 3600,
-      "why": "started 4 of 4",
-      "much": "+12.4 DK without him (4 games)",
-      "score": 12.4,
-      "min": 12.7,
-      "dk": 9.0,
-      "avg": 7.7
-     },
-     {
-      "player": "Ryan Conwell",
-      "salary": 3900,
-      "why": "29 minutes, up from 18",
-      "much": "+10.9 DK without him (4 games)",
-      "score": 10.9,
-      "min": 20.9,
-      "dk": 15.9,
-      "avg": 15.5
-     },
-     {
-      "player": "Davion Mitchell",
-      "salary": 6900,
-      "why": "about 36 minutes either way, but more DK per minute without him",
-      "much": "+10.0 DK without him (4 games)",
-      "score": 10.0,
-      "min": 32.6,
-      "dk": 31.6,
-      "avg": 35.7
      }
     ],
     "estimate": false
@@ -1450,7 +1447,7 @@
     "team": "GSW",
     "player": "Gary Payton II",
     "status": "Questionable",
-    "reason": "",
+    "reason": "Left Knee Effusion /",
     "new": true,
     "was": "",
     "known": true,
@@ -1543,6 +1540,31 @@
    },
    {
     "last": {
+     "date": "2026-12-10",
+     "dk": 16.8,
+     "min": 23,
+     "opp": "CLE",
+     "ha": "vs",
+     "res": "W",
+     "score": "139-89"
+    },
+    "game": "MIA at CHI",
+    "time": "2026-12-15T01:00Z",
+    "team": "MIA",
+    "player": "Pelle Larsson",
+    "status": "Available",
+    "reason": "Left Ankle Sprain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "12:43 PM",
+    "salary": 4500,
+    "min": 23.0,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-12-12",
      "dk": 40.2,
      "min": 37,
@@ -1569,9 +1591,9 @@
       "salary": 3300,
       "why": "subs in for him 18 of 73 times",
       "much": "about +8.9 DK",
-      "score": 8.851422550052687,
-      "min": 10.4,
-      "dk": 10.0,
+      "score": 8.858102868958387,
+      "min": 10.6,
+      "dk": 10.2,
       "avg": 12.4
      }
     ],
@@ -1606,8 +1628,8 @@
       "why": "34 minutes, up from 28",
       "much": "+8.7 DK without him (4 games)",
       "score": 8.7,
-      "min": 34.5,
-      "dk": 26.4,
+      "min": 34.0,
+      "dk": 26.1,
       "avg": 22.6
      },
      {
@@ -1616,8 +1638,8 @@
       "why": "about 35 minutes either way, but more DK per minute without him",
       "much": "+7.3 DK without him (3 games)",
       "score": 7.3,
-      "min": 32.7,
-      "dk": 29.9,
+      "min": 32.0,
+      "dk": 29.4,
       "avg": 31.7
      },
      {
@@ -1626,8 +1648,8 @@
       "why": "about 34 minutes either way, but more DK per minute without him",
       "much": "+5.7 DK without him (2 games)",
       "score": 5.7,
-      "min": 34.0,
-      "dk": 28.6,
+      "min": 33.4,
+      "dk": 28.3,
       "avg": 26.1
      }
     ],
@@ -1683,7 +1705,7 @@
       "much": "+8.7 DK without him (3 games)",
       "score": 8.7,
       "min": 17.5,
-      "dk": 15.7,
+      "dk": 15.6,
       "avg": 12.5
      }
     ],
@@ -1739,7 +1761,7 @@
       "much": "+5.6 DK without him (7 games)",
       "score": 5.6,
       "min": 22.5,
-      "dk": 18.1,
+      "dk": 18.2,
       "avg": 16.5
      }
     ],
@@ -1841,7 +1863,7 @@
       "much": "+9.5 DK without him (22 games)",
       "score": 9.5,
       "min": 25.0,
-      "dk": 25.4,
+      "dk": 25.3,
       "avg": 21.7
      }
     ],
@@ -2061,7 +2083,7 @@
       "much": "+12.9 DK without him (20 games)",
       "score": 12.9,
       "min": 35.4,
-      "dk": 34.6,
+      "dk": 34.9,
       "avg": 31.9
      },
      {
@@ -2078,10 +2100,10 @@
       "player": "Anthony Black",
       "salary": 5700,
       "why": "bench, 30 minutes (12/06)",
-      "much": "+5.7 DK projected vs. last 3",
-      "score": 5.700000000000003,
+      "much": "+5.9 DK projected vs. last 3",
+      "score": 5.899999999999999,
       "min": 32.0,
-      "dk": 33.2,
+      "dk": 33.4,
       "avg": 31.9
      }
     ],
@@ -2229,7 +2251,7 @@
       "much": "+7.5 DK without him (18 games)",
       "score": 7.5,
       "min": 33.5,
-      "dk": 45.2,
+      "dk": 45.3,
       "avg": 47.8
      },
      {
@@ -2386,8 +2408,8 @@
       "why": "21 minutes, up from 13",
       "much": "+10.2 DK without him (6 games)",
       "score": 10.2,
-      "min": 18.4,
-      "dk": 15.4,
+      "min": 18.7,
+      "dk": 15.6,
       "avg": 13.8
      },
      {
@@ -2396,8 +2418,8 @@
       "why": "started 7 of 7",
       "much": "+8.0 DK without him (7 games)",
       "score": 8.0,
-      "min": 27.9,
-      "dk": 33.2,
+      "min": 28.4,
+      "dk": 33.8,
       "avg": 26.3
      },
      {
@@ -2406,8 +2428,8 @@
       "why": "about 19 minutes either way, but more DK per minute without him",
       "much": "+6.8 DK without him (7 games)",
       "score": 6.8,
-      "min": 19.3,
-      "dk": 14.6,
+      "min": 19.1,
+      "dk": 14.4,
       "avg": 14.6
      }
     ],
@@ -2499,7 +2521,7 @@
       "much": "+5.2 DK without him (18 games)",
       "score": 5.2,
       "min": 20.6,
-      "dk": 18.1,
+      "dk": 17.9,
       "avg": 15.6
      }
     ],
@@ -2590,8 +2612,8 @@
       "why": "16 minutes, up from 10",
       "much": "+8.9 DK without him (4 games)",
       "score": 8.9,
-      "min": 14.2,
-      "dk": 11.7,
+      "min": 16.0,
+      "dk": 13.0,
       "avg": 9.3
      },
      {
@@ -2600,8 +2622,8 @@
       "why": "35 minutes, up from 30",
       "much": "+8.6 DK without him (4 games)",
       "score": 8.6,
-      "min": 34.0,
-      "dk": 28.6,
+      "min": 33.4,
+      "dk": 28.3,
       "avg": 26.1
      },
      {
@@ -2610,8 +2632,8 @@
       "why": "about 26 minutes either way, but more DK per minute without him",
       "much": "+8.2 DK without him (1 game)",
       "score": 8.2,
-      "min": 32.7,
-      "dk": 29.9,
+      "min": 32.0,
+      "dk": 29.4,
       "avg": 31.7
      }
     ],
@@ -2667,7 +2689,7 @@
       "much": "+6.5 DK without him (22 games)",
       "score": 6.5,
       "min": 22.5,
-      "dk": 18.1,
+      "dk": 18.2,
       "avg": 16.5
      }
     ],
