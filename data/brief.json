@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "1:29 AM ET",
+ "updated": "2:18 AM ET",
  "games": 11,
  "pending": [
   "BKN",
@@ -32,11 +32,16 @@
      "q": []
     },
     "DET": {
-     "out": [],
+     "out": [
+      {
+       "player": "Paul Reed",
+       "min": 21.7
+      }
+     ],
      "q": []
     }
    },
-   "key": "Julius Randle has the top projection in this game at 44.8 DK points."
+   "key": "Paul Reed is out, so Tolu Smith and John Collins and Isaiah Joe should play more than usual."
   },
   {
    "away": "TOR",
@@ -139,11 +144,25 @@
      ]
     },
     "BOS": {
-     "out": [],
-     "q": []
+     "out": [
+      {
+       "player": "Payton Pritchard",
+       "min": 31.0
+      }
+     ],
+     "q": [
+      {
+       "player": "Paul George",
+       "min": 32.8
+      },
+      {
+       "player": "Neemias Queta",
+       "min": 23.4
+      }
+     ]
     }
    },
-   "key": "Justin Champagnie is out, so Anthony Davis and Will Riley should play more than usual."
+   "key": "Payton Pritchard is out, so Jayson Tatum and Sam Hauser and Baylor Scheierman should play more than usual."
   },
   {
    "away": "MIA",
@@ -171,7 +190,12 @@
     },
     "CHI": {
      "out": [],
-     "q": []
+     "q": [
+      {
+       "player": "Norman Powell",
+       "min": 29.7
+      }
+     ]
     }
    },
    "key": "Giannis Antetokounmpo has the top projection in this game at 51.7 DK points."
@@ -209,7 +233,7 @@
        "min": 34.0
       },
       {
-       "player": "Sergio De Larrea",
+       "player": "Sergio de Larrea",
        "min": 13.3
       }
      ],
@@ -318,21 +342,29 @@
       {
        "player": "Anthony Edwards",
        "min": 34.0
+      },
+      {
+       "player": "LaMelo Ball",
+       "min": 30.3
       }
      ],
      "q": [
       {
-       "player": "LaMelo Ball",
-       "min": 29.8
+       "player": "Joan Beringer",
+       "min": 19.9
       },
       {
        "player": "Terrence Shannon Jr.",
-       "min": 27.6
+       "min": 29.9
       }
      ]
     },
     "UTA": {
      "out": [
+      {
+       "player": "Jaren Jackson Jr.",
+       "min": 25.3
+      },
       {
        "player": "Josh Green",
        "min": 18.7
@@ -341,7 +373,7 @@
      "q": []
     }
    },
-   "key": "Anthony Edwards is out, so Bones Hyland and Ayo Dosunmu and Trey Lyles should play more than usual."
+   "key": "Anthony Edwards and LaMelo Ball are out, so Bones Hyland and Rudy Gobert and Trey Lyles should play more than usual."
   },
   {
    "away": "ATL",
@@ -543,6 +575,106 @@
    ]
   },
   {
+   "team": "MIN",
+   "outs": [
+    {
+     "player": "Anthony Edwards",
+     "min": 34.0,
+     "note": "The show said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
+     "new": false
+    },
+    {
+     "player": "LaMelo Ball",
+     "min": 30.3,
+     "note": "Ball has been cleared for full-contact activity but sat out Saturday at Phoenix, his seventh straight missed game with an ankle sprain.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 64.3,
+   "benefits": [
+    {
+     "player": "Bones Hyland",
+     "salary": 6900,
+     "why": "27 minutes, up from 14",
+     "much": "+16.7 DK without them (7 games)",
+     "score": 16.7,
+     "min": 27.5,
+     "dk": 34.7,
+     "avg": 23.0
+    },
+    {
+     "player": "Rudy Gobert",
+     "salary": 6400,
+     "why": "about 32 minutes either way, but more DK per minute without them",
+     "much": "+7.1 DK without them (6 games)",
+     "score": 7.1,
+     "min": 33.0,
+     "dk": 30.1,
+     "avg": 27.8
+    },
+    {
+     "player": "Trey Lyles",
+     "salary": 4400,
+     "why": "25 minutes, up from 19",
+     "much": "+5.6 DK without them (7 games)",
+     "score": 5.6,
+     "min": 26.8,
+     "dk": 21.7,
+     "avg": 16.5
+    }
+   ],
+   "split_of": [
+    "Anthony Edwards",
+    "LaMelo Ball"
+   ]
+  },
+  {
+   "team": "UTA",
+   "outs": [
+    {
+     "player": "Jaren Jackson Jr.",
+     "min": 25.3,
+     "note": "Jackson has not played since 10/26. The show said there is an outside but decent chance he returns toward the end of the week of 12/14, around the weekend of 12/19 and 12/20, with no guarantee.",
+     "new": true
+    },
+    {
+     "player": "Josh Green",
+     "min": 18.7,
+     "note": "Green left the 12/1 game after 3 minutes and has not played since. The show said it is a bad ankle injury and guessed he misses another one to two weeks.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 44.0,
+   "benefits": [
+    {
+     "player": "Brice Sensabaugh",
+     "salary": 5400,
+     "why": "started 2 of 4",
+     "much": "+11.5 DK without them (4 games)",
+     "score": 11.5,
+     "min": 29.1,
+     "dk": 33.4,
+     "avg": 21.7
+    },
+    {
+     "player": "Jaxson Hayes",
+     "salary": 4600,
+     "why": "26 bench minutes (12/10)",
+     "much": "+8.6 DK without them (4 games)",
+     "score": 8.6,
+     "min": 23.9,
+     "dk": 27.9,
+     "avg": 23.8
+    }
+   ],
+   "split_of": [
+    "Jaren Jackson Jr.",
+    "Josh Green"
+   ]
+  },
+  {
    "team": "DAL",
    "outs": [
     {
@@ -624,109 +756,6 @@
     "Cameron Boozer",
     "Ty Jerome"
    ]
-  },
-  {
-   "team": "PHI",
-   "outs": [
-    {
-     "player": "Dean Wade",
-     "min": 28.7,
-     "note": "Wade has been out since 11/25 with hamstring and illness issues. The show said he may be back during the week of 12/14. His return along with Jaylen Brown's would cut into Dominick Barlow's starting role.",
-     "new": false
-    },
-    {
-     "player": "Jaylen Brown",
-     "min": 26.3,
-     "note": "Brown missed his seventh straight game on 12/12 with a hamstring issue. The show said he did not re-injure or aggravate the hamstring and nothing showed up on tests, so it expects him back during the week of 12/14. His return would likely end Dominick Barlow's run as a starter, and Barlow already fell to 14 minutes on 12/12.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 55.0,
-   "benefits": [
-    {
-     "player": "Joel Embiid",
-     "salary": 8500,
-     "why": "about 33 minutes either way, but more DK per minute without them",
-     "much": "+8.8 DK without them (7 games)",
-     "score": 8.8,
-     "min": 32.6,
-     "dk": 42.1,
-     "avg": 41.3
-    },
-    {
-     "player": "Dominick Barlow",
-     "salary": 4400,
-     "why": "started 5 of 6",
-     "much": "+5.3 DK without them (6 games)",
-     "score": 5.3,
-     "min": 20.4,
-     "dk": 17.9,
-     "avg": 21.7
-    },
-    {
-     "player": "Justin Edwards",
-     "salary": 3000,
-     "why": "13 minutes, up from 3",
-     "much": "+5.0 DK without them (6 games)",
-     "score": 5.0,
-     "min": 13.5,
-     "dk": 8.8,
-     "avg": 4.6
-    }
-   ],
-   "split_of": [
-    "Dean Wade",
-    "Jaylen Brown"
-   ]
-  },
-  {
-   "team": "LAL",
-   "outs": [
-    {
-     "player": "Luka Doncic",
-     "min": 37.3,
-     "note": "Doncic missed the 12/10 game with a calf contusion. The show said the injury does not seem serious.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 37.3,
-   "benefits": [
-    {
-     "player": "Quentin Grimes",
-     "salary": 5800,
-     "why": "started 3 of 3",
-     "much": "+11.4 DK without him (3 games)",
-     "score": 11.4,
-     "min": 34.1,
-     "dk": 28.1,
-     "avg": 22.3
-    },
-    {
-     "player": "Carson Cooper",
-     "salary": 3200,
-     "why": "13 minutes, up from 10",
-     "much": "+9.4 DK without him (1 game)",
-     "score": 9.4,
-     "min": 12.4,
-     "dk": 11.6,
-     "avg": 8.8
-    },
-    {
-     "player": "Collin Sexton",
-     "salary": 4100,
-     "why": "22 minutes, up from 17",
-     "much": "+8.8 DK without him (3 games)",
-     "score": 8.8,
-     "min": 19.2,
-     "dk": 22.3,
-     "avg": 17.3
-    }
-   ],
-   "split_of": [
-    "Luka Doncic"
-   ]
   }
  ],
  "hot": [
@@ -758,6 +787,15 @@
    "why": "The show said the trade costs New Orleans two rotation players while adding one, so Bryce McGowens or another fringe player should slide back into the rotation."
   },
   {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "kind": "hot",
+   "last": 32.0,
+   "before": 16.3,
+   "n": 21,
+   "why": "Joan Beringer is Minnesota's backup center at 13 to 22 minutes, with one 40-minute spot start on 12/2 when Rudy Gobert sat."
+  },
+  {
    "player": "Bones Hyland",
    "team": "MIN",
    "kind": "hot",
@@ -765,15 +803,6 @@
    "before": 21.2,
    "n": 23,
    "why": "Bones Hyland has played 22 to 28 bench minutes with Anthony Edwards out, scoring 21 points in 25 minutes on 12/10, and he started on 12/12 for 34 minutes."
-  },
-  {
-   "player": "Scottie Barnes",
-   "team": "TOR",
-   "kind": "hot",
-   "last": 63.6,
-   "before": 48.6,
-   "n": 15,
-   "why": "With Kawhi Leonard out, Barnes has carried a huge scoring load, including 41, 39 and 54 points in recent games on 29 to 38 shots."
   }
  ],
  "minutes": [
@@ -824,39 +853,39 @@
  ],
  "chalk": [
   {
-   "player": "Zion Williamson",
-   "team": "NOP",
-   "own": 38.0,
-   "dk": 46.1,
-   "salary": 7500
-  },
-  {
    "player": "Austin Reaves",
    "team": "LAL",
-   "own": 30.7,
+   "own": 37.6,
    "dk": 42.6,
    "salary": 7700
   },
   {
-   "player": "Caleb Martin",
-   "team": "DAL",
-   "own": 30.2,
-   "dk": 25.5,
-   "salary": 3800
+   "player": "Cam Spencer",
+   "team": "MEM",
+   "own": 37.6,
+   "dk": 41.5,
+   "salary": 6100
   },
   {
-   "player": "Derik Queen",
-   "team": "NOP",
-   "own": 28.7,
-   "dk": 27.8,
-   "salary": 4900
+   "player": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "own": 36.9,
+   "dk": 51.7,
+   "salary": 11000
+  },
+  {
+   "player": "Collin Sexton",
+   "team": "LAL",
+   "own": 35.3,
+   "dk": 22.3,
+   "salary": 4100
   }
  ],
  "leverage": [
   {
    "player": "Bryce McGowens",
    "team": "NOP",
-   "own": 1.3,
+   "own": 1.6,
    "dk": 25.8,
    "salary": 3300
   },
@@ -868,11 +897,11 @@
    "salary": 5300
   },
   {
-   "player": "Mikal Bridges",
-   "team": "NYK",
-   "own": 5.5,
-   "dk": 34.0,
-   "salary": 5500
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "own": 1.9,
+   "dk": 27.4,
+   "salary": 3900
   }
  ],
  "last": {
@@ -959,8 +988,8 @@
   "injuries": []
  },
  "injuries": {
-  "report": "01:15 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_15AM.pdf",
+  "report": "02:15 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_15AM.pdf",
   "pending": [
    "BKN",
    "DET",
@@ -1189,7 +1218,7 @@
       "much": "+12.1 DK without him (4 games)",
       "score": 12.1,
       "min": 23.3,
-      "dk": 23.2,
+      "dk": 23.3,
       "avg": 23.6
      },
      {
@@ -1345,9 +1374,9 @@
       "salary": 8100,
       "why": "plays his position (G), 29 minutes tonight",
       "much": "about +5.5 DK",
-      "score": 5.510574018126887,
+      "score": 5.52332997650218,
       "min": 29.3,
-      "dk": 43.2,
+      "dk": 43.3,
       "avg": 42.0
      },
      {
@@ -1365,9 +1394,9 @@
       "salary": 5200,
       "why": "plays his position (G), 23 minutes tonight",
       "much": "about +3.0 DK",
-      "score": 2.9593823430681434,
+      "score": 2.972138301443437,
       "min": 23.3,
-      "dk": 23.2,
+      "dk": 23.3,
       "avg": 23.6
      }
     ],
@@ -1544,8 +1573,8 @@
       "why": "27 minutes, up from 14",
       "much": "+16.7 DK without him (7 games)",
       "score": 16.7,
-      "min": 24.2,
-      "dk": 30.5,
+      "min": 27.5,
+      "dk": 34.7,
       "avg": 23.0
      },
      {
@@ -1554,8 +1583,8 @@
       "why": "about 32 minutes either way, but more DK per minute without him",
       "much": "+7.1 DK without him (6 games)",
       "score": 7.1,
-      "min": 31.9,
-      "dk": 29.0,
+      "min": 33.0,
+      "dk": 30.1,
       "avg": 27.8
      },
      {
@@ -1564,8 +1593,8 @@
       "why": "25 minutes, up from 19",
       "much": "+5.6 DK without him (7 games)",
       "score": 5.6,
-      "min": 25.1,
-      "dk": 20.3,
+      "min": 26.8,
+      "dk": 21.7,
       "avg": 16.5
      }
     ],
@@ -1600,8 +1629,8 @@
       "why": "36 minutes, up from 32",
       "much": "+9.9 DK without him (4 games)",
       "score": 9.9,
-      "min": 34.2,
-      "dk": 29.6,
+      "min": 35.1,
+      "dk": 30.3,
       "avg": 32.2
      },
      {
@@ -1610,8 +1639,8 @@
       "why": "about 34 minutes either way, but more DK per minute without him",
       "much": "+8.6 DK without him (4 games)",
       "score": 8.6,
-      "min": 32.9,
-      "dk": 30.2,
+      "min": 34.2,
+      "dk": 31.4,
       "avg": 28.5
      }
     ],
@@ -1666,8 +1695,8 @@
       "why": "about 31 minutes either way, but more DK per minute without him",
       "much": "+7.2 DK without him (6 games)",
       "score": 7.2,
-      "min": 28.4,
-      "dk": 28.8,
+      "min": 28.3,
+      "dk": 28.7,
       "avg": 31.4
      }
     ],
@@ -1702,8 +1731,8 @@
       "why": "started 1 of 2",
       "much": "+15.7 DK without him (2 games)",
       "score": 15.7,
-      "min": 24.2,
-      "dk": 30.5,
+      "min": 27.5,
+      "dk": 34.7,
       "avg": 23.0
      },
      {
@@ -1712,8 +1741,8 @@
       "why": "36 minutes, up from 30",
       "much": "+10.1 DK without him (2 games)",
       "score": 10.1,
-      "min": 31.9,
-      "dk": 29.0,
+      "min": 33.0,
+      "dk": 30.1,
       "avg": 27.8
      },
      {
@@ -1722,8 +1751,8 @@
       "why": "36 minutes, up from 32",
       "much": "+5.6 DK without him (2 games)",
       "score": 5.6,
-      "min": 34.2,
-      "dk": 29.6,
+      "min": 35.1,
+      "dk": 30.3,
       "avg": 32.2
      }
     ],
@@ -1850,8 +1879,8 @@
       "why": "20 minutes, up from 14",
       "much": "+5.5 DK without him (14 games)",
       "score": 5.5,
-      "min": 24.2,
-      "dk": 30.5,
+      "min": 27.5,
+      "dk": 34.7,
       "avg": 23.0
      }
     ],
@@ -2406,8 +2435,8 @@
       "why": "19 minutes, up from 8",
       "much": "+17.5 DK without him (22 games)",
       "score": 17.5,
-      "min": 24.2,
-      "dk": 30.5,
+      "min": 27.5,
+      "dk": 34.7,
       "avg": 23.0
      },
      {
@@ -2416,8 +2445,8 @@
       "why": "started 22 of 22",
       "much": "+8.8 DK without him (22 games)",
       "score": 8.8,
-      "min": 34.2,
-      "dk": 29.6,
+      "min": 35.1,
+      "dk": 30.3,
       "avg": 32.2
      },
      {
@@ -2426,8 +2455,8 @@
       "why": "22 minutes, up from 14",
       "much": "+6.5 DK without him (22 games)",
       "score": 6.5,
-      "min": 25.1,
-      "dk": 20.3,
+      "min": 26.8,
+      "dk": 21.7,
       "avg": 16.5
      }
     ],
