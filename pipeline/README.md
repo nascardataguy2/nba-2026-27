@@ -47,7 +47,7 @@ The site's "Why" for each player comes from `data/why.json` ({"date", "players":
 
 ## Storylines, Trending and Last Night lines (12/10, written by hand every bundle)
 The site's words are written from the season's notes, never from box-score reads ("we watch ball, we know ball").
-Never name Tory Langley on the site (scripts/scrub.py runs in build.py as a safety net; credit as "one DFS show").
+Never name any show, host or site on nbadfs.com (12/14): credit opinions only as "sources". scripts/scrub.py runs in build.py as a safety net and rewrites any name or "the show" to "sources".
 1. Storylines: `python3 pipeline/story_inputs.py /tmp/claude-0/log/story_in.json`, then `sed "s/{D}/DATE/g" pipeline/story_tpl.txt > /tmp/claude-0/log/story_p.txt`, helper: "Read and follow /tmp/claude-0/log/story_p.txt exactly", then `python3 pipeline/story_merge.py /tmp/claude-0/log/story_out.json`. Long-term outs (3+ straight games) are never a storyline.
 2. Trending: run brief.py, `python3 pipeline/trend_inputs.py /tmp/claude-0/log/trend_in.json`, template pipeline/trend_tpl.txt, then save the output as data/trend_why.json {"date","players"} and run brief.py again.
 3. Last Night: `python3 pipeline/night_inputs.py LASTNIGHT /tmp/claude-0/log/night_in.json`, template pipeline/night_tpl.txt, then add the output to data/night_hand.json {"nights": {LASTNIGHT: {...}}} then run `python3 pipeline/check_claims.py LASTNIGHT` and fix every flag by hand (a line that calls a player out who played that night is wrong; a late-game "sat" can be fine), and run night_why.py and brief.py.
