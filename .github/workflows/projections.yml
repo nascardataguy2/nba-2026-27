@@ -51,8 +51,12 @@ jobs:
           python-version: "3.12"
       - name: Install
         run: |
-          pip install pillow highspy numpy scipy
+          pip install pillow highspy numpy scipy cryptography
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils > /dev/null) || echo "poppler install failed"
+      - name: Unlock subscriber data
+        env:
+          NBADFS_MASTER: ${{ secrets.NBADFS_MASTER }}
+        run: python3 scripts/vault.py open
       - name: Results from last night
         run: |
           python3 scripts/results.py || echo "results failed"
@@ -83,19 +87,24 @@ jobs:
           python3 scripts/brief.py || echo "brief failed"
           python3 scripts/build.py
       - name: Commit
+        env:
+          NBADFS_MASTER: ${{ secrets.NBADFS_MASTER }}
         run: |
+          python3 scripts/free_build.py
+          python3 scripts/vault.py seal
           git config user.name "nascardataguy2"
           git config user.email "nascardataguy2@users.noreply.github.com"
-          git add data ai.txt
+          git add data
           git diff --cached --quiet && exit 0
           git commit -q -m "Projections update"
           for i in 1 2 3; do
             if git pull --rebase -q && git push -q; then break; fi
             git rebase --abort 2>/dev/null || true
             git reset -q --hard origin/main
-            (python3 scripts/official_injuries.py || true) && (python3 scripts/depth.py || true) && (python3 scripts/subs.py || true) && python3 scripts/projections.py && python3 scripts/stars.py && (python3 scripts/ownership.py || true) && (python3 scripts/lineup_sim.py || true) && python3 scripts/shorts.py && (python3 scripts/playerlog.py || true) && (python3 scripts/brief.py || true) && python3 scripts/build.py
-            git add data ai.txt
+            python3 scripts/vault.py open
+            (python3 scripts/official_injuries.py || true) && (python3 scripts/depth.py || true) && (python3 scripts/subs.py || true) && python3 scripts/projections.py && python3 scripts/stars.py && (python3 scripts/ownership.py || true) && (python3 scripts/lineup_sim.py || true) && python3 scripts/shorts.py && (python3 scripts/playerlog.py || true) && (python3 scripts/brief.py || true) && python3 scripts/build.py && python3 scripts/free_build.py && python3 scripts/vault.py seal
+            git add data
             git diff --cached --quiet && exit 0
             git commit -q -m "Projections update"
           done
-          for f in data/projections.json data/injury_report.json data/db.json data/shorts.txt data/shorts.json data/stars.json data/season.json data/gamelogs.json data/nights.json data/games/index.json data/wowy/index.json ai.txt; do curl -s "https://purge.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/$f" > /dev/null || true; done
+          for f in data/projections.json.enc data/injury_report.json.enc data/db.json.enc data/stars.json.enc data/season.json.enc data/gamelogs.json.enc data/sim_lineups.json.enc data/context_notes.json.enc data/games/index.json.enc data/wowy/index.json.enc data/free/db.json data/free/projections.json data/shorts.txt data/shorts.json data/nights.json; do curl -s "https://purge.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/$f" > /dev/null || true; done

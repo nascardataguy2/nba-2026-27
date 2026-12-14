@@ -65,14 +65,76 @@
     return '<span class="tm' + (first ? ' first' : '') + '" style="background:' + bg + ';color:' + fg + (b && b[2] ? ';box-shadow:inset 0 0 0 1.5px ' + b[2] : '') + '" title="' + esc(NAMES[code] || code) + '">' + esc(code) + '</span>';
   }
 
+  // ---- Paywall (12/14). Subscribers' data sits locked (AES-GCM) in the public repo as FILE.enc.
+  // The gate (Apps Script owned by nascardataguy2, checks the "nbadfs subscribers" Sheet) takes a
+  // Google sign-in and hands back this month's key. Everyone else gets data/free/*.json (Quick Hits
+  // preview, game times), Last Night (data/nights.json) and Live.
+  var GATE = 'https://script.google.com/macros/s/AKfycbx3LuPmDHWD5rDSFrkvyFJ_wCP4bg07l1Cot_mkxTidyCE7k3QlsjByaa5A7P2htv8O/exec';
+  var GCLIENT = '113054352222-vnnsf3aq9cl85u1ka07t4sjmrs4tfh02.apps.googleusercontent.com';
+  var PAID_TABS = {proj:'Projections', opt:'Optimizer', stars:'Stars & Scrubs', research:'Season', games:'Rotations', teams:'Lineups', players:'Players', injuries:'Injuries'};
+  var AUTH = null, KC = {};
+  try { AUTH = JSON.parse(localStorage.getItem('nbadfs-auth') || 'null'); } catch (e) { AUTH = null; }
+  var PAID = !!(AUTH && AUTH.s && AUTH.keys);
+  function authSave(a){
+    AUTH = a;
+    try { if (a) localStorage.setItem('nbadfs-auth', JSON.stringify(a)); else localStorage.removeItem('nbadfs-auth'); } catch (e) {}
+  }
+  function gateCall(body){
+    return fetch(GATE, {method:'POST', body:JSON.stringify(body)}).then(function(r){ return r.json(); });
+  }
+  // Keys come back with each check; a signed-in visitor is re-checked once a day.
+  var REFRESH = null;
+  function authRefresh(){
+    if (!AUTH || !AUTH.s) return Promise.resolve(false);
+    if (REFRESH) return REFRESH;
+    REFRESH = gateCall({a:'keys', s:AUTH.s}).then(function(r){
+      if (r && r.ok){ r.at = Date.now(); authSave(r); return true; }
+      if (r && r.why){ authSave(r.email ? {email:r.email, why:r.why} : null); if (PAID) location.reload(); }
+      return false;
+    }).catch(function(){ return false; });
+    return REFRESH;
+  }
+  function keyFor(month){
+    if (AUTH && AUTH.keys && AUTH.keys[month]) return Promise.resolve(AUTH.keys[month]);
+    return authRefresh().then(function(){
+      if (AUTH && AUTH.keys && AUTH.keys[month]) return AUTH.keys[month];
+      throw new Error('no key');
+    });
+  }
+  function openLocked(buf){
+    var u = new Uint8Array(buf);
+    if (String.fromCharCode(u[0], u[1], u[2], u[3]) !== 'NBX1') return Promise.reject(new Error('not locked'));
+    var month = String.fromCharCode.apply(null, u.subarray(4, 11));
+    return keyFor(month).then(function(hex){
+      if (!KC[hex]){
+        var kb = new Uint8Array(32);
+        for (var i = 0; i < 32; i++) kb[i] = parseInt(hex.substr(i * 2, 2), 16);
+        KC[hex] = crypto.subtle.importKey('raw', kb, 'AES-GCM', false, ['decrypt']);
+      }
+      return KC[hex];
+    }).then(function(k){
+      return crypto.subtle.decrypt({name:'AES-GCM', iv:u.subarray(11, 23)}, k, u.subarray(23));
+    }).then(function(pt){ return new TextDecoder().decode(pt); });
+  }
+  // Where a data file is read from: free files as they are, paid files locked (.enc) for
+  // subscribers, and for everyone else the free slice of db/projections or nothing.
+  function srcOf(u){
+    if (u.indexOf('/data/') < 0 || /\/data\/(nights\.json|free\/)/.test(u)) return {u:u};
+    if (PAID) return {u:u + '.enc', enc:true};
+    var f = u.replace(/\/data\/(db|projections)\.json$/, '/data/free/$1.json');
+    return f !== u ? {u:f} : null;
+  }
   function fetchFirst(urls, asText){
     var i = 0;
     function next(){
       if (i >= urls.length) return Promise.reject(new Error('all sources failed'));
-      var u = urls[i++] + (urls[i-1].indexOf('github.io') > -1 ? ('?t=' + Date.now()) : '');
+      var src = srcOf(urls[i++]);
+      if (!src) return next();
+      var u = src.u + (src.u.indexOf('github.io') > -1 ? ('?t=' + Date.now()) : '');
       return fetch(u, {cache:'no-store'}).then(function(r){
         if (!r.ok) throw new Error('bad status');
-        return asText ? r.text() : r.json();
+        if (!src.enc) return asText ? r.text() : r.json();
+        return r.arrayBuffer().then(openLocked).then(function(t){ return asText ? t : JSON.parse(t); });
       }).catch(next);
     }
     return next();
@@ -98,6 +160,18 @@
       return lastH;
     }
     var html = '';
+    if (db.free){
+      // Free Quick Hits: tonight's games, the first 2 Storylines in full and a headline for the rest.
+      var fq = (q.storylines || {}), fit = fq.items || [];
+      if (B.date === etNow().day && (B.cards || []).length) html += gameTiles(B.cards);
+      html += sec('story', 'Storylines', 'The biggest news around the league.', fit.map(function(it){
+        if (it.text) return '<div class="hit">' + nm(it.player, it.team) + '<p>' + esc(it.text) + '</p></div>';
+        return '<div class="hit pw-head">' + nm(it.player, it.team) + ' <span class="pw-lock" aria-hidden="true">' + LOCKI + '</span><p>' + esc(it.head) + '</p></div>';
+      }).join('') + '<p class="pw-more"><b>Subscribers see all ' + (fq.total || fit.length) + ' storylines</b>, every if-he-sits pick, what changed today and where the field is going. <button type="button" class="pw-btn" data-go="proj">$49 for a full year</button></p>');
+      html += lastQ(B.last || {});
+      $('v-quick').innerHTML = html;
+      return;
+    }
     var today = PJ && PJ.date ? PJ.date : '';
     var live = B.date && B.date === today && Object.keys(SLATE).length > 0;
     if (live){
@@ -468,7 +542,8 @@
     if (!db) return;
     var up = db.updated;
     if (PJ && PJ.date && PJ.date > up) up = PJ.date;
-    $('r4p-sub').textContent = 'Updated ' + up + ' \u00b7 ' + db.players.length + ' players \u00b7 ' + db.teams.length + ' teams';
+    var cn = db.counts || {players:db.players.length, teams:db.teams.length};
+    $('r4p-sub').textContent = 'Updated ' + up + ' \u00b7 ' + cn.players + ' players \u00b7 ' + cn.teams + ' teams';
   }
   // Tonight's slate in the header: game count, main-slate lock and late games.
   // The latest slate file stays up (for up to a week) until the next day's projections post, so the pages
@@ -1932,17 +2007,105 @@
   }
   liveSetup();
 
+  // ---- Paywall screens: the box on a locked tab, the account line in the header, Google sign-in.
+  var LOCKI = '<svg viewBox="0 0 16 16" width="12" height="12"><path fill="currentColor" d="M5 7V5a3 3 0 0 1 6 0v2h.5A1.5 1.5 0 0 1 13 8.5v5A1.5 1.5 0 0 1 11.5 15h-7A1.5 1.5 0 0 1 3 13.5v-5A1.5 1.5 0 0 1 4.5 7zm1.5 0h3V5a1.5 1.5 0 0 0-3 0z"/></svg>';
+  function pwBox(title){
+    var who = AUTH && AUTH.email && !PAID ? '<p class="pw-who">You are signed in as <b>' + esc(AUTH.email) + '</b>, which is not on the subscriber list yet. If you just paid, it will work as soon as your account is added. <button type="button" class="pw-link" data-pw="out">Sign out</button></p>' : '';
+    return '<div class="panel pw-box"><h2>' + LOCKI + ' ' + esc(title) + ' is for subscribers</h2>' +
+      '<p class="pw-price"><b>$49 for a full year</b> \u00b7 12 months from the day you pay.</p>' +
+      '<p>Subscribers get every tab: projections with our Own% and a written why for every player, the optimizer and mass entry built from our sim, Stars &amp; Scrubs, the full Quick Hits, Injuries with who benefits, Players, Rotations, Lineups and Season. Quick Hits headlines, Last Night and Live stay free.</p>' +
+      '<ol class="pw-steps"><li>Pay $49 via PayPal <a href="https://paypal.me/PearceDietrich" target="_blank" rel="noopener">paypal.me/PearceDietrich</a>, Venmo race4theprize, or Cash App $PearceDietrich.</li>' +
+      '<li>Email <a href="mailto:race4theprize06@gmail.com?subject=nbadfs.com%20subscription">race4theprize06@gmail.com</a> the Google account you want added (must be a Google/Gmail account). I add you manually, so please allow some time.</li>' +
+      '<li>Sign in here with that Google account.</li></ol>' + who +
+      '<div class="pw-signin"></div></div>';
+  }
+  function pwRender(v){
+    var el = $('v-lock');
+    if (!el){
+      el = document.createElement('section'); el.className = 'view'; el.id = 'v-lock'; el.hidden = true;
+      $('r4p-app').appendChild(el);
+    }
+    el.innerHTML = pwBox(PAID_TABS[v] || 'This page');
+    gsiButtons();
+  }
+  function pwHeader(){
+    var hr = document.querySelector('.top .hd-r');
+    if (!hr) return;
+    var el = $('r4p-acct');
+    if (!el){ el = document.createElement('div'); el.id = 'r4p-acct'; el.className = 'hd-acct'; hr.insertBefore(el, hr.firstChild); }
+    if (PAID) el.innerHTML = '<span>Subscriber \u00b7 ' + esc(AUTH.email || '') + '</span> <button type="button" class="pw-link" data-pw="out">Sign out</button>';
+    else if (AUTH && AUTH.email) el.innerHTML = '<span>' + esc(AUTH.email) + ' \u00b7 not subscribed</span> <button type="button" class="pw-link" data-pw="out">Sign out</button>';
+    else el.innerHTML = '<button type="button" class="pw-link" data-pw="in">Subscriber sign in</button>';
+    var tb = document.querySelectorAll('#r4p-tabs .tab');
+    for (var i = 0; i < tb.length; i++){
+      var v = tb[i].getAttribute('data-v');
+      if (!PAID && PAID_TABS[v] && !tb[i].querySelector('.pw-lock')) tb[i].insertAdjacentHTML('beforeend', ' <span class="pw-lock" aria-hidden="true">' + LOCKI + '</span>');
+    }
+  }
+  var GSI = null;
+  function gsiLoad(){
+    if (GSI) return GSI;
+    GSI = new Promise(function(ok, bad){
+      if (window.google && google.accounts && google.accounts.id) return ok();
+      var sc = document.createElement('script'); sc.src = 'https://accounts.google.com/gsi/client'; sc.async = true;
+      sc.onload = function(){ ok(); }; sc.onerror = function(){ GSI = null; bad(); };
+      document.head.appendChild(sc);
+    }).then(function(){
+      google.accounts.id.initialize({client_id:GCLIENT, callback:gsiDone, auto_select:false, cancel_on_tap_outside:true});
+    });
+    return GSI;
+  }
+  function gsiButtons(){
+    var slots = document.querySelectorAll('.pw-signin');
+    if (!slots.length || PAID) return;
+    if (!GCLIENT || GCLIENT.charAt(0) === '%'){ for (var i = 0; i < slots.length; i++) slots[i].innerHTML = '<p class="bs-n">Sign-in opens soon.</p>'; return; }
+    gsiLoad().then(function(){
+      for (var i = 0; i < slots.length; i++){
+        slots[i].innerHTML = '';
+        google.accounts.id.renderButton(slots[i], {type:'standard', theme:'outline', size:'large', text:'signin_with', shape:'pill'});
+      }
+    }).catch(function(){ for (var i = 0; i < slots.length; i++) slots[i].innerHTML = '<p class="bs-n">Google sign-in could not load. Please refresh the page.</p>'; });
+  }
+  function gsiDone(resp){
+    var slots = document.querySelectorAll('.pw-signin');
+    for (var i = 0; i < slots.length; i++) slots[i].insertAdjacentHTML('beforeend', '<p class="bs-n pw-wait">Checking your account\u2026</p>');
+    gateCall({a:'login', cred:resp.credential}).then(function(r){
+      if (r && r.ok){ r.at = Date.now(); authSave(r); location.reload(); return; }
+      authSave(r && r.email ? {email:r.email, why:r.why} : null);
+      pwHeader();
+      var on = document.querySelector('#r4p-tabs .tab.on');
+      if (on && PAID_TABS[on.getAttribute('data-v')]) pwRender(on.getAttribute('data-v'));
+      else alertBox(r && r.why === 'not a subscriber' ? (r.email + ' is not on the subscriber list yet.') : 'Sign-in did not work. Please try again.');
+    }).catch(function(){ alertBox('Sign-in did not work. Please try again.'); });
+  }
+  function alertBox(msg){
+    var w = document.querySelectorAll('.pw-wait'); for (var i = 0; i < w.length; i++) w[i].textContent = msg;
+  }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-pw]') : null;
+    if (!b) return;
+    if (b.getAttribute('data-pw') === 'out'){
+      authSave(null);
+      try { if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect(); } catch (err) {}
+      location.reload();
+    } else show('proj');
+  });
+
   function show(v){
     var tabs = document.querySelectorAll('#r4p-tabs .tab');
     for (var i = 0; i < tabs.length; i++) tabs[i].classList.toggle('on', tabs[i].getAttribute('data-v') === v);
+    var locked = !PAID && PAID_TABS[v];
+    if (locked) pwRender(v);
     var views = document.querySelectorAll('#r4p-app .view');
-    for (var j = 0; j < views.length; j++) views[j].hidden = views[j].id !== 'v-' + v;
+    for (var j = 0; j < views.length; j++) views[j].hidden = views[j].id !== (locked ? 'v-lock' : 'v-' + v);
     if (v === 'games') gFit();
     if (v === 'results') nightsLoad();
     liveStart(v === 'live');
     try { window.scrollTo(0, 0); } catch (e) {}
   }
 
+  pwHeader();
+  if (AUTH && AUTH.s && !(AUTH.at > Date.now() - 20 * 3600 * 1000)) authRefresh().then(pwHeader);
   document.addEventListener('click', function(e){ var g = e.target.closest ? e.target.closest('[data-go]') : null; if (g) show(g.getAttribute('data-go')); });
   var tabs = document.querySelectorAll('#r4p-tabs .tab');
   for (var k = 0; k < tabs.length; k++) tabs[k].addEventListener('click', function(){ show(this.getAttribute('data-v')); });
@@ -2059,6 +2222,7 @@
   });
 
   fetchFirst(SOURCES, false).then(function(d){
+    if (d.free) ['players','teams','injuries','moves','sources','log','rankings','picks'].forEach(function(k){ d[k] = d[k] || []; });
     db = d;
     d.sources.forEach(function(s){ srcById[s.id] = s; });
     logInit();

@@ -23,7 +23,7 @@ from zoneinfo import ZoneInfo
 ET = ZoneInfo("America/New_York")
 REPO = os.environ.get("GITHUB_REPOSITORY", "nascardataguy2/nba-2026-27")
 WINDOW = timedelta(hours=5, minutes=15)
-PURGE = ["data/db.json", "data/projections.json", "data/brief.json"]
+PURGE = ["data/db.json.enc", "data/projections.json.enc", "data/brief.json.enc", "data/free/db.json", "data/free/projections.json"]
 
 
 def get(url):
@@ -93,13 +93,13 @@ def latest_run_id():
 def own_missing():
     """True when the live projections are for today but have no Own% values."""
     try:
-        url = f"https://nascardataguy2.github.io/nba-2026-27/data/projections.json?t={int(time.time())}"
+        url = f"https://nascardataguy2.github.io/nba-2026-27/data/free/projections.json?t={int(time.time())}"
         p = get(url)
     except Exception:  # noqa: BLE001
         return False
     today = datetime.now(ET).date().isoformat()
-    players = p.get("players", [])
-    return p.get("date") == today and players and not any(x.get("own") is not None for x in players)
+    # 12/14 paywall: players are locked now; the free file says whether Own% has posted.
+    return p.get("date") == today and bool(p.get("games")) and p.get("own_ready") is False
 
 
 def run_update(retry_own=True):

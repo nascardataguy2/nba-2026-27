@@ -638,3 +638,22 @@ img.b2b{height:16px;width:auto;vertical-align:-3px;margin:0 3px 0 5px;display:in
 .pjc-ctl .pjc-exp{display:flex;gap:4px;margin-right:auto}
 .pjc.lk .pj-name{color:#1f7a45}
 .pjc.ex{opacity:.5}
+/* Paywall (12/14) */
+.pw-lock{display:inline-flex;vertical-align:-1px;color:var(--muted)}
+.tab.on .pw-lock{color:inherit}
+.hd-acct{font-size:13px;color:var(--muted);margin-bottom:4px}
+.pw-link{background:none;border:0;padding:0;font:inherit;color:var(--navy);text-decoration:underline;cursor:pointer}
+.pw-box{max-width:720px;margin:8px auto 24px}
+.pw-box h2{display:flex;align-items:center;gap:8px}
+.pw-box .pw-lock,.pw-box h2 svg{color:var(--accent)}
+.pw-price{font-size:18px;margin:4px 0 10px}
+.pw-price b{color:var(--navy)}
+.pw-steps{padding-left:22px;margin:10px 0}
+.pw-steps li{margin:6px 0}
+.pw-steps a{color:var(--navy)}
+.pw-who{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px}
+.pw-signin{margin-top:12px;min-height:44px}
+.pw-head p{color:var(--muted)}
+.pw-more{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:15px}
+.pw-btn{margin-left:6px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--ink);font:700 14px/1 var(--head);letter-spacing:.05em;text-transform:uppercase;padding:8px 12px;border-radius:999px;cursor:pointer}
+@media (max-width:760px){.pw-btn{margin:8px 0 0;display:inline-block}}

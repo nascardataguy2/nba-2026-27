@@ -3,3 +3,13 @@ transcripts/
 data/stats/
 data/season/
 scripts/__pycache__/
+# 12/14 paywall: paid data is committed only as FILE.enc (scripts/vault.py). Plain copies stay local.
+/data/**
+!/data/**/
+!/data/**/*.enc
+!/data/free/
+!/data/free/**
+!/data/nights.json
+!/data/shorts.txt
+!/data/shorts.json
+/ai.txt

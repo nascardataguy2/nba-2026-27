@@ -49,3 +49,9 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 **12/13 fixes.** scripts/timelines.py rebuilds a night's Rotations file when last night's box scores have a team the file is missing (12/12 ATL at POR ended after the file was built and was never added). site/mass.js never builds past the count asked for (sim 97 + projection steps of 3 made 151). pipeline/trend_inputs.py role facts now carry "gains" (without it, "out: Traore, what: started 34 minutes" read as if Traore started).
 - 12/13 was the first real split night: early slate BOS-BKN and TOR-OKC (DK labels it the non-main slate; data calls it "late", the site shows "Early"). Sim, slate picker and 150-lineup build all worked on it.
 - 12/14: pipeline/night_inputs.py "teammates_out_that_night" now keeps only players the box score shows did not play (a helper filed Sabonis's 12/13 foul trouble as an out; he played 19 minutes).
+
+## 12/14 paywall
+- Paid data is committed only as `.enc` (scripts/vault.py, AES-GCM, monthly key from MASTER). Free: data/free/ (free_build.py), data/nights.json, data/shorts.*. See README step 0.
+- Gate: Apps Script "nbadfs gate" (nascardataguy2), web app URL in /root/.nbadfs/gate_url and in site/app.js GATE. Subscriber Sheet "nbadfs subscribers", tab Subscribers. Pearce adds buyers by hand; I never edit that Sheet unless he says to.
+- Site: app.js srcOf() picks .enc for subscribers, free files otherwise; locked tabs show pwBox(). Free = Quick Hits (2 storylines + headlines), Last Night, Live.
+- ai.txt is no longer published (full database dump). index.html at github.io redirects to nbadfs.com.
