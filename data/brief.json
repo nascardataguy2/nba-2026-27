@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "6:14 PM ET",
+ "updated": "6:20 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -162,12 +162,7 @@
        "min": 17.7
       }
      ],
-     "q": [
-      {
-       "player": "Kyshawn George",
-       "min": 33.3
-      }
-     ]
+     "q": []
     },
     "BOS": {
      "out": [
@@ -506,6 +501,22 @@
  ],
  "changed": [
   {
+   "player": "Kyshawn George",
+   "team": "WAS",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Wrist Contusion",
+   "time": "6:22 PM"
+  },
+  {
+   "player": "Dominick Barlow",
+   "team": "PHI",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Right Knee Sprain",
+   "time": "6:22 PM"
+  },
+  {
    "player": "Collin Murray-Boyles",
    "team": "TOR",
    "status": "Out",
@@ -568,22 +579,6 @@
    "was": "Probable",
    "why": "",
    "time": "2:56 PM"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "team": "MIL",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Right Adductor",
-   "time": "2:56 PM"
-  },
-  {
-   "player": "Jaime Jaquez Jr.",
-   "team": "MIL",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:56 PM"
   }
  ],
  "chg": [
@@ -628,6 +623,16 @@
    ],
    "time": "12:55 PM",
    "size": 35.9
+  },
+  {
+   "key": "WAS",
+   "team": "WAS",
+   "head": "George CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "6:22 PM",
+   "size": 34.9
   },
   {
    "key": "Jalen Duren",
@@ -1345,7 +1350,7 @@
   {
    "player": "Cam Spencer",
    "team": "MEM",
-   "own": 36.3,
+   "own": 36.2,
    "dk": 36.9,
    "salary": 6100
   },
@@ -1472,8 +1477,8 @@
   ]
  },
  "injuries": {
-  "report": "06:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_00PM.pdf",
+  "report": "06:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1744,31 +1749,6 @@
    {
     "last": {
      "date": "2026-12-12",
-     "dk": 12.0,
-     "min": 14,
-     "opp": "ORL",
-     "ha": "vs",
-     "res": "L",
-     "score": "118-100"
-    },
-    "game": "PHI at ORL",
-    "time": "2026-12-15T00:00Z",
-    "team": "PHI",
-    "player": "Dominick Barlow",
-    "status": "Probable",
-    "reason": "Right Knee Sprain",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 4400,
-    "min": 20.7,
-    "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-12",
      "dk": 27.8,
      "min": 28,
      "opp": "PHI",
@@ -1788,6 +1768,31 @@
     "changed_at": "",
     "salary": 4700,
     "min": 27.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-12",
+     "dk": 12.0,
+     "min": 14,
+     "opp": "ORL",
+     "ha": "vs",
+     "res": "L",
+     "score": "118-100"
+    },
+    "game": "PHI at ORL",
+    "time": "2026-12-15T00:00Z",
+    "team": "PHI",
+    "player": "Dominick Barlow",
+    "status": "Available",
+    "reason": "Right Knee Sprain",
+    "new": true,
+    "was": "Probable",
+    "known": true,
+    "changed_at": "6:22 PM",
+    "salary": 4400,
+    "min": 20.7,
     "benefits": [],
     "estimate": false
    },
@@ -1907,27 +1912,16 @@
     "time": "2026-12-15T00:30Z",
     "team": "WAS",
     "player": "Kyshawn George",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Wrist Contusion",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "6:22 PM",
     "salary": 6700,
     "min": 35.7,
-    "benefits": [
-     {
-      "player": "Trae Young",
-      "salary": 7100,
-      "why": "subs in for him 27 of 108 times",
-      "much": "about +9.6 DK",
-      "score": 9.634416924664603,
-      "min": 32.3,
-      "dk": 34.9,
-      "avg": 37.4
-     }
-    ],
-    "estimate": true
+    "benefits": [],
+    "estimate": false
    },
    {
     "last": {
