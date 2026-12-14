@@ -1,12 +1,10 @@
 {
  "date": "2026-12-14",
- "updated": "12:40 PM ET",
+ "updated": "12:53 PM ET",
  "games": 11,
  "pending": [
   "BKN",
   "DET",
-  "TOR",
-  "BOS",
   "HOU",
   "NOP"
  ],
@@ -63,11 +61,20 @@
    ],
    "teams": {
     "TOR": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "RJ Barrett",
-       "min": 29.4
+       "min": 30.3
+      },
+      {
+       "player": "Kawhi Leonard",
+       "min": 26.0
+      }
+     ],
+     "q": [
+      {
+       "player": "Collin Murray-Boyles",
+       "min": 20.8
       }
      ]
     },
@@ -76,7 +83,7 @@
      "q": []
     }
    },
-   "key": "Scottie Barnes has the top projection in this game at 50.9 DK points."
+   "key": "RJ Barrett and Kawhi Leonard are out, so Allen Graves and Scottie Barnes and Jakob Poeltl should play more than usual."
   },
   {
    "away": "PHI",
@@ -152,20 +159,24 @@
      ]
     },
     "BOS": {
-     "out": [],
-     "q": [
+     "out": [
       {
-       "player": "Paul George",
-       "min": 31.3
+       "player": "Jayson Tatum",
+       "min": 38.7
       },
       {
-       "player": "Neemias Queta",
-       "min": 21.1
+       "player": "Payton Pritchard",
+       "min": 31.0
+      },
+      {
+       "player": "Mitchell Robinson",
+       "min": 25.0
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Justin Champagnie is out, so Anthony Davis and Will Riley should play more than usual."
+   "key": "Jayson Tatum and Payton Pritchard are out, so Derrick White and Paul George and Luka Garza should play more than usual."
   },
   {
    "away": "MIA",
@@ -467,6 +478,38 @@
  ],
  "changed": [
   {
+   "player": "Jayson Tatum",
+   "team": "BOS",
+   "status": "Out",
+   "was": "",
+   "why": "Rest",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "team": "BOS",
+   "status": "Out",
+   "was": "",
+   "why": "Rest",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "status": "Questionable",
+   "was": "Out",
+   "why": "",
+   "time": "12:55 PM"
+  },
+  {
+   "player": "RJ Barrett",
+   "team": "TOR",
+   "status": "Out",
+   "was": "",
+   "why": "",
+   "time": "12:55 PM"
+  },
+  {
    "player": "Pelle Larsson",
    "team": "MIA",
    "status": "Available",
@@ -501,6 +544,48 @@
  ],
  "chg": [
   {
+   "key": "Jayson Tatum",
+   "team": "BOS",
+   "head": "Jayson Tatum OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Derrick White",
+     "salary": 6000,
+     "much": "+17.4 DK without him (1 game)"
+    },
+    {
+     "player": "Paul George",
+     "salary": 7700,
+     "much": "+9.8 DK without him (2 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 49.4
+  },
+  {
+   "key": "RJ Barrett",
+   "team": "TOR",
+   "head": "RJ Barrett OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Allen Graves",
+     "salary": 4300,
+     "much": "+13.8 DK without him (8 games)"
+    },
+    {
+     "player": "Scottie Barnes",
+     "salary": 9900,
+     "much": "+12.1 DK without him (6 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 35.9
+  },
+  {
    "key": "MIA",
    "team": "MIA",
    "head": "Larsson CLEARED",
@@ -520,6 +605,43 @@
    ],
    "time": "12:43 PM",
    "size": 21.7
+  },
+  {
+   "key": "Mitchell Robinson",
+   "team": "BOS",
+   "head": "Mitchell Robinson OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Neemias Queta",
+     "salary": 5100,
+     "much": "+6.5 DK without him (6 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 16.2
+  },
+  {
+   "key": "Collin Murray-Boyles",
+   "team": "TOR",
+   "head": "Collin Murray-Boyles QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Allen Graves",
+     "salary": 4300,
+     "much": "+13.4 DK without him (4 games)"
+    },
+    {
+     "player": "Jakob Poeltl",
+     "salary": 5900,
+     "much": "+12.3 DK without him (4 games)"
+    }
+   ],
+   "time": "12:55 PM",
+   "size": 11.5
   },
   {
    "key": "Andre Drummond",
@@ -544,6 +666,66 @@
   }
  ],
  "sits": [
+  {
+   "team": "BOS",
+   "outs": [
+    {
+     "player": "Jayson Tatum",
+     "min": 38.7,
+     "note": "Ruled out tonight (rest).",
+     "new": true
+    },
+    {
+     "player": "Payton Pritchard",
+     "min": 31.0,
+     "note": "Pritchard was a late scratch on 12/13 for personal reasons. The show said there is no indication that it is a long-term absence.",
+     "new": false
+    },
+    {
+     "player": "Mitchell Robinson",
+     "min": 25.0,
+     "note": "Ruled out tonight (rest).",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 94.7,
+   "benefits": [
+    {
+     "player": "Derrick White",
+     "salary": 6000,
+     "why": "36 minutes, up from 30",
+     "much": "+17.4 DK without them (1 game)",
+     "score": 17.4,
+     "min": 36.0,
+     "dk": 33.9,
+     "avg": 28.3
+    },
+    {
+     "player": "Paul George",
+     "salary": 7700,
+     "why": "36 minutes, up from 30",
+     "much": "+9.8 DK without them (2 games)",
+     "score": 9.8,
+     "min": 37.0,
+     "dk": 42.7,
+     "avg": 36.0
+    },
+    {
+     "player": "Luka Garza",
+     "salary": 3400,
+     "why": "18 minutes, up from 12",
+     "much": "+6.9 DK without them (2 games)",
+     "score": 6.9,
+     "min": 17.3,
+     "dk": 15.2,
+     "avg": 11.2
+    }
+   ],
+   "split_of": [
+    "Jayson Tatum"
+   ]
+  },
   {
    "team": "ATL",
    "outs": [
@@ -659,6 +841,61 @@
    ]
   },
   {
+   "team": "TOR",
+   "outs": [
+    {
+     "player": "RJ Barrett",
+     "min": 30.3,
+     "note": "Ruled out tonight.",
+     "new": true
+    },
+    {
+     "player": "Kawhi Leonard",
+     "min": 26.0,
+     "note": "Leonard has not played since late October and remains out. The show said he may return over the next couple of weeks and that some people expect the national TV game against Golden State next Friday to be his return game.",
+     "new": false
+    }
+   ],
+   "new": true,
+   "lost": 56.3,
+   "benefits": [
+    {
+     "player": "Allen Graves",
+     "salary": 4300,
+     "why": "started 7 of 8",
+     "much": "+13.8 DK without them (8 games)",
+     "score": 13.8,
+     "min": 24.9,
+     "dk": 19.3,
+     "avg": 14.9
+    },
+    {
+     "player": "Scottie Barnes",
+     "salary": 9900,
+     "why": "38 minutes, up from 34",
+     "much": "+12.1 DK without them (6 games)",
+     "score": 12.1,
+     "min": 38.1,
+     "dk": 54.2,
+     "avg": 51.1
+    },
+    {
+     "player": "Jakob Poeltl",
+     "salary": 5900,
+     "why": "30 minutes, up from 24",
+     "much": "+10.6 DK without them (8 games)",
+     "score": 10.6,
+     "min": 30.6,
+     "dk": 31.1,
+     "avg": 26.4
+    }
+   ],
+   "split_of": [
+    "RJ Barrett",
+    "Kawhi Leonard"
+   ]
+  },
+  {
    "team": "UTA",
    "outs": [
     {
@@ -739,116 +976,6 @@
    ],
    "split_of": [
     "Kyrie Irving"
-   ]
-  },
-  {
-   "team": "MEM",
-   "outs": [
-    {
-     "player": "Cameron Boozer",
-     "min": 28.0,
-     "note": "The show said Cameron Boozer is out with an ankle sprain and is not scheduled to be reevaluated for at least another week and a half. He has not played since 11/19 and was ruled out again for 12/14.",
-     "new": false
-    },
-    {
-     "player": "Ty Jerome",
-     "min": 27.3,
-     "note": "The show said Ty Jerome will miss about three weeks with a hamstring strain. He last played on 12/5 and was out again on 12/12.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 55.3,
-   "benefits": [
-    {
-     "player": "Cam Spencer",
-     "salary": 6100,
-     "why": "started 2 of 2",
-     "much": "+13.6 DK without them (2 games)",
-     "score": 13.6,
-     "min": 31.3,
-     "dk": 36.9,
-     "avg": 28.4
-    },
-    {
-     "player": "Cedric Coward",
-     "salary": 7200,
-     "why": "32 minutes, up from 29",
-     "much": "+10.8 DK without them (2 games)",
-     "score": 10.8,
-     "min": 30.9,
-     "dk": 39.0,
-     "avg": 35.5
-    },
-    {
-     "player": "Javon Small",
-     "salary": 4300,
-     "why": "shows expect more than 19 minutes (12/14)",
-     "much": "+6.8 DK without them (2 games)",
-     "score": 6.8,
-     "min": 11.0,
-     "dk": 18.5,
-     "avg": 20.2
-    }
-   ],
-   "split_of": [
-    "Cameron Boozer",
-    "Ty Jerome"
-   ]
-  },
-  {
-   "team": "PHI",
-   "outs": [
-    {
-     "player": "Dean Wade",
-     "min": 28.7,
-     "note": "Wade has been out since 11/25 with hamstring and illness issues. The show said he may be back during the week of 12/14. His return along with Jaylen Brown's would cut into Dominick Barlow's starting role.",
-     "new": false
-    },
-    {
-     "player": "Jaylen Brown",
-     "min": 26.3,
-     "note": "Brown missed his seventh straight game on 12/12 with a hamstring issue. The show said he did not re-injure or aggravate the hamstring and nothing showed up on tests, so it expects him back during the week of 12/14. His return would likely end Dominick Barlow's run as a starter, and Barlow already fell to 14 minutes on 12/12.",
-     "new": false
-    }
-   ],
-   "new": false,
-   "lost": 55.0,
-   "benefits": [
-    {
-     "player": "Joel Embiid",
-     "salary": 8500,
-     "why": "about 33 minutes either way, but more DK per minute without them",
-     "much": "+8.8 DK without them (7 games)",
-     "score": 8.8,
-     "min": 32.6,
-     "dk": 42.5,
-     "avg": 41.3
-    },
-    {
-     "player": "Dom Barlow",
-     "salary": 4400,
-     "why": "started 5 of 6",
-     "much": "+5.3 DK without them (6 games)",
-     "score": 5.3,
-     "min": 19.0,
-     "dk": 16.4,
-     "avg": null
-    },
-    {
-     "player": "Justin Edwards",
-     "salary": 3000,
-     "why": "13 minutes, up from 3",
-     "much": "+5.0 DK without them (6 games)",
-     "score": 5.0,
-     "min": 5.3,
-     "dk": 3.5,
-     "avg": 4.6
-    }
-   ],
-   "split_of": [
-    "Dean Wade",
-    "Jaylen Brown"
    ]
   }
  ],
@@ -971,32 +1098,32 @@
   {
    "player": "Cam Spencer",
    "team": "MEM",
-   "own": 35.8,
+   "own": 36.7,
    "dk": 36.9,
    "salary": 6100
   }
  ],
  "leverage": [
   {
+   "player": "Neemias Queta",
+   "team": "BOS",
+   "own": 0.9,
+   "dk": 34.5,
+   "salary": 5100
+  },
+  {
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "own": 0.9,
+   "dk": 24.4,
+   "salary": 3900
+  },
+  {
    "player": "Taylor Hendricks",
    "team": "MEM",
-   "own": 2.0,
+   "own": 1.6,
    "dk": 22.5,
    "salary": 3800
-  },
-  {
-   "player": "Mikel Brown Jr.",
-   "team": "BKN",
-   "own": 1.4,
-   "dk": 29.7,
-   "salary": 5400
-  },
-  {
-   "player": "Tristan da Silva",
-   "team": "ORL",
-   "own": 2.3,
-   "dk": 26.2,
-   "salary": 4900
   }
  ],
  "last": {
@@ -1091,13 +1218,11 @@
   ]
  },
  "injuries": {
-  "report": "12:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_30PM.pdf",
+  "report": "12:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
   "pending": [
    "BKN",
    "DET",
-   "TOR",
-   "BOS",
    "HOU",
    "NOP"
   ],
@@ -1134,6 +1259,118 @@
       "min": 32.2,
       "dk": 26.2,
       "avg": 23.9
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-13",
+     "dk": 27.5,
+     "min": 29,
+     "opp": "OKC",
+     "ha": "@",
+     "res": "L",
+     "score": "116-110"
+    },
+    "game": "TOR at CHA",
+    "time": "2026-12-15T00:00Z",
+    "team": "TOR",
+    "player": "RJ Barrett",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 7700,
+    "min": 30.3,
+    "benefits": [
+     {
+      "player": "Allen Graves",
+      "salary": 4300,
+      "why": "started 7 of 8",
+      "much": "+13.8 DK without him (8 games)",
+      "score": 13.8,
+      "min": 24.9,
+      "dk": 19.3,
+      "avg": 14.9
+     },
+     {
+      "player": "Scottie Barnes",
+      "salary": 9900,
+      "why": "38 minutes, up from 34",
+      "much": "+12.1 DK without him (6 games)",
+      "score": 12.1,
+      "min": 38.1,
+      "dk": 54.2,
+      "avg": 51.1
+     },
+     {
+      "player": "Jakob Poeltl",
+      "salary": 5900,
+      "why": "30 minutes, up from 24",
+      "much": "+10.6 DK without him (8 games)",
+      "score": 10.6,
+      "min": 30.6,
+      "dk": 31.1,
+      "avg": 26.4
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-10",
+     "dk": 24.8,
+     "min": 25,
+     "opp": "MIL",
+     "ha": "@",
+     "res": "W",
+     "score": "130-119"
+    },
+    "game": "TOR at CHA",
+    "time": "2026-12-15T00:00Z",
+    "team": "TOR",
+    "player": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "reason": "",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 4500,
+    "min": 21.3,
+    "benefits": [
+     {
+      "player": "Allen Graves",
+      "salary": 4300,
+      "why": "started 2 of 4",
+      "much": "+13.4 DK without him (4 games)",
+      "score": 13.4,
+      "min": 24.9,
+      "dk": 19.3,
+      "avg": 14.9
+     },
+     {
+      "player": "Jakob Poeltl",
+      "salary": 5900,
+      "why": "32 minutes, up from 25",
+      "much": "+12.3 DK without him (4 games)",
+      "score": 12.3,
+      "min": 30.6,
+      "dk": 31.1,
+      "avg": 26.4
+     },
+     {
+      "player": "Jamal Shead",
+      "salary": 4500,
+      "why": "started 2 of 4",
+      "much": "+7.5 DK without him (4 games)",
+      "score": 7.5,
+      "min": 23.4,
+      "dk": 21.4,
+      "avg": 21.7
      }
     ],
     "estimate": false
@@ -1211,6 +1448,98 @@
     "salary": 4700,
     "min": 27.7,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-13",
+     "dk": 63.0,
+     "min": 38,
+     "opp": "BKN",
+     "ha": "@",
+     "res": "W",
+     "score": "115-105"
+    },
+    "game": "WAS at BOS",
+    "time": "2026-12-15T00:30Z",
+    "team": "BOS",
+    "player": "Jayson Tatum",
+    "status": "Out",
+    "reason": "Rest",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 10000,
+    "min": 38.7,
+    "benefits": [
+     {
+      "player": "Derrick White",
+      "salary": 6000,
+      "why": "36 minutes, up from 30",
+      "much": "+17.4 DK without him (1 game)",
+      "score": 17.4,
+      "min": 36.0,
+      "dk": 33.9,
+      "avg": 28.3
+     },
+     {
+      "player": "Paul George",
+      "salary": 7700,
+      "why": "36 minutes, up from 30",
+      "much": "+9.8 DK without him (2 games)",
+      "score": 9.8,
+      "min": 37.0,
+      "dk": 42.7,
+      "avg": 36.0
+     },
+     {
+      "player": "Luka Garza",
+      "salary": 3400,
+      "why": "18 minutes, up from 12",
+      "much": "+6.9 DK without him (2 games)",
+      "score": 6.9,
+      "min": 17.3,
+      "dk": 15.2,
+      "avg": 11.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-13",
+     "dk": 20.8,
+     "min": 28,
+     "opp": "BKN",
+     "ha": "@",
+     "res": "W",
+     "score": "115-105"
+    },
+    "game": "WAS at BOS",
+    "time": "2026-12-15T00:30Z",
+    "team": "BOS",
+    "player": "Mitchell Robinson",
+    "status": "Out",
+    "reason": "Rest",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "12:55 PM",
+    "salary": 4100,
+    "min": 25.0,
+    "benefits": [
+     {
+      "player": "Neemias Queta",
+      "salary": 5100,
+      "why": "28 minutes, up from 22",
+      "much": "+6.5 DK without him (6 games)",
+      "score": 6.5,
+      "min": 33.0,
+      "dk": 34.5,
+      "avg": 24.4
+     }
+    ],
     "estimate": false
    },
    {
@@ -1447,7 +1776,7 @@
     "team": "GSW",
     "player": "Gary Payton II",
     "status": "Questionable",
-    "reason": "Left Knee Effusion /",
+    "reason": "",
     "new": true,
     "was": "",
     "known": true,
@@ -2223,6 +2552,52 @@
    },
    {
     "last": {
+     "date": "2026-12-11",
+     "dk": 15.2,
+     "min": 27,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "W",
+     "score": "94-84"
+    },
+    "game": "WAS at BOS",
+    "time": "2026-12-15T00:30Z",
+    "team": "BOS",
+    "player": "Payton Pritchard",
+    "status": "Out",
+    "reason": "Personal Reasons",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 5500,
+    "min": 31.0,
+    "benefits": [
+     {
+      "player": "Sam Hauser",
+      "salary": 4000,
+      "why": "30 minutes, up from 20",
+      "much": "+13.0 DK without him (1 game)",
+      "score": 13.0,
+      "min": 29.9,
+      "dk": 22.5,
+      "avg": 15.8
+     },
+     {
+      "player": "Baylor Scheierman",
+      "salary": 3900,
+      "why": "30 minutes, up from 19",
+      "much": "+10.0 DK without him (1 game)",
+      "score": 10.0,
+      "min": 30.0,
+      "dk": 24.4,
+      "avg": 15.7
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-10-26",
      "dk": 4.5,
      "min": 4,
@@ -2654,7 +3029,7 @@
     "team": "MIN",
     "player": "Anthony Edwards",
     "status": "Out",
-    "reason": "",
+    "reason": "Right Knee",
     "new": false,
     "was": "",
     "known": true,
@@ -2927,6 +3302,11 @@
    }
   ],
   "minor": [
+   {
+    "player": "Trayce Jackson-Davis",
+    "team": "TOR",
+    "status": "Out"
+   },
    {
     "player": "Kon Knueppel",
     "team": "CHA",

@@ -430,13 +430,13 @@
  },
  {
   "team": "BOS",
-  "starters": "Jayson Tatum (35), Derrick White (30), Jordan Walsh (14), Paul George (31), Neemias Queta (24)",
-  "bench": "Payton Pritchard (28), Baylor Scheierman (19), Mitchell Robinson (19), Sam Hauser (21), Luka Garza (13), Mike Conley (10), Hugo Gonzalez (14)",
-  "backup_c": "Mitchell Robinson",
+  "starters": "Derrick White (30), Jordan Walsh (14), Paul George (31), Neemias Queta (24), Ron Harper Jr. (8)",
+  "bench": "Baylor Scheierman (19), Sam Hauser (21), Luka Garza (13), Mike Conley (10), Hugo Gonzalez (14)",
+  "backup_c": "Luka Garza",
   "coach": "Joe Mazzulla",
   "notes": "Jaylen Brown is gone, and Paul George is the No. 2 option behind Tatum. Derrick White's team is unconfirmed. Boston has the most back-to-backs (16), including 3 in the fantasy playoffs.",
   "source": "LO-1018",
-  "out": "",
+  "out": "Jayson Tatum, Mitchell Robinson, Payton Pritchard",
   "depth_through": "2026-12-13",
   "games": 26,
   "depth": {
@@ -445,11 +445,6 @@
      "player": "Derrick White",
      "min": 30,
      "start": true
-    },
-    {
-     "player": "Payton Pritchard",
-     "min": 28,
-     "start": false
     },
     {
      "player": "Mike Conley",
@@ -476,8 +471,8 @@
    ],
    "SF": [
     {
-     "player": "Jayson Tatum",
-     "min": 35,
+     "player": "Paul George",
+     "min": 31,
      "start": true
     },
     {
@@ -488,8 +483,8 @@
    ],
    "PF": [
     {
-     "player": "Paul George",
-     "min": 31,
+     "player": "Ron Harper Jr.",
+     "min": 8,
      "start": true
     }
    ],
@@ -498,11 +493,6 @@
      "player": "Neemias Queta",
      "min": 24,
      "start": true
-    },
-    {
-     "player": "Mitchell Robinson",
-     "min": 19,
-     "start": false
     },
     {
      "player": "Luka Garza",
@@ -672,13 +662,13 @@
  },
  {
   "team": "TOR",
-  "starters": "Scottie Barnes (35), Immanuel Quickley (33), Jakob Poeltl (26), Ja'Kobe Walter (31), RJ Barrett (33)",
-  "bench": "Jamal Shead (23), Jamison Battle (20), Collin Murray-Boyles (24), Allen Graves (19), Alijah Martin (13)",
+  "starters": "Scottie Barnes (35), Immanuel Quickley (33), Jakob Poeltl (26), Ja'Kobe Walter (31), Allen Graves (19)",
+  "bench": "Jamal Shead (23), Jamison Battle (20), Collin Murray-Boyles (24), Alijah Martin (13)",
   "backup_c": "Nate Bittle",
   "coach": "Darko Rajakovic",
   "notes": "Kawhi arrived by trade from the Clippers. Sandro Mamukelashvili is gone, which opens backup center minutes for Murray-Boyles.",
   "source": "LO-1015",
-  "out": "",
+  "out": "Kawhi Leonard, RJ Barrett, Trayce Jackson-Davis",
   "depth_through": "2026-12-13",
   "games": 24,
   "depth": {
@@ -708,25 +698,20 @@
    ],
    "SF": [
     {
-     "player": "RJ Barrett",
-     "min": 33,
+     "player": "Scottie Barnes",
+     "min": 35,
      "start": true
     },
     {
      "player": "Jamison Battle",
      "min": 20,
      "start": false
-    },
-    {
-     "player": "Allen Graves",
-     "min": 19,
-     "start": false
     }
    ],
    "PF": [
     {
-     "player": "Scottie Barnes",
-     "min": 35,
+     "player": "Allen Graves",
+     "min": 19,
      "start": true
     },
     {
