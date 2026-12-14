@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "5:30 AM ET",
+ "updated": "6:18 AM ET",
  "games": 11,
  "pending": [
   "BKN",
@@ -155,23 +155,22 @@
     "BOS": {
      "out": [
       {
+       "player": "Paul George",
+       "min": 35.0
+      },
+      {
        "player": "Payton Pritchard",
        "min": 31.0
-      }
-     ],
-     "q": [
-      {
-       "player": "Paul George",
-       "min": 30.7
       },
       {
        "player": "Neemias Queta",
-       "min": 22.4
+       "min": 22.7
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Payton Pritchard is out, so Jayson Tatum and Sam Hauser and Baylor Scheierman should play more than usual."
+   "key": "Paul George and Payton Pritchard are out, so Jayson Tatum and Sam Hauser and Luka Garza should play more than usual."
   },
   {
    "away": "MIA",
@@ -198,16 +197,16 @@
      ]
     },
     "CHI": {
-     "out": [],
-     "q": [
+     "out": [
       {
        "player": "Norman Powell",
-       "min": 29.7
+       "min": 28.3
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Giannis Antetokounmpo has the top projection in this game at 54.5 DK points."
+   "key": "Norman Powell is out, so Buddy Hield and Josh Giddey and Noa Essengue should play more than usual."
   },
   {
    "away": "MIL",
@@ -725,58 +724,65 @@
    ]
   },
   {
-   "team": "MEM",
+   "team": "BOS",
    "outs": [
     {
-     "player": "Cameron Boozer",
-     "min": 28.0,
-     "note": "The show said Cameron Boozer is out with an ankle sprain and is not scheduled to be reevaluated for at least another week and a half. He has not played since 11/19 and was ruled out again for 12/14.",
+     "player": "Paul George",
+     "min": 35.0,
+     "note": "George sat out the 12/13 game at Brooklyn for rest on the first half of a back-to-back. The show treated it as a maintenance night and not a longer absence.",
      "new": false
     },
     {
-     "player": "Ty Jerome",
-     "min": 27.3,
-     "note": "The show said Ty Jerome will miss about three weeks with a hamstring strain. He last played on 12/5 and was out again on 12/12.",
+     "player": "Payton Pritchard",
+     "min": 31.0,
+     "note": "Pritchard was a late scratch on 12/13 for personal reasons. The show said there is no indication that it is a long-term absence.",
+     "new": false
+    },
+    {
+     "player": "Neemias Queta",
+     "min": 22.7,
+     "note": "Queta sat out the 12/13 game at Brooklyn for rest. The show said it assumes he moves straight back into the starting lineup next game.",
      "new": false
     }
    ],
    "new": false,
-   "lost": 55.3,
+   "lost": 88.7,
    "benefits": [
     {
-     "player": "Cam Spencer",
-     "salary": 6100,
-     "why": "started 2 of 2",
-     "much": "+13.6 DK without them (2 games)",
-     "score": 13.6,
-     "min": 31.3,
-     "dk": 36.9,
-     "avg": 28.4
+     "player": "Jayson Tatum",
+     "salary": 10000,
+     "why": "36 points, 11 assists, 38 minutes (12/13)",
+     "much": "+14.2 DK without them (1 game)",
+     "score": 14.2,
+     "min": 40.5,
+     "dk": 57.2,
+     "avg": 49.4
     },
     {
-     "player": "Cedric Coward",
-     "salary": 7200,
-     "why": "32 minutes, up from 29",
-     "much": "+10.8 DK without them (2 games)",
-     "score": 10.8,
-     "min": 30.9,
-     "dk": 39.1,
-     "avg": 35.5
+     "player": "Sam Hauser",
+     "salary": 4000,
+     "why": "30 minutes, up from 20",
+     "much": "+13.0 DK without them (1 game)",
+     "score": 13.0,
+     "min": 30.0,
+     "dk": 22.9,
+     "avg": 15.8
     },
     {
-     "player": "Javon Small",
-     "salary": 4300,
-     "why": "shows expect more than 19 minutes (12/14)",
-     "much": "+6.8 DK without them (2 games)",
-     "score": 6.8,
-     "min": 11.0,
-     "dk": 18.5,
-     "avg": 20.2
+     "player": "Luka Garza",
+     "salary": 3400,
+     "why": "17 minutes off the bench (12/13)",
+     "much": "+12.3 DK projected vs. last 3",
+     "score": 12.316666666666666,
+     "min": 18.0,
+     "dk": 15.9,
+     "avg": 11.2
     }
    ],
    "split_of": [
-    "Cameron Boozer",
-    "Ty Jerome"
+    "Paul George",
+    "Payton Pritchard",
+    "Neemias Queta"
    ]
   }
  ],
@@ -885,7 +891,7 @@
   {
    "player": "Cam Spencer",
    "team": "MEM",
-   "own": 37.5,
+   "own": 37.4,
    "dk": 36.9,
    "salary": 6100
   },
@@ -899,32 +905,32 @@
   {
    "player": "Cedric Coward",
    "team": "MEM",
-   "own": 34.1,
+   "own": 34.8,
    "dk": 39.1,
    "salary": 7200
   }
  ],
  "leverage": [
   {
-   "player": "Taylor Hendricks",
-   "team": "MEM",
-   "own": 8.6,
-   "dk": 22.5,
-   "salary": 3800
+   "player": "Baylor Scheierman",
+   "team": "BOS",
+   "own": 2.6,
+   "dk": 24.1,
+   "salary": 3900
   },
   {
-   "player": "Naji Marshall",
-   "team": "DAL",
+   "player": "Mitchell Robinson",
+   "team": "BOS",
    "own": 0.9,
-   "dk": 23.6,
+   "dk": 24.4,
    "salary": 4100
   },
   {
-   "player": "Mikel Brown Jr.",
-   "team": "BKN",
-   "own": 0.9,
-   "dk": 29.8,
-   "salary": 5400
+   "player": "Taylor Hendricks",
+   "team": "MEM",
+   "own": 6.4,
+   "dk": 22.5,
+   "salary": 3800
   }
  ],
  "last": {
@@ -1019,8 +1025,8 @@
   ]
  },
  "injuries": {
-  "report": "05:30 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_30AM.pdf",
+  "report": "06:15 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15AM.pdf",
   "pending": [
    "BKN",
    "DET",
