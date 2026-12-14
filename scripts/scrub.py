@@ -40,8 +40,10 @@ SAID = {"said", "added", "called", "noted", "liked", "expected", "thought", "arg
 
 
 def scrub(t):
-    if not isinstance(t, str) or not TEST_RX.search(t):
+    if not isinstance(t, str):
         return t
+    if not TEST_RX.search(t):
+        return agree_all(t) if "ources" in t else t
     t = SRC_RX.sub(lambda m: "\x01" if m.group(1) else "\x00", t)
     # Possessives: "in X's view" -> "in the view of sources", otherwise "sources'".
     t = re.sub(r"\b(in|In) \x01 (view|opinion|eyes)", lambda m: m.group(1) + " the " + m.group(2) + " of \x00", t)
@@ -71,8 +73,21 @@ def scrub(t):
     t = t.replace("\x00", "sources")
     t = re.sub(r"(^|[.!?:]\s+|\"|\()sources", lambda m: m.group(1) + "Sources", t)
     t = re.sub(r"\b(the|a|one)\s+(sources)\b", r"\2", t, flags=re.IGNORECASE)
-    return t
+    return agree_all(t)
 
+
+
+def agree_all(t):
+    # "Sources called X but expects Y" -> "but expect" (sources stays the subject; no new subject in between).
+    def agree(m):
+        mid = m.group(2)
+        # Skip reported speech ("Sources said he is hurt and expects..."): the verb belongs to "he".
+        if re.match(r"\s+(?:also |still )?(?:said|say|says|think|thought|believe|believed|expect|expected|noted|added|mentioned)\b", mid):
+            return m.group(0)
+        v = m.group(4)
+        v = "do not" if v in ("does not", "doesn't") else PLURAL.get(v, v)
+        return m.group(1) + mid + m.group(3) + " " + v
+    return re.sub(r"(\b[Ss]ources\b)([^.!?]*?)(\b(?:but|and|yet))\s+(does not|doesn't|expects|thinks|likes|sees|believes|wants|says|calls|views|treats|considers)\b", agree, t)
 
 def walk(o):
     if isinstance(o, dict):
@@ -89,7 +104,7 @@ def run():
             continue
         with open(path, encoding="utf-8") as f:
             raw = f.read()
-        if not TEST_RX.search(raw):
+        if not TEST_RX.search(raw) and "ources" not in raw:
             continue
         doc = json.loads(raw)
         new = walk(doc)
