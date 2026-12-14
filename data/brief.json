@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "7:47 PM ET",
+ "updated": "8:02 PM ET",
  "games": 6,
  "pending": [],
  "first_report": "12:11 AM",
@@ -250,7 +250,12 @@
    ],
    "teams": {
     "NOP": {
-     "out": [],
+     "out": [
+      {
+       "player": "Bennedict Mathurin",
+       "min": 13.3
+      }
+     ],
      "q": []
     },
     "SAC": {
@@ -267,6 +272,22 @@
   }
  ],
  "changed": [
+  {
+   "player": "Karlo Matkovic",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Probable",
+   "why": "Left Achilles Tendinitis",
+   "time": "8:04 PM"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "team": "NOP",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Plantar Fasciitis",
+   "time": "8:04 PM"
+  },
   {
    "player": "Victor Wembanyama",
    "team": "SAS",
@@ -329,22 +350,6 @@
    "status": "Out",
    "was": "Questionable",
    "why": "Illness",
-   "time": "1:56 PM"
-  },
-  {
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "status": "Out",
-   "was": "",
-   "why": "Low Back Spasms",
-   "time": "1:56 PM"
-  },
-  {
-   "player": "Neemias Queta",
-   "team": "BOS",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Rest",
    "time": "1:56 PM"
   }
  ],
@@ -527,6 +532,22 @@
    ],
    "time": "2:55 PM",
    "size": 22.9
+  },
+  {
+   "key": "Bennedict Mathurin",
+   "team": "NOP",
+   "head": "Bennedict Mathurin OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Bryce McGowens",
+     "salary": 3600,
+     "much": "+7.6 DK without him (5 games)"
+    }
+   ],
+   "time": "8:04 PM",
+   "size": 9.1
   }
  ],
  "sits": [
@@ -1115,8 +1136,8 @@
   ]
  },
  "injuries": {
-  "report": "07:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_45PM.pdf",
+  "report": "08:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1729,12 +1750,12 @@
     "time": "2026-12-14T02:00Z",
     "team": "NOP",
     "player": "Bennedict Mathurin",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "8:04 PM",
     "salary": null,
     "min": 13.3,
     "benefits": [
@@ -1749,6 +1770,31 @@
       "avg": 12.7
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-30",
+     "dk": 4.8,
+     "min": 10,
+     "opp": "SAC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-105"
+    },
+    "game": "NOP at SAC",
+    "time": "2026-12-14T02:00Z",
+    "team": "NOP",
+    "player": "Karlo Matkovic",
+    "status": "Out",
+    "reason": "Left Achilles Tendinitis",
+    "new": true,
+    "was": "Probable",
+    "known": true,
+    "changed_at": "8:04 PM",
+    "salary": null,
+    "min": 9.0,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2518,11 +2564,6 @@
     "player": "Tobias Harris",
     "team": "SAS",
     "status": "Available"
-   },
-   {
-    "player": "Karlo Matkovic",
-    "team": "NOP",
-    "status": "Probable"
    },
    {
     "player": "Trayce Jackson-Davis",
