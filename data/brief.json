@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "5:32 PM ET",
+ "updated": "5:47 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -82,21 +82,20 @@
       {
        "player": "Kawhi Leonard",
        "min": 26.0
-      }
-     ],
-     "q": [
+      },
       {
        "player": "Collin Murray-Boyles",
-       "min": 21.1
+       "min": 21.3
       }
-     ]
+     ],
+     "q": []
     },
     "CHA": {
      "out": [],
      "q": []
     }
    },
-   "key": "RJ Barrett and Kawhi Leonard are out, so Allen Graves and Scottie Barnes and Jakob Poeltl should play more than usual."
+   "key": "RJ Barrett and Kawhi Leonard are out, so Allen Graves and Jakob Poeltl and Ja'Kobe Walter should play more than usual."
   },
   {
    "away": "PHI",
@@ -507,6 +506,14 @@
  ],
  "changed": [
   {
+   "player": "Collin Murray-Boyles",
+   "team": "TOR",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "",
+   "time": "5:50 PM"
+  },
+  {
    "player": "Jalen Duren",
    "team": "DET",
    "status": "Out",
@@ -577,14 +584,6 @@
    "was": "",
    "why": "",
    "time": "2:56 PM"
-  },
-  {
-   "player": "Terrence Shannon Jr",
-   "team": "MIN",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "Left Wrist Contusion",
-   "time": "1:55 PM"
   }
  ],
  "chg": [
@@ -757,6 +756,27 @@
    "size": 23.0
   },
   {
+   "key": "Collin Murray-Boyles",
+   "team": "TOR",
+   "head": "Collin Murray-Boyles OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Allen Graves",
+     "salary": 4300,
+     "much": "+13.4 DK without him (4 games)"
+    },
+    {
+     "player": "Jakob Poeltl",
+     "salary": 5900,
+     "much": "+12.3 DK without him (4 games)"
+    }
+   ],
+   "time": "5:50 PM",
+   "size": 22.9
+  },
+  {
    "key": "MIA",
    "team": "MIA",
    "head": "Larsson CLEARED",
@@ -813,27 +833,6 @@
    ],
    "time": "12:55 PM",
    "size": 16.2
-  },
-  {
-   "key": "Collin Murray-Boyles",
-   "team": "TOR",
-   "head": "Collin Murray-Boyles QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Allen Graves",
-     "salary": 4300,
-     "much": "+13.4 DK without him (4 games)"
-    },
-    {
-     "player": "Jakob Poeltl",
-     "salary": 5900,
-     "much": "+12.3 DK without him (4 games)"
-    }
-   ],
-   "time": "12:55 PM",
-   "size": 11.5
   },
   {
    "key": "Jaylen Clark",
@@ -932,6 +931,68 @@
    ],
    "split_of": [
     "Jayson Tatum"
+   ]
+  },
+  {
+   "team": "TOR",
+   "outs": [
+    {
+     "player": "RJ Barrett",
+     "min": 30.3,
+     "note": "Ruled out tonight.",
+     "new": true
+    },
+    {
+     "player": "Kawhi Leonard",
+     "min": 26.0,
+     "note": "Leonard has not played since late October and remains out. Sources said he may return over the next couple of weeks and that some people expect the national TV game against Golden State next Friday to be his return game.",
+     "new": false
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "min": 21.3,
+     "note": "Collin Murray-Boyles was moved from questionable to out for tonight on the NBA's 05:45 PM injury report. He had averaged 23 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
+     "new": true
+    }
+   ],
+   "new": true,
+   "lost": 77.6,
+   "benefits": [
+    {
+     "player": "Allen Graves",
+     "salary": 4300,
+     "why": "started 2 of 2",
+     "much": "+33.4 DK without them (2 games)",
+     "score": 33.4,
+     "min": 28.2,
+     "dk": 22.1,
+     "avg": 14.9
+    },
+    {
+     "player": "Jakob Poeltl",
+     "salary": 5900,
+     "why": "31 minutes, up from 26",
+     "much": "+8.2 DK without them (2 games)",
+     "score": 8.2,
+     "min": 31.8,
+     "dk": 32.9,
+     "avg": 26.4
+    },
+    {
+     "player": "Ja'Kobe Walter",
+     "salary": 4700,
+     "why": "started, 36 minutes, 21 points (12/13)",
+     "much": "+3.3 DK projected vs. last 3",
+     "score": 3.2833333333333314,
+     "min": 31.5,
+     "dk": 23.2,
+     "avg": 22.6
+    }
+   ],
+   "split_of": [
+    "RJ Barrett",
+    "Kawhi Leonard",
+    "Collin Murray-Boyles"
    ]
   },
   {
@@ -1170,51 +1231,6 @@
    "split_of": [
     "Paolo Banchero"
    ]
-  },
-  {
-   "team": "MIN",
-   "outs": [
-    {
-     "player": "Anthony Edwards",
-     "min": 34.0,
-     "note": "Sources said Edwards had knee surgery and is out at least eight weeks. He is ruled out tonight.",
-     "new": false
-    },
-    {
-     "player": "Terrence Shannon Jr.",
-     "min": 30.0,
-     "note": "Terrence Shannon Jr was moved from questionable to out for tonight (left wrist contusion) on the NBA's 01:45 PM injury report. He had averaged 30 minutes over his last 5 games, so those minutes go to teammates; the injury page lists who gains.",
-     "new": true
-    }
-   ],
-   "new": true,
-   "lost": 64.0,
-   "benefits": [
-    {
-     "player": "Ayo Dosunmu",
-     "salary": 7900,
-     "why": "36 minutes, up from 32",
-     "much": "+9.9 DK without them (4 games)",
-     "score": 9.9,
-     "min": 34.1,
-     "dk": 34.6,
-     "avg": 32.2
-    },
-    {
-     "player": "Jonathan Kuminga",
-     "salary": 6800,
-     "why": "started, 38 minutes (12/06)",
-     "much": "+8.6 DK without them (4 games)",
-     "score": 8.6,
-     "min": 32.7,
-     "dk": 30.7,
-     "avg": 28.5
-    }
-   ],
-   "split_of": [
-    "Anthony Edwards",
-    "Terrence Shannon Jr."
-   ]
   }
  ],
  "hot": [
@@ -1336,7 +1352,7 @@
   {
    "player": "Daniel Gafford",
    "team": "DAL",
-   "own": 36.7,
+   "own": 36.5,
    "dk": 24.9,
    "salary": 5200
   }
@@ -1456,8 +1472,8 @@
   ]
  },
  "injuries": {
-  "report": "05:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_30PM.pdf",
+  "report": "05:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1561,8 +1577,8 @@
       "why": "started 7 of 8",
       "much": "+13.8 DK without him (8 games)",
       "score": 13.8,
-      "min": 26.1,
-      "dk": 20.5,
+      "min": 28.2,
+      "dk": 22.1,
       "avg": 14.9
      },
      {
@@ -1571,8 +1587,8 @@
       "why": "38 minutes, up from 34",
       "much": "+12.1 DK without him (6 games)",
       "score": 12.1,
-      "min": 37.7,
-      "dk": 54.7,
+      "min": 39.0,
+      "dk": 56.6,
       "avg": 51.1
      },
      {
@@ -1581,9 +1597,65 @@
       "why": "30 minutes, up from 24",
       "much": "+10.6 DK without him (8 games)",
       "score": 10.6,
-      "min": 29.7,
-      "dk": 30.8,
+      "min": 31.8,
+      "dk": 32.9,
       "avg": 26.4
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-10",
+     "dk": 24.8,
+     "min": 25,
+     "opp": "MIL",
+     "ha": "@",
+     "res": "W",
+     "score": "130-119"
+    },
+    "game": "TOR at CHA",
+    "time": "2026-12-15T00:00Z",
+    "team": "TOR",
+    "player": "Collin Murray-Boyles",
+    "status": "Out",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "5:50 PM",
+    "salary": 4500,
+    "min": 21.3,
+    "benefits": [
+     {
+      "player": "Allen Graves",
+      "salary": 4300,
+      "why": "started 2 of 4",
+      "much": "+13.4 DK without him (4 games)",
+      "score": 13.4,
+      "min": 28.2,
+      "dk": 22.1,
+      "avg": 14.9
+     },
+     {
+      "player": "Jakob Poeltl",
+      "salary": 5900,
+      "why": "32 minutes, up from 25",
+      "much": "+12.3 DK without him (4 games)",
+      "score": 12.3,
+      "min": 31.8,
+      "dk": 32.9,
+      "avg": 26.4
+     },
+     {
+      "player": "Jamal Shead",
+      "salary": 4500,
+      "why": "started 2 of 4",
+      "much": "+7.5 DK without him (4 games)",
+      "score": 7.5,
+      "min": 28.6,
+      "dk": 26.6,
+      "avg": 21.7
      }
     ],
     "estimate": false
@@ -1640,62 +1712,6 @@
       "min": 33.3,
       "dk": 31.6,
       "avg": 28.3
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-10",
-     "dk": 24.8,
-     "min": 25,
-     "opp": "MIL",
-     "ha": "@",
-     "res": "W",
-     "score": "130-119"
-    },
-    "game": "TOR at CHA",
-    "time": "2026-12-15T00:00Z",
-    "team": "TOR",
-    "player": "Collin Murray-Boyles",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "12:55 PM",
-    "salary": 4500,
-    "min": 21.3,
-    "benefits": [
-     {
-      "player": "Allen Graves",
-      "salary": 4300,
-      "why": "started 2 of 4",
-      "much": "+13.4 DK without him (4 games)",
-      "score": 13.4,
-      "min": 26.1,
-      "dk": 20.5,
-      "avg": 14.9
-     },
-     {
-      "player": "Jakob Poeltl",
-      "salary": 5900,
-      "why": "32 minutes, up from 25",
-      "much": "+12.3 DK without him (4 games)",
-      "score": 12.3,
-      "min": 29.7,
-      "dk": 30.8,
-      "avg": 26.4
-     },
-     {
-      "player": "Jamal Shead",
-      "salary": 4500,
-      "why": "started 2 of 4",
-      "much": "+7.5 DK without him (4 games)",
-      "score": 7.5,
-      "min": 24.6,
-      "dk": 22.9,
-      "avg": 21.7
      }
     ],
     "estimate": false
