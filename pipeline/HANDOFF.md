@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x518 (12/13 bundle), last cfg139, last K147. Next: x519, cfg140, K148.
+- Last transcript x526 (12/14 bundle), last cfg140, last K148. Next: x527, cfg141, K149.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
@@ -48,3 +48,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 
 **12/13 fixes.** scripts/timelines.py rebuilds a night's Rotations file when last night's box scores have a team the file is missing (12/12 ATL at POR ended after the file was built and was never added). site/mass.js never builds past the count asked for (sim 97 + projection steps of 3 made 151). pipeline/trend_inputs.py role facts now carry "gains" (without it, "out: Traore, what: started 34 minutes" read as if Traore started).
 - 12/13 was the first real split night: early slate BOS-BKN and TOR-OKC (DK labels it the non-main slate; data calls it "late", the site shows "Early"). Sim, slate picker and 150-lineup build all worked on it.
+- 12/14: pipeline/night_inputs.py "teammates_out_that_night" now keeps only players the box score shows did not play (a helper filed Sabonis's 12/13 foul trouble as an out; he played 19 minutes).
