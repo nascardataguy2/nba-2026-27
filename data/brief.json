@@ -1,13 +1,12 @@
 {
  "date": "2026-12-14",
- "updated": "10:54 AM ET",
+ "updated": "11:53 AM ET",
  "games": 11,
  "pending": [
   "BKN",
   "DET",
   "TOR",
   "BOS",
-  "CHI",
   "HOU",
   "NOP"
  ],
@@ -69,10 +68,6 @@
       {
        "player": "RJ Barrett",
        "min": 29.4
-      },
-      {
-       "player": "Collin Murray-Boyles",
-       "min": 19.5
       }
      ]
     },
@@ -201,16 +196,16 @@
      ]
     },
     "CHI": {
-     "out": [],
-     "q": [
+     "out": [
       {
-       "player": "Norman Powell",
-       "min": 29.7
+       "player": "Caleb Wilson",
+       "min": 23.0
       }
-     ]
+     ],
+     "q": []
     }
    },
-   "key": "Giannis Antetokounmpo has the top projection in this game at 54.5 DK points."
+   "key": "Caleb Wilson is out, so Buddy Hield and Isaac Okoro and Josh Giddey should play more than usual."
   },
   {
    "away": "MIL",
@@ -326,6 +321,10 @@
       {
        "player": "Jalen Brunson",
        "min": 36.9
+      },
+      {
+       "player": "Andre Drummond",
+       "min": 12.9
       }
      ]
     },
@@ -475,8 +474,47 @@
    "key": "Luka Doncic is out, so Quentin Grimes and Carson Cooper and Collin Sexton should play more than usual."
   }
  ],
- "changed": [],
- "chg": [],
+ "changed": [
+  {
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "status": "Questionable",
+   "was": "",
+   "why": "Illness",
+   "time": "11:56 AM"
+  },
+  {
+   "player": "Leonard Miller",
+   "team": "CHI",
+   "status": "Doubtful",
+   "was": "Out",
+   "why": "Illness",
+   "time": "11:56 AM"
+  }
+ ],
+ "chg": [
+  {
+   "key": "Andre Drummond",
+   "team": "NYK",
+   "head": "Andre Drummond QUESTIONABLE",
+   "st": "Questionable",
+   "act": "If he sits, play",
+   "names": [
+    {
+     "player": "Mikal Bridges",
+     "salary": 5500,
+     "much": "+8.7 DK without him (4 games)"
+    },
+    {
+     "player": "OG Anunoby",
+     "salary": 6500,
+     "much": "+7.3 DK without him (3 games)"
+    }
+   ],
+   "time": "11:56 AM",
+   "size": 7.6
+  }
+ ],
  "sits": [
   {
    "team": "ATL",
@@ -882,9 +920,16 @@
  ],
  "chalk": [
   {
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "own": 38.7,
+   "dk": 20.2,
+   "salary": 4200
+  },
+  {
    "player": "Austin Reaves",
    "team": "LAL",
-   "own": 37.5,
+   "own": 37.4,
    "dk": 41.6,
    "salary": 7700
   },
@@ -896,41 +941,34 @@
    "salary": 4100
   },
   {
-   "player": "Cam Spencer",
-   "team": "MEM",
+   "player": "Keyonte George",
+   "team": "UTA",
    "own": 35.9,
-   "dk": 36.9,
-   "salary": 6100
-  },
-  {
-   "player": "Daniel Gafford",
-   "team": "DAL",
-   "own": 35.1,
-   "dk": 24.7,
-   "salary": 5200
+   "dk": 33.0,
+   "salary": 7300
   }
  ],
  "leverage": [
   {
    "player": "Taylor Hendricks",
    "team": "MEM",
-   "own": 3.7,
+   "own": 2.4,
    "dk": 22.5,
    "salary": 3800
   },
   {
    "player": "Mikel Brown Jr.",
    "team": "BKN",
-   "own": 1.8,
+   "own": 2.6,
    "dk": 29.7,
    "salary": 5400
   },
   {
-   "player": "Luguentz Dort",
-   "team": "ATL",
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
    "own": 7.2,
-   "dk": 22.0,
-   "salary": 4000
+   "dk": 47.3,
+   "salary": 8800
   }
  ],
  "last": {
@@ -1025,14 +1063,13 @@
   ]
  },
  "injuries": {
-  "report": "10:45 AM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_10_45AM.pdf",
+  "report": "11:45 AM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_45AM.pdf",
   "pending": [
    "BKN",
    "DET",
    "TOR",
    "BOS",
-   "CHI",
    "HOU",
    "NOP"
   ],
@@ -1203,6 +1240,31 @@
       "avg": 8.7
      }
     ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-07",
+     "dk": 8.0,
+     "min": 12,
+     "opp": "BKN",
+     "ha": "vs",
+     "res": "L",
+     "score": "118-91"
+    },
+    "game": "MIA at CHI",
+    "time": "2026-12-15T01:00Z",
+    "team": "CHI",
+    "player": "Leonard Miller",
+    "status": "Doubtful",
+    "reason": "Illness",
+    "new": true,
+    "was": "Out",
+    "known": true,
+    "changed_at": "11:56 AM",
+    "salary": 3000,
+    "min": 9.3,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -1514,6 +1576,62 @@
      }
     ],
     "estimate": true
+   },
+   {
+    "last": {
+     "date": "2026-12-12",
+     "dk": 11.8,
+     "min": 12,
+     "opp": "MIA",
+     "ha": "@",
+     "res": "L",
+     "score": "104-98"
+    },
+    "game": "NYK at HOU",
+    "time": "2026-12-15T01:30Z",
+    "team": "NYK",
+    "player": "Andre Drummond",
+    "status": "Questionable",
+    "reason": "Illness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "11:56 AM",
+    "salary": 3800,
+    "min": 11.7,
+    "benefits": [
+     {
+      "player": "Mikal Bridges",
+      "salary": 5500,
+      "why": "34 minutes, up from 28",
+      "much": "+8.7 DK without him (4 games)",
+      "score": 8.7,
+      "min": 34.5,
+      "dk": 26.4,
+      "avg": 22.6
+     },
+     {
+      "player": "OG Anunoby",
+      "salary": 6500,
+      "why": "about 35 minutes either way, but more DK per minute without him",
+      "much": "+7.3 DK without him (3 games)",
+      "score": 7.3,
+      "min": 32.7,
+      "dk": 29.9,
+      "avg": 31.7
+     },
+     {
+      "player": "Josh Hart",
+      "salary": 5900,
+      "why": "about 34 minutes either way, but more DK per minute without him",
+      "much": "+5.7 DK without him (2 games)",
+      "score": 5.7,
+      "min": 34.0,
+      "dk": 28.6,
+      "avg": 26.1
+     }
+    ],
+    "estimate": false
    },
    {
     "last": {
@@ -2291,6 +2409,62 @@
       "min": 19.3,
       "dk": 14.6,
       "avg": 14.6
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-11-11",
+     "dk": 23.2,
+     "min": 15,
+     "opp": "SAS",
+     "ha": "vs",
+     "res": "L",
+     "score": "124-119"
+    },
+    "game": "MIA at CHI",
+    "time": "2026-12-15T01:00Z",
+    "team": "CHI",
+    "player": "Caleb Wilson",
+    "status": "Out",
+    "reason": "",
+    "new": false,
+    "was": "",
+    "known": true,
+    "changed_at": "",
+    "salary": 6000,
+    "min": 23.0,
+    "benefits": [
+     {
+      "player": "Buddy Hield",
+      "salary": 5800,
+      "why": "started 8 of 14",
+      "much": "+14.0 DK without him (14 games)",
+      "score": 14.0,
+      "min": 19.7,
+      "dk": 19.7,
+      "avg": 20.4
+     },
+     {
+      "player": "Isaac Okoro",
+      "salary": 4400,
+      "why": "started 14 of 14",
+      "much": "+10.3 DK without him (14 games)",
+      "score": 10.3,
+      "min": 25.1,
+      "dk": 16.5,
+      "avg": 16.3
+     },
+     {
+      "player": "Josh Giddey",
+      "salary": 7800,
+      "why": "about 29 minutes either way, but more DK per minute without him",
+      "much": "+7.6 DK without him (12 games)",
+      "score": 7.6,
+      "min": 28.2,
+      "dk": 33.9,
+      "avg": 33.5
      }
     ],
     "estimate": false
