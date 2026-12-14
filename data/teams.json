@@ -65,26 +65,21 @@
  },
  {
   "team": "HOU",
-  "starters": "Alperen Sengun (33), Kevin Durant (33), Jabari Smith Jr. (32), Amen Thompson (33), Fred VanVleet (30)",
-  "bench": "Marcus Smart (22), Tari Eason (24), Reed Sheppard (19), Steven Adams (13), Bogdan Bogdanovic (12)",
+  "starters": "Alperen Sengun (33), Kevin Durant (33), Jabari Smith Jr. (32), Amen Thompson (33), Marcus Smart (22)",
+  "bench": "Tari Eason (24), Reed Sheppard (19), Steven Adams (13), Bogdan Bogdanovic (12)",
   "backup_c": "Steven Adams",
   "coach": "Ime Udoka",
   "notes": "Udoka plays his starters heavy minutes and is defense-first. Added guard depth means Amen Thompson plays less point guard. If VanVleet sits, Smart could start. If Durant or Jabari Smith sits, Eason could reach about 32 minutes. The team has 14 back-to-backs.",
   "source": "LO-1019b",
-  "out": "",
+  "out": "Fred VanVleet",
   "depth_through": "2026-12-13",
   "games": 25,
   "depth": {
    "PG": [
     {
-     "player": "Fred VanVleet",
-     "min": 30,
+     "player": "Amen Thompson",
+     "min": 33,
      "start": true
-    },
-    {
-     "player": "Marcus Smart",
-     "min": 22,
-     "start": false
     },
     {
      "player": "Reed Sheppard",
@@ -94,8 +89,8 @@
    ],
    "SG": [
     {
-     "player": "Amen Thompson",
-     "min": 33,
+     "player": "Marcus Smart",
+     "min": 22,
      "start": true
     }
    ],
@@ -800,13 +795,13 @@
  },
  {
   "team": "MIL",
-  "starters": "Tyler Herro (32), Jaime Jaquez Jr. (28), Kel'el Ware (22), Ryan Rollins (25), Kyle Kuzma (27)",
-  "bench": "Brayden Burries (23), Pete Nance (19), Nate Ament (19), Ousmane Dieng (16), AJ Green (16), Jericho Sims (10)",
+  "starters": "Tyler Herro (32), Kel'el Ware (22), Ryan Rollins (25), Pete Nance (19), Nate Ament (19)",
+  "bench": "Brayden Burries (23), Ousmane Dieng (16), AJ Green (16), Jericho Sims (10)",
   "backup_c": "Jericho Sims",
   "coach": "Taylor Jenkins",
   "notes": "Giannis is gone to Miami. The roster is crowded with guards, and Milwaukee does not own its pick, so there is tanking risk. Myles Turner (right MCL sprain) will be re-evaluated in six weeks as of 11/30, so Kel'el Ware starts at center.",
   "source": "LO-1018",
-  "out": "Bogoljub Markovic, Kasparas Jakucionis, Myles Turner",
+  "out": "Bogoljub Markovic, Jaime Jaquez Jr., Kasparas Jakucionis, Kyle Kuzma, Myles Turner",
   "depth_through": "2026-12-12",
   "games": 26,
   "depth": {
@@ -836,14 +831,9 @@
    ],
    "SF": [
     {
-     "player": "Jaime Jaquez Jr.",
-     "min": 28,
-     "start": true
-    },
-    {
      "player": "Nate Ament",
      "min": 19,
-     "start": false
+     "start": true
     },
     {
      "player": "Ousmane Dieng",
@@ -853,21 +843,16 @@
    ],
    "PF": [
     {
-     "player": "Kyle Kuzma",
-     "min": 27,
+     "player": "Kel'el Ware",
+     "min": 22,
      "start": true
     }
    ],
    "C": [
     {
-     "player": "Kel'el Ware",
-     "min": 22,
-     "start": true
-    },
-    {
      "player": "Pete Nance",
      "min": 19,
-     "start": false
+     "start": true
     },
     {
      "player": "Jericho Sims",
@@ -1102,7 +1087,7 @@
   "coach": "Dusty May (new)",
   "notes": "Dereck Lively II is out to start the season with a broken foot. Dallas has a 4-4-4 fantasy playoff schedule, the best possible, but also a league-high 16 back-to-backs.",
   "source": "LO-1019b",
-  "out": "Kyrie Irving, Sergio de Larrea",
+  "out": "Jett Howard, Kyrie Irving, Sergio de Larrea, Tobi Lawal",
   "depth_through": "2026-12-10",
   "games": 23,
   "depth": {
