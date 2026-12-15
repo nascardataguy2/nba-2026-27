@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "7:32 PM ET",
+ "updated": "7:47 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -364,16 +364,7 @@
        "min": 13.7
       }
      ],
-     "q": [
-      {
-       "player": "LaMelo Ball",
-       "min": 29.8
-      },
-      {
-       "player": "Joan Beringer",
-       "min": 21.6
-      }
-     ]
+     "q": []
     },
     "UTA": {
      "out": [
@@ -389,7 +380,7 @@
      "q": []
     }
    },
-   "key": "Anthony Edwards and Terrence Shannon Jr. are out, so Ayo Dosunmu and Jonathan Kuminga should play more than usual."
+   "key": "Anthony Edwards and Terrence Shannon Jr. are out, so Ayo Dosunmu and Jonathan Kuminga and LaMelo Ball should play more than usual."
   },
   {
    "away": "ATL",
@@ -429,12 +420,7 @@
        "min": 20.3
       }
      ],
-     "q": [
-      {
-       "player": "Khaman Maluach",
-       "min": 23.1
-      }
-     ]
+     "q": []
     }
    },
    "key": "CJ McCollum and Jalen Johnson are out, so Nickeil Alexander-Walker and Onyeka Okongwu and Luguentz Dort should play more than usual."
@@ -476,6 +462,38 @@
   }
  ],
  "changed": [
+  {
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Knee Sprain",
+   "time": "7:50 PM"
+  },
+  {
+   "player": "LaMelo Ball",
+   "team": "MIN",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Ankle Sprain",
+   "time": "7:50 PM"
+  },
+  {
+   "player": "Koa Peat",
+   "team": "PHX",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Left Ankle Soreness",
+   "time": "7:50 PM"
+  },
+  {
+   "player": "Khaman Maluach",
+   "team": "PHX",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Left Ankle Sprain",
+   "time": "7:50 PM"
+  },
   {
    "player": "Luguentz Dort",
    "team": "ATL",
@@ -523,41 +541,30 @@
    "was": "Doubtful",
    "why": "Left Thumb Splint",
    "time": "7:03 PM"
-  },
-  {
-   "player": "Moussa Cisse",
-   "team": "DAL",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Right Shoulder Sprain",
-   "time": "7:03 PM"
-  },
-  {
-   "player": "Jalen Brunson",
-   "team": "NYK",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Wrist Soreness",
-   "time": "6:50 PM"
-  },
-  {
-   "player": "Gary Payton II",
-   "team": "GSW",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Knee Effusion /",
-   "time": "6:50 PM"
-  },
-  {
-   "player": "Joel Embiid",
-   "team": "PHI",
-   "status": "Available",
-   "was": "Probable",
-   "why": "",
-   "time": "6:33 PM"
   }
  ],
  "chg": [
+  {
+   "key": "MIN",
+   "team": "MIN",
+   "head": "Ball, Beringer CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Nah'Shon Hyland",
+     "salary": 6900,
+     "much": "+16.7 DK without Ball"
+    },
+    {
+     "player": "Rudy Gobert",
+     "salary": 6400,
+     "much": "+10.1 DK without Beringer"
+    }
+   ],
+   "time": "7:50 PM",
+   "size": 53.2
+  },
   {
    "key": "Jayson Tatum",
    "team": "BOS",
@@ -868,6 +875,16 @@
    "size": 18.7
   },
   {
+   "key": "PHX",
+   "team": "PHX",
+   "head": "Maluach CLEARED",
+   "st": "Probable",
+   "act": "",
+   "names": [],
+   "time": "7:50 PM",
+   "size": 18.5
+  },
+  {
    "key": "Mitchell Robinson",
    "team": "BOS",
    "head": "Mitchell Robinson OUT",
@@ -1070,7 +1087,7 @@
      "much": "+29.1 DK without them (1 game)",
      "score": 29.1,
      "min": 30.9,
-     "dk": 38.2,
+     "dk": 37.9,
      "avg": 26.3
     },
     {
@@ -1080,7 +1097,7 @@
      "much": "+21.8 DK without them (1 game)",
      "score": 21.8,
      "min": 28.4,
-     "dk": 29.4,
+     "dk": 29.3,
      "avg": 25.1
     }
    ],
@@ -1193,7 +1210,7 @@
      "much": "+11.3 DK without them (3 games)",
      "score": 11.3,
      "min": 33.2,
-     "dk": 36.8,
+     "dk": 36.9,
      "avg": 32.0
     },
     {
@@ -1203,7 +1220,7 @@
      "much": "+10.6 DK without them (3 games)",
      "score": 10.6,
      "min": 28.0,
-     "dk": 22.0,
+     "dk": 22.1,
      "avg": 18.7
     }
    ],
@@ -1364,30 +1381,30 @@
   {
    "player": "Santi Aldama",
    "team": "DAL",
-   "own": 38.0,
+   "own": 37.9,
    "dk": 11.8,
    "salary": 3500
   },
   {
    "player": "Cooper Flagg",
    "team": "DAL",
-   "own": 37.5,
+   "own": 37.7,
    "dk": 49.7,
    "salary": 9700
+  },
+  {
+   "player": "Davion Mitchell",
+   "team": "MIA",
+   "own": 37.4,
+   "dk": 31.6,
+   "salary": 6900
   },
   {
    "player": "Austin Reaves",
    "team": "LAL",
    "own": 37.2,
-   "dk": 41.8,
+   "dk": 41.7,
    "salary": 7700
-  },
-  {
-   "player": "Nate Ament",
-   "team": "MIL",
-   "own": 37.2,
-   "dk": 15.9,
-   "salary": 3400
   }
  ],
  "leverage": [
@@ -1401,14 +1418,14 @@
   {
    "player": "Baylor Scheierman",
    "team": "BOS",
-   "own": 1.7,
+   "own": 0.9,
    "dk": 26.1,
    "salary": 3900
   },
   {
    "player": "Sam Hauser",
    "team": "BOS",
-   "own": 1.1,
+   "own": 0.9,
    "dk": 23.8,
    "salary": 4000
   }
@@ -1505,8 +1522,8 @@
   ]
  },
  "injuries": {
-  "report": "07:30 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_30PM.pdf",
+  "report": "07:45 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1981,7 +1998,7 @@
       "much": "+7.3 DK without him (4 games)",
       "score": 7.3,
       "min": 17.8,
-      "dk": 16.5,
+      "dk": 16.7,
       "avg": 15.6
      },
      {
@@ -1991,7 +2008,7 @@
       "much": "+5.7 DK without him (3 games)",
       "score": 5.7,
       "min": 16.1,
-      "dk": 11.1,
+      "dk": 11.2,
       "avg": 8.7
      }
     ],
@@ -2037,7 +2054,7 @@
       "much": "+28.9 DK without him (2 games)",
       "score": 28.9,
       "min": 30.9,
-      "dk": 38.2,
+      "dk": 37.9,
       "avg": 26.3
      },
      {
@@ -2047,7 +2064,7 @@
       "much": "+22.6 DK without him (2 games)",
       "score": 22.6,
       "min": 28.4,
-      "dk": 29.4,
+      "dk": 29.3,
       "avg": 25.1
      }
     ],
@@ -2093,7 +2110,7 @@
       "much": "+10.7 DK without him (3 games)",
       "score": 10.7,
       "min": 21.7,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 14.6
      },
      {
@@ -2103,7 +2120,7 @@
       "much": "+9.2 DK without him (3 games)",
       "score": 9.2,
       "min": 30.9,
-      "dk": 38.2,
+      "dk": 37.9,
       "avg": 26.3
      }
     ],
@@ -2284,7 +2301,7 @@
       "much": "+6.6 DK without him (2 games)",
       "score": 6.6,
       "min": 25.0,
-      "dk": 24.3,
+      "dk": 24.4,
       "avg": 23.2
      }
     ],
@@ -2320,7 +2337,7 @@
       "much": "+14.1 DK without him (2 games)",
       "score": 14.1,
       "min": 21.8,
-      "dk": 16.0,
+      "dk": 15.9,
       "avg": 16.0
      },
      {
@@ -2340,7 +2357,7 @@
       "much": "+8.0 DK without him (4 games)",
       "score": 8.0,
       "min": 25.0,
-      "dk": 24.3,
+      "dk": 24.4,
       "avg": 23.2
      }
     ],
@@ -2438,6 +2455,16 @@
       "min": 32.7,
       "dk": 30.7,
       "avg": 28.5
+     },
+     {
+      "player": "LaMelo Ball",
+      "salary": 8200,
+      "why": "33 minutes, up from 28",
+      "much": "+7.6 DK without him (3 games)",
+      "score": 7.6,
+      "min": 29.8,
+      "dk": 39.0,
+      "avg": 35.0
      }
     ],
     "estimate": false
@@ -2482,7 +2509,7 @@
       "much": "+11.3 DK without him (3 games)",
       "score": 11.3,
       "min": 33.2,
-      "dk": 36.8,
+      "dk": 36.9,
       "avg": 32.0
      },
      {
@@ -2492,7 +2519,7 @@
       "much": "+10.6 DK without him (3 games)",
       "score": 10.6,
       "min": 28.0,
-      "dk": 22.0,
+      "dk": 22.1,
       "avg": 18.7
      }
     ],
@@ -2536,58 +2563,27 @@
    },
    {
     "last": {
-     "date": "2026-11-25",
-     "dk": 42.8,
-     "min": 29,
-     "opp": "OKC",
-     "ha": "@",
-     "res": "W",
-     "score": "113-106"
+     "date": "2026-12-12",
+     "dk": 12.0,
+     "min": 14,
+     "opp": "MIN",
+     "ha": "vs",
+     "res": "L",
+     "score": "131-119"
     },
-    "game": "MIN at UTA",
+    "game": "ATL at PHX",
     "time": "2026-12-15T02:00Z",
-    "team": "MIN",
-    "player": "LaMelo Ball",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
+    "team": "PHX",
+    "player": "Koa Peat",
+    "status": "Out",
+    "reason": "Left Ankle Soreness",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
-    "salary": 8200,
-    "min": 30.3,
-    "benefits": [
-     {
-      "player": "Nah'Shon Hyland",
-      "salary": 6900,
-      "why": "27 minutes, up from 14",
-      "much": "+16.7 DK without him (7 games)",
-      "score": 16.7,
-      "min": 28.1,
-      "dk": 36.6,
-      "avg": 23.0
-     },
-     {
-      "player": "Rudy Gobert",
-      "salary": 6400,
-      "why": "about 32 minutes either way, but more DK per minute without him",
-      "much": "+7.1 DK without him (6 games)",
-      "score": 7.1,
-      "min": 33.5,
-      "dk": 32.3,
-      "avg": 27.8
-     },
-     {
-      "player": "Trey Lyles",
-      "salary": 4400,
-      "why": "25 minutes, up from 19",
-      "much": "+5.6 DK without him (7 games)",
-      "score": 5.6,
-      "min": 27.0,
-      "dk": 22.2,
-      "avg": 16.5
-     }
-    ],
+    "changed_at": "7:50 PM",
+    "salary": 3100,
+    "min": 5.7,
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2630,7 +2626,7 @@
       "much": "+9.5 DK without him (22 games)",
       "score": 9.5,
       "min": 29.1,
-      "dk": 28.6,
+      "dk": 28.5,
       "avg": 31.4
      },
      {
@@ -2648,6 +2644,31 @@
    },
    {
     "last": {
+     "date": "2026-11-25",
+     "dk": 42.8,
+     "min": 29,
+     "opp": "OKC",
+     "ha": "@",
+     "res": "W",
+     "score": "113-106"
+    },
+    "game": "MIN at UTA",
+    "time": "2026-12-15T02:00Z",
+    "team": "MIN",
+    "player": "LaMelo Ball",
+    "status": "Available",
+    "reason": "Left Ankle Sprain",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:50 PM",
+    "salary": 8200,
+    "min": 30.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-12-06",
      "dk": 21.8,
      "min": 16,
@@ -2660,46 +2681,15 @@
     "time": "2026-12-15T02:00Z",
     "team": "MIN",
     "player": "Joan Beringer",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Knee Sprain",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:50 PM",
     "salary": 4500,
     "min": 24.7,
-    "benefits": [
-     {
-      "player": "Nah'Shon Hyland",
-      "salary": 6900,
-      "why": "started 1 of 2",
-      "much": "+15.7 DK without him (2 games)",
-      "score": 15.7,
-      "min": 28.1,
-      "dk": 36.6,
-      "avg": 23.0
-     },
-     {
-      "player": "Rudy Gobert",
-      "salary": 6400,
-      "why": "36 minutes, up from 30",
-      "much": "+10.1 DK without him (2 games)",
-      "score": 10.1,
-      "min": 33.5,
-      "dk": 32.3,
-      "avg": 27.8
-     },
-     {
-      "player": "Ayo Dosunmu",
-      "salary": 7900,
-      "why": "36 minutes, up from 32",
-      "much": "+5.6 DK without him (2 games)",
-      "score": 5.6,
-      "min": 34.1,
-      "dk": 34.6,
-      "avg": 32.2
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2716,50 +2706,14 @@
     "time": "2026-12-15T02:00Z",
     "team": "PHX",
     "player": "Khaman Maluach",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "Left Ankle Sprain",
     "new": true,
-    "was": "",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:50 PM",
     "salary": 3900,
     "min": 24.0,
-    "benefits": [
-     {
-      "player": "Oso Ighodaro",
-      "salary": 4400,
-      "why": "subs in for him 31 of 87 times",
-      "much": "about +6.8 DK",
-      "score": 6.766655507197859,
-      "min": 20.6,
-      "dk": 16.3,
-      "avg": 18.2
-     }
-    ],
-    "estimate": true
-   },
-   {
-    "last": {
-     "date": "2026-12-12",
-     "dk": 12.0,
-     "min": 14,
-     "opp": "MIN",
-     "ha": "vs",
-     "res": "L",
-     "score": "131-119"
-    },
-    "game": "ATL at PHX",
-    "time": "2026-12-15T02:00Z",
-    "team": "PHX",
-    "player": "Koa Peat",
-    "status": "Questionable",
-    "reason": "Left Ankle Soreness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "7:03 PM",
-    "salary": 3100,
-    "min": 5.7,
     "benefits": [],
     "estimate": false
    },
@@ -3342,7 +3296,7 @@
       "much": "+14.6 DK without him (10 games)",
       "score": 14.6,
       "min": 25.2,
-      "dk": 18.5,
+      "dk": 18.6,
       "avg": 12.9
      },
      {
@@ -3418,7 +3372,7 @@
       "much": "+7.2 DK without him (7 games)",
       "score": 7.2,
       "min": 30.9,
-      "dk": 39.0,
+      "dk": 39.2,
       "avg": 35.5
      }
     ],
@@ -3464,7 +3418,7 @@
       "much": "+8.0 DK without him (7 games)",
       "score": 8.0,
       "min": 30.9,
-      "dk": 38.2,
+      "dk": 37.9,
       "avg": 26.3
      },
      {
@@ -3474,7 +3428,7 @@
       "much": "+6.8 DK without him (7 games)",
       "score": 6.8,
       "min": 21.7,
-      "dk": 17.1,
+      "dk": 17.0,
       "avg": 14.6
      }
     ],
@@ -3566,7 +3520,7 @@
       "much": "+5.2 DK without him (18 games)",
       "score": 5.2,
       "min": 21.7,
-      "dk": 19.1,
+      "dk": 19.3,
       "avg": 15.6
      }
     ],
@@ -3602,7 +3556,7 @@
       "much": "+8.6 DK without him (14 games)",
       "score": 8.6,
       "min": 25.2,
-      "dk": 18.5,
+      "dk": 18.6,
       "avg": 12.9
      },
      {
@@ -3767,10 +3721,10 @@
       "player": "Luguentz Dort",
       "salary": 4000,
       "why": "shows expect about 30 minutes (12/04)",
-      "much": "+7.0 DK projected vs. last 3",
-      "score": 7.0,
+      "much": "+7.1 DK projected vs. last 3",
+      "score": 7.100000000000001,
       "min": 28.0,
-      "dk": 22.0,
+      "dk": 22.1,
       "avg": 18.7
      },
      {
@@ -3813,20 +3767,20 @@
       "player": "Devin Booker",
       "salary": 8100,
       "why": "projected 38 minutes tonight",
-      "much": "+8.5 DK projected vs. last 3",
-      "score": 8.483333333333334,
+      "much": "+8.6 DK projected vs. last 3",
+      "score": 8.583333333333336,
       "min": 38.0,
-      "dk": 41.4,
+      "dk": 41.5,
       "avg": 37.8
      },
      {
       "player": "Jordan Goodwin",
       "salary": 4200,
       "why": "projected 23 minutes tonight, up from 21",
-      "much": "+5.8 DK projected vs. last 3",
-      "score": 5.833333333333332,
+      "much": "+5.9 DK projected vs. last 3",
+      "score": 5.933333333333334,
       "min": 23.4,
-      "dk": 23.0,
+      "dk": 23.1,
       "avg": 20.5
      },
      {
@@ -3834,9 +3788,9 @@
       "salary": 5000,
       "why": "projected 28 minutes tonight",
       "much": "+3.1 DK projected vs. last 3",
-      "score": 3.0500000000000007,
+      "score": 3.1499999999999986,
       "min": 28.2,
-      "dk": 25.8,
+      "dk": 25.9,
       "avg": 23.0
      }
     ],
@@ -3954,7 +3908,7 @@
       "much": "+11.4 DK without him (3 games)",
       "score": 11.4,
       "min": 33.2,
-      "dk": 28.5,
+      "dk": 28.4,
       "avg": 22.3
      },
      {
