@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "8:02 PM ET",
+ "updated": "8:18 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -463,6 +463,14 @@
  ],
  "changed": [
   {
+   "player": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Right MCL Tear",
+   "time": "8:20 PM"
+  },
+  {
    "player": "Joan Beringer",
    "team": "MIN",
    "status": "Available",
@@ -532,14 +540,6 @@
    "status": "Available",
    "was": "Questionable",
    "why": "Illness",
-   "time": "7:03 PM"
-  },
-  {
-   "player": "Kyrie Irving",
-   "team": "DAL",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Left Thumb Splint",
    "time": "7:03 PM"
   }
  ],
@@ -710,6 +710,27 @@
    ],
    "time": "2:56 PM",
    "size": 28.7
+  },
+  {
+   "key": "UTA",
+   "team": "UTA",
+   "head": "Jr. CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Kyle Filipowski",
+     "salary": 3100,
+     "much": "+10.2 DK without Jr."
+    },
+    {
+     "player": "Darryn Peterson",
+     "salary": 7100,
+     "much": "+9.5 DK without Jr."
+    }
+   ],
+   "time": "8:20 PM",
+   "size": 28.0
   },
   {
    "key": "Jaime Jaquez Jr.",
@@ -1522,8 +1543,8 @@
   ]
  },
  "injuries": {
-  "report": "08:00 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
+  "report": "08:15 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_15PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -2588,62 +2609,6 @@
    },
    {
     "last": {
-     "date": "2026-10-26",
-     "dk": 12.8,
-     "min": 10,
-     "opp": "MEM",
-     "ha": "vs",
-     "res": "L",
-     "score": "110-105"
-    },
-    "game": "MIN at UTA",
-    "time": "2026-12-15T02:00Z",
-    "team": "UTA",
-    "player": "Jaren Jackson Jr.",
-    "status": "Questionable",
-    "reason": "Right MCL Tear",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 5600,
-    "min": 25.3,
-    "benefits": [
-     {
-      "player": "Kyle Filipowski",
-      "salary": 3100,
-      "why": "about 11 minutes either way, but more DK per minute without him",
-      "much": "+10.2 DK without him (16 games)",
-      "score": 10.2,
-      "min": 9.2,
-      "dk": 9.7,
-      "avg": 11.0
-     },
-     {
-      "player": "Darryn Peterson",
-      "salary": 7100,
-      "why": "about 32 minutes either way, but more DK per minute without him",
-      "much": "+9.5 DK without him (22 games)",
-      "score": 9.5,
-      "min": 29.1,
-      "dk": 28.5,
-      "avg": 31.4
-     },
-     {
-      "player": "Brice Sensabaugh",
-      "salary": 5400,
-      "why": "22 minutes, up from 14",
-      "much": "+9.5 DK without him (22 games)",
-      "score": 9.5,
-      "min": 25.0,
-      "dk": 25.4,
-      "avg": 21.7
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
      "date": "2026-11-25",
      "dk": 42.8,
      "min": 29,
@@ -2664,6 +2629,31 @@
     "changed_at": "7:50 PM",
     "salary": 8200,
     "min": 30.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-10-26",
+     "dk": 12.8,
+     "min": 10,
+     "opp": "MEM",
+     "ha": "vs",
+     "res": "L",
+     "score": "110-105"
+    },
+    "game": "MIN at UTA",
+    "time": "2026-12-15T02:00Z",
+    "team": "UTA",
+    "player": "Jaren Jackson Jr.",
+    "status": "Available",
+    "reason": "Right MCL Tear",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "8:20 PM",
+    "salary": 5600,
+    "min": 25.3,
     "benefits": [],
     "estimate": false
    },
