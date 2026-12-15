@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "7:25 PM ET",
+ "updated": "7:32 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -276,12 +276,7 @@
    "teams": {
     "GSW": {
      "out": [],
-     "q": [
-      {
-       "player": "Draymond Green",
-       "min": 23.8
-      }
-     ]
+     "q": []
     },
     "MEM": {
      "out": [
@@ -329,19 +324,18 @@
     "HOU": {
      "out": [
       {
+       "player": "Alperen Sengun",
+       "min": 34.3
+      },
+      {
        "player": "Fred VanVleet",
        "min": 29.0
       }
      ],
-     "q": [
-      {
-       "player": "Alperen Sengun",
-       "min": 33.4
-      }
-     ]
+     "q": []
     }
    },
-   "key": "Fred VanVleet is out, so Marcus Smart and Reed Sheppard and Tari Eason should play more than usual."
+   "key": "Alperen Sengun and Fred VanVleet are out, so Clint Capela and Bogdan Bogdanovic and Tari Eason should play more than usual."
   },
   {
    "away": "MIN",
@@ -426,12 +420,7 @@
        "min": 15.3
       }
      ],
-     "q": [
-      {
-       "player": "Luguentz Dort",
-       "min": 28.0
-      }
-     ]
+     "q": []
     },
     "PHX": {
      "out": [
@@ -444,15 +433,11 @@
       {
        "player": "Khaman Maluach",
        "min": 23.1
-      },
-      {
-       "player": "Koa Peat",
-       "min": 5.3
       }
      ]
     }
    },
-   "key": "CJ McCollum and Jalen Johnson are out, so Nickeil Alexander-Walker and Onyeka Okongwu and Zuby Ejiofor should play more than usual."
+   "key": "CJ McCollum and Jalen Johnson are out, so Nickeil Alexander-Walker and Onyeka Okongwu and Luguentz Dort should play more than usual."
   },
   {
    "away": "NOP",
@@ -491,6 +476,30 @@
   }
  ],
  "changed": [
+  {
+   "player": "Luguentz Dort",
+   "team": "ATL",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:35 PM"
+  },
+  {
+   "player": "Alperen Sengun",
+   "team": "HOU",
+   "status": "Out",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "7:35 PM"
+  },
+  {
+   "player": "Draymond Green",
+   "team": "GSW",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "",
+   "time": "7:35 PM"
+  },
   {
    "player": "Koa Peat",
    "team": "PHX",
@@ -546,30 +555,6 @@
    "was": "Probable",
    "why": "",
    "time": "6:33 PM"
-  },
-  {
-   "player": "Kyshawn George",
-   "team": "WAS",
-   "status": "Available",
-   "was": "Questionable",
-   "why": "Left Wrist Contusion",
-   "time": "6:22 PM"
-  },
-  {
-   "player": "Dominick Barlow",
-   "team": "PHI",
-   "status": "Available",
-   "was": "Probable",
-   "why": "Right Knee Sprain",
-   "time": "6:22 PM"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "team": "TOR",
-   "status": "Out",
-   "was": "Questionable",
-   "why": "",
-   "time": "5:50 PM"
   }
  ],
  "chg": [
@@ -593,6 +578,27 @@
    ],
    "time": "12:55 PM",
    "size": 49.4
+  },
+  {
+   "key": "Alperen Sengun",
+   "team": "HOU",
+   "head": "Alperen Sengun OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Clint Capela",
+     "salary": 3000,
+     "much": "+27.5 DK without him (2 games)"
+    },
+    {
+     "player": "Bogdan Bogdanovic",
+     "salary": 3100,
+     "much": "+9.9 DK without him (2 games)"
+    }
+   ],
+   "time": "7:35 PM",
+   "size": 48.4
   },
   {
    "key": "NYK",
@@ -741,27 +747,6 @@
    "size": 24.9
   },
   {
-   "key": "Alperen Sengun",
-   "team": "HOU",
-   "head": "Alperen Sengun QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Clint Capela",
-     "salary": 3000,
-     "much": "+27.5 DK without him (2 games)"
-    },
-    {
-     "player": "Bogdan Bogdanovic",
-     "salary": 3100,
-     "much": "+9.9 DK without him (2 games)"
-    }
-   ],
-   "time": "2:56 PM",
-   "size": 24.2
-  },
-  {
    "key": "Terrence Shannon Jr",
    "team": "MIN",
    "head": "Terrence Shannon Jr OUT",
@@ -839,6 +824,48 @@
    ],
    "time": "1:55 PM",
    "size": 21.5
+  },
+  {
+   "key": "GSW",
+   "team": "GSW",
+   "head": "Green CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Yaxel Lendeborg",
+     "salary": 8200,
+     "much": "+14.0 DK without Green"
+    },
+    {
+     "player": "De'Anthony Melton",
+     "salary": 5200,
+     "much": "+12.1 DK without Green"
+    }
+   ],
+   "time": "7:35 PM",
+   "size": 21.3
+  },
+  {
+   "key": "ATL",
+   "team": "ATL",
+   "head": "Dort CLEARED",
+   "st": "Probable",
+   "act": "Less value",
+   "names": [
+    {
+     "player": "Jock Landale",
+     "salary": 3700,
+     "much": "+20.5 DK without Dort"
+    },
+    {
+     "player": "Kingston Flemings",
+     "salary": 4800,
+     "much": "+11.4 DK without Dort"
+    }
+   ],
+   "time": "7:35 PM",
+   "size": 18.7
   },
   {
    "key": "Mitchell Robinson",
@@ -1170,14 +1197,14 @@
      "avg": 32.0
     },
     {
-     "player": "Zuby Ejiofor",
+     "player": "Luguentz Dort",
      "salary": 4000,
-     "why": "shows expect up to 30 minutes, less if Dort plays (12/14)",
-     "much": "+8.7 DK without them (3 games)",
-     "score": 8.7,
-     "min": 17.5,
-     "dk": 15.7,
-     "avg": 12.5
+     "why": "started 3 of 3",
+     "much": "+10.6 DK without them (3 games)",
+     "score": 10.6,
+     "min": 28.0,
+     "dk": 22.0,
+     "avg": 18.7
     }
    ],
    "split_of": [
@@ -1365,25 +1392,25 @@
  ],
  "leverage": [
   {
+   "player": "Clint Capela",
+   "team": "HOU",
+   "own": 0.9,
+   "dk": 27.9,
+   "salary": 3000
+  },
+  {
    "player": "Baylor Scheierman",
    "team": "BOS",
-   "own": 1.2,
+   "own": 1.7,
    "dk": 26.1,
    "salary": 3900
   },
   {
    "player": "Sam Hauser",
    "team": "BOS",
-   "own": 1.5,
+   "own": 1.1,
    "dk": 23.8,
    "salary": 4000
-  },
-  {
-   "player": "Jamal Shead",
-   "team": "TOR",
-   "own": 0.9,
-   "dk": 26.5,
-   "salary": 4500
   }
  ],
  "last": {
@@ -1478,8 +1505,8 @@
   ]
  },
  "injuries": {
-  "report": "07:15 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_15PM.pdf",
+  "report": "07:30 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_30PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -2121,46 +2148,15 @@
     "time": "2026-12-15T01:00Z",
     "team": "GSW",
     "player": "Draymond Green",
-    "status": "Questionable",
+    "status": "Available",
     "reason": "",
     "new": true,
-    "was": "Out",
+    "was": "Questionable",
     "known": true,
-    "changed_at": "",
+    "changed_at": "7:35 PM",
     "salary": 4800,
     "min": 25.3,
-    "benefits": [
-     {
-      "player": "Yaxel Lendeborg",
-      "salary": 8200,
-      "why": "34 minutes, up from 31",
-      "much": "+14.0 DK without him (5 games)",
-      "score": 14.0,
-      "min": 30.2,
-      "dk": 35.4,
-      "avg": 38.1
-     },
-     {
-      "player": "De'Anthony Melton",
-      "salary": 5200,
-      "why": "started 2 of 4",
-      "much": "+12.1 DK without him (4 games)",
-      "score": 12.1,
-      "min": 19.7,
-      "dk": 19.7,
-      "avg": 23.6
-     },
-     {
-      "player": "Charles Bassey",
-      "salary": 5300,
-      "why": "started 4 of 5",
-      "much": "+8.0 DK without him (5 games)",
-      "score": 8.0,
-      "min": 17.7,
-      "dk": 21.6,
-      "avg": 21.8
-     }
-    ],
+    "benefits": [],
     "estimate": false
    },
    {
@@ -2241,6 +2237,62 @@
    {
     "last": {
      "date": "2026-12-13",
+     "dk": 45.0,
+     "min": 33,
+     "opp": "CHI",
+     "ha": "@",
+     "res": "L",
+     "score": "115-107"
+    },
+    "game": "NYK at HOU",
+    "time": "2026-12-15T01:30Z",
+    "team": "HOU",
+    "player": "Alperen Sengun",
+    "status": "Out",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:35 PM",
+    "salary": null,
+    "min": 34.3,
+    "benefits": [
+     {
+      "player": "Clint Capela",
+      "salary": 3000,
+      "why": "started 1 of 2",
+      "much": "+27.5 DK without him (2 games)",
+      "score": 27.5,
+      "min": 27.4,
+      "dk": 27.9,
+      "avg": 11.2
+     },
+     {
+      "player": "Bogdan Bogdanovic",
+      "salary": 3100,
+      "why": "about 13 minutes either way, but more DK per minute without him",
+      "much": "+9.9 DK without him (2 games)",
+      "score": 9.9,
+      "min": 9.7,
+      "dk": 7.6,
+      "avg": 9.4
+     },
+     {
+      "player": "Tari Eason",
+      "salary": 4600,
+      "why": "started 1 of 2",
+      "much": "+6.6 DK without him (2 games)",
+      "score": 6.6,
+      "min": 25.0,
+      "dk": 24.3,
+      "avg": 23.2
+     }
+    ],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-13",
      "dk": 24.8,
      "min": 34,
      "opp": "CHI",
@@ -2267,8 +2319,8 @@
       "why": "started 2 of 2",
       "much": "+14.1 DK without him (2 games)",
       "score": 14.1,
-      "min": 23.1,
-      "dk": 17.0,
+      "min": 21.8,
+      "dk": 16.0,
       "avg": 16.0
      },
      {
@@ -2277,8 +2329,8 @@
       "why": "26 minutes, up from 18",
       "much": "+12.0 DK without him (3 games)",
       "score": 12.0,
-      "min": 22.7,
-      "dk": 21.8,
+      "min": 25.0,
+      "dk": 23.9,
       "avg": 18.6
      },
      {
@@ -2287,64 +2339,8 @@
       "why": "26 minutes, up from 23",
       "much": "+8.0 DK without him (4 games)",
       "score": 8.0,
-      "min": 25.4,
-      "dk": 24.8,
-      "avg": 23.2
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-13",
-     "dk": 45.0,
-     "min": 33,
-     "opp": "CHI",
-     "ha": "@",
-     "res": "L",
-     "score": "115-107"
-    },
-    "game": "NYK at HOU",
-    "time": "2026-12-15T01:30Z",
-    "team": "HOU",
-    "player": "Alperen Sengun",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "2:56 PM",
-    "salary": 9500,
-    "min": 34.3,
-    "benefits": [
-     {
-      "player": "Clint Capela",
-      "salary": 3000,
-      "why": "started 1 of 2",
-      "much": "+27.5 DK without him (2 games)",
-      "score": 27.5,
-      "min": 12.4,
-      "dk": 12.6,
-      "avg": 11.2
-     },
-     {
-      "player": "Bogdan Bogdanovic",
-      "salary": 3100,
-      "why": "about 13 minutes either way, but more DK per minute without him",
-      "much": "+9.9 DK without him (2 games)",
-      "score": 9.9,
-      "min": 13.7,
-      "dk": 10.7,
-      "avg": 9.4
-     },
-     {
-      "player": "Tari Eason",
-      "salary": 4600,
-      "why": "started 1 of 2",
-      "much": "+6.6 DK without him (2 games)",
-      "score": 6.6,
-      "min": 25.4,
-      "dk": 24.8,
+      "min": 25.0,
+      "dk": 24.3,
       "avg": 23.2
      }
     ],
@@ -2490,14 +2486,14 @@
       "avg": 32.0
      },
      {
-      "player": "Zuby Ejiofor",
+      "player": "Luguentz Dort",
       "salary": 4000,
-      "why": "shows expect up to 30 minutes, less if Dort plays (12/14)",
-      "much": "+8.7 DK without him (3 games)",
-      "score": 8.7,
-      "min": 17.5,
-      "dk": 15.7,
-      "avg": 12.5
+      "why": "started 3 of 3",
+      "much": "+10.6 DK without him (3 games)",
+      "score": 10.6,
+      "min": 28.0,
+      "dk": 22.0,
+      "avg": 18.7
      }
     ],
     "estimate": false
@@ -2734,69 +2730,13 @@
       "salary": 4400,
       "why": "subs in for him 31 of 87 times",
       "much": "about +6.8 DK",
-      "score": 6.768209478148628,
-      "min": 18.7,
-      "dk": 14.8,
+      "score": 6.766655507197859,
+      "min": 20.6,
+      "dk": 16.3,
       "avg": 18.2
      }
     ],
     "estimate": true
-   },
-   {
-    "last": {
-     "date": "2026-12-04",
-     "dk": 3.5,
-     "min": 4,
-     "opp": "PHI",
-     "ha": "vs",
-     "res": "W",
-     "score": "107-98"
-    },
-    "game": "ATL at PHX",
-    "time": "2026-12-15T02:00Z",
-    "team": "ATL",
-    "player": "Luguentz Dort",
-    "status": "Questionable",
-    "reason": "",
-    "new": true,
-    "was": "Out",
-    "known": true,
-    "changed_at": "",
-    "salary": 4000,
-    "min": 20.0,
-    "benefits": [
-     {
-      "player": "Jock Landale",
-      "salary": 3700,
-      "why": "23 minutes, up from 14",
-      "much": "+20.5 DK without him (1 game)",
-      "score": 20.5,
-      "min": 17.3,
-      "dk": 22.5,
-      "avg": 16.9
-     },
-     {
-      "player": "Kingston Flemings",
-      "salary": 4800,
-      "why": "32 minutes, up from 23",
-      "much": "+11.4 DK without him (2 games)",
-      "score": 11.4,
-      "min": 25.5,
-      "dk": 21.9,
-      "avg": 19.8
-     },
-     {
-      "player": "Onyeka Okongwu",
-      "salary": 6300,
-      "why": "about 31 minutes either way, but more DK per minute without him",
-      "much": "+11.1 DK without him (2 games)",
-      "score": 11.1,
-      "min": 33.2,
-      "dk": 36.8,
-      "avg": 32.0
-     }
-    ],
-    "estimate": false
    },
    {
     "last": {
@@ -2820,6 +2760,31 @@
     "changed_at": "7:03 PM",
     "salary": 3100,
     "min": 5.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-04",
+     "dk": 3.5,
+     "min": 4,
+     "opp": "PHI",
+     "ha": "vs",
+     "res": "W",
+     "score": "107-98"
+    },
+    "game": "ATL at PHX",
+    "time": "2026-12-15T02:00Z",
+    "team": "ATL",
+    "player": "Luguentz Dort",
+    "status": "Available",
+    "reason": "",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:35 PM",
+    "salary": 4000,
+    "min": 20.0,
     "benefits": [],
     "estimate": false
    },
@@ -3799,6 +3764,16 @@
     "min": 28.7,
     "benefits": [
      {
+      "player": "Luguentz Dort",
+      "salary": 4000,
+      "why": "shows expect about 30 minutes (12/04)",
+      "much": "+7.0 DK projected vs. last 3",
+      "score": 7.0,
+      "min": 28.0,
+      "dk": 22.0,
+      "avg": 18.7
+     },
+     {
       "player": "Corey Kispert",
       "salary": 4300,
       "why": "18 minutes, up from 11",
@@ -3837,11 +3812,11 @@
      {
       "player": "Devin Booker",
       "salary": 8100,
-      "why": "projected 37 minutes tonight",
-      "much": "+7.4 DK projected vs. last 3",
-      "score": 7.383333333333333,
-      "min": 37.1,
-      "dk": 40.3,
+      "why": "projected 38 minutes tonight",
+      "much": "+8.5 DK projected vs. last 3",
+      "score": 8.483333333333334,
+      "min": 38.0,
+      "dk": 41.4,
       "avg": 37.8
      },
      {
