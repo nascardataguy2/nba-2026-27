@@ -1,4 +1,3 @@
-/** @OnlyCurrentDoc */
 /**
  * nbadfs.com subscriber gate (12/14 paywall). Apps Script web app, owned by
  * nascardataguy2@gmail.com, bound to the "nbadfs subscribers" Sheet.
@@ -57,8 +56,38 @@ function refresh(s) {
   return {ok: true, email: email, ends: ymd(ends), s: s, keys: monthKeys()};
 }
 
-// Last day of access for this email, or null when it has none or it has passed.
+// Shared buyer list for all of Pearce's sites (12/15): "All sites ($200)" buyers unlock nbadfs too.
+// Tab Buyers: B Email, D Plan, F Paid on, G Ends on, H Status. Read only; never written.
+var BUYERS_ID = '1UtbuP62_sZkynT-JuVO4zoJZ32WpiKe45VwT637gNY0';
+
+function buyerEnds(email) {
+  // Read-only Sheets API (advanced service); SpreadsheetApp.openById would need full edit access.
+  var rows = (Sheets.Spreadsheets.Values.get(BUYERS_ID, 'Buyers!A:H', {dateTimeRenderOption: 'FORMATTED_STRING'}).values) || [], best = null, today = ymd(new Date());
+  for (var i = 1; i < rows.length; i++) {
+    var r = rows[i];
+    if (String(r[1]).trim().toLowerCase() !== email) continue;
+    if (!/all sites/i.test(String(r[3]))) continue;
+    if (/cancel|refund|remov|revok/i.test(String(r[7]))) continue;
+    var end = r[6] instanceof Date ? r[6] : (r[6] ? new Date(r[6]) : null);
+    if (!end || isNaN(end)) {
+      var paid = r[5] instanceof Date ? r[5] : (r[5] ? new Date(r[5]) : null);
+      if (!paid || isNaN(paid)) continue;
+      end = new Date(paid.getTime()); end.setFullYear(end.getFullYear() + 1);
+    }
+    if (ymd(end) >= today && (!best || end > best)) best = end;
+  }
+  return best;
+}
+
+// Last day of access for this email (nbadfs list or an All sites buyer), or null.
 function subEnds(email) {
+  var own = nbadfsEnds(email), shared = null;
+  try { shared = buyerEnds(email); } catch (err) { shared = null; }
+  if (own && shared) return own > shared ? own : shared;
+  return own || shared;
+}
+
+function nbadfsEnds(email) {
   var sh = SpreadsheetApp.getActiveSpreadsheet().getSheetByName('Subscribers');
   var rows = sh.getDataRange().getValues(), best = null;
   var today = ymd(new Date());
@@ -117,3 +146,6 @@ function setupSheet() {
   sh.getRange('A1:D1').setFontWeight('bold');
   sh.setColumnWidth(1, 260);
 }
+
+// Run once from the editor: checks both lists can be read.
+function testBuyers() { Logger.log(JSON.stringify({own: !!nbadfsEnds('nascardataguy2@gmail.com'), shared: buyerEnds('nobody@example.com')})); }
