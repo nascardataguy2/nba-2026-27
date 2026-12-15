@@ -1,26 +1,31 @@
 [
  {
   "team": "ATL",
-  "starters": "Nickeil Alexander-Walker (32), Dyson Daniels (32), Kingston Flemings (24), Onyeka Okongwu (31), Aaron Wiggins (26)",
-  "bench": "Corey Kispert (15), Zuby Ejiofor (14), Jock Landale (15)",
+  "starters": "Nickeil Alexander-Walker (32), Kingston Flemings (25), Dyson Daniels (32), Onyeka Okongwu (31), Jalen Johnson (33)",
+  "bench": "Aaron Wiggins (26), Luguentz Dort (25), Corey Kispert (15), Zuby Ejiofor (15), Jock Landale (15)",
   "backup_c": "Jock Landale",
   "coach": "Quin Snyder",
   "notes": "All five starters are expected to play 30+ minutes. If Jalen Johnson sits, his usage scatters to McCollum, Alexander-Walker and possibly Flemings. If Okongwu sits, Landale starts and plays 30+ minutes. The team has 14 back-to-backs.",
   "source": "LO-1018",
-  "out": "Asa Newell, CJ McCollum, Jalen Johnson",
-  "depth_through": "2026-12-12",
-  "games": 24,
+  "out": "Asa Newell",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
-     "player": "Nickeil Alexander-Walker",
-     "min": 32,
+     "player": "Kingston Flemings",
+     "min": 25,
      "start": true
+    },
+    {
+     "player": "Aaron Wiggins",
+     "min": 26,
+     "start": false
     }
    ],
    "SG": [
     {
-     "player": "Dyson Daniels",
+     "player": "Nickeil Alexander-Walker",
      "min": 32,
      "start": true
     },
@@ -32,20 +37,25 @@
    ],
    "SF": [
     {
-     "player": "Aaron Wiggins",
-     "min": 26,
+     "player": "Dyson Daniels",
+     "min": 32,
      "start": true
+    },
+    {
+     "player": "Luguentz Dort",
+     "min": 25,
+     "start": false
     }
    ],
    "PF": [
     {
-     "player": "Kingston Flemings",
-     "min": 24,
+     "player": "Jalen Johnson",
+     "min": 33,
      "start": true
     },
     {
      "player": "Zuby Ejiofor",
-     "min": 14,
+     "min": 15,
      "start": false
     }
    ],
@@ -65,21 +75,26 @@
  },
  {
   "team": "HOU",
-  "starters": "Kevin Durant (33), Jabari Smith Jr. (32), Amen Thompson (33), Marcus Smart (22), Tari Eason (24)",
-  "bench": "Reed Sheppard (19), Steven Adams (13), Bogdan Bogdanovic (12)",
+  "starters": "Kevin Durant (34), Amen Thompson (33), Jabari Smith Jr. (33), Alperen Sengun (33), Fred VanVleet (30)",
+  "bench": "Tari Eason (24), Marcus Smart (22), Reed Sheppard (19), Steven Adams (14), Bogdan Bogdanovic (12)",
   "backup_c": "Steven Adams",
   "coach": "Ime Udoka",
   "notes": "Udoka plays his starters heavy minutes and is defense-first. Added guard depth means Amen Thompson plays less point guard. If VanVleet sits, Smart could start. If Durant or Jabari Smith sits, Eason could reach about 32 minutes. The team has 14 back-to-backs.",
   "source": "LO-1019b",
-  "out": "Alperen Sengun, Fred VanVleet",
-  "depth_through": "2026-12-13",
-  "games": 25,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 26,
   "depth": {
    "PG": [
     {
-     "player": "Amen Thompson",
-     "min": 33,
+     "player": "Fred VanVleet",
+     "min": 30,
      "start": true
+    },
+    {
+     "player": "Marcus Smart",
+     "min": 22,
+     "start": false
     },
     {
      "player": "Reed Sheppard",
@@ -89,16 +104,21 @@
    ],
    "SG": [
     {
-     "player": "Marcus Smart",
-     "min": 22,
+     "player": "Amen Thompson",
+     "min": 33,
      "start": true
     }
    ],
    "SF": [
     {
      "player": "Kevin Durant",
-     "min": 33,
+     "min": 34,
      "start": true
+    },
+    {
+     "player": "Tari Eason",
+     "min": 24,
+     "start": false
     },
     {
      "player": "Bogdan Bogdanovic",
@@ -109,19 +129,19 @@
    "PF": [
     {
      "player": "Jabari Smith Jr.",
-     "min": 32,
+     "min": 33,
      "start": true
     }
    ],
    "C": [
     {
-     "player": "Tari Eason",
-     "min": 24,
+     "player": "Alperen Sengun",
+     "min": 33,
      "start": true
     },
     {
      "player": "Steven Adams",
-     "min": 13,
+     "min": 14,
      "start": false
     }
    ]
@@ -129,21 +149,26 @@
  },
  {
   "team": "LAL",
-  "starters": "Austin Reaves (36), Walker Kessler (32), Jake LaRavia (26), Matisse Thybulle (24), Quentin Grimes (29)",
-  "bench": "Ziaire Williams (23), Sandro Mamukelashvili (21), Collin Sexton (18), Carson Cooper (11), Jarred Vanderbilt (11)",
+  "starters": "Austin Reaves (36), Walker Kessler (32), Matisse Thybulle (24), Jake LaRavia (26), Quentin Grimes (29)",
+  "bench": "Luka Doncic (36), Ziaire Williams (22), Sandro Mamukelashvili (21), Collin Sexton (18), Carson Cooper (11), Adou Thiero (8)",
   "backup_c": "Carson Cooper",
   "coach": "JJ Redick",
   "notes": "The fifth starter spot is uncertain and may rotate between Thybulle, LaRavia and Williams. If Luka or Reaves sits, Grimes is the main beneficiary. If Kessler sits, Mamukelashvili plays 30+ minutes. The Lakers have the second-most back-to-backs in the league.",
   "source": "LO-1019b",
-  "out": "Bronny James, Luka Doncic",
-  "depth_through": "2026-12-10",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
      "player": "Austin Reaves",
      "min": 36,
      "start": true
+    },
+    {
+     "player": "Luka Doncic",
+     "min": 36,
+     "start": false
     },
     {
      "player": "Collin Sexton",
@@ -160,26 +185,26 @@
    ],
    "SF": [
     {
-     "player": "Jake LaRavia",
-     "min": 26,
-     "start": true
-    },
-    {
-     "player": "Ziaire Williams",
-     "min": 23,
-     "start": false
-    }
-   ],
-   "PF": [
-    {
      "player": "Matisse Thybulle",
      "min": 24,
      "start": true
     },
     {
-     "player": "Jarred Vanderbilt",
-     "min": 11,
+     "player": "Ziaire Williams",
+     "min": 22,
      "start": false
+    },
+    {
+     "player": "Adou Thiero",
+     "min": 8,
+     "start": false
+    }
+   ],
+   "PF": [
+    {
+     "player": "Jake LaRavia",
+     "min": 26,
+     "start": true
     }
    ],
    "C": [
@@ -203,21 +228,31 @@
  },
  {
   "team": "MIN",
-  "starters": "Ayo Dosunmu (33), Rudy Gobert (30), Jonathan Kuminga (32), Jaden McDaniels (34), Bones Hyland (18)",
-  "bench": "Trey Lyles (21), Zyon Pullin (11), Joan Beringer (18), Johni Broome (9)",
+  "starters": "Jaden McDaniels (34), Rudy Gobert (30), Ayo Dosunmu (33), Jonathan Kuminga (32), LaMelo Ball (29)",
+  "bench": "Bones Hyland (18), Terrence Shannon Jr. (25), Trey Lyles (21), Zyon Pullin (11), Johni Broome (8), Joan Beringer (18)",
   "backup_c": "Joan Beringer",
   "coach": "Chris Finch",
   "notes": "Kuminga signed and is expected to start. Naz Reid and Julius Randle are gone. If Gobert sits, Beringer is the backup center to watch. Beringer projects at about 18 minutes behind Gobert. Minnesota plays only 2 games in the week of March 15, which falls in most fantasy playoffs.",
   "source": "LO-1019b",
-  "out": "Anthony Edwards, Jaylen Clark, Rocco Zikarsky, Terrence Shannon Jr.",
-  "depth_through": "2026-12-12",
-  "games": 26,
+  "out": "Anthony Edwards",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
+     "player": "LaMelo Ball",
+     "min": 29,
+     "start": true
+    },
+    {
+     "player": "Terrence Shannon Jr.",
+     "min": 25,
+     "start": false
+    },
+    {
      "player": "Bones Hyland",
      "min": 18,
-     "start": true
+     "start": false
     },
     {
      "player": "Zyon Pullin",
@@ -234,15 +269,15 @@
    ],
    "SF": [
     {
-     "player": "Jonathan Kuminga",
-     "min": 32,
+     "player": "Jaden McDaniels",
+     "min": 34,
      "start": true
     }
    ],
    "PF": [
     {
-     "player": "Jaden McDaniels",
-     "min": 34,
+     "player": "Jonathan Kuminga",
+     "min": 32,
      "start": true
     },
     {
@@ -264,7 +299,7 @@
     },
     {
      "player": "Johni Broome",
-     "min": 9,
+     "min": 8,
      "start": false
     }
    ]
@@ -272,25 +307,25 @@
  },
  {
   "team": "CHA",
-  "starters": "Naz Reid (32), Moussa Diabate (31), Brandon Miller (32), Coby White (25), Grayson Allen (28)",
-  "bench": "Grant Williams (21), Dennis Schroder (27), Ryan Kalkbrenner (17), Christian Anderson (16), Sion James (24)",
+  "starters": "Brandon Miller (32), Naz Reid (32), Coby White (26), Moussa Diabate (31), Grayson Allen (28)",
+  "bench": "Grant Williams (21), Dennis Schroder (26), Tidjane Salaun (13), Ryan Kalkbrenner (17), Christian Anderson (16), Sion James (23)",
   "backup_c": "Ryan Kalkbrenner",
   "coach": "",
   "notes": "LaMelo Ball and Miles Bridges are gone, and the ball-handling is split among White, Knueppel, Miller and Schroder. Knueppel and Grant Williams have hamstring injuries and are re-evaluated in week one. Charlotte traded Buddy Hield to Chicago for Rob Dillingham to save money and still has to cut three players. Fantasy playoff weeks run 4-3-4 (March 28 end) and 3-4-4 (April 4 end). Charlotte has 13 back-to-backs, the league minimum.",
   "source": "LO-1018",
-  "out": "Hannes Steinbach, Kon Knueppel, Liam McNeeley, PJ Hall",
-  "depth_through": "2026-12-12",
-  "games": 23,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 24,
   "depth": {
    "PG": [
     {
      "player": "Coby White",
-     "min": 25,
+     "min": 26,
      "start": true
     },
     {
      "player": "Dennis Schroder",
-     "min": 27,
+     "min": 26,
      "start": false
     },
     {
@@ -307,7 +342,7 @@
     },
     {
      "player": "Sion James",
-     "min": 24,
+     "min": 23,
      "start": false
     }
    ],
@@ -328,6 +363,11 @@
      "player": "Naz Reid",
      "min": 32,
      "start": true
+    },
+    {
+     "player": "Tidjane Salaun",
+     "min": 13,
+     "start": false
     }
    ],
    "C": [
@@ -346,15 +386,15 @@
  },
  {
   "team": "PHI",
-  "starters": "Tyrese Maxey (35), VJ Edgecombe (34), LeBron James (33), Joel Embiid (32), Dominick Barlow (19)",
-  "bench": "Kentavious Caldwell-Pope (24), Anfernee Simons (22), Adem Bona (14), Jabari Walker (15)",
+  "starters": "VJ Edgecombe (34), Tyrese Maxey (35), LeBron James (33), Joel Embiid (32), Dominick Barlow (19)",
+  "bench": "Kentavious Caldwell-Pope (24), Anfernee Simons (22), Adem Bona (14), Caleb Love (6), Justin Edwards (8), Labaron Philon Jr. (8), Jabari Walker (15)",
   "backup_c": "Adem Bona",
   "coach": "Nick Nurse",
   "notes": "Jaylen Brown, LeBron James, Maxey and Embiid together cannot all keep last year's usage, so expect pullbacks. Embiid is expected to miss time.",
   "source": "LO-1018",
-  "out": "Dean Wade, Jaylen Brown",
-  "depth_through": "2026-12-12",
-  "games": 26,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
@@ -365,6 +405,16 @@
     {
      "player": "Anfernee Simons",
      "min": 22,
+     "start": false
+    },
+    {
+     "player": "Labaron Philon Jr.",
+     "min": 8,
+     "start": false
+    },
+    {
+     "player": "Caleb Love",
+     "min": 6,
      "start": false
     }
    ],
@@ -389,6 +439,11 @@
     {
      "player": "Jabari Walker",
      "min": 15,
+     "start": false
+    },
+    {
+     "player": "Justin Edwards",
+     "min": 8,
      "start": false
     }
    ],
@@ -415,15 +470,15 @@
  },
  {
   "team": "BOS",
-  "starters": "Derrick White (30), Jordan Walsh (14), Paul George (31), Neemias Queta (24), Ron Harper Jr. (8)",
-  "bench": "Baylor Scheierman (19), Sam Hauser (21), Luka Garza (13), Mike Conley (10), Hugo Gonzalez (14)",
-  "backup_c": "Luka Garza",
+  "starters": "Derrick White (30), Jordan Walsh (15), Paul George (31), Neemias Queta (24), Jayson Tatum (35)",
+  "bench": "Baylor Scheierman (20), Mitchell Robinson (19), Payton Pritchard (28), Hugo Gonzalez (15), Sam Hauser (21), Luka Garza (13), Ron Harper Jr. (9)",
+  "backup_c": "Mitchell Robinson",
   "coach": "Joe Mazzulla",
   "notes": "Jaylen Brown is gone, and Paul George is the No. 2 option behind Tatum. Derrick White's team is unconfirmed. Boston has the most back-to-backs (16), including 3 in the fantasy playoffs.",
   "source": "LO-1018",
-  "out": "Jayson Tatum, Mitchell Robinson, Payton Pritchard",
-  "depth_through": "2026-12-13",
-  "games": 26,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
@@ -432,25 +487,30 @@
      "start": true
     },
     {
-     "player": "Mike Conley",
-     "min": 10,
+     "player": "Payton Pritchard",
+     "min": 28,
      "start": false
     }
    ],
    "SG": [
     {
      "player": "Jordan Walsh",
-     "min": 14,
+     "min": 15,
      "start": true
     },
     {
      "player": "Baylor Scheierman",
-     "min": 19,
+     "min": 20,
      "start": false
     },
     {
      "player": "Hugo Gonzalez",
-     "min": 14,
+     "min": 15,
+     "start": false
+    },
+    {
+     "player": "Ron Harper Jr.",
+     "min": 9,
      "start": false
     }
    ],
@@ -468,8 +528,8 @@
    ],
    "PF": [
     {
-     "player": "Ron Harper Jr.",
-     "min": 8,
+     "player": "Jayson Tatum",
+     "min": 35,
      "start": true
     }
    ],
@@ -478,6 +538,11 @@
      "player": "Neemias Queta",
      "min": 24,
      "start": true
+    },
+    {
+     "player": "Mitchell Robinson",
+     "min": 19,
+     "start": false
     },
     {
      "player": "Luka Garza",
@@ -495,7 +560,7 @@
   "coach": "Micah Nori",
   "notes": "Shaedon Sharpe tore his meniscus and is out for basically the whole season. Holiday moves to the three in a low-usage role, and Morant's usage should fall about five points.",
   "source": "ESPN-1021",
-  "out": "",
+  "out": "Damian Lillard, Jrue Holiday, Vit Krejci",
   "depth_through": "2026-12-12",
   "games": 25,
   "depth": {
@@ -563,20 +628,20 @@
  },
  {
   "team": "BKN",
-  "starters": "Julius Randle (34), Mikel Brown Jr. (25), Danny Wolf (24), Day'Ron Sharpe (25), Michael Porter Jr. (34)",
-  "bench": "Noah Clowney (23), Egor Demin (22), Grant Nelson (15), Keon Ellis (19), Chaney Johnson (15), Jordan Poole (8)",
+  "starters": "Julius Randle (34), Mikel Brown Jr. (26), Day'Ron Sharpe (25), Danny Wolf (24), Noah Clowney (23)",
+  "bench": "Michael Porter Jr. (34), Trey Murphy III (34), Egor Demin (22), Grant Nelson (16), Keon Ellis (19), Jordan Poole (16), Josh Minott (7)",
   "backup_c": "Moritz Wagner",
   "coach": "",
   "notes": "Brooklyn does not own its pick (it goes to Houston). Nic Claxton was traded to Chicago in the deal that brought Julius Randle. A Michael Porter Jr. trade is possible, and Randle could sit some March games. Fantasy playoff weeks run 3-4-3 (March 28 end) and 4-3-4 (April 4 end). Brooklyn has 16 back-to-backs, tied for the most in the league.",
   "source": "LO-1018",
-  "out": "Ben Saraf, Drake Powell, Joshua Jefferson, Moritz Wagner, Nolan Traore, Trey Murphy III",
-  "depth_through": "2026-12-13",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
      "player": "Mikel Brown Jr.",
-     "min": 25,
+     "min": 26,
      "start": true
     },
     {
@@ -586,7 +651,7 @@
     },
     {
      "player": "Jordan Poole",
-     "min": 8,
+     "min": 16,
      "start": false
     }
    ],
@@ -597,6 +662,11 @@
      "start": true
     },
     {
+     "player": "Trey Murphy III",
+     "min": 34,
+     "start": false
+    },
+    {
      "player": "Keon Ellis",
      "min": 19,
      "start": false
@@ -604,18 +674,13 @@
    ],
    "SF": [
     {
-     "player": "Michael Porter Jr.",
-     "min": 34,
+     "player": "Noah Clowney",
+     "min": 23,
      "start": true
     },
     {
-     "player": "Noah Clowney",
-     "min": 23,
-     "start": false
-    },
-    {
-     "player": "Chaney Johnson",
-     "min": 15,
+     "player": "Michael Porter Jr.",
+     "min": 34,
      "start": false
     }
    ],
@@ -624,6 +689,11 @@
      "player": "Julius Randle",
      "min": 34,
      "start": true
+    },
+    {
+     "player": "Josh Minott",
+     "min": 7,
+     "start": false
     }
    ],
    "C": [
@@ -634,7 +704,7 @@
     },
     {
      "player": "Grant Nelson",
-     "min": 15,
+     "min": 16,
      "start": false
     }
    ]
@@ -642,15 +712,15 @@
  },
  {
   "team": "TOR",
-  "starters": "Scottie Barnes (35), Immanuel Quickley (33), Jakob Poeltl (26), Ja'Kobe Walter (31), Allen Graves (19)",
-  "bench": "Jamal Shead (23), Jamison Battle (20), Alijah Martin (13)",
+  "starters": "Scottie Barnes (35), Immanuel Quickley (33), Jakob Poeltl (26), Ja'Kobe Walter (31), RJ Barrett (33)",
+  "bench": "Collin Murray-Boyles (24), Jamison Battle (20), Jamal Shead (23), Malachi Smith (8), Allen Graves (19), Alijah Martin (13), Nate Bittle (9)",
   "backup_c": "Nate Bittle",
   "coach": "Darko Rajakovic",
   "notes": "Kawhi arrived by trade from the Clippers. Sandro Mamukelashvili is gone, which opens backup center minutes for Murray-Boyles.",
   "source": "LO-1015",
-  "out": "Collin Murray-Boyles, Kawhi Leonard, RJ Barrett, Trayce Jackson-Davis",
-  "depth_through": "2026-12-13",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
@@ -661,6 +731,11 @@
     {
      "player": "Jamal Shead",
      "min": 23,
+     "start": false
+    },
+    {
+     "player": "Malachi Smith",
+     "min": 8,
      "start": false
     }
    ],
@@ -678,21 +753,31 @@
    ],
    "SF": [
     {
-     "player": "Scottie Barnes",
-     "min": 35,
+     "player": "RJ Barrett",
+     "min": 33,
      "start": true
     },
     {
      "player": "Jamison Battle",
      "min": 20,
      "start": false
+    },
+    {
+     "player": "Allen Graves",
+     "min": 19,
+     "start": false
     }
    ],
    "PF": [
     {
-     "player": "Allen Graves",
-     "min": 19,
+     "player": "Scottie Barnes",
+     "min": 35,
      "start": true
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "min": 24,
+     "start": false
     }
    ],
    "C": [
@@ -700,6 +785,11 @@
      "player": "Jakob Poeltl",
      "min": 26,
      "start": true
+    },
+    {
+     "player": "Nate Bittle",
+     "min": 9,
+     "start": false
     }
    ]
   }
@@ -785,15 +875,15 @@
  },
  {
   "team": "MIL",
-  "starters": "Tyler Herro (32), Kel'el Ware (22), Ryan Rollins (25), Pete Nance (19), Nate Ament (19)",
-  "bench": "Brayden Burries (23), Ousmane Dieng (16), AJ Green (16), Jericho Sims (10)",
+  "starters": "Tyler Herro (32), Kel'el Ware (22), Ryan Rollins (25), Jaime Jaquez Jr. (28), Nate Ament (19)",
+  "bench": "Kyle Kuzma (27), Pete Nance (20), Brayden Burries (23), AJ Green (16), Caris LeVert (10), Ousmane Dieng (16)",
   "backup_c": "Jericho Sims",
   "coach": "Taylor Jenkins",
   "notes": "Giannis is gone to Miami. The roster is crowded with guards, and Milwaukee does not own its pick, so there is tanking risk. Myles Turner (right MCL sprain) will be re-evaluated in six weeks as of 11/30, so Kel'el Ware starts at center.",
   "source": "LO-1018",
-  "out": "Bogoljub Markovic, Jaime Jaquez Jr., Kasparas Jakucionis, Kyle Kuzma, Myles Turner",
-  "depth_through": "2026-12-12",
-  "games": 26,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
@@ -804,6 +894,11 @@
     {
      "player": "Brayden Burries",
      "min": 23,
+     "start": false
+    },
+    {
+     "player": "Caris LeVert",
+     "min": 10,
      "start": false
     }
    ],
@@ -821,8 +916,8 @@
    ],
    "SF": [
     {
-     "player": "Nate Ament",
-     "min": 19,
+     "player": "Jaime Jaquez Jr.",
+     "min": 28,
      "start": true
     },
     {
@@ -833,20 +928,25 @@
    ],
    "PF": [
     {
-     "player": "Kel'el Ware",
-     "min": 22,
-     "start": true
-    }
-   ],
-   "C": [
-    {
-     "player": "Pete Nance",
+     "player": "Nate Ament",
      "min": 19,
      "start": true
     },
     {
-     "player": "Jericho Sims",
-     "min": 10,
+     "player": "Kyle Kuzma",
+     "min": 27,
+     "start": false
+    }
+   ],
+   "C": [
+    {
+     "player": "Kel'el Ware",
+     "min": 22,
+     "start": true
+    },
+    {
+     "player": "Pete Nance",
+     "min": 20,
      "start": false
     }
    ]
@@ -854,15 +954,15 @@
  },
  {
   "team": "WAS",
-  "starters": "Kyshawn George (34), Anthony Davis (35), AJ Dybantsa (34), Trae Young (34), Alex Sarr (26)",
-  "bench": "Bilal Coulibaly (24), Will Riley (10), Tre Johnson (19), Khris Middleton (15)",
+  "starters": "AJ Dybantsa (34), Kyshawn George (34), Anthony Davis (35), Trae Young (34), Alex Sarr (27)",
+  "bench": "Bilal Coulibaly (24), Tre Johnson (19), Will Riley (10), Bub Carrington (16), Khris Middleton (15)",
   "backup_c": "Deandre Ayton",
   "coach": "Adam Caporn (interim)",
   "notes": "Brian Keefe was fired on 11/28 and Adam Caporn took over as interim coach; team president Michael Winger cited a lack of effort and accountability. Washington should be a much better team. Sarr's usage and blocks should drop next to Davis. Sarr will likely be ready for opening night.",
   "source": "ESPN-1201",
   "out": "Justin Champagnie",
-  "depth_through": "2026-12-12",
-  "games": 25,
+  "depth_through": "2026-12-14",
+  "games": 26,
   "depth": {
    "PG": [
     {
@@ -873,6 +973,11 @@
     {
      "player": "Tre Johnson",
      "min": 19,
+     "start": false
+    },
+    {
+     "player": "Bub Carrington",
+     "min": 16,
      "start": false
     }
    ],
@@ -915,7 +1020,7 @@
    "C": [
     {
      "player": "Alex Sarr",
-     "min": 26,
+     "min": 27,
      "start": true
     }
    ]
@@ -923,15 +1028,15 @@
  },
  {
   "team": "UTA",
-  "starters": "Keyonte George (34), Darryn Peterson (31), Ace Bailey (30), Jusuf Nurkic (21), Lauri Markkanen (30)",
-  "bench": "Brice Sensabaugh (21), Jaxson Hayes (24), Svi Mykhailiuk (20), Isaiah Collier (15), Cam Thomas (15), Josh Okogie (17), Kyle Filipowski (10)",
+  "starters": "Keyonte George (34), Lauri Markkanen (30), Ace Bailey (31), Darryn Peterson (31), Jusuf Nurkic (21)",
+  "bench": "Brice Sensabaugh (21), Jaxson Hayes (23), Svi Mykhailiuk (20), Cam Thomas (15), Isaiah Collier (15), Josh Okogie (17)",
   "backup_c": "Jaxson Hayes",
   "coach": "Will Hardy",
   "notes": "Kessler left for the Lakers, so Utah re-signed Nurkic and signed Hayes. Utah is trying to win this season.",
   "source": "LO-1019b",
-  "out": "Harrison Ingram, Jaren Jackson Jr., Jonas Aidoo, Josh Green, Kobe Bufkin",
-  "depth_through": "2026-12-12",
-  "games": 26,
+  "out": "Jaren Jackson Jr.",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
@@ -970,7 +1075,7 @@
    "SF": [
     {
      "player": "Ace Bailey",
-     "min": 30,
+     "min": 31,
      "start": true
     }
    ],
@@ -984,11 +1089,6 @@
      "player": "Josh Okogie",
      "min": 17,
      "start": false
-    },
-    {
-     "player": "Kyle Filipowski",
-     "min": 10,
-     "start": false
     }
    ],
    "C": [
@@ -999,7 +1099,7 @@
     },
     {
      "player": "Jaxson Hayes",
-     "min": 24,
+     "min": 23,
      "start": false
     }
    ]
@@ -1007,15 +1107,15 @@
  },
  {
   "team": "ORL",
-  "starters": "Desmond Bane (35), Wendell Carter Jr. (32), Goga Bitadze (17), Jalen Suggs (28), Anthony Black (31)",
-  "bench": "Tristan da Silva (30), Kevin Porter Jr. (16), Nikola Vucevic (12)",
+  "starters": "Desmond Bane (34), Wendell Carter Jr. (32), Goga Bitadze (17), Jalen Suggs (28), Franz Wagner (36)",
+  "bench": "Tristan da Silva (30), Anthony Black (31), Kevin Porter Jr. (17), Nikola Vucevic (12), Jevon Carter (13)",
   "backup_c": "Nikola Vucevic",
   "coach": "Sean Sweeney",
   "notes": "Vucevic arrived as a backup, not a starter.",
   "source": "LO-1018",
-  "out": "Franz Wagner, Paolo Banchero",
-  "depth_through": "2026-12-12",
-  "games": 23,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 24,
   "depth": {
    "PG": [
     {
@@ -1024,22 +1124,32 @@
      "start": true
     },
     {
+     "player": "Anthony Black",
+     "min": 31,
+     "start": false
+    },
+    {
      "player": "Kevin Porter Jr.",
-     "min": 16,
+     "min": 17,
+     "start": false
+    },
+    {
+     "player": "Jevon Carter",
+     "min": 13,
      "start": false
     }
    ],
    "SG": [
     {
-     "player": "Anthony Black",
-     "min": 31,
+     "player": "Desmond Bane",
+     "min": 34,
      "start": true
     }
    ],
    "SF": [
     {
-     "player": "Desmond Bane",
-     "min": 35,
+     "player": "Franz Wagner",
+     "min": 36,
      "start": true
     },
     {
@@ -1071,28 +1181,38 @@
  },
  {
   "team": "DAL",
-  "starters": "Cooper Flagg (34), P.J. Washington (31), Daniel Gafford (24), Zaccharie Risacher (24), Caleb Martin (22)",
-  "bench": "Santi Aldama (14), Morez Johnson Jr. (18), Max Christie (17), Naji Marshall (23)",
+  "starters": "Cooper Flagg (35), P.J. Washington (31), Daniel Gafford (24), Caleb Martin (22), Kyrie Irving (31)",
+  "bench": "Santi Aldama (15), Zaccharie Risacher (24), Morez Johnson Jr. (18), Naji Marshall (23), Max Christie (17), Walter Clayton Jr. (17)",
   "backup_c": "Moussa Cisse",
   "coach": "Dusty May (new)",
   "notes": "Dereck Lively II is out to start the season with a broken foot. Dallas has a 4-4-4 fantasy playoff schedule, the best possible, but also a league-high 16 back-to-backs.",
   "source": "LO-1019b",
-  "out": "Jett Howard, Kyrie Irving, Sergio de Larrea, Tobi Lawal",
-  "depth_through": "2026-12-10",
-  "games": 23,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 24,
   "depth": {
    "PG": [
     {
-     "player": "Cooper Flagg",
-     "min": 34,
+     "player": "Kyrie Irving",
+     "min": 31,
      "start": true
+    },
+    {
+     "player": "Walter Clayton Jr.",
+     "min": 17,
+     "start": false
     }
    ],
    "SG": [
     {
+     "player": "Caleb Martin",
+     "min": 22,
+     "start": true
+    },
+    {
      "player": "Zaccharie Risacher",
      "min": 24,
-     "start": true
+     "start": false
     },
     {
      "player": "Max Christie",
@@ -1102,8 +1222,8 @@
    ],
    "SF": [
     {
-     "player": "Caleb Martin",
-     "min": 22,
+     "player": "Cooper Flagg",
+     "min": 35,
      "start": true
     },
     {
@@ -1125,7 +1245,7 @@
     },
     {
      "player": "Santi Aldama",
-     "min": 14,
+     "min": 15,
      "start": false
     }
    ],
@@ -1140,26 +1260,21 @@
  },
  {
   "team": "NOP",
-  "starters": "Zion Williamson (33), Jeremiah Fears (30), Yves Missi (21), Herbert Jones (25), Michael Porter Jr. (34)",
-  "bench": "Jalen Green (28), Saddiq Bey (30), Derik Queen (22), Jordan Poole (22), Bryce McGowens (15), Trendon Watford (18)",
+  "starters": "Zion Williamson (33), Jeremiah Fears (30), Yves Missi (21), Michael Porter Jr. (34), Jalen Green (29)",
+  "bench": "Trey Murphy III (33), Derik Queen (22), Herbert Jones (25), Saddiq Bey (30), Bryce McGowens (15), Jordan Poole (22), Trendon Watford (18)",
   "backup_c": "Derik Queen",
   "coach": "Jamahl Mosley",
   "notes": "Mathurin signed for 2 years and $16 million. The team is still built around Zion. New Orleans plays only 2 games in the final week of Yahoo's default playoffs.",
   "source": "LO-1019b",
-  "out": "AJ Johnson, Bennedict Mathurin, Jaron Pierre Jr., Julian Reese, Karlo Matkovic, Malik Dia, Trey Murphy III",
-  "depth_through": "2026-12-13",
-  "games": 26,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
      "player": "Jeremiah Fears",
      "min": 30,
      "start": true
-    },
-    {
-     "player": "Jalen Green",
-     "min": 28,
-     "start": false
     },
     {
      "player": "Jordan Poole",
@@ -1169,9 +1284,14 @@
    ],
    "SG": [
     {
-     "player": "Herbert Jones",
-     "min": 25,
+     "player": "Jalen Green",
+     "min": 29,
      "start": true
+    },
+    {
+     "player": "Trey Murphy III",
+     "min": 33,
+     "start": false
     },
     {
      "player": "Saddiq Bey",
@@ -1189,6 +1309,11 @@
      "player": "Michael Porter Jr.",
      "min": 34,
      "start": true
+    },
+    {
+     "player": "Herbert Jones",
+     "min": 25,
+     "start": false
     }
    ],
    "PF": [
@@ -1219,20 +1344,20 @@
  },
  {
   "team": "PHX",
-  "starters": "Devin Booker (35), Dillon Brooks (30), Collin Gillespie (25), Miles Bridges (29), Khaman Maluach (19)",
-  "bench": "Jordan Goodwin (21), Ryan Dunn (15), Dejounte Murray (19), Oso Ighodaro (23)",
+  "starters": "Devin Booker (35), Dillon Brooks (30), Miles Bridges (29), Collin Gillespie (26), Khaman Maluach (20)",
+  "bench": "Ryan Dunn (16), Jordan Goodwin (21), Dejounte Murray (19), Oso Ighodaro (23)",
   "backup_c": "Khaman Maluach",
   "coach": "",
   "notes": "Bridges gives Phoenix a true forward. Maluach could push for a bigger role at about 24 minutes.",
   "source": "LO-1019b",
-  "out": "Duop Reath, Koa Peat, Luke Kennard, Pat Spencer",
-  "depth_through": "2026-12-12",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
      "player": "Collin Gillespie",
-     "min": 25,
+     "min": 26,
      "start": true
     },
     {
@@ -1261,7 +1386,7 @@
     },
     {
      "player": "Ryan Dunn",
-     "min": 15,
+     "min": 16,
      "start": false
     }
    ],
@@ -1275,7 +1400,7 @@
    "C": [
     {
      "player": "Khaman Maluach",
-     "min": 19,
+     "min": 20,
      "start": true
     },
     {
@@ -1288,15 +1413,15 @@
  },
  {
   "team": "CHI",
-  "starters": "Matas Buzelis (29), Isaac Okoro (25), Jalen Smith (25), Josh Giddey (29), Buddy Hield (20)",
-  "bench": "Norman Powell (29), Dailyn Swain (9), Tre Jones (21), Nic Claxton (21), Jordan Hawkins (15), Patrick Williams (19), Noa Essengue (13)",
+  "starters": "Isaac Okoro (25), Josh Giddey (29), Matas Buzelis (28), Jalen Smith (26), Norman Powell (30)",
+  "bench": "Jordan Hawkins (15), Nic Claxton (21), Tre Jones (20), Patrick Williams (20), Buddy Hield (20), Noa Essengue (14)",
   "backup_c": "Nic Claxton",
   "coach": "Tiago Splitter (new)",
   "notes": "Coby White and Ayo Dosunmu are gone, and Norman Powell, Nic Claxton, Buddy Hield and rookie Caleb Wilson arrived. Leonard Miller gets about 25 minutes if Buzelis or Wilson is hurt. Fantasy playoff weeks run 3-3-4 (March 28 end) and 3-4-4 (April 4 end). Chicago has 15 back-to-backs, and no one is hurt to start the season.",
   "source": "LO-1018",
-  "out": "Caleb Wilson, Jaylin Sellers, Leonard Miller, Tobe Awaka",
-  "depth_through": "2026-12-13",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
@@ -1306,12 +1431,7 @@
     },
     {
      "player": "Tre Jones",
-     "min": 21,
-     "start": false
-    },
-    {
-     "player": "Dailyn Swain",
-     "min": 9,
+     "min": 20,
      "start": false
     }
    ],
@@ -1322,8 +1442,8 @@
      "start": true
     },
     {
-     "player": "Norman Powell",
-     "min": 29,
+     "player": "Buddy Hield",
+     "min": 20,
      "start": false
     },
     {
@@ -1334,32 +1454,32 @@
    ],
    "SF": [
     {
-     "player": "Buddy Hield",
-     "min": 20,
+     "player": "Norman Powell",
+     "min": 30,
      "start": true
     },
     {
      "player": "Patrick Williams",
-     "min": 19,
+     "min": 20,
      "start": false
     }
    ],
    "PF": [
     {
      "player": "Matas Buzelis",
-     "min": 29,
+     "min": 28,
      "start": true
     },
     {
      "player": "Noa Essengue",
-     "min": 13,
+     "min": 14,
      "start": false
     }
    ],
    "C": [
     {
      "player": "Jalen Smith",
-     "min": 25,
+     "min": 26,
      "start": true
     },
     {
@@ -1372,15 +1492,15 @@
  },
  {
   "team": "MIA",
-  "starters": "Davion Mitchell (35), Bam Adebayo (33), Klay Thompson (24), Giannis Antetokounmpo (32), Pelle Larsson (28)",
-  "bench": "Ryan Conwell (20), Andrew Wiggins (25), Nikola Jovic (14), Bobby Portis (19), Myron Gardner (11), Simone Fontecchio (10), Dru Smith (9)",
+  "starters": "Davion Mitchell (35), Giannis Antetokounmpo (32), Bam Adebayo (33), Klay Thompson (25), Pelle Larsson (28)",
+  "bench": "Ryan Conwell (20), Andrew Wiggins (24), Bobby Portis (19), Nikola Jovic (14), Dru Smith (10), Myron Gardner (11), Simone Fontecchio (10)",
   "backup_c": "Bobby Portis",
   "coach": "Erik Spoelstra",
   "notes": "Giannis arrived from Milwaukee and is expected to play 32+ minutes. Miami has no back-to-backs during the fantasy playoffs.",
   "source": "LO-1018",
   "out": "",
-  "depth_through": "2026-12-12",
-  "games": 24,
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
@@ -1395,14 +1515,14 @@
     },
     {
      "player": "Dru Smith",
-     "min": 9,
+     "min": 10,
      "start": false
     }
    ],
    "SG": [
     {
      "player": "Klay Thompson",
-     "min": 24,
+     "min": 25,
      "start": true
     },
     {
@@ -1424,7 +1544,7 @@
     },
     {
      "player": "Andrew Wiggins",
-     "min": 25,
+     "min": 24,
      "start": false
     }
    ],
@@ -1456,15 +1576,15 @@
  },
  {
   "team": "DET",
-  "starters": "Daniss Jenkins (31), Isaiah Joe (25), Ausar Thompson (30), Duncan Robinson (30), John Collins (26)",
-  "bench": "Kevin Huerter (27), Ebuka Okorie (8), Ronald Holland II (16), Tolu Smith (8), Elijah Harkless (12)",
+  "starters": "Isaiah Joe (26), Daniss Jenkins (31), Duncan Robinson (30), Ausar Thompson (30), John Collins (26)",
+  "bench": "Kevin Huerter (27), Tolu Smith (9), Ronald Holland II (16), Ebuka Okorie (9)",
   "backup_c": "Paul Reed",
   "coach": "J.B. Bickerstaff",
   "notes": "Isaiah Stewart and Tobias Harris are gone, and Kevin Huerter, Isaiah Joe and John Collins were added. Jalen Duren re-signed after a contract holdout. Fantasy playoff weeks run 4-3-4 (March 28 end) and 3-4-4 (April 4 end). Detroit has 15 back-to-backs, and rest is not expected to be an issue. Jalen Duren will miss at least two weeks with a strained right hamstring from Friday; Paul Reed started at center Sunday.",
   "source": "LO-1018",
-  "out": "Cade Cunningham, Jalen Duren, Javonte Green, Paul Reed, Taurean Prince",
-  "depth_through": "2026-12-13",
-  "games": 24,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
@@ -1473,20 +1593,15 @@
      "start": true
     },
     {
-     "player": "Elijah Harkless",
-     "min": 12,
-     "start": false
-    },
-    {
      "player": "Ebuka Okorie",
-     "min": 8,
+     "min": 9,
      "start": false
     }
    ],
    "SG": [
     {
      "player": "Isaiah Joe",
-     "min": 25,
+     "min": 26,
      "start": true
     },
     {
@@ -1522,7 +1637,7 @@
     },
     {
      "player": "Tolu Smith",
-     "min": 8,
+     "min": 9,
      "start": false
     }
    ]
@@ -1536,7 +1651,7 @@
   "coach": "Kenny Atkinson",
   "notes": "Dennis Schroder, Keon Ellis and Max Strus are gone, which leaves the bench thin, especially at center. Fantasy playoff weeks run 4-3-2 (March 28 end) and 3-2-4 (April 4 end), so there is a two-game week either way. Cleveland has the most back-to-backs in the league, so expect rest days for Harden, Mitchell and Mobley. No one is hurt to start the season.",
   "source": "LO-1018",
-  "out": "",
+  "out": "Ernest Udeh Jr., Khalifa Diop",
   "depth_through": "2026-12-12",
   "games": 25,
   "depth": {
@@ -1841,15 +1956,15 @@
  },
  {
   "team": "MEM",
-  "starters": "Cedric Coward (29), Kris Murray (18), Jaylen Wells (26), Zach Edey (20), Cam Spencer (25)",
-  "bench": "Taylor Hendricks (18), Isaiah Stewart (19), Jerami Grant (22), Scotty Pippen Jr. (16), Jahmai Mashack (12), Javon Small (19)",
+  "starters": "Cam Spencer (25), Cedric Coward (29), Kris Murray (18), Jaylen Wells (26), Zach Edey (20)",
+  "bench": "Taylor Hendricks (18), Jerami Grant (22), Isaiah Stewart (19), Javon Small (18), Scotty Pippen Jr. (16), Jahmai Mashack (12), Olivier-Maxence Prosper (12)",
   "backup_c": "Isaiah Stewart",
   "coach": "Tuomas Iisalo",
   "notes": "Boozer is expected to start and could lead the team in assists.",
   "source": "LO-1019b",
-  "out": "Cameron Boozer, GG Jackson, Karim Lopez, Ty Jerome",
-  "depth_through": "2026-12-12",
-  "games": 26,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 27,
   "depth": {
    "PG": [
     {
@@ -1859,7 +1974,7 @@
     },
     {
      "player": "Javon Small",
-     "min": 19,
+     "min": 18,
      "start": false
     },
     {
@@ -1895,6 +2010,11 @@
      "player": "Taylor Hendricks",
      "min": 18,
      "start": false
+    },
+    {
+     "player": "Olivier-Maxence Prosper",
+     "min": 12,
+     "start": false
     }
    ],
    "PF": [
@@ -1920,21 +2040,26 @@
  },
  {
   "team": "SAS",
-  "starters": "Victor Wembanyama (32), Stephon Castle (31), Devin Vassell (31), De'Aaron Fox (29), Dylan Harper (30)",
-  "bench": "Julian Champagnie (28), Ja'Kobi Gillespie (9), Carter Bryant (14), Keldon Johnson (23), Tobias Harris (15), Harrison Barnes (14), Luke Kornet (15)",
+  "starters": "Victor Wembanyama (32), Stephon Castle (31), Devin Vassell (31), Dylan Harper (30), Julian Champagnie (28)",
+  "bench": "Ja'Kobi Gillespie (9), Carter Bryant (14), Tobias Harris (15), Harrison Barnes (14), Jordan McLaughlin (10)",
   "backup_c": "Luke Kornet",
   "coach": "Mitch Johnson",
   "notes": "Jayden Quaintance is out most of the season after knee surgery.",
   "source": "LO-1019b",
-  "out": "",
+  "out": "De'Aaron Fox, Keldon Johnson, Luke Kornet",
   "depth_through": "2026-12-13",
   "games": 27,
   "depth": {
    "PG": [
     {
-     "player": "De'Aaron Fox",
-     "min": 29,
+     "player": "Dylan Harper",
+     "min": 30,
      "start": true
+    },
+    {
+     "player": "Jordan McLaughlin",
+     "min": 10,
+     "start": false
     },
     {
      "player": "Ja'Kobi Gillespie",
@@ -1947,22 +2072,12 @@
      "player": "Stephon Castle",
      "min": 31,
      "start": true
-    },
-    {
-     "player": "Julian Champagnie",
-     "min": 28,
-     "start": false
-    },
-    {
-     "player": "Keldon Johnson",
-     "min": 23,
-     "start": false
     }
    ],
    "SF": [
     {
-     "player": "Dylan Harper",
-     "min": 30,
+     "player": "Julian Champagnie",
+     "min": 28,
      "start": true
     },
     {
@@ -1993,31 +2108,26 @@
      "player": "Victor Wembanyama",
      "min": 32,
      "start": true
-    },
-    {
-     "player": "Luke Kornet",
-     "min": 15,
-     "start": false
     }
    ]
   }
  },
  {
   "team": "GSW",
-  "starters": "Brandin Podziemski (33), Yaxel Lendeborg (32), Stephen Curry (27), Gui Santos (20), Charles Bassey (18)",
-  "bench": "Draymond Green (26), De'Anthony Melton (23), Georges Niang (18), Al Horford (17), Brandon Williams (16), Will Richard (18), Gary Payton II (14)",
+  "starters": "Yaxel Lendeborg (32), Brandin Podziemski (33), Stephen Curry (28), Gui Santos (20), Charles Bassey (17)",
+  "bench": "Draymond Green (26), De'Anthony Melton (23), Georges Niang (18), Will Richard (18), Al Horford (16), Brandon Williams (16), Gary Payton II (14)",
   "backup_c": "Al Horford",
   "coach": "Steve Kerr",
   "notes": "Porzingis has an unclear illness and may miss opening night. Jimmy Butler (torn ACL) and Moses Moody (torn patellar tendon) are out early. Horford will not play back-to-backs. Golden State has 15 back-to-backs, and its fantasy playoff schedule is 4-3-4 for leagues ending March 28.",
   "source": "LO-1019b",
   "out": "",
-  "depth_through": "2026-12-12",
-  "games": 24,
+  "depth_through": "2026-12-14",
+  "games": 25,
   "depth": {
    "PG": [
     {
      "player": "Stephen Curry",
-     "min": 27,
+     "min": 28,
      "start": true
     },
     {
@@ -2075,12 +2185,12 @@
    "C": [
     {
      "player": "Charles Bassey",
-     "min": 18,
+     "min": 17,
      "start": true
     },
     {
      "player": "Al Horford",
-     "min": 17,
+     "min": 16,
      "start": false
     }
    ]
@@ -2094,7 +2204,7 @@
   "coach": "David Adelman",
   "notes": "Peyton Watson is gone and DeRozan was added. The fantasy playoff schedule is 4-4-3 for leagues ending March 28. Denver has 14 back-to-backs and a clean injury report.",
   "source": "LO-1019b",
-  "out": "",
+  "out": "Bryce Hopkins, Cam Whitmore, DaRon Holmes II, Spencer Jones",
   "depth_through": "2026-12-12",
   "games": 23,
   "depth": {
@@ -2162,21 +2272,26 @@
  },
  {
   "team": "NYK",
-  "starters": "Jalen Brunson (35), Karl-Anthony Towns (33), Mikal Bridges (29), Josh Hart (31), OG Anunoby (34)",
-  "bench": "Landry Shamet (28), Tyler Kolek (12), Mohamed Diawara (11), Andre Drummond (13), Jose Alvarado (12)",
-  "backup_c": "Andre Drummond",
+  "starters": "Mikal Bridges (29), Jalen Brunson (35), Karl-Anthony Towns (33), Josh Hart (31), OG Anunoby (34)",
+  "bench": "Landry Shamet (28), Miles McBride (18), Tyler Kolek (12), James Wiseman (10), Andre Drummond (13), Mohamed Diawara (11), Jose Alvarado (12)",
+  "backup_c": "James Wiseman",
   "coach": "Mike Brown",
   "notes": "Drummond moves into the Mitchell Robinson role. New York has a league-low 13 back-to-backs.",
   "source": "LO-1018",
-  "out": "Jordan Clarkson, Miles McBride",
-  "depth_through": "2026-12-12",
-  "games": 25,
+  "out": "",
+  "depth_through": "2026-12-14",
+  "games": 26,
   "depth": {
    "PG": [
     {
      "player": "Jalen Brunson",
      "min": 35,
      "start": true
+    },
+    {
+     "player": "Miles McBride",
+     "min": 18,
+     "start": false
     },
     {
      "player": "Tyler Kolek",
@@ -2229,6 +2344,11 @@
     {
      "player": "Andre Drummond",
      "min": 13,
+     "start": false
+    },
+    {
+     "player": "James Wiseman",
+     "min": 10,
      "start": false
     }
    ]
