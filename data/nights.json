@@ -17,7 +17,96 @@
  ],
  "nights": {
   "2026-12-14": {
-   "games": [],
+   "games": [
+    {
+     "away": "TOR",
+     "home": "CHA",
+     "as": 99,
+     "hs": 110,
+     "ou": 210.5,
+     "time": "2026-12-15T00:00Z"
+    },
+    {
+     "away": "BKN",
+     "home": "DET",
+     "as": 108,
+     "hs": 106,
+     "ou": 212.5,
+     "time": "2026-12-15T00:00Z"
+    },
+    {
+     "away": "PHI",
+     "home": "ORL",
+     "as": 101,
+     "hs": 133,
+     "ou": 210.5,
+     "time": "2026-12-15T00:00Z"
+    },
+    {
+     "away": "WAS",
+     "home": "BOS",
+     "as": 103,
+     "hs": 134,
+     "ou": 212.5,
+     "time": "2026-12-15T00:30Z"
+    },
+    {
+     "away": "MIA",
+     "home": "CHI",
+     "as": 125,
+     "hs": 120,
+     "ou": 233.5,
+     "time": "2026-12-15T01:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "DAL",
+     "as": 104,
+     "hs": 119,
+     "ou": 232.5,
+     "time": "2026-12-15T01:00Z"
+    },
+    {
+     "away": "GSW",
+     "home": "MEM",
+     "as": 129,
+     "hs": 135,
+     "ou": 224.5,
+     "time": "2026-12-15T01:00Z"
+    },
+    {
+     "away": "NYK",
+     "home": "HOU",
+     "as": 113,
+     "hs": 107,
+     "ou": 214.5,
+     "time": "2026-12-15T01:30Z"
+    },
+    {
+     "away": "ATL",
+     "home": "PHX",
+     "as": 106,
+     "hs": 124,
+     "ou": 221.5,
+     "time": "2026-12-15T02:00Z"
+    },
+    {
+     "away": "MIN",
+     "home": "UTA",
+     "as": 119,
+     "hs": 115,
+     "ou": 228.5,
+     "time": "2026-12-15T02:00Z"
+    },
+    {
+     "away": "NOP",
+     "home": "LAL",
+     "as": 103,
+     "hs": 111,
+     "ou": 225.5,
+     "time": "2026-12-15T03:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -2256,7 +2345,7 @@
      "slate": "main",
      "val": 3.02,
      "diff": -24.5,
-     "why": "He played 25 minutes, 12 fewer than we projected."
+     "why": "The game was a 31-point blowout, so he played only 25 minutes (we projected 37)."
     },
     {
      "player": "Matas Buzelis",
@@ -2399,7 +2488,7 @@
     {
      "player": "Jaren Jackson Jr.",
      "team": "UTA",
-     "opp": "",
+     "opp": "MIN",
      "pos": "F",
      "start": false,
      "min": 17.0,
@@ -2814,7 +2903,7 @@
     {
      "player": "Cam Thomas",
      "team": "UTA",
-     "opp": "",
+     "opp": "MIN",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -2925,7 +3014,7 @@
      "slate": "main",
      "val": 2.88,
      "diff": -13.1,
-     "why": "He played 26 minutes, 6 fewer than we projected."
+     "why": "The game was a 32-point blowout, so he played only 26 minutes (we projected 32)."
     },
     {
      "player": "Collin Sexton",
@@ -2953,7 +3042,7 @@
     {
      "player": "Malachi Smith",
      "team": "TOR",
-     "opp": "",
+     "opp": "CHA",
      "pos": "G",
      "start": false,
      "min": 15.0,
@@ -3161,7 +3250,7 @@
     {
      "player": "James Wiseman",
      "team": "NYK",
-     "opp": "",
+     "opp": "HOU",
      "pos": "C",
      "start": false,
      "min": 17.0,
@@ -3599,7 +3688,7 @@
     {
      "player": "Labaron Philon Jr.",
      "team": "PHI",
-     "opp": "",
+     "opp": "ORL",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -3969,7 +4058,7 @@
     {
      "player": "Zyon Pullin",
      "team": "MIN",
-     "opp": "",
+     "opp": "UTA",
      "pos": "G",
      "start": false,
      "min": 15.0,
@@ -4085,7 +4174,7 @@
     {
      "player": "Dominick Barlow",
      "team": "PHI",
-     "opp": "",
+     "opp": "ORL",
      "pos": "F",
      "start": false,
      "min": 14.0,
@@ -4363,7 +4452,7 @@
     {
      "player": "Adou Thiero",
      "team": "LAL",
-     "opp": "",
+     "opp": "NOP",
      "pos": "F",
      "start": false,
      "min": 11.0,
@@ -4432,7 +4521,7 @@
     {
      "player": "Devin Carter",
      "team": "BOS",
-     "opp": "",
+     "opp": "WAS",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -4641,7 +4730,7 @@
     {
      "player": "Nate Bittle",
      "team": "TOR",
-     "opp": "",
+     "opp": "CHA",
      "pos": "C",
      "start": false,
      "min": 11.0,
@@ -4664,7 +4753,7 @@
     {
      "player": "Bub Carrington",
      "team": "WAS",
-     "opp": "",
+     "opp": "BOS",
      "pos": "G",
      "start": false,
      "min": 17.0,
@@ -4687,7 +4776,7 @@
     {
      "player": "Jase Richardson",
      "team": "ORL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -4733,7 +4822,7 @@
     {
      "player": "RayJ Dennis",
      "team": "ATL",
-     "opp": "",
+     "opp": "PHX",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -4780,7 +4869,7 @@
     {
      "player": "Chaz Lanier",
      "team": "DET",
-     "opp": "",
+     "opp": "BKN",
      "pos": "G",
      "start": false,
      "min": 10.0,
@@ -4803,7 +4892,7 @@
     {
      "player": "Kyle Anderson",
      "team": "TOR",
-     "opp": "",
+     "opp": "CHA",
      "pos": "F",
      "start": false,
      "min": 5.0,
@@ -4850,7 +4939,7 @@
     {
      "player": "Isaac Jones",
      "team": "DET",
-     "opp": "",
+     "opp": "BKN",
      "pos": "C",
      "start": false,
      "min": 5.0,
@@ -4896,7 +4985,7 @@
     {
      "player": "Jamal Cain",
      "team": "ORL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -4943,7 +5032,7 @@
     {
      "player": "Caleb Love",
      "team": "PHI",
-     "opp": "",
+     "opp": "ORL",
      "pos": "G",
      "start": false,
      "min": 9.0,
@@ -4989,7 +5078,7 @@
     {
      "player": "Felix Okpara",
      "team": "WAS",
-     "opp": "",
+     "opp": "BOS",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5035,7 +5124,7 @@
     {
      "player": "Dillon Mitchell",
      "team": "BOS",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -5127,7 +5216,7 @@
     {
      "player": "Tre Mann",
      "team": "WAS",
-     "opp": "",
+     "opp": "BOS",
      "pos": "G",
      "start": false,
      "min": 3.0,
@@ -5150,7 +5239,7 @@
     {
      "player": "John Ukomadu",
      "team": "WAS",
-     "opp": "",
+     "opp": "BOS",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5173,7 +5262,7 @@
     {
      "player": "Tacko Fall",
      "team": "PHI",
-     "opp": "",
+     "opp": "ORL",
      "pos": "C",
      "start": false,
      "min": 2.0,
@@ -5196,7 +5285,7 @@
     {
      "player": "Moussa Cisse",
      "team": "DAL",
-     "opp": "",
+     "opp": "MIL",
      "pos": "C",
      "start": false,
      "min": 1.0,
@@ -5219,7 +5308,7 @@
     {
      "player": "Mohamed Diawara",
      "team": "NYK",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 8.0,
@@ -5261,12 +5350,12 @@
      "slate": "main",
      "val": 0.47,
      "diff": -13.8,
-     "why": "He played 12 minutes, 11 fewer than we projected."
+     "why": "The game was a 31-point blowout, so he played only 12 minutes (we projected 23)."
     },
     {
      "player": "Dalton Knecht",
      "team": "NYK",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -5289,7 +5378,7 @@
     {
      "player": "Isaiah Crawford",
      "team": "HOU",
-     "opp": "",
+     "opp": "NYK",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -5335,7 +5424,7 @@
     {
      "player": "Colin Castleton",
      "team": "ORL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "C",
      "start": false,
      "min": 4.0,
@@ -5358,7 +5447,7 @@
     {
      "player": "Alex Morales",
      "team": "ORL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -5500,7 +5589,7 @@
     {
      "player": "Pacome Dadiet",
      "team": "NYK",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -5523,7 +5612,7 @@
     {
      "player": "Jalen Wilson",
      "team": "ATL",
-     "opp": "",
+     "opp": "PHX",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5546,7 +5635,7 @@
     {
      "player": "Drew Timme",
      "team": "PHX",
-     "opp": "",
+     "opp": "ATL",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5569,7 +5658,7 @@
     {
      "player": "Rasheer Fleming",
      "team": "PHX",
-     "opp": "",
+     "opp": "ATL",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5592,7 +5681,7 @@
     {
      "player": "Jaden Bradley",
      "team": "TOR",
-     "opp": "",
+     "opp": "CHA",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -5615,7 +5704,7 @@
     {
      "player": "Dorian Finney-Smith",
      "team": "ATL",
-     "opp": "",
+     "opp": "PHX",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -5638,7 +5727,7 @@
     {
      "player": "Johni Broome",
      "team": "MIN",
-     "opp": "",
+     "opp": "UTA",
      "pos": "F",
      "start": false,
      "min": 4.0,
