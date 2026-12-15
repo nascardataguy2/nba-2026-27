@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "updated": "6:53 PM ET",
+ "updated": "7:00 PM ET",
  "games": 11,
  "pending": [],
  "first_report": "1:31 AM",
@@ -188,7 +188,7 @@
    "away": "MIA",
    "home": "CHI",
    "time": "2026-12-15T01:00Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 233.5,
    "fav": "MIA",
    "line": 8.5,
@@ -219,7 +219,7 @@
    "away": "MIL",
    "home": "DAL",
    "time": "2026-12-15T01:00Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 232.5,
    "fav": "DAL",
    "line": 7.5,
@@ -264,7 +264,7 @@
    "away": "GSW",
    "home": "MEM",
    "time": "2026-12-15T01:00Z",
-   "slate": "main",
+   "slate": "late",
    "ou": 224.5,
    "fav": "MEM",
    "line": 1.5,
@@ -324,12 +324,7 @@
        "min": 23.0
       }
      ],
-     "q": [
-      {
-       "player": "Andre Drummond",
-       "min": 14.3
-      }
-     ]
+     "q": []
     },
     "HOU": {
      "out": [
@@ -352,7 +347,7 @@
    "away": "MIN",
    "home": "UTA",
    "time": "2026-12-15T02:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 227.5,
    "fav": "MIN",
    "line": 4.5,
@@ -406,7 +401,7 @@
    "away": "ATL",
    "home": "PHX",
    "time": "2026-12-15T02:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 222.5,
    "fav": "PHX",
    "line": 1.5,
@@ -449,6 +444,10 @@
       {
        "player": "Khaman Maluach",
        "min": 23.1
+      },
+      {
+       "player": "Koa Peat",
+       "min": 5.3
       }
      ]
     }
@@ -459,7 +458,7 @@
    "away": "NOP",
    "home": "LAL",
    "time": "2026-12-15T03:00Z",
-   "slate": "late",
+   "slate": "main",
    "ou": 225.5,
    "fav": "LAL",
    "line": 7.5,
@@ -492,6 +491,38 @@
   }
  ],
  "changed": [
+  {
+   "player": "Koa Peat",
+   "team": "PHX",
+   "status": "Questionable",
+   "was": "",
+   "why": "Left Ankle Soreness",
+   "time": "7:03 PM"
+  },
+  {
+   "player": "Andre Drummond",
+   "team": "NYK",
+   "status": "Available",
+   "was": "Questionable",
+   "why": "Illness",
+   "time": "7:03 PM"
+  },
+  {
+   "player": "Kyrie Irving",
+   "team": "DAL",
+   "status": "Out",
+   "was": "Doubtful",
+   "why": "Left Thumb Splint",
+   "time": "7:03 PM"
+  },
+  {
+   "player": "Moussa Cisse",
+   "team": "DAL",
+   "status": "Available",
+   "was": "Probable",
+   "why": "Right Shoulder Sprain",
+   "time": "7:03 PM"
+  },
   {
    "player": "Jalen Brunson",
    "team": "NYK",
@@ -539,38 +570,6 @@
    "was": "Questionable",
    "why": "",
    "time": "5:50 PM"
-  },
-  {
-   "player": "Jalen Duren",
-   "team": "DET",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "",
-   "time": "5:35 PM"
-  },
-  {
-   "player": "Bronny James",
-   "team": "LAL",
-   "status": "Out",
-   "was": "",
-   "why": "Illness",
-   "time": "4:44 PM"
-  },
-  {
-   "player": "Leonard Miller",
-   "team": "CHI",
-   "status": "Out",
-   "was": "Doubtful",
-   "why": "Illness",
-   "time": "3:56 PM"
-  },
-  {
-   "player": "Fred VanVleet",
-   "team": "HOU",
-   "status": "Out",
-   "was": "",
-   "why": "",
-   "time": "2:56 PM"
   }
  ],
  "chg": [
@@ -602,8 +601,29 @@
    "st": "Probable",
    "act": "",
    "names": [],
-   "time": "6:50 PM",
+   "time": "7:03 PM",
    "size": 40.9
+  },
+  {
+   "key": "Kyrie Irving",
+   "team": "DAL",
+   "head": "Kyrie Irving OUT",
+   "st": "Out",
+   "act": "Play",
+   "names": [
+    {
+     "player": "Walter Clayton Jr.",
+     "salary": 3400,
+     "much": "+7.3 DK without him (4 games)"
+    },
+    {
+     "player": "Marcus Sasser",
+     "salary": 3000,
+     "much": "+5.7 DK without him (3 games)"
+    }
+   ],
+   "time": "7:03 PM",
+   "size": 36.0
   },
   {
    "key": "RJ Barrett",
@@ -856,27 +876,6 @@
    ],
    "time": "1:55 PM",
    "size": 10.5
-  },
-  {
-   "key": "Andre Drummond",
-   "team": "NYK",
-   "head": "Andre Drummond QUESTIONABLE",
-   "st": "Questionable",
-   "act": "If he sits, play",
-   "names": [
-    {
-     "player": "Mikal Bridges",
-     "salary": 5500,
-     "much": "+8.7 DK without him (4 games)"
-    },
-    {
-     "player": "OG Anunoby",
-     "salary": 6500,
-     "much": "+7.3 DK without him (3 games)"
-    }
-   ],
-   "time": "11:56 AM",
-   "size": 7.6
   }
  ],
  "sits": [
@@ -1336,55 +1335,55 @@
  ],
  "chalk": [
   {
-   "player": "Austin Reaves",
-   "team": "LAL",
-   "own": 37.4,
-   "dk": 41.8,
-   "salary": 7700
+   "player": "Morez Johnson Jr.",
+   "team": "DAL",
+   "own": 40.0,
+   "dk": 19.1,
+   "salary": 3300
   },
   {
    "player": "Santi Aldama",
    "team": "DAL",
-   "own": 37.1,
+   "own": 38.0,
    "dk": 11.8,
    "salary": 3500
   },
   {
    "player": "Cooper Flagg",
    "team": "DAL",
-   "own": 35.0,
+   "own": 37.6,
    "dk": 49.7,
    "salary": 9700
   },
   {
-   "player": "Keyonte George",
-   "team": "UTA",
-   "own": 34.0,
-   "dk": 33.0,
-   "salary": 7300
+   "player": "Austin Reaves",
+   "team": "LAL",
+   "own": 37.3,
+   "dk": 41.8,
+   "salary": 7700
   }
  ],
  "leverage": [
   {
    "player": "Baylor Scheierman",
    "team": "BOS",
-   "own": 1.0,
+   "own": 1.2,
    "dk": 26.1,
    "salary": 3900
   },
   {
    "player": "Sam Hauser",
    "team": "BOS",
-   "own": 1.0,
+   "own": 1.3,
    "dk": 23.8,
    "salary": 4000
   },
   {
-   "player": "Taylor Hendricks",
-   "team": "MEM",
-   "own": 1.9,
-   "dk": 22.5,
-   "salary": 3800
+   "player": "Jamal Shead",
+   "team": "TOR",
+   "own": 0.9,
+   "dk": 26.5,
+   "salary": 4500
   }
  ],
  "last": {
@@ -1479,8 +1478,8 @@
   ]
  },
  "injuries": {
-  "report": "06:45 PM",
-  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_45PM.pdf",
+  "report": "07:00 PM",
+  "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_00PM.pdf",
   "pending": [],
   "rows": [
    {
@@ -1503,7 +1502,7 @@
     "was": "Available",
     "known": true,
     "changed_at": "1:55 PM",
-    "salary": 6500,
+    "salary": null,
     "min": 34.0,
     "benefits": [
      {
@@ -1539,7 +1538,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9000,
+    "salary": null,
     "min": 31.0,
     "benefits": [
      {
@@ -1575,7 +1574,7 @@
     "was": "",
     "known": true,
     "changed_at": "12:55 PM",
-    "salary": 7700,
+    "salary": null,
     "min": 30.3,
     "benefits": [
      {
@@ -1631,7 +1630,7 @@
     "was": "Questionable",
     "known": true,
     "changed_at": "5:50 PM",
-    "salary": 4500,
+    "salary": null,
     "min": 21.3,
     "benefits": [
      {
@@ -1687,7 +1686,7 @@
     "was": "Doubtful",
     "known": true,
     "changed_at": "5:35 PM",
-    "salary": 6100,
+    "salary": null,
     "min": 19.0,
     "benefits": [
      {
@@ -1793,7 +1792,7 @@
     "was": "Probable",
     "known": true,
     "changed_at": "6:22 PM",
-    "salary": 4400,
+    "salary": null,
     "min": 20.7,
     "benefits": [],
     "estimate": false
@@ -1818,7 +1817,7 @@
     "was": "",
     "known": true,
     "changed_at": "12:55 PM",
-    "salary": 10000,
+    "salary": null,
     "min": 38.7,
     "benefits": [
      {
@@ -1874,7 +1873,7 @@
     "was": "",
     "known": true,
     "changed_at": "12:55 PM",
-    "salary": 4100,
+    "salary": null,
     "min": 25.0,
     "benefits": [
      {
@@ -1923,6 +1922,52 @@
     "salary": 6700,
     "min": 35.7,
     "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-10",
+     "dk": 34.0,
+     "min": 35,
+     "opp": "POR",
+     "ha": "vs",
+     "res": "W",
+     "score": "129-95"
+    },
+    "game": "MIL at DAL",
+    "time": "2026-12-15T01:00Z",
+    "team": "DAL",
+    "player": "Kyrie Irving",
+    "status": "Out",
+    "reason": "Left Thumb Splint",
+    "new": true,
+    "was": "Doubtful",
+    "known": true,
+    "changed_at": "7:03 PM",
+    "salary": 7400,
+    "min": 34.0,
+    "benefits": [
+     {
+      "player": "Walter Clayton Jr.",
+      "salary": 3400,
+      "why": "20 minutes, up from 16",
+      "much": "+7.3 DK without him (4 games)",
+      "score": 7.3,
+      "min": 17.8,
+      "dk": 16.5,
+      "avg": 15.6
+     },
+     {
+      "player": "Marcus Sasser",
+      "salary": 3000,
+      "why": "21 minutes, up from 12",
+      "much": "+5.7 DK without him (3 games)",
+      "score": 5.7,
+      "min": 16.1,
+      "dk": 11.1,
+      "avg": 8.7
+     }
+    ],
     "estimate": false
    },
    {
@@ -2060,52 +2105,6 @@
     "salary": 3000,
     "min": 9.3,
     "benefits": [],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-10",
-     "dk": 34.0,
-     "min": 35,
-     "opp": "POR",
-     "ha": "vs",
-     "res": "W",
-     "score": "129-95"
-    },
-    "game": "MIL at DAL",
-    "time": "2026-12-15T01:00Z",
-    "team": "DAL",
-    "player": "Kyrie Irving",
-    "status": "Doubtful",
-    "reason": "Left Thumb Splint",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "",
-    "salary": 7400,
-    "min": 34.0,
-    "benefits": [
-     {
-      "player": "Walter Clayton Jr.",
-      "salary": 3400,
-      "why": "20 minutes, up from 16",
-      "much": "+7.3 DK without him (4 games)",
-      "score": 7.3,
-      "min": 17.8,
-      "dk": 16.5,
-      "avg": 15.6
-     },
-     {
-      "player": "Marcus Sasser",
-      "salary": 3000,
-      "why": "21 minutes, up from 12",
-      "much": "+5.7 DK without him (3 games)",
-      "score": 5.7,
-      "min": 16.1,
-      "dk": 11.1,
-      "avg": 8.7
-     }
-    ],
     "estimate": false
    },
    {
@@ -2259,7 +2258,7 @@
     "was": "",
     "known": true,
     "changed_at": "2:56 PM",
-    "salary": 5900,
+    "salary": null,
     "min": 29.0,
     "benefits": [
      {
@@ -2354,62 +2353,6 @@
    {
     "last": {
      "date": "2026-12-12",
-     "dk": 11.8,
-     "min": 12,
-     "opp": "MIA",
-     "ha": "@",
-     "res": "L",
-     "score": "104-98"
-    },
-    "game": "NYK at HOU",
-    "time": "2026-12-15T01:30Z",
-    "team": "NYK",
-    "player": "Andre Drummond",
-    "status": "Questionable",
-    "reason": "Illness",
-    "new": true,
-    "was": "",
-    "known": true,
-    "changed_at": "11:56 AM",
-    "salary": 3800,
-    "min": 11.7,
-    "benefits": [
-     {
-      "player": "Mikal Bridges",
-      "salary": 5500,
-      "why": "34 minutes, up from 28",
-      "much": "+8.7 DK without him (4 games)",
-      "score": 8.7,
-      "min": 34.0,
-      "dk": 26.3,
-      "avg": 22.6
-     },
-     {
-      "player": "OG Anunoby",
-      "salary": 6500,
-      "why": "about 35 minutes either way, but more DK per minute without him",
-      "much": "+7.3 DK without him (3 games)",
-      "score": 7.3,
-      "min": 32.0,
-      "dk": 29.4,
-      "avg": 31.7
-     },
-     {
-      "player": "Josh Hart",
-      "salary": 5900,
-      "why": "about 34 minutes either way, but more DK per minute without him",
-      "much": "+5.7 DK without him (2 games)",
-      "score": 5.7,
-      "min": 33.4,
-      "dk": 28.3,
-      "avg": 26.1
-     }
-    ],
-    "estimate": false
-   },
-   {
-    "last": {
-     "date": "2026-12-12",
      "dk": 40.2,
      "min": 37,
      "opp": "MIA",
@@ -2429,6 +2372,31 @@
     "changed_at": "6:50 PM",
     "salary": 8600,
     "min": 37.3,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
+     "date": "2026-12-12",
+     "dk": 11.8,
+     "min": 12,
+     "opp": "MIA",
+     "ha": "@",
+     "res": "L",
+     "score": "104-98"
+    },
+    "game": "NYK at HOU",
+    "time": "2026-12-15T01:30Z",
+    "team": "NYK",
+    "player": "Andre Drummond",
+    "status": "Available",
+    "reason": "Illness",
+    "new": true,
+    "was": "Questionable",
+    "known": true,
+    "changed_at": "7:03 PM",
+    "salary": 3800,
+    "min": 11.7,
     "benefits": [],
     "estimate": false
    },
@@ -2832,6 +2800,31 @@
    },
    {
     "last": {
+     "date": "2026-12-12",
+     "dk": 12.0,
+     "min": 14,
+     "opp": "MIN",
+     "ha": "vs",
+     "res": "L",
+     "score": "131-119"
+    },
+    "game": "ATL at PHX",
+    "time": "2026-12-15T02:00Z",
+    "team": "PHX",
+    "player": "Koa Peat",
+    "status": "Questionable",
+    "reason": "Left Ankle Soreness",
+    "new": true,
+    "was": "",
+    "known": true,
+    "changed_at": "7:03 PM",
+    "salary": 3100,
+    "min": 5.7,
+    "benefits": [],
+    "estimate": false
+   },
+   {
+    "last": {
      "date": "2026-11-18",
      "dk": 0,
      "min": 2,
@@ -2875,7 +2868,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 9300,
+    "salary": null,
     "min": 35.7,
     "benefits": [
      {
@@ -2931,7 +2924,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 8000,
+    "salary": null,
     "min": 33.5,
     "benefits": [
      {
@@ -2987,7 +2980,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3600,
+    "salary": null,
     "min": 28.7,
     "benefits": [
      {
@@ -3043,7 +3036,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 7300,
+    "salary": null,
     "min": 26.3,
     "benefits": [
      {
@@ -3099,7 +3092,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4600,
+    "salary": null,
     "min": 23.7,
     "benefits": [
      {
@@ -3155,7 +3148,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 5400,
+    "salary": null,
     "min": 21.7,
     "benefits": [
      {
@@ -3211,7 +3204,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3800,
+    "salary": null,
     "min": 13.3,
     "benefits": [
      {
@@ -3257,7 +3250,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 4100,
+    "salary": null,
     "min": 10.3,
     "benefits": [],
     "estimate": false
@@ -3282,7 +3275,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 5500,
+    "salary": null,
     "min": 31.0,
     "benefits": [
      {
@@ -3328,7 +3321,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3000,
+    "salary": null,
     "min": 17.7,
     "benefits": [
      {
@@ -3690,7 +3683,7 @@
     "was": "",
     "known": true,
     "changed_at": "",
-    "salary": 3500,
+    "salary": null,
     "min": 23.0,
     "benefits": [
      {
@@ -4053,7 +4046,7 @@
    {
     "player": "Moussa Cisse",
     "team": "DAL",
-    "status": "Probable"
+    "status": "Available"
    },
    {
     "player": "Trayce Jackson-Davis",
