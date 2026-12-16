@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x554 (12/16 bundle), last cfg148, last K156. Next: x555, cfg149, K157.
+- Last transcript x555 (12/16 Splash), last cfg149, last K157. Next: x556, cfg150, K158.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
@@ -55,3 +55,7 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - Gate: Apps Script "nbadfs gate" (nascardataguy2), web app URL in /root/.nbadfs/gate_url and in site/app.js GATE. Subscriber Sheet "nbadfs subscribers", tab Subscribers. Pearce adds buyers by hand; I never edit that Sheet unless he says to.
 - Site: app.js srcOf() picks .enc for subscribers, free files otherwise; locked tabs show pwBox(). Free = Quick Hits (2 storylines + headlines), Last Night, Live.
 - ai.txt is no longer published (full database dump). index.html at github.io redirects to nbadfs.com.
+
+## 12/16 fixes
+- scripts/player_db.py: an official status from an older injury report is dropped once the player is off today's report (Tatum and George still read "Out: Rest" from the night before).
+- scripts/projections.py: every player is published under our database name (players.json), because the 4 PM feed spelled names DraftKings' way ("Trey Murphy", "Kel'El Ware", "Nah'Shon Hyland") and they lost their notes, Whys and Own%.
