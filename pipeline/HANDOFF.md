@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x555 (12/16 Splash), last cfg149, last K157. Next: x556, cfg150, K158.
+- Last transcript x556 (12/16 Besbris), last cfg150, last K158. Next: x557, cfg151, K159.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
