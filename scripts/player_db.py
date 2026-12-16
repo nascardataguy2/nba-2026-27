@@ -135,7 +135,9 @@ def main():
         if x:
             reason = (x.get("reason") or "").strip()
             p["status"] = "%s%s (NBA injury report, %s)" % (x["status"], (": " + reason) if reason else "", rep.get("report", ""))
-        elif o.get("status") and osd and (today - osd).days <= 2:
+        elif o.get("status") and osd and (today - osd).days <= 2 and "(NBA injury report" not in o["status"]:
+            # Keep only hand-written statuses; an official status from an older report must drop
+            # once the player is off today's report (12/16: Tatum and George still read "Out: Rest").
             p["status"] = o["status"]
         else:
             p["status"] = "Not on today's injury report"
