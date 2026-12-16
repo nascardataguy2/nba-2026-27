@@ -1010,6 +1010,13 @@ def main():
                 box = round(100.0 * poss * (t[1] / 5.0) / (r["min"] * t[0]), 1) if (t and r["min"] > 0 and t[0] > 0 and poss > 0) else None
                 r["usg"] = su.get(norm(r["player"])) or last.get(norm(r["player"])) or box
 
+    # 12/16: some feeds spell names DraftKings' way ("Trey Murphy", "Kel'El Ware", "Nah'Shon Hyland").
+    # Publish every player under the name our database uses, so notes, Whys, Own% and the Players tab match.
+    _canon = {norm(p["player"]): p["player"] for p in load_json(os.path.join(D, "players.json"), [])}
+    for r in rows:
+        r["player"] = _canon.get(norm(r["player"]), r["player"])
+    for o in out_list:
+        o["player"] = _canon.get(norm(o["player"]), o["player"])
     pub = []
     # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).
     _hw = load_json(os.path.join(D, "why.json"), {})
