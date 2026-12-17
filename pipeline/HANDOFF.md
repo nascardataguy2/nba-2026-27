@@ -3,7 +3,7 @@
 Read pipeline/README.md first; it has setup, the daily steps and the Why/Storyline/Trending/Last Night steps.
 
 ## Where things stand
-- Last transcript x556 (12/16 Besbris), last cfg150, last K158. Next: x557, cfg151, K159.
+- Last transcript x567 (12/17 bundle), last cfg151, last K159. Next: x568, cfg152, K160.
 - All of 12/11 is processed (fresh bundle parts 1 and 2). Tonight is a one-game slate: SAS at BOS (NBA Cup Final). Whys, storylines, trending and Last Night (12/10) are written and live.
 - Next files from Grok: Besbris updates, Stokastic/Splash for 12/11 (maybe none for a one-game Cup Final), then the 12/12 fresh bundle.
 
@@ -59,3 +59,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 ## 12/16 fixes
 - scripts/player_db.py: an official status from an older injury report is dropped once the player is off today's report (Tatum and George still read "Out: Rest" from the night before).
 - scripts/projections.py: every player is published under our database name (players.json), because the 4 PM feed spelled names DraftKings' way ("Trey Murphy", "Kel'El Ware", "Nah'Shon Hyland") and they lost their notes, Whys and Own%.
+- 12/17: data/proj_adjust.json entries with a "team" apply only to that team (scripts/projections.py). Gordon and Nnaji are out for DEN through 12/31 after the 12/16 trade to LAC; Hachimura, Derrick Jones Jr. and Kris Dunn join DEN once DraftKings lists them there.
