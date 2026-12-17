@@ -17,7 +17,112 @@
  ],
  "nights": {
   "2026-12-16": {
-   "games": [],
+   "games": [
+    {
+     "away": "WAS",
+     "home": "BOS",
+     "as": 114,
+     "hs": 119,
+     "ou": 217.5,
+     "time": "2026-12-17T00:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "CHA",
+     "as": 86,
+     "hs": 109,
+     "ou": 211.5,
+     "time": "2026-12-17T00:00Z"
+    },
+    {
+     "away": "PHX",
+     "home": "DET",
+     "as": 120,
+     "hs": 108,
+     "ou": 213.5,
+     "time": "2026-12-17T00:00Z"
+    },
+    {
+     "away": "GSW",
+     "home": "IND",
+     "as": 106,
+     "hs": 129,
+     "ou": 226.5,
+     "time": "2026-12-17T00:00Z"
+    },
+    {
+     "away": "CLE",
+     "home": "ORL",
+     "as": 130,
+     "hs": 112,
+     "ou": 219.5,
+     "time": "2026-12-17T00:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "BKN",
+     "as": 124,
+     "hs": 118,
+     "ou": 224.5,
+     "time": "2026-12-17T00:30Z"
+    },
+    {
+     "away": "SAS",
+     "home": "TOR",
+     "as": 106,
+     "hs": 93,
+     "ou": 217.5,
+     "time": "2026-12-17T00:30Z"
+    },
+    {
+     "away": "UTA",
+     "home": "CHI",
+     "as": 96,
+     "hs": 131,
+     "ou": 236.5,
+     "time": "2026-12-17T01:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "MEM",
+     "as": 106,
+     "hs": 113,
+     "ou": 227.5,
+     "time": "2026-12-17T01:00Z"
+    },
+    {
+     "away": "NYK",
+     "home": "NOP",
+     "as": 114,
+     "hs": 113,
+     "ou": 224.5,
+     "time": "2026-12-17T01:00Z"
+    },
+    {
+     "away": "SAC",
+     "home": "OKC",
+     "as": 102,
+     "hs": 113,
+     "ou": 224.5,
+     "time": "2026-12-17T01:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "HOU",
+     "as": 111,
+     "hs": 122,
+     "ou": 230.5,
+     "time": "2026-12-17T01:30Z"
+    },
+    {
+     "away": "LAL",
+     "home": "MIN",
+     "as": 121,
+     "hs": 118,
+     "ou": 224.5,
+     "time": "2026-12-17T02:47Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -2143,7 +2248,7 @@
      "slate": "main",
      "val": 3.16,
      "diff": -19.1,
-     "why": "He played 29 minutes, 9 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 29 minutes (we projected 38)."
     },
     {
      "player": "Jalen Slawson",
@@ -2172,7 +2277,7 @@
     {
      "player": "Craig Porter Jr.",
      "team": "CLE",
-     "opp": "",
+     "opp": "ORL",
      "pos": "G",
      "start": false,
      "min": 17.0,
@@ -2449,7 +2554,7 @@
     {
      "player": "Chaz Lanier",
      "team": "DET",
-     "opp": "",
+     "opp": "PHX",
      "pos": "G",
      "start": false,
      "min": 23.0,
@@ -2496,7 +2601,7 @@
     {
      "player": "Nique Clifford",
      "team": "OKC",
-     "opp": "",
+     "opp": "SAC",
      "pos": "G",
      "start": false,
      "min": 23.0,
@@ -2566,7 +2671,7 @@
     {
      "player": "Jamaree Bouyea",
      "team": "PHX",
-     "opp": "",
+     "opp": "DET",
      "pos": "G",
      "start": false,
      "min": 23.0,
@@ -3330,7 +3435,7 @@
     {
      "player": "Cam Thomas",
      "team": "UTA",
-     "opp": "",
+     "opp": "CHI",
      "pos": "G",
      "start": false,
      "min": 16.0,
@@ -3904,7 +4009,7 @@
      "slate": "main",
      "val": 2.33,
      "diff": -20.7,
-     "why": "He played 26 minutes, 8 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 26 minutes (we projected 34)."
     },
     {
      "player": "Bilal Coulibaly",
@@ -4116,7 +4221,7 @@
     {
      "player": "Bub Carrington",
      "team": "WAS",
-     "opp": "",
+     "opp": "BOS",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -4163,7 +4268,7 @@
     {
      "player": "Gary Trent Jr.",
      "team": "MIL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -4232,7 +4337,7 @@
     {
      "player": "Baba Miller",
      "team": "LAC",
-     "opp": "",
+     "opp": "CHA",
      "pos": "F",
      "start": false,
      "min": 16.0,
@@ -4256,7 +4361,7 @@
     {
      "player": "LJ Cryer",
      "team": "GSW",
-     "opp": "",
+     "opp": "IND",
      "pos": "G",
      "start": false,
      "min": 15.0,
@@ -4349,7 +4454,7 @@
     {
      "player": "Dailyn Swain",
      "team": "CHI",
-     "opp": "",
+     "opp": "UTA",
      "pos": "G",
      "start": false,
      "min": 13.0,
@@ -4507,7 +4612,7 @@
      "slate": "main",
      "val": 2.64,
      "diff": -11.3,
-     "why": "He played 19 minutes, 9 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 19 minutes (we projected 28)."
     },
     {
      "player": "Gradey Dick",
@@ -4535,7 +4640,7 @@
     {
      "player": "Malevy Leons",
      "team": "GSW",
-     "opp": "",
+     "opp": "IND",
      "pos": "F",
      "start": false,
      "min": 7.0,
@@ -4581,7 +4686,7 @@
     {
      "player": "James Wiseman",
      "team": "NYK",
-     "opp": "",
+     "opp": "NOP",
      "pos": "C",
      "start": false,
      "min": 12.0,
@@ -4674,7 +4779,7 @@
     {
      "player": "Malachi Smith",
      "team": "TOR",
-     "opp": "",
+     "opp": "SAS",
      "pos": "G",
      "start": false,
      "min": 13.0,
@@ -4860,7 +4965,7 @@
     {
      "player": "Bruce Thornton",
      "team": "HOU",
-     "opp": "",
+     "opp": "MIL",
      "pos": "G",
      "start": false,
      "min": 9.0,
@@ -4929,7 +5034,7 @@
     {
      "player": "Nikola Topic",
      "team": "OKC",
-     "opp": "",
+     "opp": "SAC",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -5017,7 +5122,8 @@
      "own": null,
      "slate": "main",
      "val": 2.29,
-     "diff": -14.7
+     "diff": -14.7,
+     "why": "The game was a 23-point blowout, so he played only 25 minutes (we projected 31)."
     },
     {
      "player": "Jarace Walker",
@@ -5045,7 +5151,7 @@
     {
      "player": "Jase Richardson",
      "team": "ORL",
-     "opp": "",
+     "opp": "CLE",
      "pos": "G",
      "start": false,
      "min": 8.0,
@@ -5206,7 +5312,7 @@
     {
      "player": "Leonard Miller",
      "team": "CHI",
-     "opp": "",
+     "opp": "UTA",
      "pos": "F",
      "start": false,
      "min": 7.0,
@@ -5299,7 +5405,7 @@
     {
      "player": "Cormac Ryan",
      "team": "MIL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "G",
      "start": false,
      "min": 7.0,
@@ -5415,7 +5521,7 @@
     {
      "player": "Daeqwon Plowden",
      "team": "SAC",
-     "opp": "",
+     "opp": "OKC",
      "pos": "G",
      "start": false,
      "min": 7.0,
@@ -5554,7 +5660,7 @@
     {
      "player": "Zach Collins",
      "team": "CHI",
-     "opp": "",
+     "opp": "UTA",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -5577,7 +5683,7 @@
     {
      "player": "Dalton Knecht",
      "team": "NYK",
-     "opp": "",
+     "opp": "NOP",
      "pos": "F",
      "start": false,
      "min": 12.0,
@@ -5807,7 +5913,7 @@
     {
      "player": "Adou Thiero",
      "team": "LAL",
-     "opp": "",
+     "opp": "MIN",
      "pos": "F",
      "start": false,
      "min": 8.0,
@@ -6038,7 +6144,7 @@
     {
      "player": "Graham Ike",
      "team": "GSW",
-     "opp": "",
+     "opp": "IND",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -6084,7 +6190,7 @@
     {
      "player": "Drew Peterson",
      "team": "CHI",
-     "opp": "",
+     "opp": "UTA",
      "pos": "F",
      "start": false,
      "min": 5.0,
@@ -6107,7 +6213,7 @@
     {
      "player": "Colin Castleton",
      "team": "ORL",
-     "opp": "",
+     "opp": "CLE",
      "pos": "C",
      "start": false,
      "min": 3.0,
@@ -6246,7 +6352,7 @@
     {
      "player": "Devin Carter",
      "team": "BOS",
-     "opp": "",
+     "opp": "WAS",
      "pos": "G",
      "start": true,
      "min": 6.0,
@@ -6269,7 +6375,7 @@
     {
      "player": "Norchad Omier",
      "team": "CLE",
-     "opp": "",
+     "opp": "ORL",
      "pos": "C",
      "start": false,
      "min": 3.0,
@@ -6338,7 +6444,7 @@
     {
      "player": "Alex Morales",
      "team": "ORL",
-     "opp": "",
+     "opp": "CLE",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -6361,7 +6467,7 @@
     {
      "player": "Nick Martinelli",
      "team": "LAC",
-     "opp": "",
+     "opp": "CHA",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -6384,7 +6490,7 @@
     {
      "player": "Pat Spencer",
      "team": "PHX",
-     "opp": "",
+     "opp": "DET",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -6431,7 +6537,7 @@
     {
      "player": "David Jones Garcia",
      "team": "SAS",
-     "opp": "",
+     "opp": "TOR",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -6454,7 +6560,7 @@
     {
      "player": "Maliq Brown",
      "team": "SAS",
-     "opp": "",
+     "opp": "TOR",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -6500,7 +6606,7 @@
     {
      "player": "Alex Karaban",
      "team": "SAC",
-     "opp": "",
+     "opp": "OKC",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -6546,7 +6652,7 @@
     {
      "player": "Brooks Barnhizer",
      "team": "OKC",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -6569,7 +6675,7 @@
     {
      "player": "Isaiah Crawford",
      "team": "HOU",
-     "opp": "",
+     "opp": "MIL",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -6592,7 +6698,7 @@
     {
      "player": "Jamal Cain",
      "team": "ORL",
-     "opp": "",
+     "opp": "CLE",
      "pos": "F",
      "start": false,
      "min": 7.0,
@@ -6684,7 +6790,7 @@
     {
      "player": "Rasheer Fleming",
      "team": "PHX",
-     "opp": "",
+     "opp": "DET",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -6707,7 +6813,7 @@
     {
      "player": "Duop Reath",
      "team": "PHX",
-     "opp": "",
+     "opp": "DET",
      "pos": "C",
      "start": false,
      "min": 2.0,
@@ -6730,7 +6836,7 @@
     {
      "player": "Elijah Harkless",
      "team": "DET",
-     "opp": "",
+     "opp": "PHX",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -6801,7 +6907,7 @@
     {
      "player": "Mo Bamba",
      "team": "UTA",
-     "opp": "",
+     "opp": "CHI",
      "pos": "C",
      "start": false,
      "min": 6.0,
@@ -6824,7 +6930,7 @@
     {
      "player": "Tyler Nickel",
      "team": "NYK",
-     "opp": "",
+     "opp": "NOP",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -6895,7 +7001,7 @@
     {
      "player": "Josh Dix",
      "team": "OKC",
-     "opp": "",
+     "opp": "SAC",
      "pos": "G",
      "start": false,
      "min": 3.0,
@@ -6918,7 +7024,7 @@
     {
      "player": "Jae'Sean Tate",
      "team": "HOU",
-     "opp": "",
+     "opp": "MIL",
      "pos": "F",
      "start": false,
      "min": 6.0,
