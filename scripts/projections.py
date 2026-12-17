@@ -630,6 +630,8 @@ def main():
     for team, tr in by_team.items():
         for r in tr:
             a = amap.get(norm(r["player"]))
+            if a and a.get("team") and a["team"] != team:
+                a = None  # 12/17: an adjustment with a team applies only to that team (traded players)
             if r["inj"] == "O" or (a and a.get("out")):
                 freed = r["min"]
                 r["min"] = 0.0
