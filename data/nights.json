@@ -17,7 +17,104 @@
  ],
  "nights": {
   "2026-12-18": {
-   "games": [],
+   "games": [
+    {
+     "away": "OKC",
+     "home": "CHA",
+     "as": 109,
+     "hs": 121,
+     "ou": 212.5,
+     "time": "2026-12-19T00:00Z"
+    },
+    {
+     "away": "GSW",
+     "home": "TOR",
+     "as": 112,
+     "hs": 115,
+     "ou": 225.5,
+     "time": "2026-12-19T00:00Z"
+    },
+    {
+     "away": "NYK",
+     "home": "WAS",
+     "as": 105,
+     "hs": 108,
+     "ou": 219.5,
+     "time": "2026-12-19T00:00Z"
+    },
+    {
+     "away": "ORL",
+     "home": "BKN",
+     "as": 101,
+     "hs": 97,
+     "ou": 213.5,
+     "time": "2026-12-19T00:30Z"
+    },
+    {
+     "away": "UTA",
+     "home": "BOS",
+     "as": 129,
+     "hs": 144,
+     "ou": 223.5,
+     "time": "2026-12-19T00:30Z"
+    },
+    {
+     "away": "CLE",
+     "home": "DET",
+     "as": 109,
+     "hs": 118,
+     "ou": 222.5,
+     "time": "2026-12-19T00:30Z"
+    },
+    {
+     "away": "HOU",
+     "home": "MEM",
+     "as": 131,
+     "hs": 104,
+     "ou": 223.5,
+     "time": "2026-12-19T01:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "MIA",
+     "as": 106,
+     "hs": 117,
+     "ou": 230.5,
+     "time": "2026-12-19T01:00Z"
+    },
+    {
+     "away": "PHX",
+     "home": "MIL",
+     "as": 119,
+     "hs": 113,
+     "ou": 226.5,
+     "time": "2026-12-19T01:00Z"
+    },
+    {
+     "away": "LAL",
+     "home": "MIN",
+     "as": 131,
+     "hs": 116,
+     "ou": 224.5,
+     "time": "2026-12-19T01:00Z"
+    },
+    {
+     "away": "SAC",
+     "home": "NOP",
+     "as": 123,
+     "hs": 112,
+     "ou": 231.5,
+     "time": "2026-12-19T01:00Z"
+    },
+    {
+     "away": "CHI",
+     "home": "SAS",
+     "as": 111,
+     "hs": 107,
+     "ou": 223.5,
+     "time": "2026-12-19T01:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Luka Doncic",
@@ -1248,7 +1345,7 @@
     {
      "player": "Cam Thomas",
      "team": "UTA",
-     "opp": "",
+     "opp": "BOS",
      "pos": "G",
      "start": false,
      "min": 23.0,
@@ -2195,7 +2292,7 @@
     {
      "player": "Deandre Ayton",
      "team": "WAS",
-     "opp": "",
+     "opp": "NYK",
      "pos": "C",
      "start": false,
      "min": 20.0,
@@ -2496,7 +2593,7 @@
     {
      "player": "Tim Hardaway Jr.",
      "team": "MIA",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 19.0,
@@ -2843,7 +2940,7 @@
     {
      "player": "Nikola Topic",
      "team": "OKC",
-     "opp": "",
+     "opp": "CHA",
      "pos": "G",
      "start": false,
      "min": 22.0,
@@ -3486,12 +3583,12 @@
      "slate": "main",
      "val": 2.13,
      "diff": -22.6,
-     "why": "He played 24 minutes, 8 fewer than we projected. Sources projected him at 9% owned."
+     "why": "The game was a 27-point blowout, so he played only 24 minutes (we projected 32). Sources projected him at 9% owned."
     },
     {
      "player": "Adou Thiero",
      "team": "LAL",
-     "opp": "",
+     "opp": "MIN",
      "pos": "F",
      "start": false,
      "min": 19.0,
@@ -3815,7 +3912,7 @@
     {
      "player": "James Wiseman",
      "team": "NYK",
-     "opp": "",
+     "opp": "WAS",
      "pos": "C",
      "start": false,
      "min": 15.0,
@@ -3932,7 +4029,7 @@
     {
      "player": "Ebuka Okorie",
      "team": "DET",
-     "opp": "",
+     "opp": "CLE",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -4025,7 +4122,7 @@
     {
      "player": "Nick Martinelli",
      "team": "LAC",
-     "opp": "",
+     "opp": "MIA",
      "pos": "F",
      "start": false,
      "min": 11.0,
@@ -4048,7 +4145,7 @@
     {
      "player": "Jalen Pickett",
      "team": "LAC",
-     "opp": "",
+     "opp": "MIA",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -4141,7 +4238,7 @@
     {
      "player": "Rasheer Fleming",
      "team": "PHX",
-     "opp": "",
+     "opp": "MIL",
      "pos": "F",
      "start": false,
      "min": 18.0,
@@ -4233,7 +4330,7 @@
     {
      "player": "Cam Christie",
      "team": "LAC",
-     "opp": "",
+     "opp": "MIA",
      "pos": "G",
      "start": false,
      "min": 15.0,
@@ -4672,7 +4769,7 @@
     {
      "player": "Craig Porter Jr.",
      "team": "CLE",
-     "opp": "",
+     "opp": "DET",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -4859,7 +4956,7 @@
     {
      "player": "Dalton Knecht",
      "team": "NYK",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 17.0,
@@ -4997,7 +5094,7 @@
     {
      "player": "Olivier-Maxence Prosper",
      "team": "MEM",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 5.0,
@@ -5159,7 +5256,7 @@
     {
      "player": "Jae'Sean Tate",
      "team": "HOU",
-     "opp": "",
+     "opp": "MEM",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5413,7 +5510,7 @@
     {
      "player": "Isaiah Crawford",
      "team": "HOU",
-     "opp": "",
+     "opp": "MEM",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5577,7 +5674,7 @@
     {
      "player": "Johni Broome",
      "team": "MIN",
-     "opp": "",
+     "opp": "LAL",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -5600,7 +5697,7 @@
     {
      "player": "Brooks Barnhizer",
      "team": "OKC",
-     "opp": "",
+     "opp": "CHA",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -5623,7 +5720,7 @@
     {
      "player": "Pacome Dadiet",
      "team": "NYK",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -5692,7 +5789,7 @@
     {
      "player": "Nick Richards",
      "team": "MIA",
-     "opp": "",
+     "opp": "LAC",
      "pos": "C",
      "start": false,
      "min": 1.0,
@@ -5715,7 +5812,7 @@
     {
      "player": "Tre Donaldson",
      "team": "MIA",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -5761,7 +5858,7 @@
     {
      "player": "Tarris Reed Jr.",
      "team": "SAS",
-     "opp": "",
+     "opp": "CHI",
      "pos": "C",
      "start": false,
      "min": 2.0,
