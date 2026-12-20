@@ -17,7 +17,40 @@
  ],
  "nights": {
   "2026-12-19": {
-   "games": [],
+   "games": [
+    {
+     "away": "POR",
+     "home": "CHA",
+     "as": 119,
+     "hs": 108,
+     "ou": 213.5,
+     "time": "2026-12-19T23:00Z"
+    },
+    {
+     "away": "ORL",
+     "home": "ATL",
+     "as": 91,
+     "hs": 99,
+     "ou": 216.5,
+     "time": "2026-12-20T00:00Z"
+    },
+    {
+     "away": "CHI",
+     "home": "DAL",
+     "as": 107,
+     "hs": 128,
+     "ou": 226.5,
+     "time": "2026-12-20T01:00Z"
+    },
+    {
+     "away": "LAL",
+     "home": "DEN",
+     "as": 114,
+     "hs": 106,
+     "ou": 232.5,
+     "time": "2026-12-20T02:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -559,7 +592,7 @@
     {
      "player": "Leonard Miller",
      "team": "CHI",
-     "opp": "",
+     "opp": "DAL",
      "pos": "F",
      "start": false,
      "min": 21.0,
@@ -1317,7 +1350,7 @@
      "slate": "main",
      "val": 2.42,
      "diff": -17.4,
-     "why": "He played 20 minutes, 9 fewer than we projected."
+     "why": "The game was a 21-point blowout, so he played only 20 minutes (we projected 29)."
     },
     {
      "player": "Josh Giddey",
@@ -1340,7 +1373,8 @@
      "own": null,
      "slate": "main",
      "val": 1.91,
-     "diff": -21.2
+     "diff": -21.2,
+     "why": "The game was a 21-point blowout, so he played only 24 minutes (we projected 30)."
     },
     {
      "player": "DeMar DeRozan",
@@ -1455,7 +1489,8 @@
      "own": null,
      "slate": "main",
      "val": 2.73,
-     "diff": -12.6
+     "diff": -12.6,
+     "why": "The game was a 21-point blowout, so he played only 22 minutes (we projected 27)."
     },
     {
      "player": "Moussa Cisse",
@@ -1552,7 +1587,7 @@
     {
      "player": "Zach Collins",
      "team": "CHI",
-     "opp": "",
+     "opp": "DAL",
      "pos": "F",
      "start": false,
      "min": 16.0,
@@ -1686,12 +1721,12 @@
      "slate": "main",
      "val": 1.44,
      "diff": -15.2,
-     "why": "He played 24 minutes, 8 fewer than we projected."
+     "why": "The game was a 21-point blowout, so he played only 24 minutes (we projected 32)."
     },
     {
      "player": "Dailyn Swain",
      "team": "CHI",
-     "opp": "",
+     "opp": "DAL",
      "pos": "G",
      "start": false,
      "min": 8.0,
@@ -1738,7 +1773,7 @@
     {
      "player": "Cameron Carr",
      "team": "LAL",
-     "opp": "",
+     "opp": "DEN",
      "pos": "G",
      "start": false,
      "min": 8.0,
@@ -1784,7 +1819,7 @@
     {
      "player": "Jalen Wilson",
      "team": "ATL",
-     "opp": "",
+     "opp": "ORL",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -1831,7 +1866,7 @@
     {
      "player": "Marcus Sasser",
      "team": "DAL",
-     "opp": "",
+     "opp": "CHI",
      "pos": "G",
      "start": false,
      "min": 2.0,
