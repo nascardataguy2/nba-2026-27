@@ -101,12 +101,13 @@ def main():
                 n = b["n"]
                 much = "+%s DK without %s (%d game%s)" % (r1(b["gdk"]), "them" if them else "him", n, "" if n == 1 else "s")
                 score = b["gdk"]
+                who = "them" if them else "him"
                 if b.get("starts", 0) >= max(1, n / 2) and b.get("starts_with", 0) < b.get("nwith", 1) / 2:
-                    why = "started %s" % ("that game" if n == 1 else "%d of %d" % (b["starts"], n))
+                    why = "started %d of %d without %s" % (b["starts"], n, who)
                 elif b["wmin"] - b["recent"] >= 3:
-                    why = "%s minutes, up from %s" % (int(round(b["wmin"])), int(round(b["recent"])))
+                    why = "%d min without %s, %d with %s" % (int(round(b["wmin"])), who, int(round(b["recent"])), who)
                 else:
-                    why = "about %d minutes either way, but more DK per minute without %s" % (int(round(b["wmin"])), "them" if them else "him")
+                    why = "same minutes (%d), more production without %s" % (int(round(b["wmin"])), who)
             elif b.get("subs") is not None:
                 share = b["subs"] / max(b["of"], 1)
                 if share < 0.15:
@@ -124,12 +125,12 @@ def main():
                 else:
                     if pd is None or pd < 3:
                         continue
-                    much = "+%s DK projected vs. last 3" % r1(pd)
+                    much = "+%s DK vs. his last 3 games" % r1(pd)
                     score = pd
             elif b.get("note"):
                 if pd is None or pd < 3:
                     continue
-                much = "+%s DK projected vs. last 3" % r1(pd)
+                much = "+%s DK vs. his last 3 games" % r1(pd)
                 score = pd
             else:
                 continue
@@ -163,6 +164,16 @@ def main():
         out = []
         if status in ("Out", "Doubtful"):
             for p in mates:
+                # Only teammates our projections give his minutes to ("More minutes with X out").
+                # A bump from some other out or the matchup is not his doing (12/20: SGA listed
+                # as gaining from Cason Wallace).
+                nt = str(p.get("note", ""))
+                named = nt.startswith("More minutes with") and name.split(" ")[-1] in nt
+                told = any(norm(f.get("out", "")) == norm(name) and norm(f.get("gains", "")) == norm(p["player"]) for f in facts)
+                subs_in = sum(1 for sd, st_, pin, pout in subs_all if st_ == team and sd < day and norm(pout) == norm(name) and norm(pin) == norm(p["player"]))
+                subs_all_n = sum(1 for sd, st_, pin, pout in subs_all if st_ == team and sd < day and norm(pout) == norm(name))
+                if not (named or told or (subs_all_n and subs_in / subs_all_n >= 0.15)):
+                    continue
                 g5 = [x for x in games_of(team, p["player"]) if x["min"] > 0][-5:]
                 g3 = g5[-3:]
                 if len(g3) < 2:
@@ -173,11 +184,14 @@ def main():
                     continue
                 why = "projected %d minutes tonight, up from %d" % (int(round(p["min"])), int(round(p["min"] - um))) if um >= 2 \
                     else "projected %d minutes tonight" % int(round(p["min"]))
-                much = "+%s DK projected vs. last 3" % r1(ud) if ud >= 1 else "more minutes"
+                much = "+%s DK vs. his last 3 games" % r1(ud) if ud >= 1 else "more minutes"
                 out.append({"player": p["player"], "salary": p.get("salary"), "why": why, "much": much,
                             "score": (1 if bpos(team, p["player"]) == mypos else 0, ud), "min": r1(p["min"]), "dk": r1(p["dk"])})
             out.sort(key=lambda b: b["score"], reverse=True)
         else:
+            # Questionable with no games missed: no real "without him" number exists, and a
+            # position guess (e.g. SGA gaining from a backup forward) looks wrong (12/20).
+            return []
             pm = [p for p in mates if bpos(team, p["player"]) == mypos and p["min"] >= 8] or [p for p in mates if p["min"] >= 15]
             tot = sum(p["min"] for p in pm)
             for p in pm:
@@ -207,7 +221,7 @@ def main():
             k = norm(f["gains"])
             if k not in act:
                 continue
-            txt = ("shows expect " if f["kind"] == "show_says" else "") + f["what"] + " (" + f["date"][5:].replace("-", "/").lstrip("0") + ")"
+            txt = ("sources expect " if f["kind"] == "show_says" else "") + f["what"] + " (" + f["date"][5:].replace("-", "/").lstrip("0") + ")"
             if k in have:
                 for b in ben:
                     if norm(b["player"]) == k:
@@ -237,6 +251,20 @@ def main():
                 break
         if not names or not without:
             return [], 0, names
+        # Keep only the games where nobody bigger also sat. If a teammate who plays at least as
+        # many minutes was out too, the gain belongs to him, not to these players (12/20 fix:
+        # Sarr showed +18.2 "without Tre Johnson" from 2 games where Anthony Davis also sat).
+        top_m = max(recent_min(team, nm, 10) for nm in names)
+        keys_n = {norm(x) for x in names}
+        # Current roster only (tonight's pool plus tonight's outs), so a traded player's empty
+        # dates never count as "sat".
+        roster = {p["player"] for p in players if p["team"] == team} | \
+                 {o["player"] for o in doc.get("out", []) if o.get("team") == team}
+        bigger = [nm for nm in roster if norm(nm) not in keys_n and recent_min(team, nm, 10) >= max(20, top_m)]
+        for bg in bigger:
+            without -= tdates - {x["date"] for x in games_of(team, bg) if x["min"] > 0}
+        if not without:
+            return [], 0, names
         withd = tdates - without
         out = []
         for p in players:
@@ -245,7 +273,7 @@ def main():
             g = games_of(team, p["player"])
             wo = [x for x in g if x["date"] in without and x["min"] > 0]
             wi = [x for x in g if x["date"] in withd and x["min"] > 0]
-            if not wo or len(wi) < 2:
+            if len(wo) < 3 or len(wi) < 3:  # 1 or 2 games is noise, not a pattern
                 continue
             dkw, dki = sum(x["dk"] for x in wo) / len(wo), sum(x["dk"] for x in wi) / len(wi)
             mw, mi = sum(x["min"] for x in wo) / len(wo), sum(x["min"] for x in wi) / len(wi)

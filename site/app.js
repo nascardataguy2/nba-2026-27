@@ -485,7 +485,7 @@
         var mm = b.why ? /^(about )?([+-]?[\d.]+ DK)\s*(.*)$/.exec(b.much || '') : null;
         var big = b.why ? (mm ? esc(mm[2]) : esc(b.much)) : (b.gdk != null ? '+' + n1(b.gdk) + ' DK' : n1(b.dk) + ' DK');
         var sub = b.why ? esc(b.why) + (mm && mm[3] ? ' \u00b7 ' + esc((/\((\d+ games?)\)/.exec(mm[3]) || [0, mm[3]])[1]) : '') : benCore(b);
-        return '<div class="ben-it"><div class="ben-top"><span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span><span class="nowrap"><b>' + big + '</b>' + (b.avg != null ? ' <span class="ben-avg">avg ' + n1(b.avg) + '</span>' : '') + '</span></div><div class="ben-sub">' + (b.salary ? money(b.salary) + ' \u00b7 ' : '') + sub + '</div></div>';
+        return '<div class="ben-it"><div class="ben-top"><span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span><span class="nowrap"><b>' + big + '</b>' + (b.avg != null ? ' <span class="ben-avg">season avg ' + n1(b.avg) + '</span>' : '') + '</span></div><div class="ben-sub">' + (b.salary ? money(b.salary) + ' \u00b7 ' : '') + sub + '</div></div>';
       }).join('');
       if (ben && r.estimate) ben = '<div class="bs-n">If he sits (estimate):</div>' + ben;
       var nw = r.new ? '<span class="nowrap"><span class="bc-new">New</span>' + (r.changed_at ? ' <span class="bs-n">' + esc(r.changed_at) + '</span>' : '') + '</span>' + (r.was ? '<div class="ben-sub">was ' + esc(r.was.toLowerCase()) + '</div>' : '') : (r.known ? '<span class="bs-n">Same as last report</span>' : '<span class="bs-n">\u2013</span>');
@@ -494,7 +494,7 @@
       return grp + '<tr' + (r.new ? ' class="is-new"' : '') + '><td class="nowrap"><span class="who">' + esc(r.player) + b2bN(r.player, r.team) + '</span>' + (r.salary ? ' <span class="bs-n">' + money(r.salary) + '</span>' : '') + '</td>' +
         '<td data-l="Team">' + tm(r.team) + '</td><td data-l="Opp" class="nowrap">' + opp + '</td><td data-l="Game time" class="nowrap">' + esc(gameTime(r.time)) + '</td>' +
         '<td data-l="Status"><span class="bc-st ' + cls(r.status) + '">' + esc(r.status) + '</span>' + (r.reason ? '<div class="bs-n">' + esc(r.reason) + '</div>' : '') + '</td>' +
-        '<td data-l="New?">' + nw + '</td><td data-l="Last game">' + lg + '</td><td data-l="Who benefits">' + (ben || '<span class="bs-n">' + (/Probable|Available/.test(r.status) ? 'Expected to play' : 'No teammate is projected to gain much') + '</span>') + '</td></tr>';
+        '<td data-l="New?">' + nw + '</td><td data-l="Last game">' + lg + '</td><td data-l="Who benefits">' + (ben || '<span class="bs-n">' + (/Probable|Available/.test(r.status) ? 'Expected to play' : /Questionable/.test(r.status) ? 'No games without him yet to measure' : 'No teammate is projected to gain much') + '</span>') + '</td></tr>';
     }).join('');
     var tbl = '<div class="tbl-wrap"><table class="inj-tbl"><thead><tr>' + th('player', 'Player') + '<th>Team</th><th>Opp</th><th>Game time</th>' + th('status', 'Status') + th('new', 'New?') + '<th>Last game</th>' + th('ben', 'Who benefits') + '</tr></thead><tbody>' +
       (rows || '<tr><td colspan="8" class="sub">No rotation players on tonight\u2019s report.</td></tr>') + '</tbody></table></div>';
