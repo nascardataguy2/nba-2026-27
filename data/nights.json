@@ -17,7 +17,88 @@
  ],
  "nights": {
   "2026-12-20": {
-   "games": [],
+   "games": [
+    {
+     "away": "WAS",
+     "home": "BKN",
+     "as": 102,
+     "hs": 105,
+     "ou": 222.5,
+     "time": "2026-12-20T20:00Z"
+    },
+    {
+     "away": "HOU",
+     "home": "TOR",
+     "as": 106,
+     "hs": 108,
+     "ou": 223.5,
+     "time": "2026-12-20T20:30Z"
+    },
+    {
+     "away": "PHX",
+     "home": "MEM",
+     "as": 105,
+     "hs": 96,
+     "ou": 220.5,
+     "time": "2026-12-20T21:00Z"
+    },
+    {
+     "away": "UTA",
+     "home": "CLE",
+     "as": 115,
+     "hs": 119,
+     "ou": 237.5,
+     "time": "2026-12-20T23:00Z"
+    },
+    {
+     "away": "SAC",
+     "home": "MIA",
+     "as": 107,
+     "hs": 119,
+     "ou": 233.5,
+     "time": "2026-12-20T23:00Z"
+    },
+    {
+     "away": "OKC",
+     "home": "ATL",
+     "as": 120,
+     "hs": 110,
+     "ou": 229.5,
+     "time": "2026-12-21T00:00Z"
+    },
+    {
+     "away": "SAS",
+     "home": "NOP",
+     "as": 109,
+     "hs": 96,
+     "ou": 224.5,
+     "time": "2026-12-21T00:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "BOS",
+     "as": 115,
+     "hs": 118,
+     "ou": 214.5,
+     "time": "2026-12-21T01:00Z"
+    },
+    {
+     "away": "GSW",
+     "home": "MIL",
+     "as": 116,
+     "hs": 101,
+     "ou": 232.5,
+     "time": "2026-12-21T01:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "LAC",
+     "as": 132,
+     "hs": 124,
+     "ou": 225.5,
+     "time": "2026-12-21T03:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Giannis Antetokounmpo",
@@ -1294,7 +1375,7 @@
     {
      "player": "Craig Porter Jr.",
      "team": "CLE",
-     "opp": "",
+     "opp": "UTA",
      "pos": "G",
      "start": false,
      "min": 26.0,
@@ -3372,7 +3453,7 @@
     {
      "player": "Blake Wesley",
      "team": "IND",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 16.0,
@@ -3441,7 +3522,7 @@
     {
      "player": "Cormac Ryan",
      "team": "MIL",
-     "opp": "",
+     "opp": "GSW",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -3742,7 +3823,7 @@
     {
      "player": "Grant Nelson",
      "team": "BKN",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -3880,7 +3961,7 @@
     {
      "player": "Jae'Sean Tate",
      "team": "HOU",
-     "opp": "",
+     "opp": "TOR",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -4203,7 +4284,7 @@
     {
      "player": "Cam Thomas",
      "team": "UTA",
-     "opp": "",
+     "opp": "CLE",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -4226,7 +4307,7 @@
     {
      "player": "Dorian Finney-Smith",
      "team": "ATL",
-     "opp": "",
+     "opp": "OKC",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -4249,7 +4330,7 @@
     {
      "player": "Dylan Cardwell",
      "team": "SAC",
-     "opp": "",
+     "opp": "MIA",
      "pos": "C",
      "start": false,
      "min": 5.0,
@@ -4272,7 +4353,7 @@
     {
      "player": "Brooks Barnhizer",
      "team": "OKC",
-     "opp": "",
+     "opp": "ATL",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -4364,7 +4445,7 @@
     {
      "player": "Johnny Furphy",
      "team": "IND",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 7.0,
@@ -4387,7 +4468,7 @@
     {
      "player": "Tre Mann",
      "team": "WAS",
-     "opp": "",
+     "opp": "BKN",
      "pos": "G",
      "start": false,
      "min": 3.0,
@@ -4549,7 +4630,7 @@
     {
      "player": "RayJ Dennis",
      "team": "ATL",
-     "opp": "",
+     "opp": "OKC",
      "pos": "G",
      "start": false,
      "min": 11.0,
@@ -4666,7 +4747,7 @@
     {
      "player": "Malachi Smith",
      "team": "TOR",
-     "opp": "",
+     "opp": "HOU",
      "pos": "G",
      "start": false,
      "min": 6.0,
@@ -4689,7 +4770,7 @@
     {
      "player": "David Jones Garcia",
      "team": "SAS",
-     "opp": "",
+     "opp": "NOP",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -4735,7 +4816,7 @@
     {
      "player": "Daeqwon Plowden",
      "team": "SAC",
-     "opp": "",
+     "opp": "MIA",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -36279,8 +36360,7 @@
      "own": null,
      "slate": "main",
      "val": 4.2,
-     "diff": -10.1,
-     "why": "Franz Wagner has averaged about 28 points, 7 rebounds and 7 assists in 13 games since November 10, and the box scores confirm that run. Sources projected him at 20% owned."
+     "diff": -10.1
     },
     {
      "player": "Mikel Brown Jr.",
@@ -37136,8 +37216,7 @@
      "own": null,
      "slate": "off",
      "val": null,
-     "diff": 11.1,
-     "why": "Bennett Stirtz scored 20 points in 23 bench minutes against Phoenix on 12/10."
+     "diff": 11.1
     },
     {
      "player": "Mikal Bridges",
@@ -37324,7 +37403,7 @@
      "slate": "late",
      "val": 8.6,
      "diff": 20.4,
-     "why": "With Gary Trent Jr. out, rookie Nate Ament played 25 minutes off the bench on Thursday, 12/10, and scored a career-high 19 points."
+     "why": "He played 25 minutes, 11 more than we projected."
     },
     {
      "player": "Jabari Smith Jr.",
@@ -37948,8 +38027,7 @@
      "own": null,
      "slate": "late",
      "val": 6.47,
-     "diff": 10.2,
-     "why": "Wiggins is coming off the bench for Miami and has played 18 to 22 minutes in recent games."
+     "diff": 10.2
     },
     {
      "player": "Jakob Poeltl",
