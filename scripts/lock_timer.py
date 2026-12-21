@@ -135,7 +135,10 @@ def run_update(retry_own=True):
             break
         time.sleep(15)
     else:
-        return f"run {run_id} still going after 15 minutes"
+        # GitHub sometimes leaves a run waiting in its queue (12/20: the 8:47 PM run sat 48
+        # minutes before a 5-minute run). That is not a failure: main() checks it again at the
+        # end, and only a run that really failed or never finished fails the job.
+        return f"SLOW {run_id}"
     for f in PURGE:
         try:
             urllib.request.urlopen(
@@ -164,7 +167,7 @@ def main():
     times = update_times(locks, started)
     print("locks:", ", ".join(f"{t:%-I:%M %p}" for t in locks) or "none")
     print("updates:", ", ".join(f"{t:%-I:%M %p}" for t in times) or "none left")
-    failures = []
+    failures, slow = [], []
     for t in times:
         if t - started > WINDOW:
             print(f"next update {t:%-I:%M %p} is past this job's window; handing off")
@@ -174,11 +177,29 @@ def main():
             time.sleep(wait)
         print(f"{datetime.now(ET):%-I:%M:%S %p} update for {t:%-I:%M %p}")
         err = run_update()
-        if err:
+        if err and err.startswith("SLOW "):
+            print(f"  run {err[5:]} still waiting after 15 minutes; will check it at the end")
+            slow.append((t, err[5:]))
+        elif err:
             print(f"  FAILED: {err}")
             failures.append(f"{t:%-I:%M %p}: {err}")
         else:
             print("  done")
+    for t, rid in slow:
+        info = {}
+        for _ in range(40):  # up to 10 more minutes
+            r = gh("run", "view", rid, "--repo", REPO, "--json", "status,conclusion")
+            try:
+                info = json.loads(r.stdout)
+            except Exception:  # noqa: BLE001
+                info = {}
+            if info.get("status") == "completed":
+                break
+            time.sleep(15)
+        if info.get("status") == "completed" and info.get("conclusion") == "success":
+            print(f"{t:%-I:%M %p} run {rid} finished late but fine")
+        else:
+            failures.append(f"{t:%-I:%M %p}: run {rid} {info.get('conclusion') or 'never finished'}")
     if failures:
         sys.exit("Updates failed: " + "; ".join(failures))
 
