@@ -17,7 +17,88 @@
  ],
  "nights": {
   "2026-12-21": {
-   "games": [],
+   "games": [
+    {
+     "away": "PHI",
+     "home": "CHA",
+     "as": 96,
+     "hs": 107,
+     "ou": 214.5,
+     "time": "2026-12-22T00:00Z"
+    },
+    {
+     "away": "NYK",
+     "home": "CLE",
+     "as": 100,
+     "hs": 107,
+     "ou": 219.5,
+     "time": "2026-12-22T00:00Z"
+    },
+    {
+     "away": "SAC",
+     "home": "ORL",
+     "as": 103,
+     "hs": 136,
+     "ou": 216.5,
+     "time": "2026-12-22T00:00Z"
+    },
+    {
+     "away": "POR",
+     "home": "BKN",
+     "as": 95,
+     "hs": 112,
+     "ou": 220.5,
+     "time": "2026-12-22T00:30Z"
+    },
+    {
+     "away": "CHI",
+     "home": "MIA",
+     "as": 122,
+     "hs": 128,
+     "ou": 235.5,
+     "time": "2026-12-22T00:30Z"
+    },
+    {
+     "away": "PHX",
+     "home": "MIN",
+     "as": 119,
+     "hs": 113,
+     "ou": 220.5,
+     "time": "2026-12-22T01:00Z"
+    },
+    {
+     "away": "MEM",
+     "home": "NOP",
+     "as": 102,
+     "hs": 90,
+     "ou": 227.5,
+     "time": "2026-12-22T01:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "SAS",
+     "as": 103,
+     "hs": 118,
+     "ou": 223.5,
+     "time": "2026-12-22T01:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "LAL",
+     "as": 108,
+     "hs": 109,
+     "ou": 231.5,
+     "time": "2026-12-22T03:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "LAC",
+     "as": 126,
+     "hs": 88,
+     "ou": 230.5,
+     "time": "2026-12-22T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "LaMelo Ball",
@@ -415,7 +496,7 @@
     {
      "player": "Tyler Bilodeau",
      "team": "BKN",
-     "opp": "",
+     "opp": "POR",
      "pos": "F",
      "start": false,
      "min": 32.0,
@@ -1175,7 +1256,7 @@
      "slate": "main",
      "val": 3.48,
      "diff": -13.4,
-     "why": "He played 29 minutes, 8 fewer than we projected."
+     "why": "The game was a 33-point blowout, so he played only 29 minutes (we projected 38)."
     },
     {
      "player": "Wendell Carter Jr.",
@@ -1407,7 +1488,7 @@
      "slate": "main",
      "val": 3.38,
      "diff": -17.5,
-     "why": "He played 26 minutes, 11 fewer than we projected."
+     "why": "The game was a 38-point blowout, so he played only 26 minutes (we projected 37)."
     },
     {
      "player": "VJ Edgecombe",
@@ -1662,7 +1743,7 @@
      "slate": "main",
      "val": 3.17,
      "diff": -13.4,
-     "why": "He played 22 minutes, 9 fewer than we projected."
+     "why": "The game was a 33-point blowout, so he played only 22 minutes (we projected 31)."
     },
     {
      "player": "Anthony Black",
@@ -1875,7 +1956,7 @@
     {
      "player": "Dylan Cardwell",
      "team": "SAC",
-     "opp": "",
+     "opp": "ORL",
      "pos": "C",
      "start": false,
      "min": 15.0,
@@ -2083,7 +2164,7 @@
     {
      "player": "Joshua Jefferson",
      "team": "BKN",
-     "opp": "",
+     "opp": "POR",
      "pos": "F",
      "start": false,
      "min": 26.0,
@@ -2499,7 +2580,7 @@
     {
      "player": "Blake Wesley",
      "team": "IND",
-     "opp": "",
+     "opp": "LAL",
      "pos": "G",
      "start": false,
      "min": 19.0,
@@ -2984,7 +3065,7 @@
     {
      "player": "Pacome Dadiet",
      "team": "NYK",
-     "opp": "",
+     "opp": "CLE",
      "pos": "F",
      "start": false,
      "min": 14.0,
@@ -3214,7 +3295,7 @@
     {
      "player": "Craig Porter Jr.",
      "team": "CLE",
-     "opp": "",
+     "opp": "NYK",
      "pos": "G",
      "start": false,
      "min": 29.0,
@@ -3442,12 +3523,12 @@
      "slate": "main",
      "val": 2.32,
      "diff": -17.2,
-     "why": "He played 18 minutes, 13 fewer than we projected."
+     "why": "The game was a 33-point blowout, so he played only 18 minutes (we projected 31)."
     },
     {
      "player": "David Jones Garcia",
      "team": "SAS",
-     "opp": "",
+     "opp": "MIL",
      "pos": "F",
      "start": false,
      "min": 10.0,
@@ -3489,12 +3570,12 @@
      "slate": "main",
      "val": 2.4,
      "diff": -13.5,
-     "why": "He played 19 minutes, 13 fewer than we projected."
+     "why": "The game was a 38-point blowout, so he played only 19 minutes (we projected 32)."
     },
     {
      "player": "Jalen Pickett",
      "team": "LAC",
-     "opp": "",
+     "opp": "DEN",
      "pos": "G",
      "start": false,
      "min": 23.0,
@@ -3563,7 +3644,7 @@
     {
      "player": "Jamal Cain",
      "team": "ORL",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -3609,7 +3690,7 @@
     {
      "player": "Jase Richardson",
      "team": "ORL",
-     "opp": "",
+     "opp": "SAC",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -3651,7 +3732,7 @@
      "slate": "main",
      "val": 2.67,
      "diff": -11.2,
-     "why": "He played 20 minutes, 7 fewer than we projected."
+     "why": "The game was a 38-point blowout, so he played only 20 minutes (we projected 27)."
     },
     {
      "player": "Andrew Wiggins",
@@ -3721,7 +3802,7 @@
      "slate": "main",
      "val": 1.61,
      "diff": -26.9,
-     "why": "He played 24 minutes, 8 fewer than we projected."
+     "why": "The game was a 38-point blowout, so he played only 24 minutes (we projected 32)."
     },
     {
      "player": "Jalen Slawson",
@@ -3934,7 +4015,7 @@
     {
      "player": "Ryan Nembhard",
      "team": "DEN",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 9.0,
@@ -4050,7 +4131,7 @@
     {
      "player": "Colin Castleton",
      "team": "ORL",
-     "opp": "",
+     "opp": "SAC",
      "pos": "C",
      "start": false,
      "min": 17.0,
@@ -4096,7 +4177,7 @@
     {
      "player": "Yang Hansen",
      "team": "POR",
-     "opp": "",
+     "opp": "BKN",
      "pos": "C",
      "start": false,
      "min": 6.0,
@@ -4119,7 +4200,7 @@
     {
      "player": "Johnny Furphy",
      "team": "IND",
-     "opp": "",
+     "opp": "LAL",
      "pos": "G",
      "start": false,
      "min": 10.0,
@@ -4534,7 +4615,7 @@
     {
      "player": "Spencer Jones",
      "team": "DEN",
-     "opp": "",
+     "opp": "LAC",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -4557,7 +4638,7 @@
     {
      "player": "Alex Morales",
      "team": "ORL",
-     "opp": "",
+     "opp": "SAC",
      "pos": "G",
      "start": false,
      "min": 6.0,
@@ -4580,7 +4661,7 @@
     {
      "player": "Alpha Diallo",
      "team": "DEN",
-     "opp": "",
+     "opp": "LAC",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -4650,7 +4731,7 @@
     {
      "player": "Daeqwon Plowden",
      "team": "SAC",
-     "opp": "",
+     "opp": "ORL",
      "pos": "G",
      "start": false,
      "min": 10.0,
@@ -4720,7 +4801,7 @@
     {
      "player": "Zach Collins",
      "team": "CHI",
-     "opp": "",
+     "opp": "MIA",
      "pos": "F",
      "start": false,
      "min": 5.0,
@@ -4812,7 +4893,7 @@
     {
      "player": "Tyus Jones",
      "team": "DEN",
-     "opp": "",
+     "opp": "LAC",
      "pos": "G",
      "start": false,
      "min": 5.0,
@@ -4835,7 +4916,7 @@
     {
      "player": "Kam Jones",
      "team": "MIL",
-     "opp": "",
+     "opp": "SAS",
      "pos": "G",
      "start": false,
      "min": 1.0,
@@ -4858,7 +4939,7 @@
     {
      "player": "Olivier-Maxence Prosper",
      "team": "MEM",
-     "opp": "",
+     "opp": "NOP",
      "pos": "F",
      "start": false,
      "min": 12.0,
@@ -4881,7 +4962,7 @@
     {
      "player": "Norchad Omier",
      "team": "CLE",
-     "opp": "",
+     "opp": "NYK",
      "pos": "C",
      "start": false,
      "min": 3.0,
@@ -4928,7 +5009,7 @@
     {
      "player": "Johni Broome",
      "team": "MIN",
-     "opp": "",
+     "opp": "PHX",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -4951,7 +5032,7 @@
     {
      "player": "Bogoljub Markovic",
      "team": "MIL",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -4998,7 +5079,7 @@
     {
      "player": "Jaden Akins",
      "team": "NYK",
-     "opp": "",
+     "opp": "CLE",
      "pos": "G",
      "start": false,
      "min": 6.0,
