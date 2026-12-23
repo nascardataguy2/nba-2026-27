@@ -474,6 +474,8 @@ def main():
         st = (p or {}).get("status", "")
         if st.lower().startswith("out"):
             return "Ruled out tonight (" + st[3:].strip(" ();.") + ")." if st[3:].strip(" ();.") else "Ruled out tonight."
+        if st.lower().startswith("not on today"):
+            return "Listed out. His team has not filed today's injury report yet."
         if st and st.lower() != "healthy":
             return "Listed out. " + st.rstrip(".") + "."
         return "Ruled out tonight."
@@ -526,12 +528,81 @@ def main():
                    "back": g[-1]["date"] if back else ""})
         have.add((k, d["team"]))
         added.append(d["player"])
+    # 12/23: every player on tonight's DraftKings classic slates goes on the site. The pass above
+    # only saw players on the DFF list, so rotation players missing from both outside lists
+    # (Castleton, Cam Thomas, Grant Nelson, Ayton) never showed. Here every DK player not yet in
+    # the pool is either ruled out (official report, our notes, or his listed status while his team
+    # has not filed) or projected from our own box scores: per-minute rates from his last 10 games
+    # played, minutes from his team's last 5 games with DNPs counted as 0. A player with no minutes
+    # in those games is still published, at 0, so every DK player can be found.
+    pend_t = set(offr.get("pending", [])) if offr.get("date") == day else set(slate)
+    tdates_all = {}
+    for (nk_, tm_), gl_ in bx.items():
+        for x in gl_:
+            tdates_all.setdefault(tm_, set()).add(x["date"])
+    dk_outs = []
+    sat_n = {}
+    for (k, team), v in dks.items():
+        if team not in slate or team not in gfor or (k, team) in have:
+            continue
+        # Same team, same last name and same first initial is the same player under another
+        # spelling (Alex/Alexandre Sarr); a different first initial is a different player
+        # (12/23: Cam Thomas was skipped because of a Utah teammate named Thomas).
+        if any(t2 == team and n2.split(" ")[-1] == k.split(" ")[-1] and n2[:1] == k[:1] for n2, t2 in have):
+            continue
+        g_all = sorted(bx.get((k, team), []), key=lambda x: x["date"])
+        d = dmap.get((k, team))
+        p0 = ours.get(k) or {}
+        name = p0.get("player") or (g_all[-1]["player"] if g_all else None) or (d or {}).get("player") or " ".join(w.capitalize() for w in k.split())
+        oo = official.get(k)
+        a = amap.get(k)
+        st = (p0.get("status") or "").lower()
+        if oo and oo["status"] in ("Out", "Doubtful"):
+            dk_outs.append((name, team))
+            continue
+        if a and a.get("out") and (not a.get("team") or a["team"] == team):
+            dk_outs.append((name, team))
+            continue
+        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")):
+            dk_outs.append((name, team))
+            continue
+        played = [x for x in g_all if x["min"] > 0][-10:]
+        td = sorted(tdates_all.get(team, ()))[-5:]
+        if not played and not any(x.get("min", 0) > 0 for x in recent.get(k, [])):
+            dk_outs.append((name, team))
+            sat_n[(name, team)] = 0
+            continue
+        # A rotation player (15+ minutes a game when he plays) who missed his team's last 2+ games
+        # while his team has not filed today's report is out (12/23: Kyrie Irving, P.J. Washington).
+        missed = [dt for dt in td if not any(x["date"] == dt and x["min"] > 0 for x in g_all)]
+        streak = 0
+        for dt in reversed(td):
+            if dt in missed:
+                streak += 1
+            else:
+                break
+        if not oo and team in pend_t and played and sum(x["min"] for x in played) / len(played) >= 15 and streak >= 2:
+            dk_outs.append((name, team))
+            sat_n[(name, team)] = streak
+            continue
+        mins = sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
+        if not played:
+            mins = 0.0
+        tm = sum(x["min"] for x in played) or 1.0
+        rate = lambda s_: sum(x.get(s_) or 0 for x in played) / tm
+        sl.append({"player": name, "pos": v[1], "team": team, "game": gfor[team],
+                   "dk": rate("dk") * mins, "pts": rate("pts") * mins, "min": mins, "ast": rate("ast") * mins,
+                   "reb": rate("reb") * mins, "blk": rate("blk") * mins, "stl": rate("stl") * mins,
+                   "to": rate("to") * mins, "fga": rate("fga") * mins, "fta": rate("fta") * mins,
+                   "added": len(played), "early": 0, "back": "", "dkonly": True, "dkmin": mins})
+        have.add((k, team))
+        added.append(name)
     if added:
         print("added from box scores (missing from baseline):", ", ".join(added))
 
     rows = []
     for s in sl:
-        if s["team"] not in slate or s["min"] <= 0:
+        if s["team"] not in slate or (s["min"] <= 0 and not s.get("dkonly")):
             continue
         if today_pairs and s["game"]:
             ga, _, gh = s["game"].partition("@")
@@ -550,8 +621,15 @@ def main():
             d = c[0] if len(c) == 1 else None
         r = dict(s)
         r["base"] = s["min"]
+        if s.get("dkonly"):
+            # Kept out of every team-minutes step (outs, splits, centers, 240 total) so the
+            # regulars' minutes are exactly what they would be without him; his own box-score
+            # minutes are put back right before the stat line is scaled.
+            r["min"] = 0.0
         # 12/7: no status line for early projections (it read the same on every player).
         r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") and not s.get("early") else []
+        if s.get("dkonly"):
+            r["why"] = ["Projected from our box scores: his rate over his last %s played and his minutes over his team's last 5 games." % ("game" if s["added"] == 1 else "%d games" % s["added"])] if s["min"] > 0 else []
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
         dk = dks.get((k, s["team"]))
@@ -886,6 +964,34 @@ def main():
             pool = [r for r in pool if r["min"] < pmax.get(norm(r["player"]), MAX_MIN) - 0.01]
             tot = sum(r["min"] for r in pool)
 
+    # 12/23: DraftKings players ruled out who were on neither outside list. Added only now, after
+    # every minutes step, so a long-term out (Ajay Mitchell) does not move anyone's minutes: his
+    # absence is already in his teammates' recent games.
+    for nm_, tm_ in dk_outs:
+        if norm(nm_) not in seen:
+            nt_ = (amap.get(norm(nm_)) or {}).get("note")
+            if not nt_ and sat_n.get((nm_, tm_)) == 0:
+                nt_ = "Has not played this season."
+            elif not nt_ and (nm_, tm_) in sat_n:
+                nt_ = "Has missed his team's last %d games, and his team has not filed today's injury report yet." % sat_n[(nm_, tm_)]
+            out_list.append({"player": nm_, "team": tm_, "note": nt_ or status_note(nm_)})
+            seen.add(norm(nm_))
+    # 12/23: put back the box-score minutes of players added from the full DraftKings list, and
+    # give the same box-score minutes (team's last 5 games, DNPs as 0) to any added player the
+    # 240-minute step cut to 0, so he is still published with a real projection.
+    _outk = {(norm(o["player"]), o["team"]) for o in out_list}
+    for r in rows:
+        if (norm(r["player"]), r["team"]) in _outk:
+            continue
+        if r.get("dkonly"):
+            r["min"] = r["dkmin"]
+        elif r.get("added") and r["min"] <= 0 and r.get("dkid"):
+            k_ = norm(r["player"])
+            g_ = bx.get((k_, r["team"]), [])
+            td_ = sorted(tdates_all.get(r["team"], ()))[-5:]
+            r["min"] = sum(x["min"] for x in g_ if x["date"] in td_ and x["min"] > 0) / 5.0 if td_ else 0.0
+            r["dkonly"] = True
+            r["why"] = ["Projected from our box scores: his minutes over his team's last 5 games."] if r["min"] > 0 else []
     # 4) Scale the stat line and DK points to the new minutes.
     for r in rows:
         ratio = r["min"] / r["base"] if r["base"] else 0
@@ -1035,16 +1141,20 @@ def main():
     # Hand-written "Why" for each player (pipeline/why: written from notes, news and stats; 12/7).
     _hw = load_json(os.path.join(D, "why.json"), {})
     hand_why = {norm(k): v for k, v in (_hw.get("players", {}) if _hw.get("date") == day else {}).items()}
+    _outset = {(norm(o["player"]), o["team"]) for o in out_list}
     for r in rows:
-        if r["min"] <= 0:
+        if r["min"] <= 0 and not (r.get("dkonly") and (norm(r["player"]), r["team"]) not in _outset):
             continue
+        if r.get("dkonly") and r["min"] <= 0:
+            r["why"] = ["No minutes in his team's last 5 games, so we project none tonight."]
         sal = r["salary"]
         pub.append({"player": r["player"], "team": r["team"], "opp": opp.get(r["team"], ""), "pos": r["dkpos"],
                     "salary": sal, "dkid": r["dkid"], "slate": r["slate"], "start": r["start"], "q": r["inj"] == "Q", "min": round(r["min"], 1), "usg": r["usg"],
                     "ou": r["ou"], "spread": r["spread"],
                     "pts": round(r["pts"], 1), "reb": round(r["reb"], 1), "ast": round(r["ast"], 1),
                     "stl": round(r["stl"], 1), "blk": round(r["blk"], 1), "to": round(r["to"], 1),
-                    "dk": round(r["dk"], 1), "value": round(r["dk"] / (sal / 1000.0), 2) if sal else None,
+                    # 12/23: a bench player's turnovers can make his projection negative; show 0 instead.
+                    "dk": round(max(0.0, r["dk"]), 1), "value": round(max(0.0, r["dk"]) / (sal / 1000.0), 2) if sal else None,
                     "note": " ".join(r["why"]), "why": hand_why.get(norm(r["player"]))})
     games_out = list(gm.values())
     outs_pub = [{"player": o["player"], "team": o["team"], "note": o["note"]} for o in out_list]

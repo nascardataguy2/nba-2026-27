@@ -39,7 +39,8 @@ def recent(name):
 
 players = []
 for p in doc["players"]:
-    if not p.get("salary") or p.get("min", 0) < 8:
+    # 12/23: every DraftKings player gets a Why, bench players included (users want everything).
+    if not p.get("salary"):
         continue
     last, avg = recent(p["player"])
     k = norm(p["player"])

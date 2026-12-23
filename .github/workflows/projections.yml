@@ -108,3 +108,7 @@ jobs:
             git commit -q -m "Projections update"
           done
           for f in data/projections.json.enc data/injury_report.json.enc data/db.json.enc data/stars.json.enc data/season.json.enc data/gamelogs.json.enc data/sim_lineups.json.enc data/context_notes.json.enc data/games/index.json.enc data/wowy/index.json.enc data/free/db.json data/free/projections.json data/shorts.txt data/shorts.json data/nights.json; do curl -s "https://purge.jsdelivr.net/gh/nascardataguy2/nba-2026-27@main/$f" > /dev/null || true; done
+      - name: Every DraftKings player on the site
+        # 12/23: fails the run (and sends the GitHub email) only when a DraftKings player is
+        # missing from the site or the out list disagrees with the official injury report.
+        run: python3 scripts/coverage.py
