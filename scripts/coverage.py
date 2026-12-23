@@ -83,6 +83,16 @@ for p in doc.get("players", []):
         unlinked.append("%s (%s) has no games under that name; box scores have %s" % (p["player"], p["team"], ", ".join(sorted(other))))
 problems += unlinked
 
+# Players' personal lives never go on the site (12/23: an official "Personal Reasons" tag leaked
+# into an out note and the brief).
+for fn in ("projections.json", "brief.json", "why.json", "trend_why.json", "night_hand.json"):
+    try:
+        txt = open(os.path.join(D, fn)).read().lower()
+    except Exception:
+        continue
+    if "personal reason" in txt:
+        problems.append("%s mentions a personal reason" % fn)
+
 res = {"date": day, "dk_players": len(doc.get("salaries", {})), "missing": missing, "injury_problems": problems}
 with open(os.path.join(D, "coverage.json"), "w") as fh:
     json.dump(res, fh, indent=1)

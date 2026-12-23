@@ -497,11 +497,17 @@ def main():
         o = official.get(norm(name))
         if o and o["status"] in ("Out", "Doubtful"):
             why = o.get("reason", "")
+            # 12/23: never print a personal reason (players' personal lives stay off the site).
+            if "personal" in why.lower():
+                why = ""
             return ("Ruled out tonight" if o["status"] == "Out" else "Doubtful tonight") + (" (" + why.lower() + ")." if why and why != "Not With Team" else ".")
         p = ours.get(norm(name))
         st = (p or {}).get("status", "")
         if st.lower().startswith("out"):
-            return "Ruled out tonight (" + st[3:].strip(" ();.") + ")." if st[3:].strip(" ();.") else "Ruled out tonight."
+            r_ = st[3:].strip(" ();.")
+            if "personal" in r_.lower():
+                r_ = ""
+            return "Ruled out tonight (" + r_ + ")." if r_ else "Ruled out tonight."
         if st.lower().startswith("not on today"):
             return "Listed out. His team has not filed today's injury report yet."
         if st and st.lower() != "healthy":

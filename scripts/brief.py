@@ -356,7 +356,8 @@ def main():
     cur = {}
     for o in offp:
         if o["team"] in teams and not o.get("reason", "").startswith("G League"):
-            cur[o["player"]] = (o["team"], o["status"], o.get("reason", ""))
+            # 12/23: personal reasons never shown (players' personal lives stay off the site).
+            cur[o["player"]] = (o["team"], o["status"], "" if "personal" in o.get("reason", "").lower() else o.get("reason", ""))
     # One entry per player: the official report and the projection source spell some names
     # differently (11/21: "Trey Murphy III" and "Trey Murphy" both showed up as changes).
     sfx = lambda n: re.sub(r" (iii|ii|iv|jr|sr)$", "", norm(n))
@@ -519,7 +520,7 @@ def main():
         lg = last_game(name)
         sal = (byname.get(norm(name)) or {}).get("salary") or doc.get("salaries", {}).get("%s|%s" % (norm(name), t))
         inj.append({"last": lg, "game": gtime.get(t, ("", ""))[1], "time": gtime.get(t, ("", ""))[0], "team": t, "player": name,
-                    "status": status, "reason": o.get("reason", "") if o.get("reason") not in ("-", None) else "",
+                    "status": status, "reason": o.get("reason", "") if o.get("reason") not in ("-", None) and "personal" not in o.get("reason", "").lower() else "",
                     "new": isnew, "was": (c["was"] if c else (ps or "")) if isnew else "", "known": known,
                     "changed_at": c["time"] if c else "", "salary": sal, "min": r1(m), "benefits": ben, "estimate": est})
     inj.sort(key=lambda r: (not r["new"], r["time"], order.get(r["status"], 9), -r["min"]))
