@@ -83,6 +83,13 @@ for p in doc.get("players", []):
         unlinked.append("%s (%s) has no games under that name; box scores have %s" % (p["player"], p["team"], ", ".join(sorted(other))))
 problems += unlinked
 
+# Ownership must be on the site once it has been run (12/23: a rerun of projections after the
+# ownership step published a file with no Own% at all).
+if os.path.exists(os.path.join(D, "own_model.json")):
+    sal_players = [p for p in doc.get("players", []) if p.get("salary") and p.get("slate") == "main"]
+    if sal_players and all(p.get("own") is None for p in sal_players):
+        problems.append("no Own% on the main slate: run scripts/ownership.py after projections.py")
+
 # Players' personal lives never go on the site (12/23: an official "Personal Reasons" tag leaked
 # into an out note and the brief).
 for fn in ("projections.json", "brief.json", "why.json", "trend_why.json", "night_hand.json"):
