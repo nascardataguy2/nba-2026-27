@@ -926,6 +926,18 @@ def main():
         for st in STATS + ("dk",):
             r[st] = r[st] * f
 
+    # Minute-tier correction from scripts/calibrate.py (data/calib.json): fit on our own
+    # lock-time misses over the last 35 days. Mostly trims players we have at 36+ minutes.
+    _cal = load_json(os.path.join(D, "calib.json"), {}).get("mult", {})
+    if _cal:
+        for r in rows:
+            if r["min"] <= 0:
+                continue
+            c = _cal.get(str(min(int(r["min"] // 4) * 4, 40)), 1.0)
+            for st in STATS + ("dk",):
+                r[st] = r[st] * c
+            r["slr"] = r["dk"] / r["min"]
+
     # Games block.
     gm = {}
     for d in dff:
