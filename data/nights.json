@@ -17,7 +17,32 @@
  ],
  "nights": {
   "2026-12-22": {
-   "games": [],
+   "games": [
+    {
+     "away": "TOR",
+     "home": "WAS",
+     "as": 102,
+     "hs": 109,
+     "ou": 220.5,
+     "time": "2026-12-23T00:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "OKC",
+     "as": 127,
+     "hs": 117,
+     "ou": 219.5,
+     "time": "2026-12-23T01:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "GSW",
+     "as": 128,
+     "hs": 118,
+     "ou": 227.5,
+     "time": "2026-12-23T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Immanuel Quickley",
@@ -880,7 +905,7 @@
     {
      "player": "Graham Ike",
      "team": "GSW",
-     "opp": "",
+     "opp": "DAL",
      "pos": "F",
      "start": false,
      "min": 18.0,
@@ -1064,7 +1089,7 @@
     {
      "player": "Josh Dix",
      "team": "OKC",
-     "opp": "",
+     "opp": "DET",
      "pos": "G",
      "start": false,
      "min": 16.0,
@@ -1134,7 +1159,7 @@
     {
      "player": "Malevy Leons",
      "team": "GSW",
-     "opp": "",
+     "opp": "DAL",
      "pos": "F",
      "start": true,
      "min": 14.0,
@@ -1226,7 +1251,7 @@
     {
      "player": "Nate Bittle",
      "team": "TOR",
-     "opp": "",
+     "opp": "WAS",
      "pos": "C",
      "start": false,
      "min": 4.0,
@@ -1388,7 +1413,7 @@
     {
      "player": "Brooks Barnhizer",
      "team": "OKC",
-     "opp": "",
+     "opp": "DET",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -1411,7 +1436,7 @@
     {
      "player": "Malachi Smith",
      "team": "TOR",
-     "opp": "",
+     "opp": "WAS",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -39001,8 +39026,7 @@
      "own": null,
      "slate": "late",
      "val": 3.21,
-     "diff": -14.7,
-     "why": "Booker's on-ball share is down this season, and sources expect it to stay down with Dejounte Murray in Phoenix."
+     "diff": -14.7
     },
     {
      "player": "Keyonte George",
