@@ -56,6 +56,8 @@
     PHX:['#1D1160','#E56020'],POR:['#000000','#E03A3E'],SAC:['#5A2D81','#FFFFFF'],SAS:['#C4CED4','#000000'],TOR:['#FFFFFF','#BA0C2F','#BA0C2F'],
     UTA:['#002B5C','#FFFFFF'],WAS:['#FFFFFF','#002B5C','#E31837']};
   var db = null, srcById = {};
+  // 12/23: an Own% estimate under 2 shows as "<2%" (a 0.7% would read as a precise number we do not have).
+  function ownTxt(v){ return v == null ? '\u2013' : (v < 2 ? '<2%' : n1(v) + '%'); }
   function $(id){ return document.getElementById(id); }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function srcLink(id){ return ''; }
@@ -243,8 +245,8 @@
         return '<div class="hit">' + nm(h.player, h.team) + ' <span class="tag ' + (h.kind === 'up' ? 'up' : 'down') + '">Minutes ' + h.kind + '</span><p>' + d1(h.last) + ' minutes a game over his last 3, ' + (h.kind === 'up' ? 'up' : 'down') + ' from ' + d1(h.before) + ' in his ' + h.n + ' games before that.</p>' + trWhy(h) + '</div>';
       })).join('');
       // Field
-      var fl = (B.chalk || []).map(function(p){ return '<div class="hit">' + nm(p.player, p.team) + ' <span class="bs-n">' + d1(p.own) + '% \u00b7 ' + d1(p.dk) + ' DK \u00b7 ' + money(p.salary) + '</span></div>'; }).join('');
-      var lv = (B.leverage || []).map(function(p){ return '<div class="hit">' + nm(p.player, p.team) + ' <span class="bs-n">' + d1(p.own) + '% \u00b7 ' + d1(p.dk) + ' DK \u00b7 ' + money(p.salary) + '</span></div>'; }).join('');
+      var fl = (B.chalk || []).map(function(p){ return '<div class="hit">' + nm(p.player, p.team) + ' <span class="bs-n">' + ownTxt(p.own) + ' \u00b7 ' + d1(p.dk) + ' DK \u00b7 ' + money(p.salary) + '</span></div>'; }).join('');
+      var lv = (B.leverage || []).map(function(p){ return '<div class="hit">' + nm(p.player, p.team) + ' <span class="bs-n">' + ownTxt(p.own) + ' \u00b7 ' + d1(p.dk) + ' DK \u00b7 ' + money(p.salary) + '</span></div>'; }).join('');
       var trendH = sec('up', 'Trending', 'Tonight\u2019s players whose recent games stand out, from the box scores.', tr);
       var fieldH = sec('field', 'Where the Field Is Going', 'Our Own% estimate.', (fl ? '<h3 class="bf-h">Chalk</h3>' + fl : '') + (lv ? '<h3 class="bf-h">Low owned, strong projection</h3>' + lv : ''));
       // Two columns on wide screens, so If He Sits and Storylines sit side by side with no gaps.
@@ -871,7 +873,8 @@
     if (k === 'salary') return money(v);
     if (k === 'value') return v == null ? '\u2013' : v.toFixed(2) + 'x';
     if (k === 'spread') return v == null ? '\u2013' : (v > 0 ? '+' : v < 0 ? '\u2212' : '') + n1(Math.abs(v));
-    if (k === 'usg' || k === 'own') return v == null ? '\u2013' : n1(v) + '%';
+    if (k === 'own') return ownTxt(v);
+    if (k === 'usg') return v == null ? '\u2013' : n1(v) + '%';
     return n1(v);
   }
   function setSort(k){
@@ -970,7 +973,7 @@
     if (k === 'sal') return money(v);
     if (k === 'tagr') return p.tag ? '<span class="nr-tag" title="' + p.tagt + '">' + p.tag + '</span>' : '';
     if (k === 'val') return v == null ? '\u2013' : v.toFixed(2) + 'x';
-    if (k === 'own') return v == null ? '\u2013' : n1(v) + '%';
+    if (k === 'own') return ownTxt(v);
     if (k === 'diff') return v == null ? '\u2013' : (v > 0 ? '+' : v < 0 ? '\u2212' : '') + n1(Math.abs(v));
     if (k === 'tpm' || k === 'pts' || k === 'reb' || k === 'ast' || k === 'stl' || k === 'blk' || k === 'to') return v == null ? '\u2013' : String(Math.round(v));
     return n1(v);
@@ -1941,7 +1944,7 @@
           '<td class="lv-game bs-n">' + esc(r.game) + '</td><td class="n lv-min">' + r.mins + '</td><td class="lv-line bs-n">' + esc(line) + '</td>' +
           '<td class="n lv-dk"><span class="lv-heat" style="' + lvHeat(r.diff) + '">' + n1(r.dk) + '</span></td><td class="n lv-proj">' + (r.proj != null ? n1(r.proj) : '\u2013') + '</td>' +
           '<td class="n lv-pace"><span class="lv-heat" style="' + lvHeat(r.pace == null ? null : r.pace - r.proj) + '">' + (r.pace != null ? n1(r.pace) : '\u2013') + '</span></td>' +
-          '<td class="n lv-own">' + (r.own != null ? Math.round(r.own) + '%' : '\u2013') + '</td></tr>';
+          '<td class="n lv-own">' + (r.own != null ? ownTxt(r.own) : '\u2013') + '</td></tr>';
       }).join('') + '</tbody></table>' + (rows.length ? '' : '<p class="sub">No players match these filters.</p>');
   }
   function liveLoad(){

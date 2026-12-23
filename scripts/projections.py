@@ -38,6 +38,9 @@ STATS = ("pts", "reb", "ast", "stl", "blk", "to")
 MAX_MIN = 42.0
 
 
+BENCH_SHARE = 0.5  # 12/23 test: DK players missing from both outside lists play about half their recent average
+
+
 def fix_team(t):
     t = (t or "").strip().upper()
     return TEAM.get(t, t)
@@ -400,6 +403,31 @@ def main():
     if not dff:
         print("Salary/Vegas page not posted for", day, "yet; keeping the current file.")
         return
+    # 12/23: the outside lists sometimes spell a player differently from our database and the box
+    # scores ("Cameron Thomas" for Cam Thomas, "EJ Harkless" for Elijah Harkless), which cut him off
+    # from his own games, notes and Why. Rename such a player to our database name when exactly one
+    # teammate in the database has the same last name and first initial and that name is not
+    # already used on the same list.
+    _db = load_json(os.path.join(D, "players.json"), [])
+    _dbk = {norm(p["player"]) for p in _db}
+    _byt = {}
+    for p in _db:
+        if p.get("team"):
+            k_ = norm(p["player"])
+            _byt.setdefault((fix_team(p["team"]), k_.split(" ")[-1], k_[:1]), []).append(p["player"])
+    renamed = []
+    for lst in (sl, dff):
+        used = {norm(x["player"]) for x in lst}
+        for x in lst:
+            k_ = norm(x["player"])
+            if k_ in _dbk or not x.get("team"):
+                continue
+            c = _byt.get((fix_team(x["team"]), k_.split(" ")[-1], k_[:1]), [])
+            if len(c) == 1 and norm(c[0]) not in used:
+                renamed.append("%s -> %s" % (x["player"], c[0]))
+                x["player"] = c[0]
+    if renamed:
+        print("renamed to our database names:", ", ".join(sorted(set(renamed))))
     games = espn_games(day)
     dks = dk_salaries(day)
     # 12/4: the baseline table often posts after 6 AM ET while salaries, Vegas lines and the
@@ -585,7 +613,10 @@ def main():
             dk_outs.append((name, team))
             sat_n[(name, team)] = streak
             continue
-        mins = sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
+        # Half his minutes over his team's last 5 games (DNPs as 0): tested on 526 real games of
+        # DK players missing from both outside lists (12/10-12/22), half cut the average minutes
+        # miss from 2.8 to 2.45 (from 8.5 to 6.0 for those averaging 8+); the full average ran high.
+        mins = BENCH_SHARE * sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
         if not played:
             mins = 0.0
         tm = sum(x["min"] for x in played) or 1.0
@@ -629,7 +660,7 @@ def main():
         # 12/7: no status line for early projections (it read the same on every player).
         r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") and not s.get("early") else []
         if s.get("dkonly"):
-            r["why"] = ["Projected from our box scores: his rate over his last %s played and his minutes over his team's last 5 games." % ("game" if s["added"] == 1 else "%d games" % s["added"])] if s["min"] > 0 else []
+            r["why"] = ["Projected from our box scores: his rate over his last %s played and his recent bench minutes." % ("game" if s["added"] == 1 else "%d games" % s["added"])] if s["min"] > 0 else []
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
         dk = dks.get((k, s["team"]))
@@ -989,9 +1020,9 @@ def main():
             k_ = norm(r["player"])
             g_ = bx.get((k_, r["team"]), [])
             td_ = sorted(tdates_all.get(r["team"], ()))[-5:]
-            r["min"] = sum(x["min"] for x in g_ if x["date"] in td_ and x["min"] > 0) / 5.0 if td_ else 0.0
+            r["min"] = BENCH_SHARE * sum(x["min"] for x in g_ if x["date"] in td_ and x["min"] > 0) / 5.0 if td_ else 0.0
             r["dkonly"] = True
-            r["why"] = ["Projected from our box scores: his minutes over his team's last 5 games."] if r["min"] > 0 else []
+            r["why"] = ["Projected from our box scores: his recent bench minutes."] if r["min"] > 0 else []
     # 4) Scale the stat line and DK points to the new minutes.
     for r in rows:
         ratio = r["min"] / r["base"] if r["base"] else 0

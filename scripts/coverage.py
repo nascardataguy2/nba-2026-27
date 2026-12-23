@@ -63,6 +63,26 @@ if rep.get("date") == day:
             continue
         problems.append("%s (%s) is listed out, but his team filed today's report without him" % (o["player"], o["team"]))
 
+# A pool player whose name has no games in our box-score logs while a teammate-spelling does
+# (same team, last name and first initial) is cut off from his own history.
+unlinked = []
+try:
+    gl = json.load(open(os.path.join(D, "gamelogs.json")))
+except Exception:
+    gl = {}
+glt = {}
+for gk, rows in gl.items():
+    for r in rows[-20:]:
+        glt.setdefault((r[1], gk.split(" ")[-1], gk[:1]), set()).add(gk)
+for p in doc.get("players", []):
+    k = norm(p["player"])
+    if k in gl:
+        continue
+    other = glt.get((p["team"], k.split(" ")[-1], k[:1]), set()) - {k}
+    if other:
+        unlinked.append("%s (%s) has no games under that name; box scores have %s" % (p["player"], p["team"], ", ".join(sorted(other))))
+problems += unlinked
+
 res = {"date": day, "dk_players": len(doc.get("salaries", {})), "missing": missing, "injury_problems": problems}
 with open(os.path.join(D, "coverage.json"), "w") as fh:
     json.dump(res, fh, indent=1)
@@ -70,5 +90,5 @@ print("coverage: %d DK players, %d missing, %d injury problems" % (res["dk_playe
 for m in missing:
     print("  missing:", m)
 for p in problems:
-    print("  injury:", p)
+    print("  problem:", p)
 sys.exit(1 if missing or problems else 0)
