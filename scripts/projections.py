@@ -557,7 +557,10 @@ def main():
         if (k.split(" ")[-1], d["team"]) in have_last:
             continue  # same last name on the same team: the name matcher below pairs them
         oo = official.get(k)
-        if (oo and oo["status"] in ("Out", "Doubtful")) or (d["inj"] == "O" and not (official and not oo)
+        # 12/24: "in": true in proj_adjust.json clears a leftover out tag for a player reported
+        # available before his team files (Alex Caruso, off the Thunder report for Christmas).
+        _back = bool((amap.get(k) or {}).get("in"))
+        if (oo and oo["status"] in ("Out", "Doubtful")) or (d["inj"] == "O" and not _back and not (official and not oo)
                 and not (not oo and d["team"] in _pend and miss_streak(k, d["team"]) < 2)):
             continue  # ruled out: the baseline already left his minutes to his teammates
         g = sorted([x for x in bx.get((k, d["team"]), []) if x["min"] > 0], key=lambda x: x["date"])[-3:]
@@ -615,7 +618,7 @@ def main():
         if a and a.get("out") and (not a.get("team") or a["team"] == team):
             dk_outs.append((name, team))
             continue
-        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")) and miss_streak(k, team) >= 2 and not (a and a.get("rates")):
+        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")) and miss_streak(k, team) >= 2 and not (a and (a.get("rates") or a.get("in"))):
             dk_outs.append((name, team))
             continue
         played = [x for x in g_all if x["min"] > 0][-10:]
@@ -768,7 +771,7 @@ def main():
             return False
         return not any(x["date"] == lg and x["min"] > 0 for x in bx.get((norm(name), team), []))
     for r in rows:
-        if r.get("debut") is not None and r["inj"] == "O" and stale_out(r["team"], r["player"]):
+        if (r.get("debut") is not None or (amap.get(norm(r["player"])) or {}).get("in")) and r["inj"] == "O" and stale_out(r["team"], r["player"]):
             r["inj"] = "Q"  # season debut set in proj_adjust.json; the old tag is from his injury
             continue
         if r["inj"] == "O" and stale_out(r["team"], r["player"]):
