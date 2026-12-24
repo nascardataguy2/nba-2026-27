@@ -17,7 +17,128 @@
  ],
  "nights": {
   "2026-12-23": {
-   "games": [],
+   "games": [
+    {
+     "away": "DET",
+     "home": "ATL",
+     "as": 102,
+     "hs": 129,
+     "ou": 219.5,
+     "time": "2026-12-24T00:00Z"
+    },
+    {
+     "away": "CHA",
+     "home": "ORL",
+     "as": 129,
+     "hs": 114,
+     "ou": 207.5,
+     "time": "2026-12-24T00:00Z"
+    },
+    {
+     "away": "CLE",
+     "home": "WAS",
+     "as": 125,
+     "hs": 112,
+     "ou": 227.5,
+     "time": "2026-12-24T00:00Z"
+    },
+    {
+     "away": "SAS",
+     "home": "BKN",
+     "as": 94,
+     "hs": 90,
+     "ou": 216.5,
+     "time": "2026-12-24T00:30Z"
+    },
+    {
+     "away": "POR",
+     "home": "BOS",
+     "as": 104,
+     "hs": 107,
+     "ou": 216.5,
+     "time": "2026-12-24T00:30Z"
+    },
+    {
+     "away": "CHI",
+     "home": "MIA",
+     "as": 143,
+     "hs": 110,
+     "ou": 237.5,
+     "time": "2026-12-24T00:30Z"
+    },
+    {
+     "away": "UTA",
+     "home": "NYK",
+     "as": 127,
+     "hs": 114,
+     "ou": 223.5,
+     "time": "2026-12-24T00:30Z"
+    },
+    {
+     "away": "HOU",
+     "home": "PHI",
+     "as": 124,
+     "hs": 97,
+     "ou": 224.5,
+     "time": "2026-12-24T00:30Z"
+    },
+    {
+     "away": "TOR",
+     "home": "MEM",
+     "as": 104,
+     "hs": 141,
+     "ou": 216.5,
+     "time": "2026-12-24T01:00Z"
+    },
+    {
+     "away": "MIN",
+     "home": "MIL",
+     "as": 104,
+     "hs": 96,
+     "ou": 228.5,
+     "time": "2026-12-24T01:00Z"
+    },
+    {
+     "away": "OKC",
+     "home": "NOP",
+     "as": 108,
+     "hs": 98,
+     "ou": 226.5,
+     "time": "2026-12-24T01:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "PHX",
+     "as": 111,
+     "hs": 82,
+     "ou": 223.5,
+     "time": "2026-12-24T02:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "LAL",
+     "as": 132,
+     "hs": 110,
+     "ou": 233.5,
+     "time": "2026-12-24T03:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "SAC",
+     "as": 117,
+     "hs": 111,
+     "ou": 225.5,
+     "time": "2026-12-24T03:00Z"
+    },
+    {
+     "away": "GSW",
+     "home": "LAC",
+     "as": 109,
+     "hs": 114,
+     "ou": 226.5,
+     "time": "2026-12-24T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -694,7 +815,7 @@
      "slate": "main",
      "val": 3.46,
      "diff": -14.3,
-     "why": "He played 24 minutes, 11 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 24 minutes (we projected 35)."
     },
     {
      "player": "Isaiah Hartenstein",
@@ -2357,7 +2478,7 @@
      "slate": "main",
      "val": 3.15,
      "diff": -11.6,
-     "why": "He played 27 minutes, 8 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 27 minutes (we projected 36)."
     },
     {
      "player": "Daniel Gafford",
@@ -2912,7 +3033,7 @@
      "slate": "late",
      "val": 3.3,
      "diff": -13.6,
-     "why": "He played 23 minutes, 8 fewer than we projected."
+     "why": "The game was a 33-point blowout, so he played only 23 minutes (we projected 31)."
     },
     {
      "player": "Cam Thomas",
@@ -2959,7 +3080,7 @@
      "slate": "late",
      "val": 3.01,
      "diff": -14.3,
-     "why": "He played 21 minutes, 15 fewer than we projected."
+     "why": "The game was a 37-point blowout, so he played only 21 minutes (we projected 36)."
     },
     {
      "player": "Corey Kispert",
@@ -3381,7 +3502,7 @@
     {
      "player": "Jamaree Bouyea",
      "team": "PHX",
-     "opp": "",
+     "opp": "IND",
      "pos": "G",
      "start": false,
      "min": 31.0,
@@ -3955,7 +4076,7 @@
      "slate": "late",
      "val": 2.77,
      "diff": -15.6,
-     "why": "He played 23 minutes, 9 fewer than we projected. Sources projected him at 9% owned."
+     "why": "The game was a 33-point blowout, so he played only 23 minutes (we projected 32). Sources projected him at 9% owned."
     },
     {
      "player": "Gradey Dick",
@@ -4469,7 +4590,7 @@
     {
      "player": "Blake Wesley",
      "team": "IND",
-     "opp": "",
+     "opp": "PHX",
      "pos": "G",
      "start": false,
      "min": 27.0,
@@ -4833,7 +4954,7 @@
      "slate": "off",
      "val": null,
      "diff": -21.7,
-     "why": "He played 27 minutes, 9 fewer than we projected."
+     "why": "The game was a 29-point blowout, so he played only 27 minutes (we projected 36)."
     },
     {
      "player": "Walker Kessler",
@@ -4857,7 +4978,7 @@
      "slate": "main",
      "val": 1.79,
      "diff": -21.3,
-     "why": "He played 25 minutes, 7 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 25 minutes (we projected 32)."
     },
     {
      "player": "Adou Thiero",
@@ -5413,7 +5534,7 @@
      "slate": "late",
      "val": 2.03,
      "diff": -19.4,
-     "why": "He played 24 minutes, 9 fewer than we projected."
+     "why": "The game was a 27-point blowout, so he played only 24 minutes (we projected 33)."
     },
     {
      "player": "Maxime Raynaud",
@@ -5556,7 +5677,7 @@
     {
      "player": "Pat Spencer",
      "team": "PHX",
-     "opp": "",
+     "opp": "IND",
      "pos": "G",
      "start": false,
      "min": 9.0,
@@ -5764,7 +5885,7 @@
     {
      "player": "Tyreke Key",
      "team": "TOR",
-     "opp": "",
+     "opp": "MEM",
      "pos": "G",
      "start": false,
      "min": 18.0,
@@ -6177,7 +6298,7 @@
      "slate": "main",
      "val": 1.76,
      "diff": -13.1,
-     "why": "He played 18 minutes, 12 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 18 minutes (we projected 30)."
     },
     {
      "player": "Nikola Jovic",
@@ -6270,7 +6391,7 @@
      "slate": "off",
      "val": null,
      "diff": -22.4,
-     "why": "He played 17 minutes, 14 fewer than we projected."
+     "why": "The game was a 29-point blowout, so he played only 17 minutes (we projected 31)."
     },
     {
      "player": "Daeqwon Plowden",
@@ -6870,7 +6991,7 @@
      "slate": "late",
      "val": 0.98,
      "diff": -22.1,
-     "why": "He played 21 minutes, 15 fewer than we projected."
+     "why": "The game was a 37-point blowout, so he played only 21 minutes (we projected 36)."
     },
     {
      "player": "DaRon Holmes II",
@@ -6967,7 +7088,7 @@
     {
      "player": "Quadir Copeland",
      "team": "HOU",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 5.0,
@@ -7013,7 +7134,7 @@
     {
      "player": "Julian Phillips",
      "team": "HOU",
-     "opp": "",
+     "opp": "PHI",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -7129,7 +7250,7 @@
     {
      "player": "Johnny Furphy",
      "team": "IND",
-     "opp": "",
+     "opp": "PHX",
      "pos": "G",
      "start": false,
      "min": 10.0,
@@ -7610,7 +7731,7 @@
      "slate": "off",
      "val": null,
      "diff": -13.8,
-     "why": "He played 8 minutes, 9 fewer than we projected."
+     "why": "The game was a 29-point blowout, so he played only 8 minutes (we projected 17)."
     },
     {
      "player": "Al Horford",
@@ -7847,7 +7968,7 @@
     {
      "player": "Duop Reath",
      "team": "PHX",
-     "opp": "",
+     "opp": "IND",
      "pos": "C",
      "start": false,
      "min": 4.0,
