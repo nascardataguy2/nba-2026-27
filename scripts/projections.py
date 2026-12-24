@@ -615,11 +615,27 @@ def main():
         if a and a.get("out") and (not a.get("team") or a["team"] == team):
             dk_outs.append((name, team))
             continue
-        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")) and miss_streak(k, team) >= 2:
+        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")) and miss_streak(k, team) >= 2 and not (a and a.get("rates")):
             dk_outs.append((name, team))
             continue
         played = [x for x in g_all if x["min"] > 0][-10:]
         td = sorted(tdates_all.get(team, ()))[-5:]
+        # 12/24: a player making his season debut (no games this season) can be projected from
+        # data/proj_adjust.json: "min" for tonight and "rates", his last full season per game
+        # ("mpg" plus pts/reb/ast/stl/blk/to/tpm), with the source in "rates_src".
+        if not played and a and a.get("rates") and a.get("min") and (not a.get("team") or a["team"] == team):
+            R = a["rates"]
+            pm = 1.0 / float(R["mpg"])
+            dk1 = (R["pts"] + 0.5 * R["tpm"] + 1.25 * R["reb"] + 1.5 * R["ast"] + 2 * R["stl"] + 2 * R["blk"] - 0.5 * R["to"]) * pm
+            mins = float(a["min"])
+            sl.append({"player": name, "pos": v[1], "team": team, "game": gfor[team],
+                       "dk": dk1 * mins, "pts": R["pts"] * pm * mins, "min": mins, "ast": R["ast"] * pm * mins,
+                       "reb": R["reb"] * pm * mins, "blk": R["blk"] * pm * mins, "stl": R["stl"] * pm * mins,
+                       "to": R["to"] * pm * mins, "fga": R.get("fga", 0) * pm * mins, "fta": R.get("fta", 0) * pm * mins,
+                       "added": 0, "early": 0, "back": "", "dkonly": True, "dkmin": mins, "debut": a.get("note", "")})
+            have.add((k, team))
+            added.append(name)
+            continue
         if not played and not any(x.get("min", 0) > 0 for x in recent.get(k, [])):
             dk_outs.append((name, team))
             sat_n[(name, team)] = 0
@@ -683,7 +699,9 @@ def main():
             r["min"] = 0.0
         # 12/7: no status line for early projections (it read the same on every player).
         r["why"] = ["Projected from his last %d games." % s["added"]] if s.get("added") and not s.get("early") else []
-        if s.get("dkonly"):
+        if s.get("debut"):
+            r["why"] = [s["debut"]]
+        elif s.get("dkonly"):
             r["why"] = ["Projected from our box scores: his rate over his last %s played and his recent bench minutes." % ("game" if s["added"] == 1 else "%d games" % s["added"])] if s["min"] > 0 else []
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
@@ -750,6 +768,9 @@ def main():
             return False
         return not any(x["date"] == lg and x["min"] > 0 for x in bx.get((norm(name), team), []))
     for r in rows:
+        if r.get("debut") is not None and r["inj"] == "O" and stale_out(r["team"], r["player"]):
+            r["inj"] = "Q"  # season debut set in proj_adjust.json; the old tag is from his injury
+            continue
         if r["inj"] == "O" and stale_out(r["team"], r["player"]):
             if r["team"] in pending and miss_streak(norm(r["player"]), r["team"]) >= 2:
                 r["why"].append("Has missed his team's last %d games, and his team has not filed today's injury report yet, so he stays out until it does." % miss_streak(norm(r["player"]), r["team"]))
