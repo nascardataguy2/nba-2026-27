@@ -808,7 +808,7 @@ def main():
     seen = {norm(o["player"]) for o in out_list}
     for d in dff:
         if d["inj"] == "O" and d["team"] in slate and norm(d["player"]) not in seen and not stale_out(d["team"], d["player"]):
-            out_list.append({"player": d["player"], "team": d["team"], "note": status_note(d["player"])})
+            out_list.append({"player": d["player"], "team": d["team"], "note": (amap.get(norm(d["player"])) or {}).get("note") or status_note(d["player"])})
             seen.add(norm(d["player"]))
     # Official-report outs who were not in the baseline at all (skip G League assignments).
     for k2, o in official.items():
