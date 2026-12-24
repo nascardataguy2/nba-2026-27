@@ -256,7 +256,9 @@
     } else {
       var st2 = q.storylines || {};
       html += sec('story', 'Storylines', 'The biggest news around the league.', (st2.items || []).slice(0, 8).map(function(it){
-        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(stText(it)) + '</p>' + storyUpd(it) + '</div>';
+        // 12/24: storyUpd is only built on slate days; this no-games branch crashed every
+        // subscriber page on a day without games.
+        return '<div class="hit">' + nm(it.player, it.team) + stLine(it.player) + '<p>' + esc(stText(it)) + '</p>' + (typeof storyUpd === 'function' ? storyUpd(it) : '') + '</div>';
       }).join(''));
     }
     if (!live) html += lastQ(B.last || {});

@@ -26,7 +26,8 @@ def main():
     doc = load_json(os.path.join(D, "projections.json"), {})
     today = datetime.now(ET).strftime("%Y-%m-%d")
     day = doc.get("date")
-    if day != today:
+    # 12/24: the next slate counts too (on a night with no games the page kept the old slate's stars).
+    if not day or day < today:
         print("projections are not for today; stars not written")
         return
     ours = {norm(p["player"]): p for p in load_json(os.path.join(D, "players.json"), [])}
