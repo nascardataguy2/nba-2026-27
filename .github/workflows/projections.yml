@@ -17,6 +17,10 @@ on:
     - cron: "23 16-23,0 * * *"
     - cron: "53 22,23,0 * * *"
     - cron: "37 5-11 * * *"
+    # Christmas 12/25 only: the slate locks at noon ET, so run every 15 minutes from 9:00 to
+    # 11:45 AM ET plus 11:55 (EST, UTC-5). Delete after Christmas.
+    - cron: "*/15 14-16 25 12 *"
+    - cron: "55 16 25 12 *"
   workflow_dispatch:
   push:
     paths: [".github/workflows/projections.yml"]
