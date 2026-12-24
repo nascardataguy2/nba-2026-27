@@ -1823,7 +1823,7 @@
   var SS = null;
   function starsRender(){
     if (!SS) return;
-    if (!isCur(SS.date)){ $('r4p-ssub').textContent = 'Tonight\u2019s stars and scrubs are not posted yet. Please check back soon.'; $('r4p-starsbox').innerHTML = ''; return; }
+    if (!isCur(SS.date) && !(PJ && SS.date === PJ.date)){ $('r4p-ssub').textContent = 'Tonight\u2019s stars and scrubs are not posted yet. Please check back soon.'; $('r4p-starsbox').innerHTML = ''; return; }
     $('r4p-ssub').textContent = 'We watch ball. We know ball. Updated ' + (SS.updated || '') + '. ' + (SS.guide || '');
     function card(p){
       var tags = (p['new'] ? '<span class="tn">New today</span>' : '') + b2bTag(p.team) + (p.start ? '<span class="role starter">Starter</span>' : '') + (p.q ? '<span class="role out">Questionable</span>' : '');
