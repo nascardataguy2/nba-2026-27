@@ -532,6 +532,23 @@ def main():
         if fn[:10] >= str(datetime.strptime(day, "%Y-%m-%d").date() - timedelta(days=60)) and fn[:10] < day:
             for x in load_json(os.path.join(bdir, fn), []):
                 bx.setdefault((norm(x["player"]), x["team"]), []).append(x)
+    # 12/24: how many of his team's most recent games in a row a player missed. A DFF "out" tag
+    # while his team has not filed today's report is left over from his last game; on its own it
+    # rules him out only when he missed 2+ straight (LeBron James sat 12/23 to rest for Christmas
+    # and was shown out for 12/25 on that one stale tag).
+    _tdates = {}
+    for (nk_, tm_), gl_ in bx.items():
+        for x in gl_:
+            _tdates.setdefault(tm_, set()).add(x["date"])
+
+    def miss_streak(k_, team):
+        n_ = 0
+        for dt in sorted(_tdates.get(team, ()), reverse=True):
+            if any(x["date"] == dt and x["min"] > 0 for x in bx.get((k_, team), [])):
+                break
+            n_ += 1
+        return n_
+    _pend = set(offr.get("pending", [])) if offr.get("date") == day else set(slate)
     added = []
     for d in dff:
         k = norm(d["player"])
@@ -540,7 +557,8 @@ def main():
         if (k.split(" ")[-1], d["team"]) in have_last:
             continue  # same last name on the same team: the name matcher below pairs them
         oo = official.get(k)
-        if d["inj"] == "O" and not (official and not oo) or (oo and oo["status"] in ("Out", "Doubtful")):
+        if (oo and oo["status"] in ("Out", "Doubtful")) or (d["inj"] == "O" and not (official and not oo)
+                and not (not oo and d["team"] in _pend and miss_streak(k, d["team"]) < 2)):
             continue  # ruled out: the baseline already left his minutes to his teammates
         g = sorted([x for x in bx.get((k, d["team"]), []) if x["min"] > 0], key=lambda x: x["date"])[-3:]
         if not g or max(x["min"] for x in g) < 10:
@@ -597,7 +615,7 @@ def main():
         if a and a.get("out") and (not a.get("team") or a["team"] == team):
             dk_outs.append((name, team))
             continue
-        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")):
+        if not oo and team in pend_t and ((d and d["inj"] == "O") or st.startswith("out")) and miss_streak(k, team) >= 2:
             dk_outs.append((name, team))
             continue
         played = [x for x in g_all if x["min"] > 0][-10:]
@@ -711,10 +729,12 @@ def main():
     # When his team HAS filed today's report and he is not on it, he is available: the DFF
     # tag is left over from his last game (Doncic on 11/9 sat Sunday, was not on Monday's report).
     today_rep = offr.get("date") == day
-    pending = set(offr.get("pending", [])) if today_rep else set()
+    # 12/24: before any of today's report is filed, every team counts as not filed yet (the
+    # tags are all left over from last night).
+    pending = set(offr.get("pending", [])) if today_rep else set(slate)
 
     def stale_out(team, name):
-        return today_rep and norm(name) not in official and not (amap.get(norm(name)) or {}).get("out")
+        return norm(name) not in official and not (amap.get(norm(name)) or {}).get("out")
     # Each team's most recent game date in the box scores, to tell whether an "out" player
     # also sat his team's last game. 12/2: LaMelo Ball had missed three straight, Minnesota
     # had not filed yet, and he was projected for 27 minutes while his team listed him out.
@@ -731,14 +751,14 @@ def main():
         return not any(x["date"] == lg and x["min"] > 0 for x in bx.get((norm(name), team), []))
     for r in rows:
         if r["inj"] == "O" and stale_out(r["team"], r["player"]):
-            if r["team"] in pending and sat_last(r["team"], r["player"]):
-                r["why"].append("DailyFantasyFuel lists him out and he missed his team's last game. His team has not filed today's injury report yet, so he stays out until it does.")
+            if r["team"] in pending and miss_streak(norm(r["player"]), r["team"]) >= 2:
+                r["why"].append("Has missed his team's last %d games, and his team has not filed today's injury report yet, so he stays out until it does." % miss_streak(norm(r["player"]), r["team"]))
             elif r["team"] in pending:
                 r["inj"] = "Q"
-                r["why"].append("DailyFantasyFuel still lists him out from his last game, but his team has not filed today's injury report yet.")
+                r["why"].append("Sat his team's last game, and his team has not filed today's injury report yet, so treat him as questionable.")
             else:
                 r["inj"] = ""
-                r["why"].append("DailyFantasyFuel still lists him out from his last game, but he is not on today's official injury report.")
+                r["why"].append("Listed out for his last game, but he is not on today's official injury report.")
     # 1) Live outs and our notes.
     for r in rows:
         r["m0"] = r["min"]
@@ -953,7 +973,41 @@ def main():
         extra = tot - 240.0
         # A projected starter is never one of them (Mo Bamba, 11/17: started and played 36 with
         # Utah's centers out, but was cut to 8 minutes as an "added" player).
-        for r in sorted([r for r in free if r.get("added") and not r.get("start")], key=lambda r: r["min"]):
+        # 12/24: only when the team also has baseline rows. In early (box-score) mode every player
+        # is "added", so this cut zeroed real rotation players (Sam Hauser 0.7 after 13 and 16 minutes,
+        # Dadiet, Vanderbilt, Gillespie); then the whole team is scaled down evenly instead.
+        cut_first = [r for r in free if r.get("added") and not r.get("start")] if any(not r.get("added") for r in free) else []
+        if not cut_first and extra > 0:
+            # Early mode: first take back minutes a bench player only got while teammates sat.
+            # His 3-game average is cut toward his average over his team's last 5 games (DNPs as
+            # 0), in proportion to that gap (Mike Conley's 28 on 12/16 with three starters out).
+            gap = {}
+            for r in free:
+                if r.get("start"):
+                    continue
+                td_ = sorted(_tdates.get(r["team"], ()))[-5:]
+                if not td_:
+                    continue
+                gl_ = bx.get((norm(r["player"]), r["team"]), [])
+                ms_ = [sum(x["min"] for x in gl_ if x["date"] == dt) for dt in td_]
+                # A missed game followed by 2+ straight games played was an absence (injury),
+                # not a coach's choice, so it is left out (Payton Pritchard missed 12/14-12/16).
+                def _absence(i):
+                    j = next((jj for jj in range(i + 1, len(ms_)) if ms_[jj] > 0), None)
+                    return j is not None and len(ms_) - j >= 2 and all(v > 0 for v in ms_[j:])
+                keep = [m for i, m in enumerate(ms_) if m > 0 or not _absence(i)]
+                l5 = sum(keep) / float(len(keep)) if keep else 0.0
+                if r["min"] > l5:
+                    gap[id(r)] = (r, r["min"] - l5)
+            gsum = sum(g_ for _, g_ in gap.values())
+            if gsum > 0:
+                take = min(extra, gsum)
+                for r, g_ in gap.values():
+                    r["min"] -= take * g_ / gsum
+                    if take * g_ / gsum >= 5:
+                        r["why"].append("Cut back toward his minutes over his team's last 5 games.")
+                extra -= take
+        for r in sorted(cut_first, key=lambda r: r["min"]):
             if extra <= 0:
                 break
             cut_ = min(r["min"], extra)
