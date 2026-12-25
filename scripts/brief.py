@@ -113,15 +113,14 @@ def main():
                 if b["gdk"] < 3:  # 12/25: 5 hid real gains (Bassey +4.4 without Curry)
                     continue
                 n = b["n"]
-                much = "+%s DK without %s (%d game%s)" % (r1(b["gdk"]), "them" if them else "him", n, "" if n == 1 else "s")
+                much = "+%s DK without %s" % (r1(b["gdk"]), "them" if them else "him")
                 score = b["gdk"]
                 who = "them" if them else "him"
+                # 12/25: both numbers, labeled: without him vs his last 5 games.
+                why = "without %s (%d game%s): %s DK in %d min. Last 5 with %s: %s DK in %d min" % (
+                    who, n, "" if n == 1 else "s", r1(b["dkw"]), int(round(b["wmin"])), who, r1(b["dk5"]), int(round(b["recent"])))
                 if b.get("starts", 0) >= max(1, n / 2) and b.get("starts_with", 0) < b.get("nwith", 1) / 2:
-                    why = "started %d of %d without %s" % (b["starts"], n, who)
-                elif b["wmin"] - b["recent"] >= 3:
-                    why = "%d min without %s, %d with %s" % (int(round(b["wmin"])), who, int(round(b["recent"])), who)
-                else:
-                    why = "same min (%d), more DK without %s" % (int(round(b["wmin"])), who)
+                    why += ". Started %d of %d without %s" % (b["starts"], n, who)
             elif b.get("subs") is not None:
                 share = b["subs"] / max(b["of"], 1)
                 if share < 0.15:
@@ -185,7 +184,7 @@ def main():
                 # A bump from some other out or the matchup is not his doing (12/20: SGA listed
                 # as gaining from Cason Wallace).
                 nt = str(p.get("note", ""))
-                named = nt.startswith("More minutes with") and name.split(" ")[-1] in nt
+                named = nt.startswith("More min") and name.split(" ")[-1] in nt
                 told = any(norm(f.get("out", "")) == norm(name) and norm(f.get("gains", "")) == norm(p["player"]) for f in facts)
                 subs_in = sum(1 for sd, st_, pin, pout in subs_all if st_ == team and sd < day and norm(pout) == norm(name) and norm(pin) == norm(p["player"]))
                 subs_all_n = sum(1 for sd, st_, pin, pout in subs_all if st_ == team and sd < day and norm(pout) == norm(name))
@@ -197,7 +196,7 @@ def main():
                     continue
                 um = p["min"] - sum(x["min"] for x in g5) / len(g5)
                 ud = p["dk"] - sum(x["dk"] for x in g3) / len(g3)
-                if um < 2 and ud < 3:
+                if ud < 3:  # 12/25: +1 DK (LaMelo under Hyland) is not worth a reader's attention
                     continue
                 if not any(x["min"] > 0 and x["date"] in {y["date"] for y in g3} for x in games_of(team, name)):
                     continue  # he missed those games too, so nothing changes with him out (12/25)
@@ -253,6 +252,17 @@ def main():
                 have.add(k)
         return ben
 
+    def out_streak(team, name):
+        """Team games in a row, up to tonight, that he has missed."""
+        order_ = sorted({x["date"] for (tt, _), gs in box.items() if tt == team for x in gs})
+        pl = {x["date"] for x in games_of(team, name) if x["min"] > 0}
+        n = 0
+        for d in reversed(order_):
+            if d in pl:
+                break
+            n += 1
+        return n
+
     def split_gain(team, names, top=6):
         """Who actually gained when these players sat: this season's games where all of them
         (else the biggest ones) missed, compared with the games they played. Every position.
@@ -260,6 +270,9 @@ def main():
         tdates = {x["date"] for (tt, _), gs in box.items() if tt == team for x in gs}
         # only players who have missed a game this season can tell us anything
         names = [nm for nm in names if tdates - {x["date"] for x in games_of(team, nm) if x["min"] > 0}]
+        # 12/25: out his team's last 3+ games = already in his teammates' recent numbers, so
+        # nothing changes tonight (and long-term outs are never a storyline).
+        names = [nm for nm in names if out_streak(team, nm) < 3]
         names = sorted(names, key=lambda nm: -recent_min(team, nm, 5))
         without = set()
         for k in range(len(names), 0, -1):
@@ -270,15 +283,15 @@ def main():
             if without:
                 names = names[:k]
                 break
+        # Only games after he joined this team (a new arrival's earlier team games are not "without him").
+        firsts = [min([x["date"] for x in games_of(team, nm) if x["min"] > 0] or ["9999"]) for nm in names]
+        without = {d for d in without if d > min(firsts or ["9999"])}
         if not names or not without:
             return [], 0, names
-        # Keep only the games where nobody bigger also sat. If a teammate who plays at least as
-        # many minutes was out too, the gain belongs to him, not to these players (12/20 fix:
-        # Sarr showed +18.2 "without Tre Johnson" from 2 games where Anthony Davis also sat).
+        # Keep only the games where nobody bigger also sat (12/20: Sarr showed +18.2 "without
+        # Tre Johnson" from games where Anthony Davis also sat).
         top_m = max(recent_min(team, nm, 10) for nm in names)
         keys_n = {norm(x) for x in names}
-        # Current roster only (tonight's pool plus tonight's outs), so a traded player's empty
-        # dates never count as "sat".
         roster = {p["player"] for p in players if p["team"] == team} | \
                  {o["player"] for o in doc.get("out", []) if o.get("team") == team}
         bigger = [nm for nm in roster if norm(nm) not in keys_n and recent_min(team, nm, 10) >= max(20, top_m)]
@@ -286,20 +299,30 @@ def main():
             without -= tdates - {x["date"] for x in games_of(team, bg) if x["min"] > 0}
         if not without:
             return [], 0, names
-        withd = tdates - without
+        # 12/25 rebuild, tested on 219 real cases this season: what a teammate did in games
+        # without him is compared with the teammate's LAST 5 GAMES (his role now), not his whole
+        # season. Season comparisons were noise (a flagged +3 DK gain came true 48% of the time,
+        # +0.0 DK on average: Bassey under Curry); last 5 came true 60%, +3.0 DK on average.
+        # Games without him from the team's last 20 games are used when there are 3+ of them
+        # (62%, +3.2 DK), else all of them.
+        order = sorted(tdates)
+        recent20 = set(order[-20:])
         out = []
         for p in players:
-            if p["team"] != team or p["min"] <= 0 or p.get("q") or norm(p["player"]) in {norm(x) for x in names}:
+            if p["team"] != team or p["min"] <= 0 or p.get("q") or norm(p["player"]) in keys_n:
                 continue
-            g = games_of(team, p["player"])
-            wo = [x for x in g if x["date"] in without and x["min"] > 0]
-            wi = [x for x in g if x["date"] in withd and x["min"] > 0]
-            if len(wo) < 3 or len(wi) < 3:  # 1 or 2 games is noise, not a pattern
+            g = [x for x in games_of(team, p["player"]) if x["min"] > 0]
+            wo = [x for x in g if x["date"] in without]
+            wr = [x for x in wo if x["date"] in recent20]
+            wo = wr if len(wr) >= 3 else wo
+            l5 = [x for x in g if x["date"] not in without][-5:]  # his last 5 games WITH him
+            if len(wo) < 3 or len(l5) < 3:  # 1 or 2 games is noise, not a pattern
                 continue
-            dkw, dki = sum(x["dk"] for x in wo) / len(wo), sum(x["dk"] for x in wi) / len(wi)
-            mw, mi = sum(x["min"] for x in wo) / len(wo), sum(x["min"] for x in wi) / len(wi)
-            out.append({"player": p["player"], "gdk": r1(dkw - dki), "wmin": r1(mw), "recent": r1(mi), "n": len(wo),
-                        "starts": sum(1 for x in wo if x.get("start")), "starts_with": sum(1 for x in wi if x.get("start")), "nwith": len(wi),
+            dkw, dk5 = sum(x["dk"] for x in wo) / len(wo), sum(x["dk"] for x in l5) / len(l5)
+            mw, m5 = sum(x["min"] for x in wo) / len(wo), sum(x["min"] for x in l5) / len(l5)
+            out.append({"player": p["player"], "gdk": r1(dkw - dk5), "wmin": r1(mw), "recent": r1(m5), "n": len(wo),
+                        "dkw": r1(dkw), "dk5": r1(dk5),
+                        "starts": sum(1 for x in wo if x.get("start")), "starts_with": sum(1 for x in l5 if x.get("start")), "nwith": len(l5),
                         "min": r1(p["min"]), "dk": r1(p["dk"]), "salary": p.get("salary"), "newstart": new_starter(team, p)})
         out.sort(key=lambda b: -b["gdk"])
         return [b for b in out if b["gdk"] >= 3][:top], len(without), names
@@ -523,7 +546,9 @@ def main():
             continue
         m = recent_min(t, name)
         ben, est = [], False
-        if status in ("Out", "Doubtful") and m >= 12:
+        if out_streak(t, name) >= 3:
+            pass  # already out 3+ games: his absence is in his teammates' recent numbers
+        elif status in ("Out", "Doubtful") and m >= 12:
             ben = tidy(t, [name], add_notes(t, [name], split_gain(t, [name])[0] or sub_gain(t, [name])))
             if not ben:
                 ben = proj_gain(t, name, status, m)
@@ -542,7 +567,7 @@ def main():
         sal = (byname.get(norm(name)) or {}).get("salary") or doc.get("salaries", {}).get("%s|%s" % (norm(name), t))
         inj.append({"last": lg, "game": gtime.get(t, ("", ""))[1], "time": gtime.get(t, ("", ""))[0], "team": t, "player": name,
                     "status": status, "reason": o.get("reason", "") if o.get("reason") not in ("-", None) and "personal" not in o.get("reason", "").lower() else "",
-                    "missed": len({x["date"] for (tt, _), gs in box.items() if tt == t for x in gs} - {x["date"] for x in games_of(t, name) if x["min"] > 0}),
+                    "streak": out_streak(t, name), "missed": len({x["date"] for (tt, _), gs in box.items() if tt == t for x in gs} - {x["date"] for x in games_of(t, name) if x["min"] > 0}),
                     "new": isnew, "was": (c["was"] if c else (ps or "")) if isnew else "", "known": known,
                     "changed_at": c["time"] if c else "", "salary": sal, "min": r1(m), "benefits": ben, "estimate": est})
     inj.sort(key=lambda r: (not r["new"], r["time"], order.get(r["status"], 9), -r["min"]))
