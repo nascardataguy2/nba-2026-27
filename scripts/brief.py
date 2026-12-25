@@ -87,6 +87,12 @@ def main():
         projection is above his last 3 games. A name with no real "how much" is dropped."""
         pk = {norm(p["player"]): p for p in players if p["team"] == team}
         them = len(names) > 1
+        outk = [norm(x) for x in names]
+
+        def he_played(dates):
+            # 12/25: a gain measured against games he already missed is no gain from him
+            # sitting (Wembanyama listed under Fox, who had missed those games too).
+            return any(any(x["min"] > 0 and x["date"] in dates for x in games_of(team, nm)) for nm in names)
         out = []
         for b in ben:
             p = pk.get(norm(b["player"]))
@@ -123,14 +129,14 @@ def main():
                     much = "about +%s DK" % r1(est)
                     score = est
                 else:
-                    if pd is None or pd < 3:
+                    if pd is None or pd < 3 or not he_played({x["date"] for x in g3}):
                         continue
-                    much = "+%s DK vs. his last 3 games" % r1(pd)
+                    much = "+%s DK" % r1(pd)
                     score = pd
             elif b.get("note"):
-                if pd is None or pd < 3:
+                if pd is None or pd < 3 or not he_played({x["date"] for x in g3}):
                     continue
-                much = "+%s DK vs. his last 3 games" % r1(pd)
+                much = "+%s DK" % r1(pd)
                 score = pd
             else:
                 continue
@@ -142,6 +148,8 @@ def main():
                 why = nt
             if why is None:
                 continue
+            if much == "+%s DK" % r1(pd if pd is not None else 0):
+                why = why[0].upper() + why[1:] + ". We project %s DK, up from %s a game over his last 3" % (r1(p["dk"]), r1(p["dk"] - pd))
             out.append({"player": p["player"], "salary": p.get("salary"), "why": why, "much": much, "score": score,
                         "min": r1(p["min"]), "dk": r1(p["dk"])})
         out.sort(key=lambda b: -b["score"])
@@ -182,9 +190,13 @@ def main():
                 ud = p["dk"] - sum(x["dk"] for x in g3) / len(g3)
                 if um < 2 and ud < 3:
                     continue
-                why = "projected %d minutes tonight, up from %d" % (int(round(p["min"])), int(round(p["min"] - um))) if um >= 2 \
-                    else "projected %d minutes tonight" % int(round(p["min"]))
-                much = "+%s DK vs. his last 3 games" % r1(ud) if ud >= 1 else "more minutes"
+                if not any(x["min"] > 0 and x["date"] in {y["date"] for y in g3} for x in games_of(team, name)):
+                    continue  # he missed those games too, so nothing changes with him out (12/25)
+                base = p["dk"] - ud
+                # 12/25: one plain sentence a first-time reader understands.
+                why = "We project %s DK in %d minutes, up from %s a game over his last 3" % (r1(p["dk"]), int(round(p["min"])), r1(base)) if ud >= 1 \
+                    else "We project %d minutes, up from %d" % (int(round(p["min"])), int(round(p["min"] - um)))
+                much = "+%s DK" % r1(ud) if ud >= 1 else "more minutes"
                 out.append({"player": p["player"], "salary": p.get("salary"), "why": why, "much": much,
                             "score": (1 if bpos(team, p["player"]) == mypos else 0, ud), "min": r1(p["min"]), "dk": r1(p["dk"])})
             out.sort(key=lambda b: b["score"], reverse=True)

@@ -487,9 +487,14 @@
       if (byTeam && r.team !== last){ last = r.team; grp = '<tr class="inj-grp"><td colspan="8">' + tm(r.team, true) + ' ' + esc(NAMES[r.team] || r.team) + b2bTag(r.team) + '</td></tr>'; }
       var ben = (r.benefits || []).map(function(b){
         var mm = b.why ? /^(about )?([+-]?[\d.]+ DK)\s*(.*)$/.exec(b.much || '') : null;
-        var big = b.why ? (mm ? esc(mm[2]) : esc(b.much)) : (b.gdk != null ? '+' + n1(b.gdk) + ' DK' : n1(b.dk) + ' DK');
-        var sub = b.why ? esc(b.why) + (mm && mm[3] ? ' \u00b7 ' + esc((/\((\d+ games?)\)/.exec(mm[3]) || [0, mm[3]])[1]) : '') : benCore(b);
-        return '<div class="ben-it"><div class="ben-top"><span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span><span class="nowrap"><b>' + big + '</b>' + (b.avg != null ? ' <span class="ben-avg">season avg ' + n1(b.avg) + '</span>' : '') + '</span></div><div class="ben-sub">' + (b.salary ? money(b.salary) + ' \u00b7 ' : '') + sub + '</div></div>';
+        // 12/25: the whole "how much" stays together on the top line ("+16.0 DK without him (5 games)"),
+        // and the reason is one plain sentence underneath. Splitting it left "vs. his last 3 games"
+        // stranded next to the minutes, where it meant nothing.
+        var big = b.why ? esc(b.much) : (b.gdk != null ? '+' + n1(b.gdk) + ' DK' : n1(b.dk) + ' DK');
+        var wy = b.why ? String(b.why) : '';
+        if (wy) { wy = wy.charAt(0).toUpperCase() + wy.slice(1); if (!/[.!?]$/.test(wy)) wy += '.'; }
+        var sub = b.why ? esc(wy) : benCore(b);
+        return '<div class="ben-it"><div class="ben-top"><span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span><span class="nowrap"><b>' + big + '</b></span></div><div class="ben-sub">' + (b.salary ? money(b.salary) + ' \u00b7 ' : '') + sub + '</div></div>';
       }).join('');
       if (ben && r.estimate) ben = '<div class="bs-n">If he sits (estimate):</div>' + ben;
       var nw = r.new ? '<span class="nowrap"><span class="bc-new">New</span>' + (r.changed_at ? ' <span class="bs-n">' + esc(r.changed_at) + '</span>' : '') + '</span>' + (r.was ? '<div class="ben-sub">was ' + esc(r.was.toLowerCase()) + '</div>' : '') : (r.known ? '<span class="bs-n">Same as last report</span>' : '<span class="bs-n">\u2013</span>');
