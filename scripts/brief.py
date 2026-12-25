@@ -772,7 +772,8 @@ def main():
             s = gs[0]
             names = [b["player"] for b in s["benefits"][:6]]
             who = " and ".join(o["player"] for o in s["outs"][:2])
-            line = "%s %s out, so %s should play more than usual." % (who, "are" if len(s["outs"]) > 1 else "is", " and ".join(names))
+            lst = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+            line = "%s %s out, so %s should play more than usual." % (who, "are" if len(s["outs"]) > 1 else "is", lst)
         elif gp:
             top = max(gp, key=lambda p: p["dk"])
             line = "%s has the top projection in this game at %.1f DK points." % (top["player"], top["dk"])

@@ -83,6 +83,7 @@ jobs:
           python3 scripts/projections.py
           python3 scripts/stars.py
           python3 scripts/ownership.py || echo "ownership failed"
+          python3 scripts/why_sync.py || echo "why sync failed"
           python3 scripts/lineup_sim.py || echo "lineup sim failed"
           python3 scripts/checkmin.py || echo "::warning::projection check flagged players (see above)"
           python3 scripts/shorts.py
@@ -106,7 +107,7 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git reset -q --hard origin/main
             python3 scripts/vault.py open
-            (python3 scripts/official_injuries.py || true) && (python3 scripts/depth.py || true) && (python3 scripts/subs.py || true) && python3 scripts/projections.py && python3 scripts/stars.py && (python3 scripts/ownership.py || true) && (python3 scripts/lineup_sim.py || true) && python3 scripts/shorts.py && (python3 scripts/playerlog.py || true) && (python3 scripts/brief.py || true) && python3 scripts/build.py && python3 scripts/free_build.py && python3 scripts/vault.py seal
+            (python3 scripts/official_injuries.py || true) && (python3 scripts/depth.py || true) && (python3 scripts/subs.py || true) && python3 scripts/projections.py && python3 scripts/stars.py && (python3 scripts/ownership.py || true) && (python3 scripts/why_sync.py || true) && (python3 scripts/lineup_sim.py || true) && python3 scripts/shorts.py && (python3 scripts/playerlog.py || true) && (python3 scripts/brief.py || true) && python3 scripts/build.py && python3 scripts/free_build.py && python3 scripts/vault.py seal
             git add data
             git diff --cached --quiet && exit 0
             git commit -q -m "Projections update"

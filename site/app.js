@@ -747,15 +747,10 @@
       });
       (db.injuries || []).forEach(function(p){ if (same(p.player)){ add('Injury', p.status); add('Injury', p.note); } });
       var q = db.quickhits || {};
-      [['role_up','Role up'], ['role_down','Role down'], ['rest_watch','Rest watch'], ['out_to_start','Out to start']].forEach(function(x){
-        (q[x[0]] || []).forEach(function(it){ if (same(it.player)) add(x[1], it.text); });
-      });
+      // 12/25: the preseason lists (role up/down, rest watch, out to start, "if he sits") are left
+      // off: by December they contradict tonight's news (DiVincenzo "out until March" on the night
+      // of his debut). Who benefits now comes from the tested system on the Injuries page.
       ((q.storylines || {}).items || []).forEach(function(it){ if (same(it.player)) add('Storyline', it.text); });
-      (q.if_sits || []).forEach(function(it){
-        var outs = String(it.out || '').split(' or '), ben = String(it.benefits || '').split(' and ');
-        if (outs.some(same)) add('If he sits', it.benefits ? it.benefits + ' benefits. ' + it.text : it.text);
-        else if (ben.some(same)) add('If ' + it.out + ' sits', it.text);
-      });
       (db.moves || []).forEach(function(m){
         if (same(m.player)) add('Move', (m.from || 'Free agent') + ' to ' + m.to + (m.type ? ' (' + m.type + ')' : '') + (m.note ? '. ' + m.note : ''));
       });

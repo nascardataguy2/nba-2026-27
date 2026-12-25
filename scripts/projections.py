@@ -402,10 +402,11 @@ def inout_adjust(rows, out_list, day):
     fresh outs (a rotation player, 15+ min, out 2 games or fewer), plus what he really gained
     without them: his own games without them (shrunk by his game count) or, with fewer than 3
     such games, his share of court time with them off the floor (play-by-play, garbage time
-    removed). Long-term outs are already in everyone's last 5. Team minutes stay the same; DK
-    points follow the minutes at the same rate. Tested on every lock-time projection this
-    season (Dec, held out): minutes miss 6.33 -> 6.24 and DK miss 8.76 -> 8.65 on teams with a
-    fresh out; on every team, DK miss 8.47 -> 8.40. Rate changes from on/off did not help."""
+    removed). Long-term outs are already in everyone's last 5. The fair number uses only recent
+    games where tonight's top 5 all played. Final = 60% ours + 30% fair + 10% baseline. Team
+    minutes stay the same; DK points follow the minutes at the same rate. Tested on every
+    lock-time projection this season (fit on Oct-Nov, checked on Dec): Dec DK miss 7.66 -> 7.57,
+    minutes 5.17 -> 5.03. Rate changes from on/off did not help."""
     bdir = os.path.join(HIST, "box")
     box = {}
     for fn in sorted(os.listdir(bdir)) if os.path.isdir(bdir) else []:
@@ -493,6 +494,12 @@ def inout_adjust(rows, out_list, day):
                 on_t += on
                 off_t += sum(b - a for a, b in game) - on
             share_tot = (on_t, off_t)
+        # Tonight's core: the 5 players we have for the most minutes. A player's fair minutes come
+        # from recent games where all of them played (and tonight's fresh outs too), so minutes he
+        # picked up while a returning starter sat do not count (12/25: Boston's bench carried
+        # minutes from games Tatum, White and Pritchard missed, and the 240 cut took them out of
+        # the starters).
+        core = [norm(r["player"]) for r in sorted(tr, key=lambda r: -r["min"])[:5]]
         new = []
         for r in tr:
             k = norm(r["player"])
@@ -500,8 +507,10 @@ def inout_adjust(rows, out_list, day):
             if not g:
                 new.append(r["min"])
                 continue
+            full = [d for d in g if all(c in dd[d] for c in core if c != k)]
             if outs:
-                w5 = [d for d in g if all(o in dd[d] for o in outs)][-5:] or g[-5:]
+                w5 = [d for d in full if all(o in dd[d] for o in outs)][-5:] or \
+                     [d for d in g if all(o in dd[d] for o in outs)][-5:] or g[-5:]
                 base = sum(dd[d][k]["min"] for d in w5) / len(w5)
                 wo = [d for d in g if d in wo_set]
                 delta = 0.0
@@ -527,10 +536,12 @@ def inout_adjust(rows, out_list, day):
                     off_min = off_s / 60.0
                     delta = (off_s / share_tot[1] - on_s / share_tot[0]) * 48 * off_min / (off_min + 300.0)
             else:
-                g5 = g[-5:]
+                g5 = full[-5:] or g[-5:]
                 base = sum(dd[d][k]["min"] for d in g5) / len(g5)
                 delta = 0.0
-            new.append(max(0.0, min(48.0, 0.75 * r["min"] + 0.25 * (base + delta))))
+            # 60% our number, 30% the fair number, 10% the baseline (our cuts ran past the
+            # baseline: top-5 players cut 2+ min played 28.9 a game, ours 27.2, baseline 31.0).
+            new.append(max(0.0, min(48.0, 0.6 * r["min"] + 0.3 * (base + delta) + 0.1 * (r.get("base") or r["min"]))))
         tot_old = sum(r["min"] for r in tr)
         tot_new = sum(new)
         if tot_new <= 0:
@@ -1226,6 +1237,8 @@ def main():
             k = (240.0 - fixed) / ftot
             for r in free:
                 r["min"] = min(MAX_MIN, pmax.get(norm(r["player"]), MAX_MIN), r["min"] * k)
+                if k < 0.95:
+                    r["cut240"] = True  # for a truthful note
     # Nobody is projected past his own minutes high from his last 10 games (Zion at 39.7 on
     # 11/13 when his high was 38). Minutes cut this way go to teammates still under theirs.
     # The cap only takes minutes that a teammate under his own high can absorb. When nobody can
@@ -1352,8 +1365,21 @@ def main():
         # at 26.0 said "Set near his recent min (38.7 a game)").
         for i_, t_ in enumerate(r.get("why", [])):
             m_ = re.match(r"Moved toward his recent minutes \(([\d.]+) a game\)\.", t_)
-            if m_ and abs(r["min"] - float(m_.group(1))) > 4:
-                r["why"][i_] = "His recent games: %s min a game." % m_.group(1)
+            if m_ and abs(r["min"] - float(m_.group(1))) > 2.5:
+                rm_ = m_.group(1)
+                if r.get("dkonly") or r.get("added"):
+                    td5 = sorted(tdates_all.get(r["team"], ()))[-5:]
+                    n5 = len({x["date"] for x in bx.get((norm(r["player"]), r["team"]), []) if x["date"] in td5 and x["min"] > 0})
+                    r["why"][i_] = ("Played %d of his team's last 5 games, so projected low." % n5) if n5 < 5 \
+                        else "His recent games: %s min a game." % rm_
+                elif r["min"] < float(rm_) and r.get("cut240"):
+                    r["why"][i_] = "Below his recent %s min a game: his team's minutes were cut to fit 240." % rm_
+                elif r["min"] < float(rm_) and r.get("split"):
+                    r["why"][i_] = "Below his recent %s min a game: he played less in his team's games without %s." % (
+                        rm_, " and ".join(r["split"][2][:2]))
+                else:
+                    r["why"][i_] = "%s his recent %s min a game: our baseline has him at %d." % (
+                        "Below" if r["min"] < float(rm_) else "Above", rm_, int(round(r.get("base") or r["min"])))
 
     # Games block.
     gm = {}
