@@ -99,6 +99,11 @@ for fn in ("projections.json", "brief.json", "why.json", "trend_why.json", "nigh
         continue
     if "personal reason" in txt:
         problems.append("%s mentions a personal reason" % fn)
+    # 12/25: site text must be brief and make sense; these leftovers never should show.
+    for bad in ("vs. his last 3 games", "no fantasy impact", "locked on", "besbris", "stokastic", "sportsline",
+                "langley", "rotowire", "rotogrinders", "occupy fantasy", "dfs army", "old man squad", "the show"):
+        if bad in txt:
+            problems.append("%s has the text '%s'" % (fn, bad))
 
 res = {"date": day, "dk_players": len(doc.get("salaries", {})), "missing": missing, "injury_problems": problems}
 with open(os.path.join(D, "coverage.json"), "w") as fh:
