@@ -110,7 +110,7 @@ def main():
             pd = p["dk"] - sum(x["dk"] for x in g3) / len(g3) if g3 else None
             why, much, score = None, None, None
             if b.get("gdk") is not None:
-                if b["gdk"] < 5:
+                if b["gdk"] < 3:  # 12/25: 5 hid real gains (Bassey +4.4 without Curry)
                     continue
                 n = b["n"]
                 much = "+%s DK without %s (%d game%s)" % (r1(b["gdk"]), "them" if them else "him", n, "" if n == 1 else "s")
@@ -542,6 +542,7 @@ def main():
         sal = (byname.get(norm(name)) or {}).get("salary") or doc.get("salaries", {}).get("%s|%s" % (norm(name), t))
         inj.append({"last": lg, "game": gtime.get(t, ("", ""))[1], "time": gtime.get(t, ("", ""))[0], "team": t, "player": name,
                     "status": status, "reason": o.get("reason", "") if o.get("reason") not in ("-", None) and "personal" not in o.get("reason", "").lower() else "",
+                    "missed": len({x["date"] for (tt, _), gs in box.items() if tt == t for x in gs} - {x["date"] for x in games_of(t, name) if x["min"] > 0}),
                     "new": isnew, "was": (c["was"] if c else (ps or "")) if isnew else "", "known": known,
                     "changed_at": c["time"] if c else "", "salary": sal, "min": r1(m), "benefits": ben, "estimate": est})
     inj.sort(key=lambda r: (not r["new"], r["time"], order.get(r["status"], 9), -r["min"]))
