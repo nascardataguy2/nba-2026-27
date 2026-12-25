@@ -56,7 +56,7 @@
     </div>
     <div class='count' id='r4p-ncount'></div>
     <div class='pj' id='r4p-nlist'></div>
-    <p class='sub' style='margin:14px 0 0'>DK is the DraftKings points each player actually scored, and Min is the minutes he actually played. Proj and Proj Min are what this site showed at lock, before his game tipped. +/&#8722; is actual DK points minus our projection. Val is actual DK points per $1,000 of salary. Tag: &#129412; Unicorn means 6x value or better and at least 30% over our projection. &#11088; Star means 6x or better otherwise. &#128078; Dud means under 4x. Click any column heading to sort, and click a player to open his game log.</p>
+    <p class='sub' style='margin:14px 0 0'>DK and Min: what he scored and played. Proj: what we showed at lock. +/&#8722;: DK minus proj. Val: DK per $1K salary. &#129412; 6x+ and 30% over proj. &#11088; 6x+. &#128078; under 4x. Click a heading to sort, a player for his game log.</p>
   </section>
   <section class='view' hidden='hidden' id='v-stars'>
     <p class='sub' id='r4p-ssub' style='margin:0 0 12px'>Loading tonight&#8217;s stars and scrubs&#8230;</p>
@@ -85,15 +85,15 @@
     </div>
     <div class='panel omass' hidden='hidden' id='r4p-omass'>
       <h2>Mass Entry</h2>
-      <p class='hint'>For 50 to 150 lineups. Set how often any one player can show up, and how much each lineup&#8217;s projections are varied so the lineups do not all look alike. You can also set a minimum and maximum for single players in the pool below.</p>
+      <p class='hint'>For 50&#8211;150 lineups: cap how often a player shows up and how much projections vary. Set a player&#8217;s min/max in the pool below.</p>
       <div class='toolbar'>
         <select aria-label='Most any one player can be in' id='r4p-omax'><option value='100'>Any player in up to 100% of lineups</option><option value='80'>Any player in up to 80%</option><option value='70'>Any player in up to 70%</option><option value='60' selected='selected'>Any player in up to 60%</option><option value='50'>Any player in up to 50%</option><option value='40'>Any player in up to 40%</option><option value='30'>Any player in up to 30%</option><option value='20'>Any player in up to 20%</option></select>
         <select aria-label='Build from' id='r4p-osrc'><option value='sim' selected='selected'>Build from our sim (best top 1% rate)</option><option value='proj'>Build from our projections</option></select>
         <select aria-label='Variety' id='r4p-orand'><option value='0.08'>Low variety</option><option value='0.15' selected='selected'>Medium variety</option><option value='0.25'>High variety</option></select>
         <label class='btn ofile' for='r4p-ofile'>Load DraftKings entries file</label><input accept='.csv,text/csv' hidden='hidden' id='r4p-ofile' type='file'/>
       </div>
-      <p class='hint' id='r4p-osimmsg'>The sim plays tonight&#8217;s slate 2,000 times, using each player&#8217;s real game-to-game swings and the blowout risk in each game, against a field of 3,000 lineups shaped by our Own%, some built like an optimizer user&#8217;s and some like a casual player&#8217;s. It then picks the lineups that finish in the top 1% most often. It is our estimate, not a promise. Variety only applies to lineups built from projections.</p>
-      <p class='hint' id='r4p-ofilemsg'>Already entered your contests? On DraftKings go to Lineups, then Edit Entries, pick the NBA slate and click Download. Load that file here, and the download below will fill every entry with your lineups, ready to upload back on the same Edit Entries page.</p>
+      <p class='hint' id='r4p-osimmsg'>Sim: plays tonight 2,000 times vs. a 3,000-lineup field built from our Own%, then keeps the lineups that finish top 1% most often. An estimate, not a promise. Variety applies only to projection builds.</p>
+      <p class='hint' id='r4p-ofilemsg'>Already entered? On DraftKings: Lineups &#8594; Edit Entries &#8594; NBA slate &#8594; Download. Load that file here; our download fills every entry for re-upload there.</p>
     </div>
     <div class='toolbar obar'>
       <button class='btn solid' id='r4p-obuild' type='button'>Build lineups</button>
@@ -106,7 +106,7 @@
     <div id='r4p-olines'></div>
     <div class='panel opool'>
       <h2>Player Pool</h2>
-      <p class='hint'>Lock a player to put him in every lineup, or take him out to leave him off. Locked players show in green in the lineups. Click a player to open his notes.</p>
+      <p class='hint'>Lock puts a player in every lineup; Take out leaves him off. Locked players show green. Click a player for his notes.</p>
       <div class='toolbar'><input aria-label='Search the player pool' id='r4p-oq' placeholder='Search a player or team' type='search'/></div>
       <div id='r4p-opool'></div>
     </div>

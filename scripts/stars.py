@@ -162,7 +162,7 @@ def main():
         json.dump([norm(s["player"]) for s in scrubs], fh)
 
     out = {"date": day, "updated": doc.get("updated"), "stars": stars, "scrubs": scrubs,
-           "guide": "Pair two or three stars with two or three scrubs, then fill the middle. The scrubs are what make the stars fit under the $50,000 cap."}
+           "guide": "Pair 2-3 stars with 2-3 scrubs, then fill the middle. Scrubs are what fit the stars under the $50K cap."}
     with open(os.path.join(D, "stars.json"), "w", encoding="utf-8") as fh:
         json.dump(out, fh, indent=1, ensure_ascii=False)
     print("stars:", [s["player"] for s in stars], "scrubs:", [s["player"] for s in scrubs])

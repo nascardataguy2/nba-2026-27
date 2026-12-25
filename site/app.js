@@ -230,6 +230,10 @@
           if (c.team !== it.team && c.player !== it.player) return;
           if (it.text.indexOf(c.player) < 0 && it.text.indexOf(last) < 0 && c.player !== it.player) return;
           seen[c.player] = 1;
+          // 12/25: no update line when the storyline already says it ("Update: Luka Doncic is now out"
+          // under a story about Doncic being out).
+          var stw = {out: /\bout\b/i, questionable: /questionable/i, probable: /probable|back|return/i, available: /available|back|return|cleared/i}[c.status.toLowerCase()];
+          if (stw && stw.test(it.text)) return;
           out.push(esc(c.player) + ' is now <b>' + esc(c.status.toLowerCase()) + '</b> (' + esc(c.time) + ')');
         });
         return out.length ? '<p class="st-upd">Update: ' + out.join('; ') + '.</p>' : '';
@@ -356,9 +360,9 @@
       return '<div class="card dcard"><h3>' + esc(NAMES[x.team] || x.team) + b2bTag(x.team) + tm(x.team) + tn(x.team) + '</h3>' +
         depthGrid(x) +
         (x.out ? '<span class="lbl">Out</span><div class="row">' + esc(x.out) + '</div>' : '') +
-        (x.depth_through ? '<div class="row sub">Starters and order from games through ' + esc(new Date(x.depth_through + 'T12:00:00').toLocaleDateString('en-US', {month:'short', day:'numeric'})) + ', with tonight\u2019s outs swapped out. Numbers in parentheses are average minutes this season.</div>' : '') +
+        (x.depth_through ? '<div class="row sub">From games through ' + esc(new Date(x.depth_through + 'T12:00:00').toLocaleDateString('en-US', {month:'short', day:'numeric'})) + ', tonight\u2019s outs removed. ( ) = avg min this season.</div>' : '') +
         (x.coach ? '<span class="lbl">Coach</span><div class="row">' + esc(x.coach) + '</div>' : '') +
-        '<span class="lbl">Preseason notes</span><div class="row">' + esc(x.notes) + '</div>' + srcLink(x.source) + '</div>';
+        '</div>';  // 12/25: preseason notes removed (stale: wrong teams, "team is unconfirmed")
     }).join('') || '<p class="sub">No team preview has been processed for this team yet.</p>';
   }
 
@@ -366,13 +370,13 @@
     var pills = '';
     if (/starter/i.test(p.role)) pills += '<span class="pill start">' + esc(p.role) + '</span>';
     else if (p.role) pills += '<span class="pill">' + esc(p.role) + '</span>';
-    if (p.status && !/^healthy$/i.test(p.status)) pills += '<span class="pill hurt">Health note</span>';
+    if (p.status && !/^healthy$|not on today/i.test(p.status)) pills += '<span class="pill hurt">Injury report</span>';  // 12/25: no "Health note" pill on healthy players
     return '<div class="card"><h3>' + esc(p.player) + b2bN(p.player, p.team) + ' ' + tm(p.team) + tn(p.team, p.player) + '</h3>' + pills +
       (p.minutes ? '<span class="lbl">Minutes</span><div class="row">' + esc(p.minutes) + '</div>' : '') +
       (p.usage ? '<span class="lbl">Usage</span><div class="row">' + esc(p.usage) + '</div>' : '') +
       (p.status ? '<span class="lbl">Health</span><div class="row">' + esc(p.status) + '</div>' : '') +
       logRows(p.player, 3) +
-      (p.note ? '<span class="lbl">Note</span><div class="row">' + esc(p.note) + '</div>' : '') + srcLink(p.source) + updLine(p) + '</div>';
+      (p.note && !logFor(p.player).some(function(e){ return samey(e.t, p.note) || samey(p.note, e.t); }) ? '<span class="lbl">Note</span><div class="row">' + esc(p.note) + '</div>' : '') + srcLink(p.source) + updLine(p) + '</div>';  // 12/25: no note that repeats the news above
   }
   function updDate(p){ var s = srcById[p.source], d = (s && s.date) || '', L = logFor(p.player); return L.length && L[0].d > d ? L[0].d : d; }
   function updLine(p){
@@ -447,7 +451,7 @@
     el.className = 'inj-wrap';
     var tb = el.parentNode.querySelector('.toolbar'); if (tb) tb.style.display = 'none';
     function cls(st){ return /Out/.test(st) ? 'out' : /Doubtful/.test(st) ? 'dbt' : /Questionable/.test(st) ? 'q' : 'ok'; }
-    var head = '<div class="panel inj-head"><h2>Injury Report</h2><p class="hint">Official NBA report' + (IJ.report ? ' from ' + esc(IJ.report.replace(/^0/, '')) + ' ET' : '') + ' for tonight\u2019s games.' + (injSort() === 'team' ? ' Grouped by team.' : injSort() === 'min' ? ' Biggest minutes impact first: players who are out or doubtful, then questionable, each sorted by the minutes a game they play.' : ' Newest changes are listed first.') + ' Click a column name to sort by it.' +
+    var head = '<div class="panel inj-head"><h2>Injury Report</h2><p class="hint">Official NBA report' + (IJ.report ? ' from ' + esc(IJ.report.replace(/^0/, '')) + ' ET' : '') + ' for tonight\u2019s games.' + (injSort() === 'team' ? ' Grouped by team.' : injSort() === 'min' ? ' Biggest minutes impact first: players who are out or doubtful, then questionable, each sorted by the minutes a game they play.' : ' Newest changes are listed first.') + ' Click a column to sort.' +
       ((IJ.pending || []).length ? ' Not filed yet: ' + IJ.pending.map(function(t){ return tm(t) + b2bTag(t); }).join(' ') + '.' : ' Every team on the slate has filed.') +
       ' <a href="https://official.nba.com/nba-injury-report-2026-27-season/" target="_blank" rel="noopener">Open the NBA\u2019s injury report page</a>.</p></div>';
     var byTeam = injSort() === 'team', byMin = injSort() === 'min', ORD = {out:0, dbt:1, q:2, ok:3}, last = '';
@@ -532,11 +536,14 @@
 
   function moves(){
     var q = $('r4p-mq').value.trim().toLowerCase();
+    var seenMv = {};
     $('r4p-movecards').innerHTML = db.moves.filter(function(m){
       if (!keep(m.to)) return false;
+      var mk = m.player + '|' + m.to + '|' + (m.type || '');  // 12/25: same signing listed twice (Johni Broome)
+      if (seenMv[mk]) return false; seenMv[mk] = 1;
       return !q || (m.player + ' ' + m.from + ' ' + m.to + ' ' + (NAMES[m.from]||'') + ' ' + (NAMES[m.to]||'')).toLowerCase().indexOf(q) > -1;
     }).map(function(m){
-      return '<div class="card"><h3>' + esc(m.player) + b2bN(m.player, m.to) + tn(m.to, m.player) + '</h3><div class="row">' + (m.from ? tm(m.from, true) : 'Unknown') + ' <span class="arrow">\u2192</span> ' + tm(m.to, true) + (m.type ? ' \u00b7 ' + esc(m.type) : '') + '</div>' + (m.note ? '<div class="row">' + esc(m.note) + '</div>' : '') + srcLink(m.source) + '</div>';
+      return '<div class="card"><h3>' + esc(m.player) + b2bN(m.player, m.to) + tn(m.to, m.player) + '</h3><div class="row">' + (m.from ? tm(m.from, true) : 'Free agent') + ' <span class="arrow">\u2192</span> ' + tm(m.to, true) + (m.type ? ' \u00b7 ' + esc(m.type) : '') + '</div>' + (m.note ? '<div class="row">' + esc(m.note) + '</div>' : '') + srcLink(m.source) + '</div>';
     }).join('');
   }
 
@@ -749,7 +756,7 @@
         else if (ben.some(same)) add('If ' + it.out + ' sits', it.text);
       });
       (db.moves || []).forEach(function(m){
-        if (same(m.player)) add('Move', (m.from || 'Unknown') + ' to ' + m.to + (m.type ? ' (' + m.type + ')' : '') + (m.note ? '. ' + m.note : ''));
+        if (same(m.player)) add('Move', (m.from || 'Free agent') + ' to ' + m.to + (m.type ? ' (' + m.type + ')' : '') + (m.note ? '. ' + m.note : ''));
       });
     }
     return out;
@@ -1840,7 +1847,7 @@
         '<div class="ssc-nums">' + box('min', 'Min') + box('dk', 'DK') + box('value', 'Val') + box('usg', 'Usg') + '</div>' +
         '<div class="ssc-line">' + [['pts','pts'],['reb','reb'],['ast','ast'],['stl','stl'],['blk','blk'],['to','to']].map(function(x){ return '<b>' + n1(p[x[0]]) + '</b> ' + x[1]; }).join(' \u00b7 ') + '</div>' +
         (p.why ? '<p class="ssc-why"><b>Why:</b> ' + esc(p.why) + '</p>' : '') +
-        (function(){ var kept = []; return logFor(p.player).filter(function(e){ if ((p.why && samey(p.why, e.t)) || kept.some(function(k){ return samey(k, e.t) || samey(e.t, k); })) return false; kept.push(e.t); return true; }); })().slice(0, 2).map(function(e){ return '<p class="ssc-why"><b>' + esc(logDay(e.d)) + ':</b> ' + esc(e.t) + '</p>'; }).join('') + '</div>';
+        (function(){ var kept = []; return logFor(p.player).filter(function(e){ if ((p.why && samey(p.why, e.t)) || kept.some(function(k){ return samey(k, e.t) || samey(e.t, k); })) return false; kept.push(e.t); return true; }); })().slice(0, 1).map(function(e){ return '<p class="ssc-why"><b>' + esc(logDay(e.d)) + ':</b> ' + esc(e.t) + '</p>'; }).join('') + '</div>';
     }
     $('r4p-starsbox').innerHTML =
       '<div class="panel ss-panel stars"><h2>Stars</h2><p class="hint">The high-salary locks for tonight, $8,000 and up.</p><div class="ssc-grid">' + (SS.stars || []).map(card).join('') + '</div></div>' +
@@ -1867,7 +1874,7 @@
     var b = document.createElement('button'); b.className = 'tab'; b.type = 'button'; b.setAttribute('data-v', 'live'); b.textContent = 'Live';
     inj.parentNode.insertBefore(b, inj.nextSibling);
     var sec = document.createElement('section'); sec.className = 'view'; sec.id = 'v-live'; sec.hidden = true;
-    sec.innerHTML = '<div class="panel"><h2>Live Scoring</h2><p class="hint">DraftKings points as tonight’s games are played, updated every 30 seconds. The DK color shows how each player is doing so far against our projection for the minutes he has played. On Track For is the DK he is on track to finish with, blending his pace so far with our projection (it shows after 5 minutes), colored against our projection. \ud83d\udd25 means he is blowing away his projection and \u2744\ufe0f means he is well short of it.</p>' +
+    sec.innerHTML = '<div class="panel"><h2>Live Scoring</h2><p class="hint">Live DK, updated every 30 seconds. DK color: his pace vs. our proj for the minutes played. On Track For: where he is headed (shows after 5 min). \ud83d\udd25 way ahead of proj, \u2744\ufe0f well behind.</p>' +
       '<div class="lv-tiles" id="r4p-lvtiles"></div>' +
       '<div class="toolbar lv-tools"><input type="search" id="r4p-lvq" placeholder="Search a player or team" aria-label="Search live players"/>' +
       '<select id="r4p-lvgame" aria-label="Game filter"><option value="">All games</option></select>' +

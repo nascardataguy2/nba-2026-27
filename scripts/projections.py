@@ -41,6 +41,27 @@ MAX_MIN = 42.0
 BENCH_SHARE = 0.5  # 12/23 test: DK players missing from both outside lists play about half their recent average
 
 
+
+def tight_note(t):
+    """12/25 (Pearce: brief, succinct, makes sense): the site's projection notes in short words."""
+    R = [(r"Projected from our box scores: his rate over his last (\d+ games?) played and his recent bench minutes\.",
+          r"From our box scores: his last \1 and recent bench min."),
+         (r"Projected from our box scores: his recent bench minutes\.", "From our box scores: his recent bench min."),
+         (r"No minutes in his team's last (\d+) games, so we project none tonight\.", r"No min in his team's last \1 games, so 0 projected."),
+         (r"More minutes with (.+?) out: he played ([\d.]+) minutes a game in the (\d+ games?) without (him|them) this season\.",
+          r"More min with \1 out: \2 min a game in \3 without \4."),
+         (r"More center minutes with (.+?) out: the team has played ([\d.]+) center minutes a game lately\.",
+          r"More center min with \1 out (team plays \2 center min a game)."),
+         (r"Moved toward his recent minutes \(([\d.]+) a game\)\.", r"Set near his recent min (\1 a game)."),
+         (r"Cut back toward his minutes over his team's last (\d+) games\.", r"Cut toward his min over his team's last \1 games."),
+         (r"Takes minutes from (.+?) \(subbed in for him (\d+) of (\d+) times this season\)\.", r"Takes min from \1 (subbed in \2 of \3 times)."),
+         (r"Projected from his last (\d+) games\.", r"From his last \1 games."),
+         (r"Listed out\. (Questionable|Probable|Doubtful): ", r"\1: "),
+         (r" \(NBA injury report, [^)]*\)", "")]
+    for a, b in R:
+        t = re.sub(a, b, t)
+    return t
+
 def fix_team(t):
     t = (t or "").strip().upper()
     return TEAM.get(t, t)
@@ -560,7 +581,7 @@ def main():
         # 12/24: "in": true in proj_adjust.json clears a leftover out tag for a player reported
         # available before his team files (Alex Caruso, off the Thunder report for Christmas).
         _back = bool((amap.get(k) or {}).get("in"))
-        if (oo and oo["status"] in ("Out", "Doubtful")) or (d["inj"] == "O" and not _back and not (official and not oo)
+        if (oo and oo["status"] in ("Out", "Doubtful")) or (d["inj"] == "O" and not _back and not oo and not (official and not oo)
                 and not (not oo and d["team"] in _pend and miss_streak(k, d["team"]) < 2)):
             continue  # ruled out: the baseline already left his minutes to his teammates
         g = sorted([x for x in bx.get((k, d["team"]), []) if x["min"] > 0], key=lambda x: x["date"])[-3:]
@@ -771,6 +792,12 @@ def main():
             return False
         return not any(x["date"] == lg and x["min"] > 0 for x in bx.get((norm(name), team), []))
     for r in rows:
+        # 12/25: the official report wins over a leftover DFF "out" tag (Jordan Clarkson was listed
+        # questionable but kept out on the old tag).
+        _op = official.get(norm(r["player"]))
+        if r["inj"] == "O" and _op and _op.get("status") in ("Questionable", "Probable", "Available"):
+            r["inj"] = "Q" if _op["status"] == "Questionable" else ""
+            continue
         if (r.get("debut") is not None or (amap.get(norm(r["player"])) or {}).get("in")) and r["inj"] == "O" and stale_out(r["team"], r["player"]):
             r["inj"] = "Q"  # season debut set in proj_adjust.json; the old tag is from his injury
             continue
@@ -810,7 +837,8 @@ def main():
     # Players DFF lists as out who were not in the baseline at all.
     seen = {norm(o["player"]) for o in out_list}
     for d in dff:
-        if d["inj"] == "O" and d["team"] in slate and norm(d["player"]) not in seen and not stale_out(d["team"], d["player"]):
+        if d["inj"] == "O" and d["team"] in slate and norm(d["player"]) not in seen and not stale_out(d["team"], d["player"]) \
+                and (official.get(norm(d["player"])) or {}).get("status") not in ("Questionable", "Probable", "Available"):
             out_list.append({"player": d["player"], "team": d["team"], "note": (amap.get(norm(d["player"])) or {}).get("note") or status_note(d["player"])})
             seen.add(norm(d["player"]))
     # Official-report outs who were not in the baseline at all (skip G League assignments).
@@ -1270,9 +1298,9 @@ def main():
                     "stl": round(r["stl"], 1), "blk": round(r["blk"], 1), "to": round(r["to"], 1),
                     # 12/23: a bench player's turnovers can make his projection negative; show 0 instead.
                     "dk": round(max(0.0, r["dk"]), 1), "value": round(max(0.0, r["dk"]) / (sal / 1000.0), 2) if sal else None,
-                    "note": " ".join(r["why"]), "why": hand_why.get(norm(r["player"]))})
+                    "note": tight_note(" ".join(r["why"])), "why": hand_why.get(norm(r["player"]))})
     games_out = list(gm.values())
-    outs_pub = [{"player": o["player"], "team": o["team"], "note": o["note"]} for o in out_list]
+    outs_pub = [{"player": o["player"], "team": o["team"], "note": tight_note(o["note"])} for o in out_list]
     hist = {norm(r["player"]): {"player": r["player"], "team": r["team"], "base_min": r["base"], "min": round(r["min"], 1),
                                 "dk": round(r["dk"], 1), "slr": round(r["slr"], 3) if r.get("slr") else None, "salary": r.get("salary")} for r in rows}
 
