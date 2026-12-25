@@ -904,7 +904,10 @@ def main():
         without = []
         for k in range(len(big), 0, -1):  # all of them out together, else the biggest ones
             bk = [norm(o["player"]) for o in big[:k]]
-            without = [d for d, m in played.items() if all(m.get(b, 0) <= 0 for b in bk)]
+            # 12/25: only dates after each of them was on this team (Gobert was pulled toward
+            # games from before Hyland and Beringer were Timberwolves).
+            firsts = [min([d for d, m in played.items() if m.get(b, 0) > 0] or ["9999"]) for b in bk]
+            without = [d for d, m in played.items() if all(m.get(b, 0) <= 0 for b in bk) and d > max(firsts)]
             if without:
                 big = big[:k]
                 break
@@ -918,6 +921,10 @@ def main():
             if not wo:
                 continue
             target = sum(wo) / len(wo)
+            # 12/25: weight by HIS games without them, not the team's (Gobert: 1 game of 18 min
+            # got 60% weight because the team had 7 such games; he went 37.9 -> 26.0). Tested on
+            # 1,059 past player-games: minutes miss 5.67 -> 5.64.
+            w = min(0.6, len(wo) / (len(wo) + 3.0))
             r["min"] = max(0.0, r["min"] * (1 - w) + target * w)
             r["split"] = (round(target, 1), len(wo), [o["player"] for o in big])
         split_done.update(norm(o["player"]) for o in big)

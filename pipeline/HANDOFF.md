@@ -78,3 +78,12 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - 12/24: a season debut (no games this season) is projected from data/proj_adjust.json "rates" (last season per game with "mpg") plus "min"; source in "rates_src". First use: Donte DiVincenzo 12/25, 18 minutes (our estimate, no limit announced), 2025-26 rates from StatMuse.
 - 12/24: added Christmas-only runs (every 15 min 9:00-11:55 AM ET on 12/25) to projections.yml for the noon lock. Remove them after 12/25.
 - 12/24: proj_adjust "in": true clears a leftover out tag for a player reported available before his team files (Caruso 12/25, with "min").
+
+## Who benefits (rebuilt 12/25, scripts/brief.py gains())
+- One rule for Quick Hits, Injuries and What Changed. Tested on every fresh out this season (4,202 teammate-nights).
+- OUT: teammate projected 3+ DK above his last 5 AND tied to the out player (gained in 3+ real games without him, or 0.05+ DK/min more with him off the court, play-by-play, garbage time removed). 65-66% of picks beat their normal game, about +4 DK.
+- QUESTIONABLE ("if he sits"): 3+ real games without him and +3 DK vs last 5; with no such games, only for a 35+ DK star via on/off. Otherwise a stated reason, never a guess.
+- Out 3+ straight games or under 15 min a game: no list, stated reason. Coverage fails on any blank without a reason.
+- "Undervalued": projected value (DK per $1K, with the gain) in the top 15% of the slate.
+- Tested and rejected: season-long with/without comparisons (noise), adding the boost on top of projections (already in them), who-subs-in counts.
+- projections.py 2b: weight by the player's own games without them, and only dates after each out player joined the team (Gobert 12/25).

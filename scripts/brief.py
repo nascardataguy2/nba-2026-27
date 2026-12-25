@@ -325,7 +325,7 @@ def main():
                         "starts": sum(1 for x in wo if x.get("start")), "starts_with": sum(1 for x in l5 if x.get("start")), "nwith": len(l5),
                         "min": r1(p["min"]), "dk": r1(p["dk"]), "salary": p.get("salary"), "newstart": new_starter(team, p)})
         out.sort(key=lambda b: -b["gdk"])
-        return [b for b in out if b["gdk"] >= 3][:top], len(without), names
+        return ([b for b in out if b["gdk"] >= 3] if top < 99 else out)[:top], len(without), names
 
     subs_all = load_json(os.path.join(D, "subs.json"), {}).get("subs", [])
 
@@ -345,6 +345,151 @@ def main():
                 out.append({"player": p["player"], "subs": cnt[k], "of": tot, "min": r1(p["min"]), "dk": r1(p["dk"]), "salary": p.get("salary"), "newstart": new_starter(team, p)})
         out.sort(key=lambda b: -b["subs"])
         return out[:top]
+
+    # ---------------------------------------------------------------------------------------
+    # WHO GAINS (12/25 rebuild, Pearce: "look at all players - what they did without that
+    # player - a fair comp - who will get a boost - who might be undervalued - for every player
+    # that is out, every day"). One rule used everywhere on the site. Tested on every fresh out
+    # this season (4,202 teammate-nights, 457 team-nights, data before each night only):
+    #  * OUT tonight (our projection already gives away his minutes and shots): list teammates
+    #    projected 3+ DK above their last 5 games, and only when the gain is tied to him:
+    #    they did better in real games without him (3+ games), or, with no such games, they
+    #    score more DK a minute with him off the court (play-by-play, garbage time removed).
+    #    Picks beat their normal game 65% of the time, +4.3 DK on average (Oct-Nov 65%/+4.5,
+    #    Dec 66%/+4.0). Season-long "with vs without" comparisons were noise (48%, +0.0 DK).
+    #  * QUESTIONABLE (projection assumes he plays): "if he sits" from real games without him
+    #    (3+ games, +3 DK vs last 5: 65%, +3.5 DK); with no such games, only for a star (35+ DK
+    #    a game) from on/off-court rates (58%, +3.3 DK). For anyone else nothing is listed:
+    #    the numbers could not name a gainer better than chance (54%), so no guessing.
+    #  * Out his team's last 3+ games: already in teammates' recent numbers, nothing listed.
+    #  * Tested and rejected: adding these boosts on top of our projections (no gain in
+    #    accuracy: the projections already carry them), and who-subs-in counts (no gain).
+    # ---------------------------------------------------------------------------------------
+    tl_by_team = {}
+    for fn in sorted(glob.glob(os.path.join(D, "games", "20*.json"))):
+        if fn.endswith(".enc") or os.path.basename(fn)[:10] >= day:
+            continue
+        for gm in load_json(fn, []):
+            for side in (gm["away"], gm["home"]):
+                ps = {norm(p["player"]): (p["stints"], p.get("ev", [])) for p in gm["players"] if p["team"] == side}
+                if ps:
+                    tl_by_team.setdefault(side, []).append((ps, [tuple(x) for x in gm.get("garbage", [])]))
+
+    def _cut(iv, gb):
+        out_ = []
+        for a, b, *_ in iv:
+            cur_ = [(a, b)]
+            for g0, g1 in gb:
+                nx = []
+                for x0, x1 in cur_:
+                    if x1 <= g0 or x0 >= g1:
+                        nx.append((x0, x1))
+                    else:
+                        if x0 < g0:
+                            nx.append((x0, g0))
+                        if x1 > g1:
+                            nx.append((g1, x1))
+                cur_ = nx
+            out_ += cur_
+        return out_
+
+    def onoff(team, names, who):
+        """This player's DK a minute with these players on the court and off it (they missed the
+        game = off), this season before tonight, garbage time removed. None under 10 min each."""
+        keys = [norm(x) for x in names]
+        k = norm(who)
+        on_s = on_dk = off_s = off_dk = 0.0
+        for ps, gb in tl_by_team.get(team, []):
+            if k not in ps:
+                continue
+            st_, ev_ = ps[k]
+            mine = _cut(st_, gb)
+            iv = sorted(s for kk in keys if kk in ps for s in _cut(ps[kk][0], []))
+            them = []
+            for a, b in iv:
+                if them and a <= them[-1][1]:
+                    them[-1] = (them[-1][0], max(them[-1][1], b))
+                else:
+                    them.append((a, b))
+            tot = sum(b - a for a, b in mine)
+            on = sum(max(0, min(a1, b1) - max(a0, b0)) for a0, a1 in mine for b0, b1 in them)
+            evs = [(tm, v) for tm, v in ev_ if not any(g0 <= tm < g1 for g0, g1 in gb)]
+            don = sum(v for tm, v in evs if any(a <= tm < b for a, b in them))
+            on_s += on; on_dk += don; off_s += tot - on; off_dk += sum(v for tm, v in evs) - don
+        if on_s < 600 or off_s < 600:
+            return None
+        return {"on": on_dk / (on_s / 60), "off": off_dk / (off_s / 60), "off_min": off_s / 60}
+
+    proj_vals = sorted(p["dk"] / p["salary"] * 1000 for p in players if p.get("salary") and p["min"] >= 10)
+    val_cut = proj_vals[int(len(proj_vals) * 0.85)] if proj_vals else 99
+
+    def gains(team, names, status, top=3):
+        """Who gains tonight with these players out (status Out/Doubtful) or if they sit
+        (Questionable). Returns (list, reason when the list is empty)."""
+        names = [nm for nm in names if out_streak(team, nm) < 3]
+        if not names:
+            return [], "already out"
+        keys = {norm(x) for x in names}
+        them = len(names) > 1
+        who = "them" if them else "him"
+        star = max(sum(x["dk"] for x in [y for y in games_of(team, nm) if y["min"] > 0][-5:]) /
+                   max(1, len([y for y in games_of(team, nm) if y["min"] > 0][-5:])) for nm in names) >= 35
+        hist = {b["player"]: b for b in split_gain(team, names, top=99)[0]}
+        n_missed = max(len({x["date"] for (tt, _), gs in box.items() if tt == team for x in gs} -
+                           {x["date"] for x in games_of(team, nm) if x["min"] > 0}) for nm in names)
+        out_ = []
+        for p in players:
+            if p["team"] != team or p["min"] <= 0 or p.get("q") or norm(p["player"]) in keys:
+                continue
+            g5 = [x for x in games_of(team, p["player"]) if x["min"] > 0][-5:]
+            if len(g5) < 3:
+                continue
+            dk5, m5 = sum(x["dk"] for x in g5) / len(g5), sum(x["min"] for x in g5) / len(g5)
+            h = hist.get(p["player"])
+            wo_gain = h["dkw"] - dk5 if h else None
+            oo = onoff(team, names, p["player"]) if not h else None
+            oo_gain = (oo["off"] - oo["on"]) * oo["off_min"] / (oo["off_min"] + 150) * p["min"] if oo else None
+            if h:
+                tie = "Without %s (%d game%s): %s DK in %d min." % (who, h["n"], "" if h["n"] == 1 else "s", r1(h["dkw"]), int(round(h["wmin"])))
+            elif oo:
+                tie = "With %s off the court: %s DK a min, %s with %s on." % (who, "%.2f" % oo["off"], "%.2f" % oo["on"], who)
+            else:
+                tie = ""
+            if status in ("Out", "Doubtful"):
+                up = p["dk"] - dk5
+                tied = (wo_gain is not None and wo_gain > 0) or (wo_gain is None and oo is not None and oo["off"] - oo["on"] >= 0.05)  # 0.05: tested, drops noise ties
+                if up < 3 or not tied:
+                    continue
+                score, est = up, p["dk"]
+                much = "+%s DK vs last 5" % r1(up)
+                why = "Proj %s DK in %d min. Last 5: %s DK in %d min. %s" % (r1(p["dk"]), int(round(p["min"])), r1(dk5), int(round(m5)), tie)
+            else:
+                if wo_gain is not None and wo_gain >= 3:
+                    score = wo_gain
+                    why = "%s Last 5: %s DK in %d min." % (tie, r1(dk5), int(round(m5)))
+                elif wo_gain is None and star and oo_gain is not None and oo_gain >= 2:
+                    score = oo_gain
+                    why = "%s Proj %d min." % (tie, int(round(p["min"])))
+                else:
+                    continue
+                much = "+%s DK if %s sit%s" % (r1(score), "they" if them else "he", "" if them else "s")
+                est = p["dk"] + score
+            val = est / p["salary"] * 1000 if p.get("salary") else 0
+            under = bool(p.get("salary")) and val >= val_cut
+            if under:
+                why += " Undervalued: %sx value." % ("%.1f" % val)
+            out_.append({"player": p["player"], "salary": p.get("salary"), "much": much, "why": why.strip(),
+                         "score": r1(score), "under": under, "min": r1(p["min"]), "dk": r1(p["dk"])})
+        out_.sort(key=lambda b: -b["score"])
+        if out_:
+            return out_[:top], ""
+        if status in ("Out", "Doubtful"):
+            return [], "No teammate projected 3+ DK above his last 5 because of %s" % who
+        if n_missed >= 3 and any(norm(b) for b in hist):
+            return [], "No teammate gained 3+ DK in games without %s" % who
+        if n_missed >= 3:
+            return [], "No teammate gained 3+ DK in the %d games %s missed" % (n_missed, "they" if them else "he")
+        return [], ("Missed only %d game%s, too few to name anyone" % (n_missed, "" if n_missed == 1 else "s")) if n_missed else "Has not missed a game, so no one is named"
 
     yday = str(datetime.strptime(day, "%Y-%m-%d").date() - timedelta(days=1))
     played_yday = {x["team"] for v in box.values() for x in v if x["date"] == yday}
@@ -466,30 +611,11 @@ def main():
     sits = []
     for t in sorted({o["team"] for o in outs if o["min"] >= 15}):
         tout = [o for o in outs if o["team"] == t and o["min"] >= 15]
-        gain = []
-        for p in players:
-            if p["team"] != t or p["min"] <= 0:
-                continue
-            g = [x for x in games_of(t, p["player"]) if x["min"] > 0][-3:]
-            if len(g) >= 2:
-                ref = sum(x["min"] for x in g) / len(g)
-            else:
-                ref = (base.get(norm(p["player"])) or {}).get("base_min") or p["min"]
-            d = p["min"] - ref
-            # Our projections also name who picks up the minutes ("More minutes with X out").
-            named = str(p.get("note", "")).startswith("More minutes with") and any(o["player"] in p.get("note", "") for o in tout)
-            if named and d < 3:
-                b0 = (base.get(norm(p["player"])) or {}).get("base_min")
-                if b0 and p["min"] - b0 >= 1:
-                    d, ref = p["min"] - b0, b0
-            if d >= 3 or (named and d >= 1):
-                gain.append((d, ref, p))
-        gain.sort(key=lambda x: -x[0])
-        sb, sn, snames = split_gain(t, [o["player"] for o in tout])
-        if not sb:  # no games without them yet: tonight's projections vs. recent games
-            sb = sub_gain(t, [o["player"] for o in tout], top=3)
-            snames = []
-        sb = tidy(t, [o["player"] for o in tout], add_notes(t, [o["player"] for o in tout], sb))
+        tout = [o for o in tout if out_streak(t, o["player"]) < 3]  # long-term outs are old news
+        if not tout:
+            continue
+        sb, _ = gains(t, [o["player"] for o in tout], "Out")
+        snames = []
         if not sb:
             continue
         sits.append({"team": t, "outs": [{"player": o["player"], "min": o["min"], "note": o["note"], "new": norm(o["player"]) in new_today} for o in tout],
@@ -546,28 +672,22 @@ def main():
             continue
         m = recent_min(t, name)
         ben, est = [], False
+        # 12/25: same floor as the test (15+ min a game over his last 5): a 12-minute player's
+        # absence could not be tied to anyone (DeRozan's 12 min "going" to Jokic read as noise).
+        g5_ = [x for x in games_of(t, name) if x["min"] > 0][-5:]
+        m5_ = sum(x["min"] for x in g5_) / len(g5_) if g5_ else 0
+        none_why = "" if m5_ >= 15 else "Plays %d min a game, too few to name who gains" % int(round(m5_))
         if out_streak(t, name) >= 3:
             pass  # already out 3+ games: his absence is in his teammates' recent numbers
-        elif status in ("Out", "Doubtful") and m >= 12:
-            ben = tidy(t, [name], add_notes(t, [name], split_gain(t, [name])[0] or sub_gain(t, [name])))
-            if not ben:
-                ben = proj_gain(t, name, status, m)
-        elif status == "Questionable" and m >= 10:
-            # If he sits: what his teammates actually did in this season's games he missed,
-            # at every position. With no such games, his minutes go to the whole rotation
-            # by their minutes, again at every position. Either way it is labeled an estimate.
-            rot = [p for p in players if p["team"] == t and norm(p["player"]) != norm(name) and p["min"] >= 10 and not p.get("q")]
-            sg = split_gain(t, [name])[0]
-            ben = tidy(t, [name], add_notes(t, [name], sg or sub_gain(t, [name])), if_sits=None if sg else m)
-            if not ben:
-                ben = proj_gain(t, name, status, m)
-            est = not sg and bool(ben)
+        elif status in ("Out", "Doubtful", "Questionable") and m5_ >= 15:
+            ben, none_why = gains(t, [name], status)
+            est = status == "Questionable" and bool(ben)
         c = intraday.get(name)
         lg = last_game(name)
         sal = (byname.get(norm(name)) or {}).get("salary") or doc.get("salaries", {}).get("%s|%s" % (norm(name), t))
         inj.append({"last": lg, "game": gtime.get(t, ("", ""))[1], "time": gtime.get(t, ("", ""))[0], "team": t, "player": name,
                     "status": status, "reason": o.get("reason", "") if o.get("reason") not in ("-", None) and "personal" not in o.get("reason", "").lower() else "",
-                    "streak": out_streak(t, name), "missed": len({x["date"] for (tt, _), gs in box.items() if tt == t for x in gs} - {x["date"] for x in games_of(t, name) if x["min"] > 0}),
+                    "streak": out_streak(t, name), "none": none_why, "missed": len({x["date"] for (tt, _), gs in box.items() if tt == t for x in gs} - {x["date"] for x in games_of(t, name) if x["min"] > 0}),
                     "new": isnew, "was": (c["was"] if c else (ps or "")) if isnew else "", "known": known,
                     "changed_at": c["time"] if c else "", "salary": sal, "min": r1(m), "benefits": ben, "estimate": est})
     inj.sort(key=lambda r: (not r["new"], r["time"], order.get(r["status"], 9), -r["min"]))
@@ -599,11 +719,12 @@ def main():
         if r["status"] != c["status"]:
             continue
         size = avgdk(c["team"], c["player"]) * (0.5 if c["status"] == "Questionable" else 1)
-        names = [{"player": b["player"], "salary": b.get("salary"), "much": b["much"] + (" if he sits (estimate)" if r.get("estimate") else "")} for b in r["benefits"][:2]]
+        names = [{"player": b["player"], "salary": b.get("salary"), "much": b["much"]} for b in r["benefits"][:2]]
         if not names and size < 20:
             continue
         items.append({"key": c["player"], "team": c["team"], "head": c["player"] + " " + c["status"].upper(),
-                      "st": c["status"], "act": ("Play" if c["status"] != "Questionable" else "If he sits, play") if names else "", "names": names, "time": c["time"], "size": r1(size)})
+                      "st": c["status"], "act": ("Play" if c["status"] != "Questionable" else "If he sits, play") if names else "", "names": names,
+                      "none": "" if names else (r.get("none") or ""), "time": c["time"], "size": r1(size)})
     for t, cl in cleared.items():
         nm = sorted([n for n in cl if recent_min(t, n) >= 15], key=lambda n: -avgdk(t, n))
         if not nm:

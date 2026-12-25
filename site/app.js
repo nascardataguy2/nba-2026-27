@@ -188,16 +188,17 @@
           var r = injRows.filter(function(x){ return nkey(x.player) === nkey(c.player); })[0];
           var b = r && r.benefits && r.benefits.length ? r.benefits : null;
           // 12/25: "No fantasy impact" next to a questionable Stephen Curry read as wrong.
-          var nb = r && r.min >= 20 ? 'Check before lock' : 'Little impact';
-          if (!b) return phone ? nb : '<span class="bs-n">' + nb + '</span>';
-          var names = b.map(function(x){ return esc(x.player) + b2bN(x.player, x.team) + ' <span class="bs-n">' + benTxt(x) + '</span>'; }).join(', ');
-          return (phone ? 'Benefits: ' : '') + names + (r.estimate ? ' <span class="bs-n">(estimate)</span>' : '');
+          var nb = r && r.none ? r.none : r && r.streak >= 3 ? 'Out his last ' + r.streak + ' games, already in his teammates\' numbers' : r && r.min >= 20 ? 'Check before lock' : 'Little impact';
+          if (!b) return phone ? esc(nb) : '<span class="bs-n">' + esc(nb) + '</span>';
+          // 12/25: name, salary and the gain only; the full why is on the Injuries page.
+          var names = b.map(function(x){ return esc(x.player) + b2bN(x.player, x.team) + ' <span class="bs-n">' + (x.salary ? money(x.salary) + ' \u00b7 ' : '') + '<b>' + esc(x.much) + '</b>' + (x.under ? ' \u00b7 undervalued' : '') + '</span>'; }).join('<br>');
+          return (phone ? 'Benefits: ' : '') + names;
         };
         var cls2 = function(st){ return /Out/.test(st) ? 'out' : /Doubtful/.test(st) ? 'dbt' : /Questionable/.test(st) ? 'q' : 'ok'; };
         // Biggest changes first, one action line each; the rest and the full list sit behind "Show more".
         var chItem = function(i){
           var c = /Out/.test(i.st) ? 'out' : /Doubtful/.test(i.st) ? 'dbt' : /Questionable/.test(i.st) ? 'q' : 'ok';
-          var line = i.names.length ? '<b>' + esc(i.act) + ':</b> ' + i.names.map(function(n){ return esc(n.player) + b2bN(n.player, n.team) + (n.salary ? ' ' + money(n.salary) : '') + ' <span class="bs-n">' + esc(n.much) + '</span>'; }).join(' \u00b7 ') : '';
+          var line = i.names.length ? '<b>' + esc(i.act) + ':</b> ' + i.names.map(function(n){ return esc(n.player) + b2bN(n.player, n.team) + (n.salary ? ' ' + money(n.salary) : '') + ' <span class="bs-n">' + esc(n.much) + '</span>'; }).join(' \u00b7 ') : (i.none ? '<span class="bs-n">' + esc(i.none) + '</span>' : '');
           return '<div class="chx"><div class="chx-h">' + tm(i.team) + b2bTag(i.team) + ' <span class="bc-st ' + c + '">' + esc(i.head) + '</span> <span class="bs-n">' + esc(i.time) + '</span></div>' + (line ? '<div class="chx-l">' + line + '</div>' : '') + '</div>';
         };
         var CX = B.chg || [], TOPN = 4;
@@ -502,14 +503,14 @@
         var sub = b.why ? esc(wy) : benCore(b);
         return '<div class="ben-it"><div class="ben-top"><span class="who">' + esc(b.player) + b2bN(b.player, b.team) + '</span><span class="nowrap"><b>' + big + '</b></span></div><div class="ben-sub">' + (b.salary ? money(b.salary) + ' \u00b7 ' : '') + sub + '</div></div>';
       }).join('');
-      if (ben && r.estimate) ben = '<div class="bs-n">If he sits (estimate):</div>' + ben;
+      if (ben && r.estimate) ben = '<div class="bs-n">If he sits:</div>' + ben;
       var nw = r.new ? '<span class="nowrap"><span class="bc-new">New</span>' + (r.changed_at ? ' <span class="bs-n">' + esc(r.changed_at) + '</span>' : '') + '</span>' + (r.was ? '<div class="ben-sub">was ' + esc(r.was.toLowerCase()) + '</div>' : '') : (r.known ? '<span class="bs-n">Same as last report</span>' : '<span class="bs-n">\u2013</span>');
       var gm = (r.game || '').split(' at '), opp = gm.length === 2 ? (gm[1] === r.team ? 'vs ' + tm(gm[0]) + b2bTag(gm[0]) : '@ ' + tm(gm[1]) + b2bTag(gm[1])) : '';
       var L = r.last, lg = L ? '<div class="nowrap">' + esc(L.date.slice(5).replace('-', '/').replace(/^0/, '')) + (L.opp ? ' ' + esc(L.ha) + ' ' + esc(L.opp) + ' (' + esc(L.res) + ' ' + esc(L.score) + ')' : '') + '</div><div class="nowrap"><b>' + n1(L.dk) + ' DK</b> in ' + L.min + ' min</div>' : '<span class="bs-n">\u2013</span>';
       return grp + '<tr' + (r.new ? ' class="is-new"' : '') + '><td class="nowrap"><span class="who">' + esc(r.player) + b2bN(r.player, r.team) + '</span>' + (r.salary ? ' <span class="bs-n">' + money(r.salary) + '</span>' : '') + '</td>' +
         '<td data-l="Team">' + tm(r.team) + '</td><td data-l="Opp" class="nowrap">' + opp + '</td><td data-l="Game time" class="nowrap">' + esc(gameTime(r.time)) + '</td>' +
         '<td data-l="Status"><span class="bc-st ' + cls(r.status) + '">' + esc(r.status) + '</span>' + (r.reason ? '<div class="bs-n">' + esc(r.reason) + '</div>' : '') + '</td>' +
-        '<td data-l="New?">' + nw + '</td><td data-l="Last game">' + lg + '</td><td data-l="Who benefits">' + (ben || '<span class="bs-n">' + (r.streak >= 3 && !/Probable|Available/.test(r.status) ? 'Out his last ' + r.streak + ' games, so his teammates\' recent numbers already include it' : /Probable|Available/.test(r.status) ? 'Expected to play' : /Questionable/.test(r.status) ? (r.missed >= 3 ? 'No teammate gained 3+ DK in the ' + r.missed + ' games he missed' : r.missed ? 'Missed only ' + r.missed + ' game' + (r.missed > 1 ? 's' : '') + ', too few to measure' : 'Has not missed a game yet') : 'No teammate is projected to gain much') + '</span>') + '</td></tr>';
+        '<td data-l="New?">' + nw + '</td><td data-l="Last game">' + lg + '</td><td data-l="Who benefits">' + (ben || '<span class="bs-n">' + (r.none && !/Probable|Available/.test(r.status) ? esc(r.none) : r.streak >= 3 && !/Probable|Available/.test(r.status) ? 'Out his last ' + r.streak + ' games, so his teammates\' recent numbers already include it' : /Probable|Available/.test(r.status) ? 'Expected to play' : /Questionable/.test(r.status) ? (r.missed >= 3 ? 'No teammate gained 3+ DK in the ' + r.missed + ' games he missed' : r.missed ? 'Missed only ' + r.missed + ' game' + (r.missed > 1 ? 's' : '') + ', too few to measure' : 'Has not missed a game yet') : 'No teammate is projected to gain much') + '</span>') + '</td></tr>';
     }).join('');
     var tbl = '<div class="tbl-wrap"><table class="inj-tbl"><thead><tr>' + th('player', 'Player') + '<th>Team</th><th>Opp</th><th>Game time</th>' + th('status', 'Status') + th('new', 'New?') + '<th>Last game</th>' + th('ben', 'Who benefits') + '</tr></thead><tbody>' +
       (rows || '<tr><td colspan="8" class="sub">No rotation players on tonight\u2019s report.</td></tr>') + '</tbody></table></div>';

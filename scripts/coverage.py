@@ -105,6 +105,12 @@ for fn in ("projections.json", "brief.json", "why.json", "trend_why.json", "nigh
         if bad in txt:
             problems.append("%s has the text '%s'" % (fn, bad))
 
+# 12/25: every player out or questionable tonight gets either a who-benefits list or a stated
+# reason (already out 3+ games, no teammate tied to him, too few games). Never a blank.
+_br = json.load(open(os.path.join(D, "brief.json"))) if os.path.exists(os.path.join(D, "brief.json")) else {}
+for r in (_br.get("injuries") or {}).get("rows", []) if _br.get("date") == day else []:
+    if r.get("status") in ("Out", "Doubtful", "Questionable") and not r.get("benefits") and not r.get("none") and (r.get("streak") or 0) < 3:
+        problems.append("%s (%s, %s): who-benefits is blank with no reason" % (r["player"], r["team"], r["status"]))
 res = {"date": day, "dk_players": len(doc.get("salaries", {})), "missing": missing, "injury_problems": problems}
 with open(os.path.join(D, "coverage.json"), "w") as fh:
     json.dump(res, fh, indent=1)
