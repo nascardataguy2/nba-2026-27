@@ -22,6 +22,14 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from projections import load_json, D, norm  # noqa: E402
 
+
+def tight(t):
+    """12/25 (Pearce: brief and succinct): short words in site lines."""
+    t = re.sub(r"\bminutes\b", "min", t)
+    t = re.sub(r"\bDK points\b", "DK", t)
+    t = re.sub(r"\babout (\d)", r"~\1", t)
+    return t
+
 ET = ZoneInfo("America/New_York")
 
 
@@ -113,12 +121,12 @@ def main():
                 elif b["wmin"] - b["recent"] >= 3:
                     why = "%d min without %s, %d with %s" % (int(round(b["wmin"])), who, int(round(b["recent"])), who)
                 else:
-                    why = "same minutes (%d), more production without %s" % (int(round(b["wmin"])), who)
+                    why = "same min (%d), more DK without %s" % (int(round(b["wmin"])), who)
             elif b.get("subs") is not None:
                 share = b["subs"] / max(b["of"], 1)
                 if share < 0.15:
                     continue
-                why = "subs in for %s %d of %d times" % ("them" if them else "him", b["subs"], b["of"])
+                why = "subs in %d of %d" % (b["subs"], b["of"])
                 if if_sits and p["min"] > 0:
                     # Questionable and he has never missed a game: no real "without him" number
                     # exists. Estimate = his minutes x this player's share of the subs for him x
@@ -149,7 +157,8 @@ def main():
             if why is None:
                 continue
             if much == "+%s DK" % r1(pd if pd is not None else 0):
-                why = why[0].upper() + why[1:] + ". We project %s DK, up from %s a game over his last 3" % (r1(p["dk"]), r1(p["dk"] - pd))
+                why = why[0].upper() + why[1:] + ". Proj %s DK, up from %s (last 3)" % (r1(p["dk"]), r1(p["dk"] - pd))
+            why = tight(why)
             out.append({"player": p["player"], "salary": p.get("salary"), "why": why, "much": much, "score": score,
                         "min": r1(p["min"]), "dk": r1(p["dk"])})
         out.sort(key=lambda b: -b["score"])
@@ -194,9 +203,9 @@ def main():
                     continue  # he missed those games too, so nothing changes with him out (12/25)
                 base = p["dk"] - ud
                 # 12/25: one plain sentence a first-time reader understands.
-                why = "We project %s DK in %d minutes, up from %s a game over his last 3" % (r1(p["dk"]), int(round(p["min"])), r1(base)) if ud >= 1 \
-                    else "We project %d minutes, up from %d" % (int(round(p["min"])), int(round(p["min"] - um)))
-                much = "+%s DK" % r1(ud) if ud >= 1 else "more minutes"
+                why = "Proj %s DK in %d min, up from %s (last 3)" % (r1(p["dk"]), int(round(p["min"])), r1(base)) if ud >= 1 \
+                    else "Proj %d min, up from %d" % (int(round(p["min"])), int(round(p["min"] - um)))
+                much = "+%s DK" % r1(ud) if ud >= 1 else "more min"
                 out.append({"player": p["player"], "salary": p.get("salary"), "why": why, "much": much,
                             "score": (1 if bpos(team, p["player"]) == mypos else 0, ud), "min": r1(p["min"]), "dk": r1(p["dk"])})
             out.sort(key=lambda b: b["score"], reverse=True)
