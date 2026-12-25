@@ -579,9 +579,9 @@ def main():
             for b in tidy(t, [n], split_gain(t, [n])[0]):
                 if b["player"] not in nm and (b["player"] not in lose or b["score"] > lose[b["player"]]["score"]):
                     lose[b["player"]] = dict(b, without=n)
-        names = [{"player": b["player"], "salary": b.get("salary"), "much": "+%s DK without %s" % (r1(b["score"]), b["without"].split(" ")[-1])}
+        names = [{"player": b["player"], "salary": b.get("salary"), "much": "+%s DK without %s" % (r1(b["score"]), b["without"])}
                  for b in sorted(lose.values(), key=lambda b: -b["score"])[:2]]
-        head = (", ".join(n.split(" ")[-1] for n in nm[:3]) + (" +%d more" % (len(nm) - 3) if len(nm) > 3 else "")) + " CLEARED"
+        head = (", ".join(nm[:3]) + (" +%d more" % (len(nm) - 3) if len(nm) > 3 else "")) + " CLEARED"
         items.append({"key": t, "team": t, "head": head, "st": "Probable", "act": "Less value" if names else "",
                       "names": names, "time": max(c["time"] for c in cl.values()), "size": r1(size)})
     items.sort(key=lambda i: -i["size"])
@@ -734,8 +734,10 @@ def main():
             b["avg"] = savg(b["player"])
 
     out = {"date": day, "updated": doc.get("updated"), "games": len(games), "pending": pending,
-           "first_report": st.get("first"), "cards": cards, "changed": changed, "chg": items, "sits": sits[:6],
-           "hot": hot[:5], "minutes": mins[:5], "chalk": [fp(p) for p in chalk], "leverage": [fp(p) for p in lev],
+           # 12/25: never later than the earliest change it lists ("since the first report at
+           # 3:47 AM" sat above changes timed 2:23 AM).
+           "first_report": min([st.get("first")] + [c["time"] for c in st["log"]], key=lambda t: datetime.strptime(t, "%I:%M %p")) if st.get("first") else st.get("first"), "cards": cards, "changed": changed, "chg": items, "sits": sits[:6],
+           "hot": hot[:5], "minutes": [m for m in mins if m["player"] not in {h["player"] for h in hot[:5]}][:5],  # 12/25: no player twice "chalk": [fp(p) for p in chalk], "leverage": [fp(p) for p in lev],
            "last": last, "injuries": injuries}
     json.dump(out, open(os.path.join(D, "brief.json"), "w"), indent=1, ensure_ascii=False)
     print("brief:", day, len(cards), "games,", len(sits), "if-he-sits,", len(changed), "changes,", len(hot), "hot/cold,", len(mins), "minutes")

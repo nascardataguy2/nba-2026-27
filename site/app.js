@@ -187,7 +187,9 @@
           if (/Probable|Available/.test(c.status)) return phone ? '' : '<span class="bs-n">Expected to play</span>';
           var r = injRows.filter(function(x){ return nkey(x.player) === nkey(c.player); })[0];
           var b = r && r.benefits && r.benefits.length ? r.benefits : null;
-          if (!b) return phone ? 'No fantasy impact' : '<span class="bs-n">No fantasy impact</span>';
+          // 12/25: "No fantasy impact" next to a questionable Stephen Curry read as wrong.
+          var nb = r && r.min >= 20 ? 'Check before lock' : 'Little impact';
+          if (!b) return phone ? nb : '<span class="bs-n">' + nb + '</span>';
           var names = b.map(function(x){ return esc(x.player) + b2bN(x.player, x.team) + ' <span class="bs-n">' + benTxt(x) + '</span>'; }).join(', ');
           return (phone ? 'Benefits: ' : '') + names + (r.estimate ? ' <span class="bs-n">(estimate)</span>' : '');
         };
