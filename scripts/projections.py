@@ -396,6 +396,154 @@ def season_usage(day):
     return {k: round(100.0 * a[0] / a[1], 1) for k, a in acc.items() if a[1] > 0}
 
 
+def inout_adjust(rows, out_list, day):
+    """IN/OUT SYSTEM (12/25 rebuild). Last step on minutes, after every other adjustment.
+    Each player's minutes move 25% toward a fair number: his own last 5 games WITH tonight's
+    fresh outs (a rotation player, 15+ min, out 2 games or fewer), plus what he really gained
+    without them: his own games without them (shrunk by his game count) or, with fewer than 3
+    such games, his share of court time with them off the floor (play-by-play, garbage time
+    removed). Long-term outs are already in everyone's last 5. Team minutes stay the same; DK
+    points follow the minutes at the same rate. Tested on every lock-time projection this
+    season (Dec, held out): minutes miss 6.33 -> 6.24 and DK miss 8.76 -> 8.65 on teams with a
+    fresh out; on every team, DK miss 8.47 -> 8.40. Rate changes from on/off did not help."""
+    bdir = os.path.join(HIST, "box")
+    box = {}
+    for fn in sorted(os.listdir(bdir)) if os.path.isdir(bdir) else []:
+        if fn[:10] < day:
+            for x in load_json(os.path.join(bdir, fn), []):
+                if x["min"] > 0:
+                    box.setdefault(x["team"], {}).setdefault(x["date"], {})[norm(x["player"])] = x
+    gdir = os.path.join(D, "games")
+    tl = {}
+    for fn in sorted(os.listdir(gdir)) if os.path.isdir(gdir) else []:
+        if not (fn.startswith("20") and fn.endswith(".json")) or fn[:10] >= day:
+            continue
+        for g in load_json(os.path.join(gdir, fn), []):
+            gb = [tuple(x) for x in g.get("garbage", [])]
+            for side in (g["away"], g["home"]):
+                ps = {norm(p["player"]): [(s[0], s[1]) for s in p["stints"]] for p in g["players"] if p["team"] == side}
+                if ps:
+                    tl[(side, fn[:10])] = (ps, gb)
+
+    def cut(iv, gb):
+        out = []
+        for a, b in iv:
+            cur = [(a, b)]
+            for g0, g1 in gb:
+                nx = []
+                for x0, x1 in cur:
+                    if x1 <= g0 or x0 >= g1:
+                        nx.append((x0, x1))
+                    else:
+                        if x0 < g0:
+                            nx.append((x0, g0))
+                        if x1 > g1:
+                            nx.append((g1, x1))
+                cur = nx
+            out += cur
+        return out
+
+    def ovl(A, B):
+        return sum(max(0, min(a1, b1) - max(a0, b0)) for a0, a1 in A for b0, b1 in B)
+
+    by_team = {}
+    for r in rows:
+        if r["min"] > 0 and not r.get("fixed"):
+            by_team.setdefault(r["team"], []).append(r)
+    for team, tr in by_team.items():
+        dd = box.get(team, {})
+        order = sorted(dd)
+        if len(order) < 6:
+            continue
+        outs = []
+        for o in out_list:
+            if o["team"] != team:
+                continue
+            k = norm(o["player"])
+            g = [dd[d][k] for d in order if k in dd[d]][-5:]
+            if len(g) < 3 or sum(x["min"] for x in g) / len(g) < 15:
+                continue
+            streak = 0
+            for d in reversed(order):
+                if k in dd[d]:
+                    break
+                streak += 1
+            if streak <= 2:
+                outs.append(k)
+        firsts = [min([d for d in order if o in dd[d]] or ["9999"]) for o in outs]
+        wo_d = [d for d in order if outs and all(o not in dd[d] for o in outs) and d > max(firsts)]
+        wo_set = set(wo_d)
+        share_tot = None
+        if outs:
+            on_t = off_t = 0.0
+            for d in order[-25:]:
+                z = tl.get((team, d))
+                if not z:
+                    continue
+                ps, gb = z
+                Ost = sorted(s for o in outs if o in ps for s in cut(ps[o], gb))
+                u = []
+                for a, b in Ost:
+                    if u and a <= u[-1][1]:
+                        u[-1] = (u[-1][0], max(u[-1][1], b))
+                    else:
+                        u.append((a, b))
+                game = cut([(0, 2880)], gb)
+                on = ovl(game, u)
+                on_t += on
+                off_t += sum(b - a for a, b in game) - on
+            share_tot = (on_t, off_t)
+        new = []
+        for r in tr:
+            k = norm(r["player"])
+            g = [d for d in order if k in dd[d]]
+            if not g:
+                new.append(r["min"])
+                continue
+            if outs:
+                w5 = [d for d in g if all(o in dd[d] for o in outs)][-5:] or g[-5:]
+                base = sum(dd[d][k]["min"] for d in w5) / len(w5)
+                wo = [d for d in g if d in wo_set]
+                delta = 0.0
+                if len(wo) >= 3:
+                    delta = (sum(dd[d][k]["min"] for d in wo) / len(wo) - base) * len(wo) / (len(wo) + 6.0)
+                elif share_tot and share_tot[0] > 0 and share_tot[1] > 0:
+                    on_s = off_s = 0.0
+                    for d in order[-25:]:
+                        z = tl.get((team, d))
+                        if not z or k not in z[0]:
+                            continue
+                        ps, gb = z
+                        u = []
+                        for a, b in sorted(s for o in outs if o in ps for s in cut(ps[o], gb)):
+                            if u and a <= u[-1][1]:
+                                u[-1] = (u[-1][0], max(u[-1][1], b))
+                            else:
+                                u.append((a, b))
+                        mine = cut(ps[k], gb)
+                        on = ovl(mine, u)
+                        on_s += on
+                        off_s += sum(b - a for a, b in mine) - on
+                    off_min = off_s / 60.0
+                    delta = (off_s / share_tot[1] - on_s / share_tot[0]) * 48 * off_min / (off_min + 300.0)
+            else:
+                g5 = g[-5:]
+                base = sum(dd[d][k]["min"] for d in g5) / len(g5)
+                delta = 0.0
+            new.append(max(0.0, min(48.0, 0.75 * r["min"] + 0.25 * (base + delta))))
+        tot_old = sum(r["min"] for r in tr)
+        tot_new = sum(new)
+        if tot_new <= 0:
+            continue
+        for r, x in zip(tr, new):
+            x = x * tot_old / tot_new
+            f = x / r["min"]
+            for st in STATS + ("dk", "fga", "fta"):
+                if st in r:
+                    r[st] = r[st] * f
+            r["min"] = x
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
@@ -1193,6 +1341,19 @@ def main():
             for st in STATS + ("dk",):
                 r[st] = r[st] * c
             r["slr"] = r["dk"] / r["min"]
+
+    # 6) The in/out system (see inout_adjust): last word on minutes, then everything else
+    # (Own%, Stars, the optimizer, lineups, who benefits, write-ups) reads these numbers.
+    inout_adjust(rows, out_list, day)
+    for r in rows:
+        if r["min"] > 0:
+            r["slr"] = r["dk"] / r["min"]
+        # A note may only say "near his recent minutes" when the final number is (12/25: Gobert
+        # at 26.0 said "Set near his recent min (38.7 a game)").
+        for i_, t_ in enumerate(r.get("why", [])):
+            m_ = re.match(r"Moved toward his recent minutes \(([\d.]+) a game\)\.", t_)
+            if m_ and abs(r["min"] - float(m_.group(1))) > 4:
+                r["why"][i_] = "His recent games: %s min a game." % m_.group(1)
 
     # Games block.
     gm = {}

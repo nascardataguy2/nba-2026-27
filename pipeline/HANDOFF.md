@@ -87,3 +87,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - "Undervalued": projected value (DK per $1K, with the gain) in the top 15% of the slate.
 - Tested and rejected: season-long with/without comparisons (noise), adding the boost on top of projections (already in them), who-subs-in counts.
 - projections.py 2b: weight by the player's own games without them, and only dates after each out player joined the team (Gobert 12/25).
+- projections.py inout_adjust() (12/25): the in/out system is the last word on minutes. Each player moves 25% toward his fair number (last 5 games WITH tonight's fresh outs + his measured gain without them: own games, shrunk, or on/off court share). Team minutes unchanged; DK follows minutes. Tested on every lock snapshot: Dec DK miss 7.66 -> 7.58, Oct-Nov 8.14 -> 8.13; minutes 5.17 -> 5.08. Everything after it (Own%, Stars, sims, brief, build) reads its output.
