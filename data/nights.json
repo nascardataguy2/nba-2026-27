@@ -17,7 +17,48 @@
  ],
  "nights": {
   "2026-12-25": {
-   "games": [],
+   "games": [
+    {
+     "away": "SAS",
+     "home": "NYK",
+     "as": 93,
+     "hs": 91,
+     "ou": 212.5,
+     "time": "2026-12-25T17:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "BOS",
+     "as": 85,
+     "hs": 131,
+     "ou": 226.5,
+     "time": "2026-12-25T19:30Z"
+    },
+    {
+     "away": "PHI",
+     "home": "LAL",
+     "as": 126,
+     "hs": 104,
+     "ou": 220.5,
+     "time": "2026-12-25T22:00Z"
+    },
+    {
+     "away": "OKC",
+     "home": "MIN",
+     "as": 114,
+     "hs": 107,
+     "ou": 223.5,
+     "time": "2026-12-26T01:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "GSW",
+     "as": 116,
+     "hs": 108,
+     "ou": 235.5,
+     "time": "2026-12-26T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Nikola Jokic",
@@ -1035,7 +1076,7 @@
      "slate": "late",
      "val": 2.82,
      "diff": -15.0,
-     "why": "He played 22 minutes, 10 fewer than we projected."
+     "why": "The game was a 46-point blowout, so he played only 22 minutes (we projected 32)."
     },
     {
      "player": "Jaylen Brown",
@@ -1774,7 +1815,7 @@
      "slate": "late",
      "val": 1.68,
      "diff": -18.9,
-     "why": "He played 20 minutes, 12 fewer than we projected."
+     "why": "The game was a 46-point blowout, so he played only 20 minutes (we projected 32)."
     },
     {
      "player": "Carter Bryant",
@@ -1825,7 +1866,7 @@
     {
      "player": "Tacko Fall",
      "team": "PHI",
-     "opp": "",
+     "opp": "LAL",
      "pos": "C",
      "start": false,
      "min": 4.0,
@@ -1848,7 +1889,7 @@
     {
      "player": "Bryce Hopkins",
      "team": "DEN",
-     "opp": "",
+     "opp": "GSW",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -1936,12 +1977,12 @@
      "slate": "late",
      "val": 2.26,
      "diff": -10.6,
-     "why": "He played 18 minutes, 9 fewer than we projected."
+     "why": "The game was a 46-point blowout, so he played only 18 minutes (we projected 27)."
     },
     {
      "player": "Bronny James",
      "team": "LAL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 6.0,
@@ -2029,7 +2070,8 @@
      "own": null,
      "slate": "late",
      "val": 1.82,
-     "diff": -14.3
+     "diff": -14.3,
+     "why": "The game was a 46-point blowout, so he played only 19 minutes (we projected 25)."
     },
     {
      "player": "Nikola Jovic",
@@ -2311,7 +2353,7 @@
     {
      "player": "Cameron Carr",
      "team": "LAL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 5.0,
@@ -2520,7 +2562,7 @@
     {
      "player": "Labaron Philon Jr.",
      "team": "PHI",
-     "opp": "",
+     "opp": "LAL",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -2543,7 +2585,7 @@
     {
      "player": "Jaden Hardy",
      "team": "LAL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 6.0,
@@ -2612,7 +2654,7 @@
     {
      "player": "Justin Edwards",
      "team": "PHI",
-     "opp": "",
+     "opp": "LAL",
      "pos": "F",
      "start": false,
      "min": 4.0,
