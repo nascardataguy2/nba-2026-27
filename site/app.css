@@ -497,7 +497,7 @@ footer .wrap{padding-top:14px;padding-bottom:24px}
 .nowrap{white-space:nowrap}
 
 .inj-tbl .ben-it + .ben-it{margin-top:6px}
-.inj-tbl .ben-top{display:block}
+.inj-tbl .ben-top{display:block;white-space:nowrap}
 .inj-tbl .ben-top .nowrap{display:block;white-space:normal}
 .inj-tbl .ben-sub{font-size:.85em;color:var(--muted,#6b7280);line-height:1.3}
 .inj-tbl td{vertical-align:top}
@@ -574,7 +574,7 @@ footer .wrap{padding-top:14px;padding-bottom:24px}
 #r4p-ogames .gm-pick.off .gm-time{text-decoration:none;font-weight:700}
 #r4p-ogames .games{margin-bottom:4px}
 /* Back-to-back icons (purple 1 = first night, navy 2 = second night) */
-img.b2b{height:16px;width:auto;vertical-align:-3px;margin:0 3px 0 5px;display:inline-block}
+img.b2b{height:16px;width:auto;max-width:none;vertical-align:-3px;margin:0 3px 0 5px;display:inline-block}
 .gm-t img.b2b{height:15px;margin:0 2px 0 3px}
 .nr-t{display:inline-flex;align-items:center;white-space:nowrap}
 .nr-t img.b2b{height:13px;margin:0 0 0 4px}
