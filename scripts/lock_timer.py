@@ -1,7 +1,7 @@
 """Run projections on time all day, without Claude.
 
-Morning runs (5:30, 6:30, 7:30 AM ET so shorts.txt is ready for the 8:30
-video), daytime backups (8:40 AM, 12:40, 4:40 PM) and lock-time updates
+Overnight and morning runs (every hour from 2:30 to 7:30 AM ET, so shorts.txt is
+ready for the 8:30 video), daytime runs (every hour from 8:40 AM to 4:40 PM) and lock-time updates
 (2 minutes after every 15-minute NBA injury report from 5:02 PM ET until the
 last game tips, plus 5 minutes before each lock, from today's ESPN schedule). It sleeps until each
 time and dispatches projections.yml. After a run, if today's projections
@@ -50,7 +50,9 @@ def lock_times(day):
     return sorted(out)
 
 
-DAY_TIMES = [(5, 30), (6, 30), (7, 30), (8, 40), (12, 40), (16, 40)]
+# 12/27: hourly from 2:30 AM to 4:40 PM ET, so Claude no longer starts an update every hour.
+# (It used to be 5:30, 6:30, 7:30, 8:40 AM, 12:40 and 4:40 PM only.)
+DAY_TIMES = [(h, 30) for h in range(2, 8)] + [(h, 40) for h in range(8, 17)]
 
 
 def update_times(locks, now, day_times=True):
@@ -176,7 +178,8 @@ def main():
         if wait > 0:
             time.sleep(wait)
         print(f"{datetime.now(ET):%-I:%M:%S %p} update for {t:%-I:%M %p}")
-        err = run_update()
+        # Before 5 AM the day's Own% values are usually not out yet, so don't wait on them.
+        err = run_update(retry_own=t.hour >= 5)
         if err and err.startswith("SLOW "):
             print(f"  run {err[5:]} still waiting after 15 minutes; will check it at the end")
             slow.append((t, err[5:]))
