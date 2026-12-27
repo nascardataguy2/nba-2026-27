@@ -17,7 +17,72 @@
  ],
  "nights": {
   "2026-12-26": {
-   "games": [],
+   "games": [
+    {
+     "away": "POR",
+     "home": "WAS",
+     "as": 113,
+     "hs": 123,
+     "ou": 223.5,
+     "time": "2026-12-26T18:00Z"
+    },
+    {
+     "away": "CHA",
+     "home": "ATL",
+     "as": 111,
+     "hs": 107,
+     "ou": 215.5,
+     "time": "2026-12-26T20:30Z"
+    },
+    {
+     "away": "IND",
+     "home": "UTA",
+     "as": 118,
+     "hs": 114,
+     "ou": 232.5,
+     "time": "2026-12-26T22:00Z"
+    },
+    {
+     "away": "NOP",
+     "home": "BKN",
+     "as": 110,
+     "hs": 113,
+     "ou": 225.5,
+     "time": "2026-12-26T23:00Z"
+    },
+    {
+     "away": "TOR",
+     "home": "ORL",
+     "as": 84,
+     "hs": 94,
+     "ou": 215.5,
+     "time": "2026-12-27T00:00Z"
+    },
+    {
+     "away": "DET",
+     "home": "CHI",
+     "as": 115,
+     "hs": 106,
+     "ou": 226.5,
+     "time": "2026-12-27T01:00Z"
+    },
+    {
+     "away": "PHX",
+     "home": "DAL",
+     "as": 109,
+     "hs": 117,
+     "ou": 222.5,
+     "time": "2026-12-27T01:00Z"
+    },
+    {
+     "away": "MEM",
+     "home": "LAC",
+     "as": 122,
+     "hs": 100,
+     "ou": 221.5,
+     "time": "2026-12-27T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -1061,6 +1126,29 @@
      "diff": 3.8
     },
     {
+     "player": "Taylor Hendricks",
+     "team": "MEM",
+     "opp": "LAC",
+     "pos": "SF/PF",
+     "start": false,
+     "min": 19.0,
+     "dk": 29.5,
+     "pts": 23.0,
+     "reb": 4.0,
+     "ast": 1.0,
+     "stl": 0.0,
+     "blk": 0.0,
+     "to": 0.0,
+     "tpm": 0.0,
+     "sal": 3500,
+     "proj": 12.9,
+     "pmin": 16.1,
+     "own": null,
+     "slate": "main",
+     "val": 8.43,
+     "diff": 16.6
+    },
+    {
      "player": "Ausar Thompson",
      "team": "DET",
      "opp": "CHI",
@@ -1129,29 +1217,6 @@
      "slate": "late",
      "val": 5.14,
      "diff": 0.2
-    },
-    {
-     "player": "Taylor Hendricks",
-     "team": "MEM",
-     "opp": "LAC",
-     "pos": "SF/PF",
-     "start": false,
-     "min": 19.0,
-     "dk": 28.25,
-     "pts": 23.0,
-     "reb": 3.0,
-     "ast": 1.0,
-     "stl": 0.0,
-     "blk": 0.0,
-     "to": 0.0,
-     "tpm": 0.0,
-     "sal": 3500,
-     "proj": 12.9,
-     "pmin": 16.1,
-     "own": null,
-     "slate": "main",
-     "val": 8.07,
-     "diff": 15.3
     },
     {
      "player": "Scotty Pippen Jr.",
@@ -2030,7 +2095,7 @@
      "slate": "main",
      "val": 2.44,
      "diff": -12.9,
-     "why": "He played 20 minutes, 7 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 20 minutes (we projected 27)."
     },
     {
      "player": "Gradey Dick",
@@ -2081,7 +2146,7 @@
     {
      "player": "Johnny Furphy",
      "team": "IND",
-     "opp": "",
+     "opp": "UTA",
      "pos": "G",
      "start": false,
      "min": 12.0,
@@ -2173,7 +2238,7 @@
     {
      "player": "Jamal Cain",
      "team": "ORL",
-     "opp": "",
+     "opp": "TOR",
      "pos": "F",
      "start": false,
      "min": 11.0,
@@ -2376,7 +2441,7 @@
      "slate": "main",
      "val": 3.06,
      "diff": -13.0,
-     "why": "He played 17 minutes, 13 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 17 minutes (we projected 30)."
     },
     {
      "player": "Scoot Henderson",
@@ -2471,29 +2536,6 @@
      "diff": -5.1
     },
     {
-     "player": "Jaylen Wells",
-     "team": "MEM",
-     "opp": "LAC",
-     "pos": "SF",
-     "start": true,
-     "min": 25.0,
-     "dk": 14.5,
-     "pts": 4.0,
-     "reb": 6.0,
-     "ast": 2.0,
-     "stl": 0.0,
-     "blk": 0.0,
-     "to": 0.0,
-     "tpm": 0.0,
-     "sal": 3900,
-     "proj": 16.0,
-     "pmin": 23.1,
-     "own": null,
-     "slate": "main",
-     "val": 3.72,
-     "diff": -1.5
-    },
-    {
      "player": "Dejounte Murray",
      "team": "PHX",
      "opp": "DAL",
@@ -2584,6 +2626,29 @@
      "slate": "main",
      "val": 3.68,
      "diff": -0.6
+    },
+    {
+     "player": "Jaylen Wells",
+     "team": "MEM",
+     "opp": "LAC",
+     "pos": "SF",
+     "start": true,
+     "min": 25.0,
+     "dk": 13.25,
+     "pts": 4.0,
+     "reb": 5.0,
+     "ast": 2.0,
+     "stl": 0.0,
+     "blk": 0.0,
+     "to": 0.0,
+     "tpm": 0.0,
+     "sal": 3900,
+     "proj": 16.0,
+     "pmin": 23.1,
+     "own": null,
+     "slate": "main",
+     "val": 3.4,
+     "diff": -2.8
     },
     {
      "player": "Grant Nelson",
@@ -2680,7 +2745,7 @@
     {
      "player": "Royce O'Neale",
      "team": "CHA",
-     "opp": "",
+     "opp": "ATL",
      "pos": "F",
      "start": false,
      "min": 14.0,
@@ -2769,7 +2834,7 @@
      "slate": "main",
      "val": 2.45,
      "diff": -10.4,
-     "why": "He played 20 minutes, 9 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 20 minutes (we projected 29)."
     },
     {
      "player": "Egor Demin",
@@ -2866,7 +2931,7 @@
     {
      "player": "Nick Martinelli",
      "team": "LAC",
-     "opp": "",
+     "opp": "MEM",
      "pos": "F",
      "start": false,
      "min": 7.0,
@@ -3213,7 +3278,7 @@
     {
      "player": "Zeke Nnaji",
      "team": "LAC",
-     "opp": "",
+     "opp": "MEM",
      "pos": "F",
      "start": false,
      "min": 7.0,
@@ -3236,7 +3301,7 @@
     {
      "player": "Blake Wesley",
      "team": "IND",
-     "opp": "",
+     "opp": "UTA",
      "pos": "G",
      "start": false,
      "min": 14.0,
@@ -3259,7 +3324,7 @@
     {
      "player": "Malachi Smith",
      "team": "TOR",
-     "opp": "",
+     "opp": "ORL",
      "pos": "G",
      "start": false,
      "min": 11.0,
@@ -3746,7 +3811,7 @@
     {
      "player": "Olivier-Maxence Prosper",
      "team": "MEM",
-     "opp": "",
+     "opp": "LAC",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -3885,7 +3950,7 @@
     {
      "player": "Dorian Finney-Smith",
      "team": "ATL",
-     "opp": "",
+     "opp": "CHA",
      "pos": "F",
      "start": false,
      "min": 8.0,
