@@ -68,6 +68,10 @@ for h in brief.get("hot", []) + brief.get("minutes", []):
 for c in brief.get("changed", []):
     add(c["player"], c["team"], "STATUS CHANGED today: now %s" % c["status"])
 for f in rf:
+    # 12/27: skip a fact whose team is not the player's team tonight (a Cleveland fact tagged WAS).
+    _ptm = {p_["player"]: p_["team"] for p_ in doc["players"]}
+    if f.get("gains") in _ptm and _ptm[f["gains"]] != f.get("team"):
+        continue
     if f.get("date", "") >= day[:8] + "%02d" % max(1, int(day[8:]) - 4) and f.get("team") in {g["away"] for g in doc["games"]} | {g["home"] for g in doc["games"]}:
         add(f["gains"], f["team"], "ROLE: gains with %s out - %s (%s, %s)" % (f["out"], f.get("what", ""), f.get("kind"), f.get("date")))
 out = []

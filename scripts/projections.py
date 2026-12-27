@@ -47,6 +47,8 @@ def tight_note(t):
     R = [(r"Projected from our box scores: his rate over his last (\d+ games?) played and his recent bench minutes\.",
           r"From our box scores: his last \1 and recent bench min."),
          (r"Projected from our box scores: his recent bench minutes\.", "From our box scores: his recent bench min."),
+         (r"Projected from our box scores until today's outside numbers post: his last (\d+ games?) and his team's last 5 games\.",
+          r"From our box scores until today's outside numbers post: his last \1."),
          (r"No minutes in his team's last (\d+) games, so we project none tonight\.", r"No min in his team's last \1 games, so 0 projected."),
          (r"More minutes with (.+?) out: he played ([\d.]+) minutes a game in the (\d+ games?) without (him|them) this season\.",
           r"More min with \1 out: \2 min a game in \3 without \4."),
@@ -777,6 +779,12 @@ def main():
             tdates_all.setdefault(tm_, set()).add(x["date"])
     dk_outs = []
     sat_n = {}
+    # 12/27: a team with no outside baseline rows at all (before the morning lists post) has no
+    # "bench" to fill in: every player came from our box scores, starters too. The half share
+    # below is for real bench players missing from the lists; with no lists, each player gets his
+    # full minutes over his team's last 5 games (DNPs as 0) and the 240 step evens the team out
+    # (12/27 3 AM: Giannis 14.1, Towns 16.2, Brunson 15.7 min).
+    base_teams = {s_["team"] for s_ in sl if not s_.get("dkonly")}
     for (k, team), v in dks.items():
         if team not in slate or team not in gfor or (k, team) in have:
             continue
@@ -839,7 +847,8 @@ def main():
         # Half his minutes over his team's last 5 games (DNPs as 0): tested on 526 real games of
         # DK players missing from both outside lists (12/10-12/22), half cut the average minutes
         # miss from 2.8 to 2.45 (from 8.5 to 6.0 for those averaging 8+); the full average ran high.
-        mins = BENCH_SHARE * sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
+        share = BENCH_SHARE if team in base_teams else 1.0
+        mins = share * sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
         if not played:
             mins = 0.0
         tm = sum(x["min"] for x in played) or 1.0
@@ -885,7 +894,9 @@ def main():
         if s.get("debut"):
             r["why"] = [s["debut"]]
         elif s.get("dkonly"):
-            r["why"] = ["Projected from our box scores: his rate over his last %s played and his recent bench minutes." % ("game" if s["added"] == 1 else "%d games" % s["added"])] if s["min"] > 0 else []
+            r["why"] = (["Projected from our box scores: his rate over his last %s played and his recent bench minutes." % ("game" if s["added"] == 1 else "%d games" % s["added"])]
+                        if s["team"] in base_teams else
+                        ["Projected from our box scores until today's outside numbers post: his last %s and his team's last 5 games." % ("game" if s["added"] == 1 else "%d games" % s["added"])]) if s["min"] > 0 else []
         if s.get("back"):
             r["why"].append("Returning from injury; he last played on %d/%d, so his minutes may be limited." % (int(s["back"][5:7]), int(s["back"][8:10])))
         dk = dks.get((k, s["team"]))
