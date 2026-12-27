@@ -47,6 +47,7 @@ def tight_note(t):
     R = [(r"Projected from our box scores: his rate over his last (\d+ games?) played and his recent bench minutes\.",
           r"From our box scores: his last \1 and recent bench min."),
          (r"Projected from our box scores: his recent bench minutes\.", "From our box scores: his recent bench min."),
+         (r"Kept near his last 5 games: ([\d.]+) min a game\.", r"Kept near his last 5 games (\1 min)."),
          (r"Projected from our box scores until today's outside numbers post: his last (\d+ games?) and his team's last 5 games\.",
           r"From our box scores until today's outside numbers post: his last \1."),
          (r"No minutes in his team's last (\d+) games, so we project none tonight\.", r"No min in his team's last \1 games, so 0 projected."),
@@ -1369,6 +1370,24 @@ def main():
     # 6) The in/out system (see inout_adjust): last word on minutes, then everything else
     # (Own%, Stars, the optimizer, lineups, who benefits, write-ups) reads these numbers.
     inout_adjust(rows, out_list, day)
+    # 12/27: nobody projected for 30+ minutes goes past his last-5-game average plus 2 (LaMelo Ball
+    # 41.5 and Ayo Dosunmu 41.0 after averaging 34-35: subbing in for an out backup read as extra
+    # minutes). Tested on 2,033 lock-time projections of 30+ min: minutes miss 4.04 -> 3.89.
+    for r in rows:
+        if r["min"] < 30 or r.get("fixed"):
+            continue
+        g5 = [x["min"] for x in sorted(bx.get((norm(r["player"]), r["team"]), []), key=lambda x: x["date"]) if x["min"] > 0][-5:]
+        if len(g5) < 5:
+            continue
+        cap = sum(g5) / 5.0 + 2.0
+        if r["min"] > cap:
+            f = cap / r["min"]
+            for st in STATS + ("dk", "fga", "fta"):
+                if st in r:
+                    r[st] = r[st] * f
+            r["min"] = cap
+            r["why"] = [w for w in r.get("why", []) if not w.startswith("More minutes with") and not w.startswith("Moved toward")] + \
+                ["Kept near his last 5 games: %.1f min a game." % (sum(g5) / 5.0)]
     for r in rows:
         if r["min"] > 0:
             r["slr"] = r["dk"] / r["min"]
