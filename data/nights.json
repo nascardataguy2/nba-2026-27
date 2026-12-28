@@ -17,7 +17,104 @@
  ],
  "nights": {
   "2026-12-27": {
-   "games": [],
+   "games": [
+    {
+     "away": "OKC",
+     "home": "HOU",
+     "as": 119,
+     "hs": 102,
+     "ou": 218.5,
+     "time": "2026-12-27T20:30Z"
+    },
+    {
+     "away": "WAS",
+     "home": "CLE",
+     "as": 104,
+     "hs": 123,
+     "ou": 228.5,
+     "time": "2026-12-27T23:00Z"
+    },
+    {
+     "away": "CHA",
+     "home": "MIA",
+     "as": 129,
+     "hs": 123,
+     "ou": 216.5,
+     "time": "2026-12-27T23:00Z"
+    },
+    {
+     "away": "BKN",
+     "home": "NYK",
+     "as": 106,
+     "hs": 115,
+     "ou": 212.5,
+     "time": "2026-12-27T23:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "ORL",
+     "as": 92,
+     "hs": 113,
+     "ou": 222.5,
+     "time": "2026-12-27T23:00Z"
+    },
+    {
+     "away": "UTA",
+     "home": "SAC",
+     "as": 122,
+     "hs": 117,
+     "ou": 234.5,
+     "time": "2026-12-27T23:00Z"
+    },
+    {
+     "away": "POR",
+     "home": "DET",
+     "as": 97,
+     "hs": 104,
+     "ou": 218.5,
+     "time": "2026-12-28T00:00Z"
+    },
+    {
+     "away": "ATL",
+     "home": "SAS",
+     "as": 96,
+     "hs": 132,
+     "ou": 218.5,
+     "time": "2026-12-28T00:00Z"
+    },
+    {
+     "away": "IND",
+     "home": "DEN",
+     "as": 102,
+     "hs": 125,
+     "ou": 231.5,
+     "time": "2026-12-28T01:00Z"
+    },
+    {
+     "away": "MIN",
+     "home": "GSW",
+     "as": 104,
+     "hs": 105,
+     "ou": 229.5,
+     "time": "2026-12-28T01:30Z"
+    },
+    {
+     "away": "PHI",
+     "home": "LAC",
+     "as": 119,
+     "hs": 117,
+     "ou": 219.5,
+     "time": "2026-12-28T02:00Z"
+    },
+    {
+     "away": "MEM",
+     "home": "LAL",
+     "as": 98,
+     "hs": 110,
+     "ou": 223.5,
+     "time": "2026-12-28T02:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Alperen Sengun",
@@ -1044,7 +1141,7 @@
     {
      "player": "Joel Embiid",
      "team": "PHI",
-     "opp": "",
+     "opp": "LAC",
      "pos": "C",
      "start": true,
      "min": 31.0,
@@ -2984,7 +3081,7 @@
     {
      "player": "Isaiah Evans",
      "team": "MIN",
-     "opp": "",
+     "opp": "GSW",
      "pos": "F",
      "start": false,
      "min": 18.0,
@@ -3533,7 +3630,7 @@
      "slate": "late",
      "val": 2.57,
      "diff": -17.5,
-     "why": "He played 25 minutes, 6 fewer than we projected."
+     "why": "The game was a 21-point blowout, so he played only 25 minutes (we projected 32)."
     },
     {
      "player": "Maxime Raynaud",
@@ -3839,7 +3936,7 @@
     {
      "player": "Cody Williams",
      "team": "MIN",
-     "opp": "",
+     "opp": "GSW",
      "pos": "F",
      "start": false,
      "min": 16.0,
@@ -4181,7 +4278,7 @@
      "slate": "late",
      "val": 3.31,
      "diff": -12.9,
-     "why": "He played 10 minutes, 12 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 10 minutes (we projected 22)."
     },
     {
      "player": "Adem Bona",
@@ -4297,7 +4394,7 @@
      "slate": "late",
      "val": 1.81,
      "diff": -17.2,
-     "why": "He played 26 minutes, 9 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 26 minutes (we projected 35)."
     },
     {
      "player": "Kobe Brown",
@@ -4667,7 +4764,7 @@
      "slate": "main",
      "val": 1.27,
      "diff": -25.4,
-     "why": "He played 26 minutes, 9 fewer than we projected."
+     "why": "The game was a 36-point blowout, so he played only 26 minutes (we projected 35)."
     },
     {
      "player": "Grant Nelson",
@@ -4875,7 +4972,7 @@
      "slate": "main",
      "val": 1.79,
      "diff": -17.6,
-     "why": "He played 23 minutes, 10 fewer than we projected."
+     "why": "The game was a 36-point blowout, so he played only 23 minutes (we projected 33)."
     },
     {
      "player": "Ryan Nembhard",
@@ -5410,7 +5507,7 @@
     {
      "player": "Rafael Castro",
      "team": "ATL",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -5452,7 +5549,7 @@
      "slate": "late",
      "val": 0.99,
      "diff": -10.8,
-     "why": "He played 16 minutes, 7 fewer than we projected."
+     "why": "The game was a 21-point blowout, so he played only 16 minutes (we projected 23)."
     },
     {
      "player": "Jayson Kent",
@@ -5780,7 +5877,7 @@
     {
      "player": "Isaiah Crawford",
      "team": "HOU",
-     "opp": "",
+     "opp": "OKC",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -5918,7 +6015,7 @@
     {
      "player": "Jae'Sean Tate",
      "team": "HOU",
-     "opp": "",
+     "opp": "OKC",
      "pos": "F",
      "start": false,
      "min": 1.0,
@@ -5941,7 +6038,7 @@
     {
      "player": "Oscar Tshiebwe",
      "team": "HOU",
-     "opp": "",
+     "opp": "OKC",
      "pos": "C",
      "start": false,
      "min": 1.0,
