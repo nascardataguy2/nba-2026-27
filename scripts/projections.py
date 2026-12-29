@@ -650,10 +650,18 @@ def main():
         bfiles = sorted(x for x in os.listdir(os.path.join(HIST, "box")) if x[:10] < day)
     except Exception:
         bfiles = []
+    lastplay = {}
     for fn in bfiles:
         for x in load_json(os.path.join(HIST, "box", fn), []):
             if x.get("pos"):
                 bpos[norm(x["player"])] = x["pos"]
+            if x.get("min", 0) > 0:
+                lastplay[norm(x["player"])] = fn[:10]
+    # 12/29: a hand-set "out" stops counting once the player has played since it was set
+    # (Embiid's 12/24 "out until 12/29" kept him out after he played 12/27).
+    for k, a in list(amap.items()):
+        if a.get("out") and lastplay.get(k, "") >= a.get("from", "9999"):
+            del amap[k]
     for k, gs in recent.items():
         g = sorted([x for x in gs if x.get("date", "") < day and x.get("min", 0) > 0], key=lambda x: x["date"])[-10:]
         if len(g) >= 5:
