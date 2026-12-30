@@ -17,7 +17,80 @@
  ],
  "nights": {
   "2026-12-29": {
-   "games": [],
+   "games": [
+    {
+     "away": "CHI",
+     "home": "ATL",
+     "as": 111,
+     "hs": 112,
+     "ou": 233.5,
+     "time": "2026-12-30T00:00Z"
+    },
+    {
+     "away": "ORL",
+     "home": "CHA",
+     "as": 79,
+     "hs": 102,
+     "ou": 202.5,
+     "time": "2026-12-30T00:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "IND",
+     "as": 118,
+     "hs": 120,
+     "ou": 221.5,
+     "time": "2026-12-30T00:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "DAL",
+     "as": 99,
+     "hs": 115,
+     "ou": 230.5,
+     "time": "2026-12-30T01:00Z"
+    },
+    {
+     "away": "SAS",
+     "home": "MEM",
+     "as": 123,
+     "hs": 104,
+     "ou": 218.5,
+     "time": "2026-12-30T01:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "OKC",
+     "as": 104,
+     "hs": 116,
+     "ou": 226.5,
+     "time": "2026-12-30T01:00Z"
+    },
+    {
+     "away": "BKN",
+     "home": "POR",
+     "as": 118,
+     "hs": 132,
+     "ou": 223.5,
+     "time": "2026-12-30T03:00Z"
+    },
+    {
+     "away": "PHI",
+     "home": "SAC",
+     "as": 128,
+     "hs": 85,
+     "ou": 230.5,
+     "time": "2026-12-30T03:00Z"
+    },
+    {
+     "away": "HOU",
+     "home": "LAL",
+     "as": 113,
+     "hs": 131,
+     "ou": 224.5,
+     "time": "2026-12-30T03:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Cooper Flagg",
@@ -2351,7 +2424,7 @@
      "slate": "main",
      "val": 2.5,
      "diff": -18.0,
-     "why": "He played 20 minutes, 12 fewer than we projected."
+     "why": "The game was a 43-point blowout, so he played only 20 minutes (we projected 32)."
     },
     {
      "player": "Blake Wesley",
@@ -2815,7 +2888,7 @@
      "slate": "main",
      "val": 2.68,
      "diff": -12.6,
-     "why": "He played 21 minutes, 12 fewer than we projected."
+     "why": "The game was a 43-point blowout, so he played only 21 minutes (we projected 33)."
     },
     {
      "player": "Wendell Carter Jr.",
@@ -3115,7 +3188,7 @@
      "slate": "main",
      "val": 2.17,
      "diff": -16.6,
-     "why": "He played 20 minutes, 11 fewer than we projected."
+     "why": "The game was a 43-point blowout, so he played only 20 minutes (we projected 31)."
     },
     {
      "player": "Marcus Smart",
@@ -3465,7 +3538,7 @@
     {
      "player": "Jae'Sean Tate",
      "team": "HOU",
-     "opp": "",
+     "opp": "LAL",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -3600,7 +3673,7 @@
      "slate": "main",
      "val": 1.23,
      "diff": -23.2,
-     "why": "He played 27 minutes, 7 fewer than we projected."
+     "why": "The game was a 23-point blowout, so he played only 27 minutes (we projected 34)."
     },
     {
      "player": "Dru Smith",
@@ -3674,7 +3747,7 @@
     {
      "player": "Carson Cooper",
      "team": "LAL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "C",
      "start": false,
      "min": 15.0,
@@ -4019,7 +4092,7 @@
     {
      "player": "Jaden Hardy",
      "team": "LAL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -4342,7 +4415,7 @@
     {
      "player": "Isaiah Crawford",
      "team": "HOU",
-     "opp": "",
+     "opp": "LAL",
      "pos": "F",
      "start": false,
      "min": 11.0,
@@ -4593,12 +4666,12 @@
      "slate": "main",
      "val": 0.0,
      "diff": -12.4,
-     "why": "He played 9 minutes, 13 fewer than we projected."
+     "why": "The game was a 43-point blowout, so he played only 9 minutes (we projected 22)."
     },
     {
      "player": "Adou Thiero",
      "team": "LAL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -4621,7 +4694,7 @@
     {
      "player": "Bronny James",
      "team": "LAL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "G",
      "start": false,
      "min": 2.0,
