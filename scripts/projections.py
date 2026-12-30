@@ -1595,6 +1595,16 @@ def main():
                     p["salary"] = h["salary"]
                     p["value"] = round(p["dk"] / (h["salary"] / 1000.0), 2)
     pub.sort(key=lambda x: -x["dk"])
+    # 12/30: after a trade, DraftKings moves a player to his new team before the injury report
+    # does (Draymond Green and Moses Moody listed WAS on DK, GSW on the report). An out player
+    # whom DraftKings lists only under another team goes under DraftKings' team.
+    dkteams = {}
+    for (n, t) in dks:
+        dkteams.setdefault(n, set()).add(t)
+    for o in outs_pub:
+        ts = dkteams.get(norm(o["player"])) or set()
+        if ts and o["team"] not in ts and len(ts) == 1:
+            o["team"] = next(iter(ts))
     now = datetime.now(ET)
     doc = {"date": day, "updated": now.strftime("%-I:%M %p ET"),
            "games": sorted(games_out, key=lambda g: (g["time"], g["home"])),
