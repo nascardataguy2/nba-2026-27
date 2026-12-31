@@ -1585,6 +1585,18 @@ def main():
     # DraftKings removes a slate from its lobby once it locks, so keep the IDs and
     # salaries we already had for today's main slate.
     if prev.get("date") == day:
+        # 12/31: once the early main slate locks and leaves the lobby, the night slate is the
+        # only group left and comes back tagged "main". Keep it as "late" so the two slates
+        # keep separate Own% and lineup sims.
+        prev_main = {p["team"] for p in prev.get("players", []) if p.get("slate") == "main"}
+        prev_late = {p["team"] for p in prev.get("players", []) if p.get("slate") == "late"}
+        if prev_main and prev_late and not (prev_main & prev_late):
+            for p in pub:
+                if p["team"] in prev_late and p.get("slate") == "main":
+                    p["slate"] = "late"
+            for g in games_out:
+                if g.get("home") in prev_late and g.get("slate") == "main":
+                    g["slate"] = "late"
         had = {(p["player"], p["team"]): p for p in prev.get("players", []) if p.get("dkid")}
         for p in pub:
             h = had.get((p["player"], p["team"]))

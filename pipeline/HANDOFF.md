@@ -93,3 +93,4 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 **12/29 proj_adjust fix.** A hand-set "out" in data/proj_adjust.json now stops counting once the box scores show the player played on or after its "from" date (projections.py, lastplay check). Embiid's 12/24 "out until 12/29" had kept him off the 12/29 slate after he played 12/27.
 
 **12/30 trade fix.** projections.py now files an out player under the team DraftKings lists him on when the injury report still has his old team (Draymond Green and Moses Moody after the Anthony Davis trade). Coverage had flagged both as missing.
+- 12/31 slate fix: when an early DK slate locks and leaves the lobby, the night slate came back tagged "main" and merged with the locked games. projections.py now keeps teams that were "late" earlier in the day as "late".
