@@ -17,7 +17,80 @@
  ],
  "nights": {
   "2026-12-31": {
-   "games": [],
+   "games": [
+    {
+     "away": "SAS",
+     "home": "CHA",
+     "as": 115,
+     "hs": 93,
+     "ou": 204.5,
+     "time": "2026-12-31T18:00Z"
+    },
+    {
+     "away": "MIL",
+     "home": "ATL",
+     "as": 111,
+     "hs": 128,
+     "ou": 228.5,
+     "time": "2026-12-31T20:00Z"
+    },
+    {
+     "away": "LAC",
+     "home": "CLE",
+     "as": 123,
+     "hs": 135,
+     "ou": 229.5,
+     "time": "2026-12-31T20:00Z"
+    },
+    {
+     "away": "ORL",
+     "home": "IND",
+     "as": 135,
+     "hs": 110,
+     "ou": 217.5,
+     "time": "2026-12-31T20:00Z"
+    },
+    {
+     "away": "DEN",
+     "home": "MIN",
+     "as": 123,
+     "hs": 114,
+     "ou": 231.5,
+     "time": "2026-12-31T21:00Z"
+    },
+    {
+     "away": "BKN",
+     "home": "SAC",
+     "as": 129,
+     "hs": 105,
+     "ou": 224.5,
+     "time": "2026-12-31T23:00Z"
+    },
+    {
+     "away": "LAL",
+     "home": "NOP",
+     "as": 116,
+     "hs": 111,
+     "ou": 226.5,
+     "time": "2027-01-01T01:00Z"
+    },
+    {
+     "away": "MIA",
+     "home": "OKC",
+     "as": 109,
+     "hs": 114,
+     "ou": 226.5,
+     "time": "2027-01-01T01:00Z"
+    },
+    {
+     "away": "NYK",
+     "home": "PHX",
+     "as": 102,
+     "hs": 121,
+     "ou": 213.5,
+     "time": "2027-01-01T02:00Z"
+    }
+   ],
    "players": [
     {
      "player": "Luka Doncic",
@@ -1798,7 +1871,7 @@
      "slate": "off",
      "val": null,
      "diff": -14.2,
-     "why": "He played 15 minutes, 15 fewer than we projected."
+     "why": "The game was a 24-point blowout, so he played only 15 minutes (we projected 30)."
     },
     {
      "player": "Grayson Allen",
@@ -2105,7 +2178,7 @@
     {
      "player": "Alex Karaban",
      "team": "SAC",
-     "opp": "",
+     "opp": "BKN",
      "pos": "F",
      "start": false,
      "min": 20.0,
@@ -2263,7 +2336,7 @@
      "slate": "main",
      "val": 2.7,
      "diff": -14.9,
-     "why": "He played 25 minutes, 6 fewer than we projected."
+     "why": "The game was a 25-point blowout, so he played only 25 minutes (we projected 31)."
     },
     {
      "player": "Nikola Jovic",
@@ -2777,7 +2850,7 @@
     {
      "player": "Grant Nelson",
      "team": "BKN",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 15.0,
@@ -3260,7 +3333,7 @@
     {
      "player": "Dylan Cardwell",
      "team": "SAC",
-     "opp": "",
+     "opp": "BKN",
      "pos": "C",
      "start": false,
      "min": 11.0,
@@ -3399,7 +3472,7 @@
     {
      "player": "Joshua Jefferson",
      "team": "BKN",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 21.0,
@@ -3648,7 +3721,7 @@
      "slate": "off",
      "val": null,
      "diff": -18.9,
-     "why": "He played 21 minutes, 10 fewer than we projected."
+     "why": "The game was a 24-point blowout, so he played only 21 minutes (we projected 31)."
     },
     {
      "player": "Jarace Walker",
@@ -3791,7 +3864,7 @@
     {
      "player": "Daeqwon Plowden",
      "team": "SAC",
-     "opp": "",
+     "opp": "BKN",
      "pos": "G",
      "start": false,
      "min": 15.0,
@@ -3860,7 +3933,7 @@
     {
      "player": "Drew Timme",
      "team": "PHX",
-     "opp": "",
+     "opp": "NYK",
      "pos": "F",
      "start": false,
      "min": 8.0,
@@ -3929,7 +4002,7 @@
     {
      "player": "Tyler Bilodeau",
      "team": "BKN",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 15.0,
@@ -4087,12 +4160,12 @@
      "slate": "off",
      "val": null,
      "diff": -13.9,
-     "why": "He played 12 minutes, 10 fewer than we projected."
+     "why": "The game was a 22-point blowout, so he played only 12 minutes (we projected 22)."
     },
     {
      "player": "Royce O'Neale",
      "team": "CHA",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 6.0,
@@ -4138,7 +4211,7 @@
     {
      "player": "Hannes Steinbach",
      "team": "CHA",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -4161,7 +4234,7 @@
     {
      "player": "Jonathan Mogbo",
      "team": "SAC",
-     "opp": "",
+     "opp": "BKN",
      "pos": "F",
      "start": false,
      "min": 4.0,
@@ -4208,7 +4281,7 @@
     {
      "player": "Liam McNeeley",
      "team": "CHA",
-     "opp": "",
+     "opp": "SAS",
      "pos": "G",
      "start": false,
      "min": 2.0,
@@ -4254,7 +4327,7 @@
     {
      "player": "Josh Minott",
      "team": "BKN",
-     "opp": "",
+     "opp": "SAC",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -4323,7 +4396,7 @@
     {
      "player": "Ryan Nembhard",
      "team": "DEN",
-     "opp": "",
+     "opp": "MIN",
      "pos": "G",
      "start": false,
      "min": 8.0,
@@ -4346,7 +4419,7 @@
     {
      "player": "Sean Pedulla",
      "team": "SAC",
-     "opp": "",
+     "opp": "BKN",
      "pos": "G",
      "start": false,
      "min": 4.0,
@@ -4392,7 +4465,7 @@
     {
      "player": "Tarris Reed Jr.",
      "team": "SAS",
-     "opp": "",
+     "opp": "CHA",
      "pos": "C",
      "start": false,
      "min": 2.0,
@@ -4415,7 +4488,7 @@
     {
      "player": "Duop Reath",
      "team": "PHX",
-     "opp": "",
+     "opp": "NYK",
      "pos": "C",
      "start": false,
      "min": 2.0,
@@ -4579,7 +4652,7 @@
     {
      "player": "Pat Spencer",
      "team": "PHX",
-     "opp": "",
+     "opp": "NYK",
      "pos": "G",
      "start": false,
      "min": 2.0,
