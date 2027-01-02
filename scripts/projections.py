@@ -820,6 +820,15 @@ def main():
             continue
         played = [x for x in g_all if x["min"] > 0][-10:]
         td = sorted(tdates_all.get(team, ()))[-5:]
+        # 1/2: a player just traded (Anthony Davis to Golden State) has no games with his new team,
+        # which read as 0 minutes. Use his own recent games with his old team instead.
+        traded = False
+        if not played:
+            _oth = sorted([x for (kk, tt), gs in bx.items() if kk == k and tt != team for x in gs], key=lambda x: x["date"])
+            _opl = [x for x in _oth if x["min"] > 0][-10:]
+            if _opl and _opl[-1]["date"] >= (sorted(tdates_all.get(team, ()) or [""])[-5:] or [""])[0]:
+                played = _opl
+                traded = True
         # 12/24: a player making his season debut (no games this season) can be projected from
         # data/proj_adjust.json: "min" for tonight and "rates", his last full season per game
         # ("mpg" plus pts/reb/ast/stl/blk/to/tpm), with the source in "rates_src".
@@ -858,6 +867,8 @@ def main():
         # miss from 2.8 to 2.45 (from 8.5 to 6.0 for those averaging 8+); the full average ran high.
         share = BENCH_SHARE if team in base_teams else 1.0
         mins = share * sum(x["min"] for x in g_all if x["date"] in td and x["min"] > 0) / 5.0 if td else 0.0
+        if traded:
+            mins = sum(x["min"] for x in played[-5:]) / len(played[-5:])
         if not played:
             mins = 0.0
         tm = sum(x["min"] for x in played) or 1.0
@@ -1407,6 +1418,22 @@ def main():
         if r["min"] > 0 and not r.get("fixed") and (norm(r["player"]), r["team"]) not in _outk2:
             _teams.setdefault(r["team"], []).append(r)
     for team, pool in _teams.items():
+        # 1/2: over 240 (Golden State at 271 when Anthony Davis arrived): the bench gives the
+        # extra minutes back first, in proportion to its minutes, then the starters if needed.
+        over = sum(r["min"] for r in pool) - 240.0
+        if over > 2.0:
+            for grp in ([r for r in pool if not r.get("start")], pool):
+                tot_ = sum(r["min"] for r in grp)
+                if over <= 0.05 or tot_ <= 0:
+                    continue
+                cut = min(over, tot_ * 0.6)
+                for r in grp:
+                    f = 1.0 - cut * (r["min"] / tot_) / r["min"] if r["min"] > 0 else 1.0
+                    for st in STATS + ("dk", "fga", "fta", "min"):
+                        if st in r:
+                            r[st] = r[st] * f
+                over -= cut
+            continue
         short = 240.0 - sum(r["min"] for r in pool)
         if short <= 2.0 or len(pool) < 5:
             continue
