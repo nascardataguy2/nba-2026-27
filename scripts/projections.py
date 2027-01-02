@@ -1396,6 +1396,40 @@ def main():
             r["min"] = cap
             r["why"] = [w for w in r.get("why", []) if not w.startswith("More minutes with") and not w.startswith("Moved toward")] + \
                 ["Kept near his last 5 games: %.1f min a game." % (sum(g5) / 5.0)]
+    # 1/1: every team plays 240 minutes, after every other minutes step. The caps above (own
+    # 10-game high, last-5 average + 2, the in/out step) can leave a short-handed team well short
+    # (Dallas at 162 with Flagg, Gafford, Martin, Irving, Washington and Lively out), so those
+    # minutes vanished. The missing minutes go to the players still available, weighted by their
+    # room under 36, so most go to the bench: starters can barely play more.
+    _outk2 = {(norm(o["player"]), o["team"]) for o in out_list}
+    _teams = {}
+    for r in rows:
+        if r["min"] > 0 and not r.get("fixed") and (norm(r["player"]), r["team"]) not in _outk2:
+            _teams.setdefault(r["team"], []).append(r)
+    for team, pool in _teams.items():
+        short = 240.0 - sum(r["min"] for r in pool)
+        if short <= 2.0 or len(pool) < 5:
+            continue
+        old = {id(r): r["min"] for r in pool}
+        for _ in range(8):
+            room = {id(r): max(0.0, 36.0 - r["min"]) for r in pool}
+            rs = sum(room.values())
+            if short <= 0.05 or rs <= 0:
+                break
+            given = 0.0
+            for r in pool:
+                add = min(short * room[id(r)] / rs, room[id(r)])
+                r["min"] += add
+                given += add
+            short -= given
+        for r in pool:
+            f = r["min"] / old[id(r)]
+            if f > 1.001:
+                for st in STATS + ("dk", "fga", "fta"):
+                    if st in r:
+                        r[st] = r[st] * f
+                if r["min"] - old[id(r)] >= 2.0:
+                    r.setdefault("why", []).append("More minutes because %s is short-handed tonight: its available players have to cover 240 minutes." % team)
     for r in rows:
         if r["min"] > 0:
             r["slr"] = r["dk"] / r["min"]
