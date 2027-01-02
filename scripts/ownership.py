@@ -127,19 +127,23 @@ def star_floor(pool, v, hit):
     return v
 
 
-KNEE = 25.0   # below this, numbers are left alone
-TOP = 38.0    # our model's own top number shows at most this (always under OWN_MAX)
+KNEE = 35.0   # below this, numbers are left alone (1/2: was 25)
+TOP = 40.0    # our model's own top number shows at most this, never above OWN_MAX (1/2: was 38)
 
 
 def limit(v):
-    """Site limit (Pearce 11/12): keep Own% believable. Everything above KNEE is squeezed in
-    the same proportion so the top player lands at TOP or lower and the order stays the
-    same (no row of players stuck at the cap). What is taken off goes to the players under
-    KNEE in proportion, so the slate still adds to 800%."""
+    """Site limit (Pearce 11/12): keep Own% believable and never above OWN_MAX (40). Everything
+    above KNEE is squeezed in the same proportion so the top player lands at TOP (40) or lower
+    and the order stays the same (no row of players stuck at the cap). What is taken off goes
+    to the players under KNEE in proportion, so the slate still adds to 800%.
+    1/2: KNEE/TOP moved from 25/38 to 35/40. The old squeeze pushed every chalk player down.
+    Tested on the 17 real main slates from 12/15 to 1/1: the real top five were off by 15.9
+    points on average (15.4 too low) with 25/38, and 13.3 (12.2 too low) with 35/40. A plain
+    cut at 40 tested 12.7 but left about three players a slate stuck at 40."""
     v = np.array(v, dtype=float)
     hi = v.max()
     if hi <= TOP:
-        return v
+        return np.minimum(v, OWN_MAX)
     k = (TOP - KNEE) / (hi - KNEE)
     over = v > KNEE
     cut = ((v[over] - KNEE) * (1 - k)).sum()

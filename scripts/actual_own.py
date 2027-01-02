@@ -46,17 +46,23 @@ def main_slate(day):
 
 
 def top5(day, slate):
+    """The free view's rows (the top five). 1/2: the page changed in December (the "Actual GPP
+    Ownership" heading lost its capitals and the player list moved), so every night since 12/15
+    came back empty. Rows now carry data-name, data-sort-salary and data-sort-own."""
     page = fetch("%s?date=%s&site=dk&slate=%s" % (BASE, day, slate))
-    if "Actual GPP Ownership" not in page:
-        return []
-    m = re.search(r'"@type":"ItemList".*?"itemListElement":(\[.*?\])', page, re.S)
-    names = [x["name"] for x in json.loads(m.group(1))] if m else []
-    owns = re.findall(r'<span class="shrink-0">([\d.]+)%</span>', page)
-    sals = re.findall(r'md:table-cell px-3 py-2 text-right">\$([\d,]+)<', page)
     out = []
-    for i, n in enumerate(names):
-        if i < len(owns):
-            out.append({"player": html.unescape(n), "salary": int(sals[i].replace(",", "")) if i < len(sals) else None, "own": float(owns[i])})
+    for row in re.findall(r'<tr[^>]*data-ownership-history-row[^>]*>.*?</tr>', page, re.S):
+        own = re.search(r'data-sort-own="([\d.]+)"', row)
+        if not own:
+            continue
+        sal = re.search(r'data-sort-salary="(\d+)"', row)
+        nm = re.search(r'data-player-card-player-id-param[^>]*>\s*([^<]+?)\s*</a>', row)
+        if not nm:
+            nm = re.search(r'data-name="([^"]+)"', row)
+        name = html.unescape(nm.group(1)).strip()
+        if name.islower():
+            name = name.title()
+        out.append({"player": name, "salary": int(sal.group(1)) if sal else None, "own": round(float(own.group(1)), 1)})
     return out
 
 
