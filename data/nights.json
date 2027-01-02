@@ -17,7 +17,56 @@
  ],
  "nights": {
   "2027-01-01": {
-   "games": [],
+   "games": [
+    {
+     "away": "SAS",
+     "home": "WAS",
+     "as": 120,
+     "hs": 101,
+     "ou": 215.5,
+     "time": "2027-01-01T22:00Z"
+    },
+    {
+     "away": "ORL",
+     "home": "DET",
+     "as": 104,
+     "hs": 119,
+     "ou": 212.5,
+     "time": "2027-01-02T00:30Z"
+    },
+    {
+     "away": "LAC",
+     "home": "TOR",
+     "as": 95,
+     "hs": 130,
+     "ou": 218.5,
+     "time": "2027-01-02T00:30Z"
+    },
+    {
+     "away": "PHI",
+     "home": "MIL",
+     "as": 113,
+     "hs": 101,
+     "ou": 229.5,
+     "time": "2027-01-02T01:00Z"
+    },
+    {
+     "away": "DAL",
+     "home": "HOU",
+     "as": 114,
+     "hs": 104,
+     "ou": 219.5,
+     "time": "2027-01-02T01:30Z"
+    },
+    {
+     "away": "BOS",
+     "home": "UTA",
+     "as": 121,
+     "hs": 107,
+     "ou": 225.5,
+     "time": "2027-01-02T02:30Z"
+    }
+   ],
    "players": [
     {
      "player": "Collin Murray-Boyles",
@@ -1366,7 +1415,7 @@
     {
      "player": "Chris Cenac Jr.",
      "team": "BOS",
-     "opp": "",
+     "opp": "UTA",
      "pos": "F",
      "start": false,
      "min": 15.0,
@@ -1644,7 +1693,7 @@
     {
      "player": "John Ukomadu",
      "team": "WAS",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 21.0,
@@ -1784,7 +1833,7 @@
     {
      "player": "David Jones Garcia",
      "team": "SAS",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 16.0,
@@ -2173,7 +2222,7 @@
      "slate": "main",
      "val": 1.53,
      "diff": -19.2,
-     "why": "He played 21 minutes, 10 fewer than we projected."
+     "why": "The game was a 35-point blowout, so he played only 21 minutes (we projected 31)."
     },
     {
      "player": "Harrison Barnes",
@@ -2316,7 +2365,7 @@
     {
      "player": "Kyle Filipowski",
      "team": "UTA",
-     "opp": "",
+     "opp": "BOS",
      "pos": "F",
      "start": false,
      "min": 10.0,
@@ -2618,7 +2667,7 @@
     {
      "player": "Justin Edwards",
      "team": "PHI",
-     "opp": "",
+     "opp": "MIL",
      "pos": "F",
      "start": false,
      "min": 9.0,
@@ -2756,7 +2805,7 @@
     {
      "player": "Caris LeVert",
      "team": "MIL",
-     "opp": "",
+     "opp": "PHI",
      "pos": "G",
      "start": false,
      "min": 7.0,
@@ -2802,7 +2851,7 @@
     {
      "player": "Felix Okpara",
      "team": "WAS",
-     "opp": "",
+     "opp": "SAS",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -2848,7 +2897,7 @@
     {
      "player": "Jonas Aidoo",
      "team": "UTA",
-     "opp": "",
+     "opp": "BOS",
      "pos": "C",
      "start": false,
      "min": 2.0,
@@ -2894,7 +2943,7 @@
     {
      "player": "Tarik Biberovic",
      "team": "DAL",
-     "opp": "",
+     "opp": "HOU",
      "pos": "F",
      "start": false,
      "min": 3.0,
@@ -2917,7 +2966,7 @@
     {
      "player": "Maliq Brown",
      "team": "SAS",
-     "opp": "",
+     "opp": "WAS",
      "pos": "F",
      "start": false,
      "min": 5.0,
@@ -3032,7 +3081,7 @@
     {
      "player": "Rayan Rupert",
      "team": "PHI",
-     "opp": "",
+     "opp": "MIL",
      "pos": "G",
      "start": false,
      "min": 3.0,
@@ -3055,7 +3104,7 @@
     {
      "player": "Harrison Ingram",
      "team": "UTA",
-     "opp": "",
+     "opp": "BOS",
      "pos": "F",
      "start": false,
      "min": 2.0,
@@ -3078,7 +3127,7 @@
     {
      "player": "Chucky Hepburn",
      "team": "UTA",
-     "opp": "",
+     "opp": "BOS",
      "pos": "G",
      "start": false,
      "min": 2.0,
