@@ -3,6 +3,7 @@ Read /tmp/claude-0/log/why/why_in_{N}.json IN FULL. Notes are newest first by "s
 For EACH player, write the "Why" that appears on nbadfs.com: a short, plain explanation a DFS player reads to understand why this player is worth playing tonight, or why to be careful with him. Write it the way a sharp friend who watches every game would explain it, not like a spreadsheet or a sim. Our motto is "We watch ball. We know ball." Use what the notes say about who he is as a player (his style, his role, how the coach uses him) to explain the reason.
 
 Rules:
+- Never mention ownership or Own% numbers (the Own% column shows them and they change every hour, so a number in the text goes stale and contradicts the column).
 - One to three complete sentences, about 20 to 55 words. No fragments.
 - Say the single most important reason for THIS player first. Pick what actually matters for him tonight: a teammate out, a new starting job, a minutes jump or cut, a coach decision, an injury tag, a hot or cold stretch that the box scores show, a cheap price for his role, a tough or soft spot, a show's take. Only use a stat when it explains the reason. Do not add numbers or game-total lines just to fill space.
 - Use only facts in the input. Every number you write must appear in the input (last5, season, projection, notes, role_facts). Never invent a stat, a status or a reason.
