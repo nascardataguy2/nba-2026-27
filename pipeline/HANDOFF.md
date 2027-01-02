@@ -99,3 +99,7 @@ nahshon hyland -> bones hyland, benedict mathurin -> bennedict mathurin, carlton
 - 1/2 trade + over-240 fix: a just-traded player (Anthony Davis to GSW) was 0 min because he had no games with his new team; now uses his own recent games. Teams over 240 now trim the bench first, then starters.
 - 1/1 240 fix: projections.py now fills each team to 240 minutes after every cap step, weighted toward players with room under 36 (the bench). Dallas had been at 162.
 - 12/31 slate fix: when an early DK slate locks and leaves the lobby, the night slate came back tagged "main" and merged with the locked games. projections.py now keeps teams that were "late" earlier in the day as "late".
+
+## 1/2 OUT MINUTES GO TO THE REAL REPLACEMENT
+- projections.py spread_out_minutes: a sitting player's minutes go by room left under 38 min, 1.5x to his own G/F/C position (box-score position). Starters near 34 get little; the backup and bench get most.
+- Backtest on 437 box-score games with a fresh out (10/20-1/1): team minutes miss 5.46 -> 5.03 (Oct-Nov 5.57 -> 5.15, Dec-Jan 5.36 -> 4.94). Script: /tmp/minexp/bt.py (rebuild from this note if gone).
